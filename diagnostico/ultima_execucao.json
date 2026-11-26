@@ -1,0 +1,14 @@
+{
+ "executado_em": "2026-11-26T15:25:21+00:00",
+ "lista": null,
+ "links_na_lista": 0,
+ "novos": 0,
+ "total_acumulado": 0,
+ "requisicoes": [
+  {
+   "url": "http://www3.alerj.rj.gov.br/lotus_notes/default.asp?id=161",
+   "status": null,
+   "erro": "URLError(TimeoutError('timed out'))"
+  }
+ ]
+}
