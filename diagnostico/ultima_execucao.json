@@ -1,88 +1,13 @@
 {
- "executado_em": "2026-11-26T15:55:39+00:00",
+ "executado_em": "2026-11-26T15:57:14+00:00",
  "na_lista": 15,
- "novos": 15,
+ "novos": 0,
  "total_acumulado": 15,
  "requisicoes": [
   {
    "url": "https://www3.alerj.rj.gov.br/lotus_notes/default.asp?id=161",
    "status": 200,
    "bytes": 124096
-  },
-  {
-   "url": "https://www3.alerj.rj.gov.br/lotus_notes/default.asp?id=161&url=L3NjcHJvMjMyNy5uc2YvMThjMWRkNjhmOTZiZTNlNzgzMjU2NmVjMDAxOGQ4MzMvNTgzMjI5MjBlZjRmZTVhODAzMjU4ZWJiMDA0OGJiNzg/T3BlbkRvY3VtZW50",
-   "status": 200,
-   "bytes": 122492
-  },
-  {
-   "url": "https://www3.alerj.rj.gov.br/lotus_notes/default.asp?id=161&url=L3NjcHJvMjMyNy5uc2YvMThjMWRkNjhmOTZiZTNlNzgzMjU2NmVjMDAxOGQ4MzMvYTIzNjE2YTUwNTI1ZjA0ZTAzMjU4ZWJiMDA0OGMwNTk/T3BlbkRvY3VtZW50",
-   "status": 200,
-   "bytes": 126423
-  },
-  {
-   "url": "https://www3.alerj.rj.gov.br/lotus_notes/default.asp?id=161&url=L3NjcHJvMjMyNy5uc2YvMThjMWRkNjhmOTZiZTNlNzgzMjU2NmVjMDAxOGQ4MzMvODdkYjI1OTUyMWNjYzNkNTAzMjU4ZWJiMDA0ODRiNjk/T3BlbkRvY3VtZW50",
-   "status": 200,
-   "bytes": 130697
-  },
-  {
-   "url": "https://www3.alerj.rj.gov.br/lotus_notes/default.asp?id=161&url=L3NjcHJvMjMyNy5uc2YvMThjMWRkNjhmOTZiZTNlNzgzMjU2NmVjMDAxOGQ4MzMvZDA4NDk4YjFlNmFhYjI5OTAzMjU4ZWJhMDA2NDQ3ZTU/T3BlbkRvY3VtZW50",
-   "status": 200,
-   "bytes": 128383
-  },
-  {
-   "url": "https://www3.alerj.rj.gov.br/lotus_notes/default.asp?id=161&url=L3NjcHJvMjMyNy5uc2YvMThjMWRkNjhmOTZiZTNlNzgzMjU2NmVjMDAxOGQ4MzMvMjRhMzMxYTRlMTZlZTcwNzAzMjU4ZWI5MDA2OTk5NTA/T3BlbkRvY3VtZW50",
-   "status": 200,
-   "bytes": 125940
-  },
-  {
-   "url": "https://www3.alerj.rj.gov.br/lotus_notes/default.asp?id=161&url=L3NjcHJvMjMyNy5uc2YvMThjMWRkNjhmOTZiZTNlNzgzMjU2NmVjMDAxOGQ4MzMvZmVmZTA5ZGI2Yjk5ZDc5YjAzMjU4ZWI5MDA2YjkwMjg/T3BlbkRvY3VtZW50",
-   "status": 200,
-   "bytes": 125095
-  },
-  {
-   "url": "https://www3.alerj.rj.gov.br/lotus_notes/default.asp?id=161&url=L3NjcHJvMjMyNy5uc2YvMThjMWRkNjhmOTZiZTNlNzgzMjU2NmVjMDAxOGQ4MzMvNWRkZmU1NzEzYTcxNTNmODAzMjU4ZWI5MDA2YTRhZTY/T3BlbkRvY3VtZW50",
-   "status": 200,
-   "bytes": 128117
-  },
-  {
-   "url": "https://www3.alerj.rj.gov.br/lotus_notes/default.asp?id=161&url=L3NjcHJvMjMyNy5uc2YvMThjMWRkNjhmOTZiZTNlNzgzMjU2NmVjMDAxOGQ4MzMvOGZkMWQwZjA1MzU3MGJjZDAzMjU4ZWI5MDA2OTM3MWI/T3BlbkRvY3VtZW50",
-   "status": 200,
-   "bytes": 127718
-  },
-  {
-   "url": "https://www3.alerj.rj.gov.br/lotus_notes/default.asp?id=161&url=L3NjcHJvMjMyNy5uc2YvMThjMWRkNjhmOTZiZTNlNzgzMjU2NmVjMDAxOGQ4MzMvOTkzYWIxZGM5YzZhNmI3ZjAzMjU4ZWI5MDA2YjBkOGM/T3BlbkRvY3VtZW50",
-   "status": 200,
-   "bytes": 121527
-  },
-  {
-   "url": "https://www3.alerj.rj.gov.br/lotus_notes/default.asp?id=161&url=L3NjcHJvMjMyNy5uc2YvMThjMWRkNjhmOTZiZTNlNzgzMjU2NmVjMDAxOGQ4MzMvZjAyZGMxZThkNDhmYTViYjAzMjU4ZWI5MDA2ZTUzYjA/T3BlbkRvY3VtZW50",
-   "status": 200,
-   "bytes": 128615
-  },
-  {
-   "url": "https://www3.alerj.rj.gov.br/lotus_notes/default.asp?id=161&url=L3NjcHJvMjMyNy5uc2YvMThjMWRkNjhmOTZiZTNlNzgzMjU2NmVjMDAxOGQ4MzMvMmIzMzQ0ZDczNDExYTRiOTAzMjU4ZWI5MDA3MjdiZDA/T3BlbkRvY3VtZW50",
-   "status": 200,
-   "bytes": 152527
-  },
-  {
-   "url": "https://www3.alerj.rj.gov.br/lotus_notes/default.asp?id=161&url=L3NjcHJvMjMyNy5uc2YvMThjMWRkNjhmOTZiZTNlNzgzMjU2NmVjMDAxOGQ4MzMvY2Y1ZjZlMWQyOTE4MWQ3MDAzMjU4ZWJhMDA1YjIxNDI/T3BlbkRvY3VtZW50",
-   "status": 200,
-   "bytes": 121316
-  },
-  {
-   "url": "https://www3.alerj.rj.gov.br/lotus_notes/default.asp?id=161&url=L3NjcHJvMjMyNy5uc2YvMThjMWRkNjhmOTZiZTNlNzgzMjU2NmVjMDAxOGQ4MzMvYThkOTZmYWZkZDkyYzZhNjAzMjU4ZWJhMDA1YTY0YTY/T3BlbkRvY3VtZW50",
-   "status": 200,
-   "bytes": 123306
-  },
-  {
-   "url": "https://www3.alerj.rj.gov.br/lotus_notes/default.asp?id=161&url=L3NjcHJvMjMyNy5uc2YvMThjMWRkNjhmOTZiZTNlNzgzMjU2NmVjMDAxOGQ4MzMvYjVmNzRhNmZmYzU4NGY3NTAzMjU4ZWJhMDA1OWZmZGI/T3BlbkRvY3VtZW50",
-   "status": 200,
-   "bytes": 129354
-  },
-  {
-   "url": "https://www3.alerj.rj.gov.br/lotus_notes/default.asp?id=161&url=L3NjcHJvMjMyNy5uc2YvMThjMWRkNjhmOTZiZTNlNzgzMjU2NmVjMDAxOGQ4MzMvMzliZDlkNTg5ZjljNzljMjAzMjU4ZWJhMDA1MWZmMGQ/T3BlbkRvY3VtZW50",
-   "status": 200,
-   "bytes": 127945
   }
  ]
 }
