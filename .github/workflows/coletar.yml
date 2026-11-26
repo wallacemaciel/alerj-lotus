@@ -1,0 +1,45 @@
+name: Coletar projetos do Lotus da ALERJ
+
+on:
+  schedule:
+    - cron: "0 9 * * *"    # 06:00 em Brasília
+    - cron: "0 21 * * 1-5" # 18:00 em Brasília, dias úteis
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: ["scripts/**", ".github/workflows/**"]
+
+permissions:
+  contents: write
+
+concurrency:
+  group: coleta
+  cancel-in-progress: false
+
+jobs:
+  coletar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Coletar do Lotus
+        id: coleta
+        continue-on-error: true
+        run: python scripts/coletar_lotus.py
+      - name: Publicar dados no repositório
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add dados diagnostico
+          if git diff --cached --quiet; then
+            echo "Sem mudanças."
+          else
+            git commit -m "Coleta automática $(date -u +%Y-%m-%dT%H:%MZ)"
+            git push
+          fi
+      - name: Falhar se a coleta falhou
+        if: steps.coleta.outcome == 'failure'
+        run: exit 1
