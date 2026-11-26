@@ -1,0 +1,19 @@
+name: Teste de rede (Lotus)
+on: workflow_dispatch
+jobs:
+  teste:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - run: |
+          curl -s https://ipinfo.io/json | grep -E '"(ip|country|org)"' || true
+          for u in http://example.com/ \
+                   http://www3.alerj.rj.gov.br/lotus_notes/default.asp?id=161 \
+                   http://alerjln1.alerj.rj.gov.br/ \
+                   "http://alerjln1.alerj.rj.gov.br/scpro2327.nsf/Internet/LeiInt?OpenForm" \
+                   https://www.alerj.rj.gov.br/ ; do
+            echo "== $u"
+            curl -s -o /tmp/r -m 25 -w "status=%{http_code} ip=%{remote_ip} t=%{time_total}s final=%{url_effective} redir=%{redirect_url}\n" "$u" || echo "falhou (codigo $?)"
+            head -c 300 /tmp/r 2>/dev/null; echo
+          done
+          getent hosts alerjln1.alerj.rj.gov.br www3.alerj.rj.gov.br || true
