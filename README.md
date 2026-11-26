@@ -1,6 +1,7 @@
 # Projetos de lei da ALERJ (cópia automática do Lotus)
 
-O sistema Lotus da ALERJ (`alerjln1.alerj.rj.gov.br`) só abre em http. Este repositório
+O Lotus da ALERJ (`alerjln1`) só abre em http e recusa acessos de fora do Brasil, mas a página oficial
+`https://www3.alerj.rj.gov.br/lotus_notes/default.asp?id=161` mostra o mesmo conteúdo em https. Este repositório
 tem um robô (GitHub Actions) que, todo dia às 6h e às 18h (horário de Brasília, dias úteis),
 copia os projetos mais recentes da legislatura 2023-2027 (só a primeira página da lista e a ficha de cada projeto novo, respeitando os limites do servidor da ALERJ) e vai acumulando em JSON, acessível por https.
 

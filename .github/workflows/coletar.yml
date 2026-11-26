@@ -1,11 +1,9 @@
 name: Coletar projetos do Lotus da ALERJ
 
 on:
-  # Agendamento desligado: o Lotus da ALERJ recusa conexões vindas dos
-  # servidores do GitHub (fora do Brasil). Religar quando houver acesso.
-  # schedule:
-  #   - cron: "0 9 * * *"    # 06:00 em Brasília
-  #   - cron: "0 21 * * 1-5" # 18:00 em Brasília, dias úteis
+  schedule:
+    - cron: "0 9 * * *"    # 06:00 em Brasília
+    - cron: "0 21 * * 1-5" # 18:00 em Brasília, dias úteis
   workflow_dispatch:
   push:
     branches: [main]
