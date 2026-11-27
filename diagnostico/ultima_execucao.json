@@ -1,13 +1,18 @@
 {
- "executado_em": "2026-11-26T21:40:40+00:00",
+ "executado_em": "2026-11-27T10:03:53+00:00",
  "na_lista": 15,
- "novos": 0,
- "total_acumulado": 15,
+ "novos": 1,
+ "total_acumulado": 16,
  "requisicoes": [
   {
    "url": "https://www3.alerj.rj.gov.br/lotus_notes/default.asp?id=161",
    "status": 200,
-   "bytes": 124096
+   "bytes": 124107
+  },
+  {
+   "url": "https://www3.alerj.rj.gov.br/lotus_notes/default.asp?id=161&url=L3NjcHJvMjMyNy5uc2YvMThjMWRkNjhmOTZiZTNlNzgzMjU2NmVjMDAxOGQ4MzMvMjFhYzNkZjg3YzFkYWE3ODAzMjU4ZWJiMDA3NDdiNmM/T3BlbkRvY3VtZW50",
+   "status": 200,
+   "bytes": 127071
   }
  ]
 }
