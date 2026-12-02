@@ -446,6 +446,11 @@ def avaliar(grupo, trends, alerj):
     em_alta = []
     for t in trends:
         tt = tokens(termo_legivel(t["termo"]))
+        if str(t.get("origem", "")).startswith("X"):
+            # assunto do X: vale se a notícia veio da busca daquele assunto ou cita o termo inteiro
+            if any(i["agregador"] == "X em alta: " + t["termo"] for i in itens) or (len(tt) >= 2 and tt <= grupo["tk"]):
+                em_alta.append({"termo": t["termo"], "trafego": t["trafego"], "origem": t.get("origem")})
+            continue
         nt = set().union(*(tokens(n["titulo"]) for n in t["noticias"])) if t["noticias"] else set()
         # termo de uma palavra só ("beijo", "tribunal") casa com muita coisa: exige as notícias do termo
         if (len(tt) >= 2 and tt <= grupo["tk"]) or (nt and len(nt & grupo["tk"]) >= 4):
@@ -507,6 +512,12 @@ def carregar(caminho, padrao):
         return padrao
 
 
+def salvar_texto(caminho, texto):
+    os.makedirs(os.path.dirname(caminho), exist_ok=True)
+    with open(caminho, "w", encoding="utf-8") as f:
+        f.write(texto)
+
+
 def salvar(caminho, obj):
     os.makedirs(os.path.dirname(caminho), exist_ok=True)
     with open(caminho, "w", encoding="utf-8") as f:
@@ -532,6 +543,10 @@ def main():
         elif tipo == "x":
             x_rio = ler_x(bruto, nome)
             por_fonte[nome] = len(x_rio)
+            if not x_rio:  # guarda um trecho da página para ajustar o leitor se o site mudar
+                txt = bruto.decode("utf-8", "ignore")
+                k = max(0, txt.find("<ol"))
+                salvar_texto(os.path.join(DIAG, "x_pagina_nao_lida.html"), txt[k:k + 6000])
         else:
             lidos = [i for i in ler_rss(bruto, nome, rj) if not i["publicado_em"] or i["publicado_em"] >= corte]
             por_fonte[nome] = len(lidos)
