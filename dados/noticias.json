@@ -1,5 +1,5 @@
 {
- "atualizado_em": "2026-12-02T14:51:12+00:00",
+ "atualizado_em": "2026-12-02T14:52:47+00:00",
  "janela_dias": 7,
  "fontes": [
   {
@@ -15,12 +15,12 @@
   {
    "nome": "Google Notícias · problemas no RJ",
    "url": "https://news.google.com/rss/search?q=%22Rio%20de%20Janeiro%22%20%28den%C3%BAncia%20OR%20golpe%20OR%20v%C3%ADtimas%20OR%20%22falta%20de%22%20OR%20abuso%20OR%20irregular%20OR%20fiscaliza%C3%A7%C3%A3o%20OR%20protesto%29%20when%3A2d&hl=pt-BR&gl=BR&ceid=BR:pt-419",
-   "itens_lidos": 100
+   "itens_lidos": 94
   },
   {
    "nome": "Google Notícias · Alerj e leis",
    "url": "https://news.google.com/rss/search?q=%28Alerj%20OR%20%22lei%20estadual%22%20OR%20%22projeto%20de%20lei%22%29%20Rio%20when%3A3d&hl=pt-BR&gl=BR&ceid=BR:pt-419",
-   "itens_lidos": 39
+   "itens_lidos": 43
   },
   {
    "nome": "Google Notícias · Rio (seção)",
@@ -50,16 +50,16 @@
   {
    "nome": "X (Twitter) · em alta no Rio",
    "url": "https://trends24.in/brazil/rio-de-janeiro/",
-   "itens_lidos": 0
+   "itens_lidos": 30
   },
   {
    "nome": "X (Twitter) · em alta no Rio (getdaytrends)",
    "url": "https://getdaytrends.com/brazil/rio-de-janeiro/",
-   "itens_lidos": 30
+   "itens_lidos": 0
   }
  ],
  "aviso": "Triagem automática. Competência e semelhança na ALERJ são indicações preliminares; confirme antes de protocolar.",
- "total": 527,
+ "total": 529,
  "noticias": [
   {
    "id": "70dcbd438118",
@@ -135,7 +135,7 @@
    "faixa": "alto",
    "metodo": "Triagem automática por palavras-chave; não substitui a análise da matriz da seção 8.",
    "primeira_vez_em": "2026-12-02T14:25:46+00:00",
-   "visto_em": "2026-12-02T14:51:12+00:00"
+   "visto_em": "2026-12-02T14:52:47+00:00"
   },
   {
    "id": "b93aec9a79f0",
@@ -210,7 +210,7 @@
    "faixa": "alto",
    "metodo": "Triagem automática por palavras-chave; não substitui a análise da matriz da seção 8.",
    "primeira_vez_em": "2026-12-02T14:25:46+00:00",
-   "visto_em": "2026-12-02T14:51:12+00:00"
+   "visto_em": "2026-12-02T14:52:47+00:00"
   },
   {
    "id": "1391a6346ed0",
@@ -223,7 +223,6 @@
     "Agenda do Poder",
     "G1 Rio",
     "Jornal Correio do Brasil",
-    "Povo na Rua",
     "Super Rádio Tupi"
    ],
    "n_veiculos": 6,
@@ -237,11 +236,6 @@
      "titulo": "Operação no Rio mira a golpe da ‘falsa ajuda’ em caixas eletrônicos e busca 4 foragidos",
      "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTFByaGhyc0VpeTd4WXRENzRTMUtabTFoOTZpYkUza284djlpcHUxcTFGbjlyQnRlUHJJYVIwdExDOHJuREdDUEtZTkhEaG5GWTVWSjFSQ1hJTVUycjQ4ZFllVWhVTzBQTHFvVkZFbmY3ekdCSTlS?oc=5",
      "veiculo": "Agenda do Poder"
-    },
-    {
-     "titulo": "Golpe da falsa ajuda em caixas no Rio mira idosos e tem 4 foragid",
-     "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNNTN1X0JJU05UNTRpU211ZUpmWFphZDV6ZmJ5bjVaa2otc3hpOExETUpYSEVqd2NUckQ5UGp6Z3VVUGFaSEhsX3BwNzZUR09XbDZsVUlBT284aHpZNGkzTXR4RERsck5BSExNR1loQ3BPOURKazg2N0NjeDFSNVc4eENCODltdw?oc=5",
-     "veiculo": "Povo na Rua"
     },
     {
      "titulo": "Polícia procura 4 foragidos por golpe da ‘falsa ajuda’ contra idosos em caixas eletrônicos",
@@ -279,7 +273,7 @@
    "faixa": "alto",
    "metodo": "Triagem automática por palavras-chave; não substitui a análise da matriz da seção 8.",
    "primeira_vez_em": "2026-12-02T14:25:46+00:00",
-   "visto_em": "2026-12-02T14:51:12+00:00"
+   "visto_em": "2026-12-02T14:52:47+00:00"
   },
   {
    "id": "a8b5075147a5",
@@ -334,7 +328,7 @@
    "faixa": "alto",
    "metodo": "Triagem automática por palavras-chave; não substitui a análise da matriz da seção 8.",
    "primeira_vez_em": "2026-12-02T14:25:46+00:00",
-   "visto_em": "2026-12-02T14:51:12+00:00"
+   "visto_em": "2026-12-02T14:52:47+00:00"
   },
   {
    "id": "a975e7f1df57",
@@ -396,7 +390,7 @@
    "faixa": "alto",
    "metodo": "Triagem automática por palavras-chave; não substitui a análise da matriz da seção 8.",
    "primeira_vez_em": "2026-12-02T14:25:46+00:00",
-   "visto_em": "2026-12-02T14:51:12+00:00"
+   "visto_em": "2026-12-02T14:52:47+00:00"
   },
   {
    "id": "f8a8e46d5cb1",
@@ -447,7 +441,7 @@
    "faixa": "alto",
    "metodo": "Triagem automática por palavras-chave; não substitui a análise da matriz da seção 8.",
    "primeira_vez_em": "2026-12-02T14:25:46+00:00",
-   "visto_em": "2026-12-02T14:51:12+00:00"
+   "visto_em": "2026-12-02T14:52:47+00:00"
   },
   {
    "id": "e1489b44f6c8",
@@ -504,7 +498,7 @@
    "faixa": "alto",
    "metodo": "Triagem automática por palavras-chave; não substitui a análise da matriz da seção 8.",
    "primeira_vez_em": "2026-12-02T14:25:46+00:00",
-   "visto_em": "2026-12-02T14:51:12+00:00"
+   "visto_em": "2026-12-02T14:52:47+00:00"
   },
   {
    "id": "92017448f969",
@@ -572,7 +566,7 @@
    "faixa": "alto",
    "metodo": "Triagem automática por palavras-chave; não substitui a análise da matriz da seção 8.",
    "primeira_vez_em": "2026-12-02T14:25:46+00:00",
-   "visto_em": "2026-12-02T14:51:12+00:00"
+   "visto_em": "2026-12-02T14:52:47+00:00"
   },
   {
    "id": "e24697aca394",
@@ -614,7 +608,7 @@
    "faixa": "alto",
    "metodo": "Triagem automática por palavras-chave; não substitui a análise da matriz da seção 8.",
    "primeira_vez_em": "2026-12-02T14:49:09+00:00",
-   "visto_em": "2026-12-02T14:51:12+00:00"
+   "visto_em": "2026-12-02T14:52:47+00:00"
   },
   {
    "id": "4f0ce08ee796",
@@ -622,31 +616,18 @@
    "link": "https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/mp-denuncia-lutador-de-jiu-jitsu-por-tentativa-de-feminicidio",
    "veiculo": "Agência Brasil",
    "resumo": "O Ministério Público do Estado do Rio de Janeiro, denunciou à Justiça o lutador de jiu-jítsu Lucas Portela Fontana Gomes, de 32 anos, por duas tentativas de feminicídio e pelos crimes de violação de domicílio, ameaça e resistência. Os ataques às mulheres ocorreram na madrugada do dia 5 de novembro, em um prédio na Tijuca , zona norte do Rio, onde o agressor também residia. Notícias relacionadas: A",
-   "publicado_em": "2026-12-02T10:55:16+00:00",
+   "publicado_em": "2026-12-02T10:30:00+00:00",
    "veiculos": [
-    "Agência Brasil",
-    "O Tempo"
+    "Agência Brasil"
    ],
    "n_veiculos": 2,
-   "outras_materias": [
-    {
-     "titulo": "MP denuncia lutador de jiu-jítsu por tentativa de feminicídio",
-     "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPbEVfSGdHZ1JrcENNanU1ZjRxbGkwWlpJdXZzdDloTkRGNjJnTzNTc2tGSGVwdGxtM0pXTzRBTEstaFlNamFfdGZDa052R2hRYkhVNF9NYy1SaFdzVnJZclAxWldJWjVBYTRtaXVRV1NpZlNOVE8yT28tXzM0bEpyNURuay1uYXRqcnZhakNnbXlYb0VCN1RVQ3hEQWN6eWhxR1JoRkdqd1NuTlQ4WXlLWEZtdC00Rnc?oc=5",
-     "veiculo": "Agência Brasil"
-    },
-    {
-     "titulo": "Lutador de jiu-jítsu é denunciado por tentativas de feminicídio no Rio",
-     "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQMkFHTTBVLWlGay1FbzZfUGNUWU9BWU9TZTFFa0FUdllyRUJVamJ6RDh3STFfcHY5czVkVl80WjF5LVk1VVVmMVY5LWk2N3JpUU0tRVJkUjRJZG9JX2FLSVhVZ2gySmV0dkc0UnJaRlQzaFp1VVZKOE5OenBwQVltZ1R2eWZPTkItM1RxMS1QZGNxVU5YaUY2dGpUWkJhSnczWEdlRno1Y1BuOUxmRUIzWDFEZWp4VFJX?oc=5",
-     "veiculo": "O Tempo"
-    }
-   ],
+   "outras_materias": [],
    "em_alta": [],
    "rj": true,
    "referencias_rj": [
     "Rio de Janeiro",
     "Zona Norte",
     "estado do Rio",
-    "no Rio",
     "do Rio",
     "Tijuca"
    ],
@@ -672,7 +653,7 @@
    "faixa": "médio",
    "metodo": "Triagem automática por palavras-chave; não substitui a análise da matriz da seção 8.",
    "primeira_vez_em": "2026-12-02T14:25:46+00:00",
-   "visto_em": "2026-12-02T14:51:12+00:00"
+   "visto_em": "2026-12-02T14:52:47+00:00"
   },
   {
    "id": "3b1fcb80979c",
@@ -726,7 +707,7 @@
    "faixa": "médio",
    "metodo": "Triagem automática por palavras-chave; não substitui a análise da matriz da seção 8.",
    "primeira_vez_em": "2026-12-02T14:25:46+00:00",
-   "visto_em": "2026-12-02T14:51:12+00:00"
+   "visto_em": "2026-12-02T14:52:47+00:00"
   },
   {
    "id": "77f93fc84277",
@@ -768,7 +749,7 @@
    "faixa": "médio",
    "metodo": "Triagem automática por palavras-chave; não substitui a análise da matriz da seção 8.",
    "primeira_vez_em": "2026-12-02T14:25:46+00:00",
-   "visto_em": "2026-12-02T14:51:12+00:00"
+   "visto_em": "2026-12-02T14:52:47+00:00"
   },
   {
    "id": "f398f512a11d",
@@ -831,7 +812,7 @@
    "faixa": "médio",
    "metodo": "Triagem automática por palavras-chave; não substitui a análise da matriz da seção 8.",
    "primeira_vez_em": "2026-12-02T14:25:46+00:00",
-   "visto_em": "2026-12-02T14:51:12+00:00"
+   "visto_em": "2026-12-02T14:52:47+00:00"
   },
   {
    "id": "568c87f4d4ad",
@@ -875,7 +856,7 @@
    "faixa": "médio",
    "metodo": "Triagem automática por palavras-chave; não substitui a análise da matriz da seção 8.",
    "primeira_vez_em": "2026-12-02T14:25:46+00:00",
-   "visto_em": "2026-12-02T14:51:12+00:00"
+   "visto_em": "2026-12-02T14:52:47+00:00"
   },
   {
    "id": "caf389b21cd6",
@@ -925,7 +906,7 @@
    "faixa": "médio",
    "metodo": "Triagem automática por palavras-chave; não substitui a análise da matriz da seção 8.",
    "primeira_vez_em": "2026-12-02T14:25:46+00:00",
-   "visto_em": "2026-12-02T14:51:12+00:00"
+   "visto_em": "2026-12-02T14:52:47+00:00"
   },
   {
    "id": "b7f7c0100f02",
@@ -1018,7 +999,7 @@
    "faixa": "médio",
    "metodo": "Triagem automática por palavras-chave; não substitui a análise da matriz da seção 8.",
    "primeira_vez_em": "2026-12-02T14:25:46+00:00",
-   "visto_em": "2026-12-02T14:51:12+00:00"
+   "visto_em": "2026-12-02T14:52:47+00:00"
   },
   {
    "id": "cbea48484c90",
@@ -1060,7 +1041,7 @@
    "faixa": "médio",
    "metodo": "Triagem automática por palavras-chave; não substitui a análise da matriz da seção 8.",
    "primeira_vez_em": "2026-12-02T14:25:46+00:00",
-   "visto_em": "2026-12-02T14:51:12+00:00"
+   "visto_em": "2026-12-02T14:52:47+00:00"
   },
   {
    "id": "731984ca6c57",
@@ -1105,7 +1086,7 @@
    "faixa": "médio",
    "metodo": "Triagem automática por palavras-chave; não substitui a análise da matriz da seção 8.",
    "primeira_vez_em": "2026-12-02T14:25:46+00:00",
-   "visto_em": "2026-12-02T14:51:12+00:00"
+   "visto_em": "2026-12-02T14:52:47+00:00"
   },
   {
    "id": "15f2836a1315",
@@ -1148,7 +1129,7 @@
    "faixa": "médio",
    "metodo": "Triagem automática por palavras-chave; não substitui a análise da matriz da seção 8.",
    "primeira_vez_em": "2026-12-02T14:25:46+00:00",
-   "visto_em": "2026-12-02T14:51:12+00:00"
+   "visto_em": "2026-12-02T14:52:47+00:00"
   },
   {
    "id": "3563e0d0d5e4",
@@ -1197,7 +1178,7 @@
    "faixa": "médio",
    "metodo": "Triagem automática por palavras-chave; não substitui a análise da matriz da seção 8.",
    "primeira_vez_em": "2026-12-02T14:25:46+00:00",
-   "visto_em": "2026-12-02T14:51:12+00:00"
+   "visto_em": "2026-12-02T14:52:47+00:00"
   },
   {
    "id": "3d228ca64d8c",
@@ -1249,7 +1230,7 @@
    "faixa": "médio",
    "metodo": "Triagem automática por palavras-chave; não substitui a análise da matriz da seção 8.",
    "primeira_vez_em": "2026-12-02T14:25:46+00:00",
-   "visto_em": "2026-12-02T14:51:12+00:00"
+   "visto_em": "2026-12-02T14:52:47+00:00"
   },
   {
    "id": "43ce43834333",
@@ -1305,7 +1286,7 @@
    "faixa": "médio",
    "metodo": "Triagem automática por palavras-chave; não substitui a análise da matriz da seção 8.",
    "primeira_vez_em": "2026-12-02T14:25:46+00:00",
-   "visto_em": "2026-12-02T14:51:12+00:00"
+   "visto_em": "2026-12-02T14:52:47+00:00"
   },
   {
    "id": "2d4da1d75c88",
@@ -1354,7 +1335,7 @@
    "faixa": "médio",
    "metodo": "Triagem automática por palavras-chave; não substitui a análise da matriz da seção 8.",
    "primeira_vez_em": "2026-12-02T14:25:46+00:00",
-   "visto_em": "2026-12-02T14:51:12+00:00"
+   "visto_em": "2026-12-02T14:52:47+00:00"
   },
   {
    "id": "070af93291e7",
@@ -1399,7 +1380,7 @@
    "faixa": "médio",
    "metodo": "Triagem automática por palavras-chave; não substitui a análise da matriz da seção 8.",
    "primeira_vez_em": "2026-12-02T14:25:46+00:00",
-   "visto_em": "2026-12-02T14:51:12+00:00"
+   "visto_em": "2026-12-02T14:52:47+00:00"
   },
   {
    "id": "547eeae1c8c4",
@@ -1446,7 +1427,7 @@
    "faixa": "médio",
    "metodo": "Triagem automática por palavras-chave; não substitui a análise da matriz da seção 8.",
    "primeira_vez_em": "2026-12-02T14:51:12+00:00",
-   "visto_em": "2026-12-02T14:51:12+00:00"
+   "visto_em": "2026-12-02T14:52:47+00:00"
   },
   {
    "id": "93a28853c6ef",
@@ -1492,7 +1473,7 @@
    "faixa": "médio",
    "metodo": "Triagem automática por palavras-chave; não substitui a análise da matriz da seção 8.",
    "primeira_vez_em": "2026-12-02T14:25:46+00:00",
-   "visto_em": "2026-12-02T14:51:12+00:00"
+   "visto_em": "2026-12-02T14:52:47+00:00"
   },
   {
    "id": "a24feae0b3d1",
@@ -1531,7 +1512,7 @@
    "faixa": "médio",
    "metodo": "Triagem automática por palavras-chave; não substitui a análise da matriz da seção 8.",
    "primeira_vez_em": "2026-12-02T14:49:09+00:00",
-   "visto_em": "2026-12-02T14:51:12+00:00"
+   "visto_em": "2026-12-02T14:52:47+00:00"
   },
   {
    "id": "b5cd4e555aa1",
@@ -1571,7 +1552,7 @@
    "faixa": "médio",
    "metodo": "Triagem automática por palavras-chave; não substitui a análise da matriz da seção 8.",
    "primeira_vez_em": "2026-12-02T14:25:46+00:00",
-   "visto_em": "2026-12-02T14:51:12+00:00"
+   "visto_em": "2026-12-02T14:52:47+00:00"
   },
   {
    "id": "c382cd627740",
@@ -1609,7 +1590,7 @@
    "faixa": "médio",
    "metodo": "Triagem automática por palavras-chave; não substitui a análise da matriz da seção 8.",
    "primeira_vez_em": "2026-12-02T14:25:46+00:00",
-   "visto_em": "2026-12-02T14:51:12+00:00"
+   "visto_em": "2026-12-02T14:52:47+00:00"
   },
   {
    "id": "736a0076209d",
@@ -1647,7 +1628,7 @@
    "faixa": "médio",
    "metodo": "Triagem automática por palavras-chave; não substitui a análise da matriz da seção 8.",
    "primeira_vez_em": "2026-12-02T14:25:46+00:00",
-   "visto_em": "2026-12-02T14:51:12+00:00"
+   "visto_em": "2026-12-02T14:52:47+00:00"
   },
   {
    "id": "e3399c96737c",
@@ -1685,7 +1666,7 @@
    "faixa": "médio",
    "metodo": "Triagem automática por palavras-chave; não substitui a análise da matriz da seção 8.",
    "primeira_vez_em": "2026-12-02T14:25:46+00:00",
-   "visto_em": "2026-12-02T14:51:12+00:00"
+   "visto_em": "2026-12-02T14:52:47+00:00"
   },
   {
    "id": "93ac983d01ca",
@@ -1723,7 +1704,7 @@
    "faixa": "médio",
    "metodo": "Triagem automática por palavras-chave; não substitui a análise da matriz da seção 8.",
    "primeira_vez_em": "2026-12-02T14:29:10+00:00",
-   "visto_em": "2026-12-02T14:51:12+00:00"
+   "visto_em": "2026-12-02T14:52:47+00:00"
   },
   {
    "id": "57cc25fd3fe1",
@@ -1764,7 +1745,7 @@
    "faixa": "médio",
    "metodo": "Triagem automática por palavras-chave; não substitui a análise da matriz da seção 8.",
    "primeira_vez_em": "2026-12-02T14:25:46+00:00",
-   "visto_em": "2026-12-02T14:51:12+00:00"
+   "visto_em": "2026-12-02T14:52:47+00:00"
   },
   {
    "id": "8f05d7427383",
@@ -1802,7 +1783,7 @@
    "faixa": "médio",
    "metodo": "Triagem automática por palavras-chave; não substitui a análise da matriz da seção 8.",
    "primeira_vez_em": "2026-12-02T14:25:46+00:00",
-   "visto_em": "2026-12-02T14:51:12+00:00"
+   "visto_em": "2026-12-02T14:52:47+00:00"
   },
   {
    "id": "064daa023818",
@@ -1848,7 +1829,7 @@
    "faixa": "médio",
    "metodo": "Triagem automática por palavras-chave; não substitui a análise da matriz da seção 8.",
    "primeira_vez_em": "2026-12-02T14:25:46+00:00",
-   "visto_em": "2026-12-02T14:51:12+00:00"
+   "visto_em": "2026-12-02T14:52:47+00:00"
   },
   {
    "id": "dd68bb177e0a",
@@ -1877,7 +1858,7 @@
    "faixa": "médio",
    "metodo": "Triagem automática por palavras-chave; não substitui a análise da matriz da seção 8.",
    "primeira_vez_em": "2026-12-02T14:29:10+00:00",
-   "visto_em": "2026-12-02T14:51:12+00:00"
+   "visto_em": "2026-12-02T14:52:47+00:00"
   },
   {
    "id": "d3053575756e",
@@ -1921,7 +1902,7 @@
    "faixa": "médio",
    "metodo": "Triagem automática por palavras-chave; não substitui a análise da matriz da seção 8.",
    "primeira_vez_em": "2026-12-02T14:25:46+00:00",
-   "visto_em": "2026-12-02T14:51:12+00:00"
+   "visto_em": "2026-12-02T14:52:47+00:00"
   },
   {
    "id": "f6c52677cc04",
@@ -1967,7 +1948,7 @@
    "faixa": "médio",
    "metodo": "Triagem automática por palavras-chave; não substitui a análise da matriz da seção 8.",
    "primeira_vez_em": "2026-12-02T14:25:46+00:00",
-   "visto_em": "2026-12-02T14:51:12+00:00"
+   "visto_em": "2026-12-02T14:52:47+00:00"
   },
   {
    "id": "c2b72d06a378",
@@ -2016,7 +1997,7 @@
    "faixa": "médio",
    "metodo": "Triagem automática por palavras-chave; não substitui a análise da matriz da seção 8.",
    "primeira_vez_em": "2026-12-02T14:25:46+00:00",
-   "visto_em": "2026-12-02T14:51:12+00:00"
+   "visto_em": "2026-12-02T14:52:47+00:00"
   },
   {
    "id": "807c46ac1245",
@@ -2061,7 +2042,7 @@
    "faixa": "médio",
    "metodo": "Triagem automática por palavras-chave; não substitui a análise da matriz da seção 8.",
    "primeira_vez_em": "2026-12-02T14:25:46+00:00",
-   "visto_em": "2026-12-02T14:51:12+00:00"
+   "visto_em": "2026-12-02T14:52:47+00:00"
   },
   {
    "id": "40481414f7ff",
@@ -2100,7 +2081,7 @@
    "faixa": "médio",
    "metodo": "Triagem automática por palavras-chave; não substitui a análise da matriz da seção 8.",
    "primeira_vez_em": "2026-12-02T14:25:46+00:00",
-   "visto_em": "2026-12-02T14:51:12+00:00"
+   "visto_em": "2026-12-02T14:52:47+00:00"
   },
   {
    "id": "005ed47f64a3",
@@ -2156,7 +2137,7 @@
    "faixa": "médio",
    "metodo": "Triagem automática por palavras-chave; não substitui a análise da matriz da seção 8.",
    "primeira_vez_em": "2026-12-02T14:25:46+00:00",
-   "visto_em": "2026-12-02T14:51:12+00:00"
+   "visto_em": "2026-12-02T14:52:47+00:00"
   },
   {
    "id": "3d3f43c8cae7",
@@ -2199,7 +2180,7 @@
    "faixa": "médio",
    "metodo": "Triagem automática por palavras-chave; não substitui a análise da matriz da seção 8.",
    "primeira_vez_em": "2026-12-02T14:25:46+00:00",
-   "visto_em": "2026-12-02T14:51:12+00:00"
+   "visto_em": "2026-12-02T14:52:47+00:00"
   },
   {
    "id": "4d2069c61c33",
@@ -2292,7 +2273,7 @@
    "faixa": "médio",
    "metodo": "Triagem automática por palavras-chave; não substitui a análise da matriz da seção 8.",
    "primeira_vez_em": "2026-12-02T14:25:46+00:00",
-   "visto_em": "2026-12-02T14:51:12+00:00"
+   "visto_em": "2026-12-02T14:52:47+00:00"
   },
   {
    "id": "5b47609b7eee",
@@ -2327,7 +2308,7 @@
    "faixa": "médio",
    "metodo": "Triagem automática por palavras-chave; não substitui a análise da matriz da seção 8.",
    "primeira_vez_em": "2026-12-02T14:29:10+00:00",
-   "visto_em": "2026-12-02T14:51:12+00:00"
+   "visto_em": "2026-12-02T14:52:47+00:00"
   },
   {
    "id": "0210b80de827",
@@ -2366,7 +2347,7 @@
    "faixa": "médio",
    "metodo": "Triagem automática por palavras-chave; não substitui a análise da matriz da seção 8.",
    "primeira_vez_em": "2026-12-02T14:25:46+00:00",
-   "visto_em": "2026-12-02T14:51:12+00:00"
+   "visto_em": "2026-12-02T14:52:47+00:00"
   },
   {
    "id": "c2d19b49ba3b",
@@ -2404,7 +2385,7 @@
    "faixa": "médio",
    "metodo": "Triagem automática por palavras-chave; não substitui a análise da matriz da seção 8.",
    "primeira_vez_em": "2026-12-02T14:25:46+00:00",
-   "visto_em": "2026-12-02T14:51:12+00:00"
+   "visto_em": "2026-12-02T14:52:47+00:00"
   },
   {
    "id": "789c1f982c7a",
@@ -2444,7 +2425,7 @@
    "faixa": "médio",
    "metodo": "Triagem automática por palavras-chave; não substitui a análise da matriz da seção 8.",
    "primeira_vez_em": "2026-12-02T14:25:46+00:00",
-   "visto_em": "2026-12-02T14:51:12+00:00"
+   "visto_em": "2026-12-02T14:52:47+00:00"
   },
   {
    "id": "a6f954c9131e",
@@ -2483,7 +2464,7 @@
    "faixa": "baixo",
    "metodo": "Triagem automática por palavras-chave; não substitui a análise da matriz da seção 8.",
    "primeira_vez_em": "2026-12-02T14:49:09+00:00",
-   "visto_em": "2026-12-02T14:51:12+00:00"
+   "visto_em": "2026-12-02T14:52:47+00:00"
   },
   {
    "id": "e212ba73527e",
@@ -2523,7 +2504,7 @@
    "faixa": "baixo",
    "metodo": "Triagem automática por palavras-chave; não substitui a análise da matriz da seção 8.",
    "primeira_vez_em": "2026-12-02T14:25:46+00:00",
-   "visto_em": "2026-12-02T14:51:12+00:00"
+   "visto_em": "2026-12-02T14:52:47+00:00"
   },
   {
    "id": "ffcd7d119a9a",
@@ -2560,7 +2541,7 @@
    "faixa": "baixo",
    "metodo": "Triagem automática por palavras-chave; não substitui a análise da matriz da seção 8.",
    "primeira_vez_em": "2026-12-02T14:25:46+00:00",
-   "visto_em": "2026-12-02T14:51:12+00:00"
+   "visto_em": "2026-12-02T14:52:47+00:00"
   },
   {
    "id": "baba74f24259",
@@ -2597,7 +2578,7 @@
    "faixa": "baixo",
    "metodo": "Triagem automática por palavras-chave; não substitui a análise da matriz da seção 8.",
    "primeira_vez_em": "2026-12-02T14:25:46+00:00",
-   "visto_em": "2026-12-02T14:51:12+00:00"
+   "visto_em": "2026-12-02T14:52:47+00:00"
   },
   {
    "id": "94cea331596c",
@@ -2672,7 +2653,7 @@
    "faixa": "baixo",
    "metodo": "Triagem automática por palavras-chave; não substitui a análise da matriz da seção 8.",
    "primeira_vez_em": "2026-12-02T14:25:46+00:00",
-   "visto_em": "2026-12-02T14:51:12+00:00"
+   "visto_em": "2026-12-02T14:52:47+00:00"
   },
   {
    "id": "085acfa4de13",
@@ -2711,7 +2692,7 @@
    "faixa": "baixo",
    "metodo": "Triagem automática por palavras-chave; não substitui a análise da matriz da seção 8.",
    "primeira_vez_em": "2026-12-02T14:25:46+00:00",
-   "visto_em": "2026-12-02T14:51:12+00:00"
+   "visto_em": "2026-12-02T14:52:47+00:00"
   },
   {
    "id": "316fed84d3cb",
@@ -2748,7 +2729,7 @@
    "faixa": "baixo",
    "metodo": "Triagem automática por palavras-chave; não substitui a análise da matriz da seção 8.",
    "primeira_vez_em": "2026-12-02T14:25:46+00:00",
-   "visto_em": "2026-12-02T14:51:12+00:00"
+   "visto_em": "2026-12-02T14:52:47+00:00"
   },
   {
    "id": "1d5f22c2cd0c",
@@ -2822,7 +2803,7 @@
    "faixa": "baixo",
    "metodo": "Triagem automática por palavras-chave; não substitui a análise da matriz da seção 8.",
    "primeira_vez_em": "2026-12-02T14:25:46+00:00",
-   "visto_em": "2026-12-02T14:51:12+00:00"
+   "visto_em": "2026-12-02T14:52:47+00:00"
   },
   {
    "id": "33953de7ce03",
@@ -2861,7 +2842,7 @@
    "faixa": "baixo",
    "metodo": "Triagem automática por palavras-chave; não substitui a análise da matriz da seção 8.",
    "primeira_vez_em": "2026-12-02T14:25:46+00:00",
-   "visto_em": "2026-12-02T14:51:12+00:00"
+   "visto_em": "2026-12-02T14:52:47+00:00"
   },
   {
    "id": "e2a477374995",
@@ -2901,7 +2882,7 @@
    "faixa": "baixo",
    "metodo": "Triagem automática por palavras-chave; não substitui a análise da matriz da seção 8.",
    "primeira_vez_em": "2026-12-02T14:25:46+00:00",
-   "visto_em": "2026-12-02T14:51:12+00:00"
+   "visto_em": "2026-12-02T14:52:47+00:00"
   },
   {
    "id": "62e60d04b4cd",
@@ -2939,7 +2920,7 @@
    "faixa": "baixo",
    "metodo": "Triagem automática por palavras-chave; não substitui a análise da matriz da seção 8.",
    "primeira_vez_em": "2026-12-02T14:25:46+00:00",
-   "visto_em": "2026-12-02T14:51:12+00:00"
+   "visto_em": "2026-12-02T14:52:47+00:00"
   },
   {
    "id": "c627f4e8cfa3",
@@ -2977,7 +2958,7 @@
    "faixa": "baixo",
    "metodo": "Triagem automática por palavras-chave; não substitui a análise da matriz da seção 8.",
    "primeira_vez_em": "2026-12-02T14:25:46+00:00",
-   "visto_em": "2026-12-02T14:51:12+00:00"
+   "visto_em": "2026-12-02T14:52:47+00:00"
   },
   {
    "id": "7e80c46a2628",
@@ -3016,7 +2997,7 @@
    "faixa": "baixo",
    "metodo": "Triagem automática por palavras-chave; não substitui a análise da matriz da seção 8.",
    "primeira_vez_em": "2026-12-02T14:25:46+00:00",
-   "visto_em": "2026-12-02T14:51:12+00:00"
+   "visto_em": "2026-12-02T14:52:47+00:00"
   },
   {
    "id": "ad0560c81d14",
@@ -3053,7 +3034,7 @@
    "faixa": "baixo",
    "metodo": "Triagem automática por palavras-chave; não substitui a análise da matriz da seção 8.",
    "primeira_vez_em": "2026-12-02T14:25:46+00:00",
-   "visto_em": "2026-12-02T14:51:12+00:00"
+   "visto_em": "2026-12-02T14:52:47+00:00"
   },
   {
    "id": "df40a4c3e8f4",
@@ -3130,7 +3111,7 @@
    "faixa": "baixo",
    "metodo": "Triagem automática por palavras-chave; não substitui a análise da matriz da seção 8.",
    "primeira_vez_em": "2026-12-02T14:25:46+00:00",
-   "visto_em": "2026-12-02T14:51:12+00:00"
+   "visto_em": "2026-12-02T14:52:47+00:00"
   },
   {
    "id": "6583169505fa",
@@ -3165,7 +3146,7 @@
    "faixa": "baixo",
    "metodo": "Triagem automática por palavras-chave; não substitui a análise da matriz da seção 8.",
    "primeira_vez_em": "2026-12-02T14:25:46+00:00",
-   "visto_em": "2026-12-02T14:51:12+00:00"
+   "visto_em": "2026-12-02T14:52:47+00:00"
   },
   {
    "id": "f879118b7471",
@@ -3210,7 +3191,7 @@
    "faixa": "baixo",
    "metodo": "Triagem automática por palavras-chave; não substitui a análise da matriz da seção 8.",
    "primeira_vez_em": "2026-12-02T14:25:46+00:00",
-   "visto_em": "2026-12-02T14:51:12+00:00"
+   "visto_em": "2026-12-02T14:52:47+00:00"
   },
   {
    "id": "a60f0aca3724",
@@ -3290,7 +3271,7 @@
    "faixa": "baixo",
    "metodo": "Triagem automática por palavras-chave; não substitui a análise da matriz da seção 8.",
    "primeira_vez_em": "2026-12-02T14:49:09+00:00",
-   "visto_em": "2026-12-02T14:51:12+00:00"
+   "visto_em": "2026-12-02T14:52:47+00:00"
   },
   {
    "id": "801101a52dda",
@@ -3376,7 +3357,52 @@
    "faixa": "baixo",
    "metodo": "Triagem automática por palavras-chave; não substitui a análise da matriz da seção 8.",
    "primeira_vez_em": "2026-12-02T14:25:46+00:00",
-   "visto_em": "2026-12-02T14:51:12+00:00"
+   "visto_em": "2026-12-02T14:52:47+00:00"
+  },
+  {
+   "id": "a9d5c4a7423a",
+   "titulo": "Lutador de jiu-jitsu que agrediu idosa de 81 anos e espancou vizinha em elevador é denunciado à Justiça no Rio de Janeiro",
+   "link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxOTWxxdTBfRFhhbzRvalF0REZ2MHdnbXBSdjV5bXdJMWxiOWZJLWR2cVNTSlU1MVZURkNQdGpVbE8tN0RBVTBzU0NoQ0xLV0gwVmk5elBVN19sb0JualJpMEtUMDBtVTZ1UWtCcF8zN1FsMWYwV0kwX1M3ZE1IdVl2cmtfTjVfT0ZBTkdkcHZlS1JyQy1zS0hKTURjSTlZb3JnSTVSenpSV3BWUXZ3M3ZON3U5UmRyOE9kTTEtN215NEoxRzI4bXVsbHVOX1VYV1p4NXN1Um4yUXdhT1FjMWlMWElJZVBWVWxOWGlCdkxB?oc=5",
+   "veiculo": "NSC Total",
+   "resumo": "",
+   "publicado_em": "2026-12-02T12:20:36+00:00",
+   "veiculos": [
+    "NSC Total",
+    "O Tempo"
+   ],
+   "n_veiculos": 2,
+   "outras_materias": [
+    {
+     "titulo": "Lutador de jiu-jítsu é denunciado por tentativas de feminicídio no Rio",
+     "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQMkFHTTBVLWlGay1FbzZfUGNUWU9BWU9TZTFFa0FUdllyRUJVamJ6RDh3STFfcHY5czVkVl80WjF5LVk1VVVmMVY5LWk2N3JpUU0tRVJkUjRJZG9JX2FLSVhVZ2gySmV0dkc0UnJaRlQzaFp1VVZKOE5OenBwQVltZ1R2eWZPTkItM1RxMS1QZGNxVU5YaUY2dGpUWkJhSnczWEdlRno1Y1BuOUxmRUIzWDFEZWp4VFJX?oc=5",
+     "veiculo": "O Tempo"
+    }
+   ],
+   "em_alta": [],
+   "rj": true,
+   "referencias_rj": [
+    "Rio de Janeiro",
+    "no Rio"
+   ],
+   "area": "Mulheres",
+   "outras_areas": [
+    "Pessoa idosa"
+   ],
+   "palavras_da_area": [
+    "feminicídio"
+   ],
+   "sinais_de_problema": [],
+   "competencia_provavel": {
+    "tipo": "Concorrente e comum",
+    "fundamento": "CF art. 226, § 8º, art. 23 e art. 24, XII e XV",
+    "alerta": "Tipos penais e processo são da União (CF art. 22, I). Cabem políticas de prevenção, acolhimento e informação."
+   },
+   "alerj_semelhantes": [],
+   "potencial": 4.6,
+   "faixa": "baixo",
+   "metodo": "Triagem automática por palavras-chave; não substitui a análise da matriz da seção 8.",
+   "primeira_vez_em": "2026-12-02T14:25:46+00:00",
+   "visto_em": "2026-12-02T14:52:47+00:00"
   },
   {
    "id": "414f92cbe91b",
@@ -3418,7 +3444,7 @@
    "faixa": "baixo",
    "metodo": "Triagem automática por palavras-chave; não substitui a análise da matriz da seção 8.",
    "primeira_vez_em": "2026-12-02T14:25:46+00:00",
-   "visto_em": "2026-12-02T14:51:12+00:00"
+   "visto_em": "2026-12-02T14:52:47+00:00"
   },
   {
    "id": "8c89ac833aa5",
@@ -3447,7 +3473,7 @@
    "faixa": "baixo",
    "metodo": "Triagem automática por palavras-chave; não substitui a análise da matriz da seção 8.",
    "primeira_vez_em": "2026-12-02T14:25:46+00:00",
-   "visto_em": "2026-12-02T14:51:12+00:00"
+   "visto_em": "2026-12-02T14:52:47+00:00"
   },
   {
    "id": "537df70e96fc",
@@ -3485,7 +3511,7 @@
    "faixa": "baixo",
    "metodo": "Triagem automática por palavras-chave; não substitui a análise da matriz da seção 8.",
    "primeira_vez_em": "2026-12-02T14:25:46+00:00",
-   "visto_em": "2026-12-02T14:51:12+00:00"
+   "visto_em": "2026-12-02T14:52:47+00:00"
   },
   {
    "id": "6931b0802abd",
@@ -3529,7 +3555,7 @@
    "faixa": "baixo",
    "metodo": "Triagem automática por palavras-chave; não substitui a análise da matriz da seção 8.",
    "primeira_vez_em": "2026-12-02T14:25:46+00:00",
-   "visto_em": "2026-12-02T14:51:12+00:00"
+   "visto_em": "2026-12-02T14:52:47+00:00"
   },
   {
    "id": "5a6cf208183e",
@@ -3565,7 +3591,7 @@
    "faixa": "baixo",
    "metodo": "Triagem automática por palavras-chave; não substitui a análise da matriz da seção 8.",
    "primeira_vez_em": "2026-12-02T14:49:09+00:00",
-   "visto_em": "2026-12-02T14:51:12+00:00"
+   "visto_em": "2026-12-02T14:52:47+00:00"
   },
   {
    "id": "86833e42736d",
@@ -3599,7 +3625,7 @@
    "faixa": "baixo",
    "metodo": "Triagem automática por palavras-chave; não substitui a análise da matriz da seção 8.",
    "primeira_vez_em": "2026-12-02T14:29:10+00:00",
-   "visto_em": "2026-12-02T14:51:12+00:00"
+   "visto_em": "2026-12-02T14:52:47+00:00"
   },
   {
    "id": "ba679076b815",
@@ -3643,7 +3669,7 @@
    "faixa": "baixo",
    "metodo": "Triagem automática por palavras-chave; não substitui a análise da matriz da seção 8.",
    "primeira_vez_em": "2026-12-02T14:25:46+00:00",
-   "visto_em": "2026-12-02T14:51:12+00:00"
+   "visto_em": "2026-12-02T14:52:47+00:00"
   },
   {
    "id": "f2e1978e2538",
@@ -3679,7 +3705,7 @@
    "faixa": "baixo",
    "metodo": "Triagem automática por palavras-chave; não substitui a análise da matriz da seção 8.",
    "primeira_vez_em": "2026-12-02T14:25:46+00:00",
-   "visto_em": "2026-12-02T14:51:12+00:00"
+   "visto_em": "2026-12-02T14:52:47+00:00"
   },
   {
    "id": "a7c3fb0e91c5",
@@ -3754,7 +3780,7 @@
    "faixa": "baixo",
    "metodo": "Triagem automática por palavras-chave; não substitui a análise da matriz da seção 8.",
    "primeira_vez_em": "2026-12-02T14:25:46+00:00",
-   "visto_em": "2026-12-02T14:51:12+00:00"
+   "visto_em": "2026-12-02T14:52:47+00:00"
   },
   {
    "id": "07fe01ca52e7",
@@ -3791,7 +3817,7 @@
    "faixa": "baixo",
    "metodo": "Triagem automática por palavras-chave; não substitui a análise da matriz da seção 8.",
    "primeira_vez_em": "2026-12-02T14:25:46+00:00",
-   "visto_em": "2026-12-02T14:51:12+00:00"
+   "visto_em": "2026-12-02T14:52:47+00:00"
   },
   {
    "id": "e4158acce47f",
@@ -3827,7 +3853,7 @@
    "faixa": "baixo",
    "metodo": "Triagem automática por palavras-chave; não substitui a análise da matriz da seção 8.",
    "primeira_vez_em": "2026-12-02T14:29:10+00:00",
-   "visto_em": "2026-12-02T14:51:12+00:00"
+   "visto_em": "2026-12-02T14:52:47+00:00"
   },
   {
    "id": "72841e884e6f",
@@ -3863,7 +3889,7 @@
    "faixa": "baixo",
    "metodo": "Triagem automática por palavras-chave; não substitui a análise da matriz da seção 8.",
    "primeira_vez_em": "2026-12-02T14:29:10+00:00",
-   "visto_em": "2026-12-02T14:51:12+00:00"
+   "visto_em": "2026-12-02T14:52:47+00:00"
   },
   {
    "id": "128fd966b836",
@@ -3902,7 +3928,7 @@
    "faixa": "baixo",
    "metodo": "Triagem automática por palavras-chave; não substitui a análise da matriz da seção 8.",
    "primeira_vez_em": "2026-12-02T14:25:46+00:00",
-   "visto_em": "2026-12-02T14:51:12+00:00"
+   "visto_em": "2026-12-02T14:52:47+00:00"
   },
   {
    "id": "d643be541134",
@@ -3938,7 +3964,7 @@
    "faixa": "baixo",
    "metodo": "Triagem automática por palavras-chave; não substitui a análise da matriz da seção 8.",
    "primeira_vez_em": "2026-12-02T14:25:46+00:00",
-   "visto_em": "2026-12-02T14:51:12+00:00"
+   "visto_em": "2026-12-02T14:52:47+00:00"
   },
   {
    "id": "5c2cc5c91476",
@@ -3977,7 +4003,7 @@
    "faixa": "baixo",
    "metodo": "Triagem automática por palavras-chave; não substitui a análise da matriz da seção 8.",
    "primeira_vez_em": "2026-12-02T14:25:46+00:00",
-   "visto_em": "2026-12-02T14:51:12+00:00"
+   "visto_em": "2026-12-02T14:52:47+00:00"
   },
   {
    "id": "b96c1ccda36b",
@@ -4015,7 +4041,7 @@
    "faixa": "baixo",
    "metodo": "Triagem automática por palavras-chave; não substitui a análise da matriz da seção 8.",
    "primeira_vez_em": "2026-12-02T14:25:46+00:00",
-   "visto_em": "2026-12-02T14:51:12+00:00"
+   "visto_em": "2026-12-02T14:52:47+00:00"
   },
   {
    "id": "805bf3c1f1b6",
@@ -4090,7 +4116,7 @@
    "faixa": "baixo",
    "metodo": "Triagem automática por palavras-chave; não substitui a análise da matriz da seção 8.",
    "primeira_vez_em": "2026-12-02T14:25:46+00:00",
-   "visto_em": "2026-12-02T14:51:12+00:00"
+   "visto_em": "2026-12-02T14:52:47+00:00"
   },
   {
    "id": "45b520cc8546",
@@ -4098,15 +4124,26 @@
    "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFA5Z0VjLUFCRGpYTHVMekZ5MjdsVDFLd3FPc05PSkg5NTN1ckVzcDBMLTV3MzlTV1NMVXgyVmlwVGx6dE9jSG1XTTR0R1dXVXhGN3draVZrNTFlbUJSMV8yOWlR?oc=5",
    "veiculo": "Alerj",
    "resumo": "",
-   "publicado_em": "2026-12-01T17:06:00+00:00",
+   "publicado_em": "2026-12-01T17:39:38+00:00",
    "veiculos": [
-    "Alerj"
+    "Alerj",
+    "O São Gonçalo"
    ],
    "n_veiculos": 2,
-   "outras_materias": [],
+   "outras_materias": [
+    {
+     "titulo": "CCJ da Alerj aprova uso de drogômetros em blitzes da Lei Seca no RJ - O São Gonçalo",
+     "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNandWbGFBTXhqdnBVQ2dodDZYZXFiSjFsekhEakhXZUhkZEtJMkFFc1d4RHE3MG9IcXBjNTZVZVBZSy1yVzBNTjlROHVtRlA1YW81bVF2ZEYwSGhnSGFyQmQ1LVprdzk1M1ZlU29jcWItVHFSSHFGSVJRX3l0TDA1RXBmR3pYS2pkaDNFbUVRQ1FiUXNsWlNfcWpEMkZDRi1HOEN3OWQwRUNGTWpJSTR4Qjd3WTVTUzNJ0gG4AUFVX3lxTE1qd1ZsYUFNeGp2cFVDZ2h0NlhlcWJKMWx6SERqSFdlSGRkS0kyQUVzV3hEcTcwb0hxcGM1NlVlUFlLLXJXME1OOVE4dW1GUDVhbzVtUXZkRjBIaGdIYXJCZDUtWmt3OTUzVmVTb2NxYi1UcVJIcUZJUlFfeXRMMDVFcGZHelhLamRoM0VtRVFDUWJRc2xaU19xakQyRkNGLUc4Q3c5ZDBFQ0ZNaklJNHhCN3dZNVNTM0k?oc=5",
+     "veiculo": "O São Gonçalo"
+    }
+   ],
    "em_alta": [],
-   "rj": false,
-   "referencias_rj": [],
+   "rj": true,
+   "referencias_rj": [
+    "São Gonçalo",
+    "Alerj",
+    "RJ"
+   ],
    "area": "Trânsito",
    "outras_areas": [],
    "palavras_da_area": [
@@ -4126,7 +4163,7 @@
    "faixa": "baixo",
    "metodo": "Triagem automática por palavras-chave; não substitui a análise da matriz da seção 8.",
    "primeira_vez_em": "2026-12-02T14:25:46+00:00",
-   "visto_em": "2026-12-02T14:51:12+00:00"
+   "visto_em": "2026-12-02T14:52:47+00:00"
   },
   {
    "id": "092de5f070d1",
@@ -4161,7 +4198,7 @@
    "faixa": "baixo",
    "metodo": "Triagem automática por palavras-chave; não substitui a análise da matriz da seção 8.",
    "primeira_vez_em": "2026-12-02T14:51:12+00:00",
-   "visto_em": "2026-12-02T14:51:12+00:00"
+   "visto_em": "2026-12-02T14:52:47+00:00"
   },
   {
    "id": "83e422dc6252",
@@ -4197,7 +4234,7 @@
    "faixa": "baixo",
    "metodo": "Triagem automática por palavras-chave; não substitui a análise da matriz da seção 8.",
    "primeira_vez_em": "2026-12-02T14:49:09+00:00",
-   "visto_em": "2026-12-02T14:51:12+00:00"
+   "visto_em": "2026-12-02T14:52:47+00:00"
   },
   {
    "id": "9fa6f624a41d",
@@ -4233,7 +4270,7 @@
    "faixa": "baixo",
    "metodo": "Triagem automática por palavras-chave; não substitui a análise da matriz da seção 8.",
    "primeira_vez_em": "2026-12-02T14:49:09+00:00",
-   "visto_em": "2026-12-02T14:51:12+00:00"
+   "visto_em": "2026-12-02T14:52:47+00:00"
   },
   {
    "id": "5ec89a9b62e2",
@@ -4268,7 +4305,7 @@
    "faixa": "baixo",
    "metodo": "Triagem automática por palavras-chave; não substitui a análise da matriz da seção 8.",
    "primeira_vez_em": "2026-12-02T14:49:09+00:00",
-   "visto_em": "2026-12-02T14:51:12+00:00"
+   "visto_em": "2026-12-02T14:52:47+00:00"
   },
   {
    "id": "d07cbb675829",
@@ -4304,7 +4341,7 @@
    "faixa": "baixo",
    "metodo": "Triagem automática por palavras-chave; não substitui a análise da matriz da seção 8.",
    "primeira_vez_em": "2026-12-02T14:29:10+00:00",
-   "visto_em": "2026-12-02T14:51:12+00:00"
+   "visto_em": "2026-12-02T14:52:47+00:00"
   },
   {
    "id": "73fbebd976f0",
@@ -4339,7 +4376,7 @@
    "faixa": "baixo",
    "metodo": "Triagem automática por palavras-chave; não substitui a análise da matriz da seção 8.",
    "primeira_vez_em": "2026-12-02T14:29:10+00:00",
-   "visto_em": "2026-12-02T14:51:12+00:00"
+   "visto_em": "2026-12-02T14:52:47+00:00"
   },
   {
    "id": "fe82d64349f6",
@@ -4374,7 +4411,7 @@
    "faixa": "baixo",
    "metodo": "Triagem automática por palavras-chave; não substitui a análise da matriz da seção 8.",
    "primeira_vez_em": "2026-12-02T14:25:46+00:00",
-   "visto_em": "2026-12-02T14:51:12+00:00"
+   "visto_em": "2026-12-02T14:52:47+00:00"
   },
   {
    "id": "b08f5a95bff6",
@@ -4411,7 +4448,7 @@
    "faixa": "baixo",
    "metodo": "Triagem automática por palavras-chave; não substitui a análise da matriz da seção 8.",
    "primeira_vez_em": "2026-12-02T14:49:09+00:00",
-   "visto_em": "2026-12-02T14:51:12+00:00"
+   "visto_em": "2026-12-02T14:52:47+00:00"
   },
   {
    "id": "74609f2ceb76",
@@ -4447,7 +4484,7 @@
    "faixa": "baixo",
    "metodo": "Triagem automática por palavras-chave; não substitui a análise da matriz da seção 8.",
    "primeira_vez_em": "2026-12-02T14:25:46+00:00",
-   "visto_em": "2026-12-02T14:51:12+00:00"
+   "visto_em": "2026-12-02T14:52:47+00:00"
   },
   {
    "id": "8ac735b16b5e",
@@ -4482,7 +4519,7 @@
    "faixa": "baixo",
    "metodo": "Triagem automática por palavras-chave; não substitui a análise da matriz da seção 8.",
    "primeira_vez_em": "2026-12-02T14:51:12+00:00",
-   "visto_em": "2026-12-02T14:51:12+00:00"
+   "visto_em": "2026-12-02T14:52:47+00:00"
   },
   {
    "id": "f4e2786371d6",
@@ -4517,7 +4554,7 @@
    "faixa": "baixo",
    "metodo": "Triagem automática por palavras-chave; não substitui a análise da matriz da seção 8.",
    "primeira_vez_em": "2026-12-02T14:25:46+00:00",
-   "visto_em": "2026-12-02T14:51:12+00:00"
+   "visto_em": "2026-12-02T14:52:47+00:00"
   },
   {
    "id": "9b1afb8215ff",
@@ -4553,7 +4590,7 @@
    "faixa": "baixo",
    "metodo": "Triagem automática por palavras-chave; não substitui a análise da matriz da seção 8.",
    "primeira_vez_em": "2026-12-02T14:51:12+00:00",
-   "visto_em": "2026-12-02T14:51:12+00:00"
+   "visto_em": "2026-12-02T14:52:47+00:00"
   },
   {
    "id": "47935f6733f7",
@@ -4591,7 +4628,7 @@
    "faixa": "baixo",
    "metodo": "Triagem automática por palavras-chave; não substitui a análise da matriz da seção 8.",
    "primeira_vez_em": "2026-12-02T14:25:46+00:00",
-   "visto_em": "2026-12-02T14:51:12+00:00"
+   "visto_em": "2026-12-02T14:52:47+00:00"
   },
   {
    "id": "e5609efa4914",
@@ -4661,7 +4698,7 @@
    "faixa": "baixo",
    "metodo": "Triagem automática por palavras-chave; não substitui a análise da matriz da seção 8.",
    "primeira_vez_em": "2026-12-02T14:29:10+00:00",
-   "visto_em": "2026-12-02T14:51:12+00:00"
+   "visto_em": "2026-12-02T14:52:47+00:00"
   },
   {
    "id": "4b8d103ceabe",
@@ -4697,7 +4734,7 @@
    "faixa": "baixo",
    "metodo": "Triagem automática por palavras-chave; não substitui a análise da matriz da seção 8.",
    "primeira_vez_em": "2026-12-02T14:25:46+00:00",
-   "visto_em": "2026-12-02T14:51:12+00:00"
+   "visto_em": "2026-12-02T14:52:47+00:00"
   },
   {
    "id": "c97975d0ddd4",
@@ -4732,7 +4769,7 @@
    "faixa": "baixo",
    "metodo": "Triagem automática por palavras-chave; não substitui a análise da matriz da seção 8.",
    "primeira_vez_em": "2026-12-02T14:25:46+00:00",
-   "visto_em": "2026-12-02T14:51:12+00:00"
+   "visto_em": "2026-12-02T14:52:47+00:00"
   },
   {
    "id": "3618b9f8140f",
@@ -4767,43 +4804,7 @@
    "faixa": "baixo",
    "metodo": "Triagem automática por palavras-chave; não substitui a análise da matriz da seção 8.",
    "primeira_vez_em": "2026-12-02T14:25:46+00:00",
-   "visto_em": "2026-12-02T14:51:12+00:00"
-  },
-  {
-   "id": "a9d5c4a7423a",
-   "titulo": "Lutador de jiu-jitsu que agrediu idosa de 81 anos e espancou vizinha em elevador é denunciado à Justiça no Rio de Janeiro",
-   "link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxOTWxxdTBfRFhhbzRvalF0REZ2MHdnbXBSdjV5bXdJMWxiOWZJLWR2cVNTSlU1MVZURkNQdGpVbE8tN0RBVTBzU0NoQ0xLV0gwVmk5elBVN19sb0JualJpMEtUMDBtVTZ1UWtCcF8zN1FsMWYwV0kwX1M3ZE1IdVl2cmtfTjVfT0ZBTkdkcHZlS1JyQy1zS0hKTURjSTlZb3JnSTVSenpSV3BWUXZ3M3ZON3U5UmRyOE9kTTEtN215NEoxRzI4bXVsbHVOX1VYV1p4NXN1Um4yUXdhT1FjMWlMWElJZVBWVWxOWGlCdkxB?oc=5",
-   "veiculo": "NSC Total",
-   "resumo": "",
-   "publicado_em": "2026-12-02T12:20:36+00:00",
-   "veiculos": [
-    "NSC Total"
-   ],
-   "n_veiculos": 1,
-   "outras_materias": [],
-   "em_alta": [],
-   "rj": true,
-   "referencias_rj": [
-    "Rio de Janeiro",
-    "no Rio"
-   ],
-   "area": "Pessoa idosa",
-   "outras_areas": [],
-   "palavras_da_area": [
-    "idosa"
-   ],
-   "sinais_de_problema": [],
-   "competencia_provavel": {
-    "tipo": "Concorrente e comum",
-    "fundamento": "CF art. 230 e art. 24, XII e XIV",
-    "alerta": "Não pode contrariar o Estatuto da Pessoa Idosa (Lei federal 10.741/2003)."
-   },
-   "alerj_semelhantes": [],
-   "potencial": 4.0,
-   "faixa": "baixo",
-   "metodo": "Triagem automática por palavras-chave; não substitui a análise da matriz da seção 8.",
-   "primeira_vez_em": "2026-12-02T14:25:46+00:00",
-   "visto_em": "2026-12-02T14:51:12+00:00"
+   "visto_em": "2026-12-02T14:52:47+00:00"
   },
   {
    "id": "7ba59b8c2b5d",
@@ -4839,7 +4840,7 @@
    "faixa": "baixo",
    "metodo": "Triagem automática por palavras-chave; não substitui a análise da matriz da seção 8.",
    "primeira_vez_em": "2026-12-02T14:25:46+00:00",
-   "visto_em": "2026-12-02T14:51:12+00:00"
+   "visto_em": "2026-12-02T14:52:47+00:00"
   },
   {
    "id": "ac68bebb5ecf",
@@ -4875,7 +4876,7 @@
    "faixa": "baixo",
    "metodo": "Triagem automática por palavras-chave; não substitui a análise da matriz da seção 8.",
    "primeira_vez_em": "2026-12-02T14:29:10+00:00",
-   "visto_em": "2026-12-02T14:51:12+00:00"
+   "visto_em": "2026-12-02T14:52:47+00:00"
   },
   {
    "id": "bd48b0654ab8",
@@ -4981,7 +4982,7 @@
    "faixa": "baixo",
    "metodo": "Triagem automática por palavras-chave; não substitui a análise da matriz da seção 8.",
    "primeira_vez_em": "2026-12-02T14:25:46+00:00",
-   "visto_em": "2026-12-02T14:51:12+00:00"
+   "visto_em": "2026-12-02T14:52:47+00:00"
   },
   {
    "id": "5e83c10ac2e6",
@@ -5017,7 +5018,7 @@
    "faixa": "baixo",
    "metodo": "Triagem automática por palavras-chave; não substitui a análise da matriz da seção 8.",
    "primeira_vez_em": "2026-12-02T14:25:46+00:00",
-   "visto_em": "2026-12-02T14:51:12+00:00"
+   "visto_em": "2026-12-02T14:52:47+00:00"
   },
   {
    "id": "83fbf6b5f2e9",
@@ -5087,7 +5088,7 @@
    "faixa": "baixo",
    "metodo": "Triagem automática por palavras-chave; não substitui a análise da matriz da seção 8.",
    "primeira_vez_em": "2026-12-02T14:25:46+00:00",
-   "visto_em": "2026-12-02T14:51:12+00:00"
+   "visto_em": "2026-12-02T14:52:47+00:00"
   },
   {
    "id": "c107ba0837d6",
@@ -5122,7 +5123,7 @@
    "faixa": "baixo",
    "metodo": "Triagem automática por palavras-chave; não substitui a análise da matriz da seção 8.",
    "primeira_vez_em": "2026-12-02T14:29:10+00:00",
-   "visto_em": "2026-12-02T14:51:12+00:00"
+   "visto_em": "2026-12-02T14:52:47+00:00"
   },
   {
    "id": "db76ab193364",
@@ -5158,7 +5159,7 @@
    "faixa": "baixo",
    "metodo": "Triagem automática por palavras-chave; não substitui a análise da matriz da seção 8.",
    "primeira_vez_em": "2026-12-02T14:25:46+00:00",
-   "visto_em": "2026-12-02T14:51:12+00:00"
+   "visto_em": "2026-12-02T14:52:47+00:00"
   },
   {
    "id": "bc276dc4be77",
@@ -5229,7 +5230,7 @@
    "faixa": "baixo",
    "metodo": "Triagem automática por palavras-chave; não substitui a análise da matriz da seção 8.",
    "primeira_vez_em": "2026-12-02T14:25:46+00:00",
-   "visto_em": "2026-12-02T14:51:12+00:00"
+   "visto_em": "2026-12-02T14:52:47+00:00"
   },
   {
    "id": "676bd611e043",
@@ -5265,7 +5266,7 @@
    "faixa": "baixo",
    "metodo": "Triagem automática por palavras-chave; não substitui a análise da matriz da seção 8.",
    "primeira_vez_em": "2026-12-02T14:25:46+00:00",
-   "visto_em": "2026-12-02T14:51:12+00:00"
+   "visto_em": "2026-12-02T14:52:47+00:00"
   },
   {
    "id": "c3cf39d49b61",
@@ -5300,7 +5301,7 @@
    "faixa": "baixo",
    "metodo": "Triagem automática por palavras-chave; não substitui a análise da matriz da seção 8.",
    "primeira_vez_em": "2026-12-02T14:29:10+00:00",
-   "visto_em": "2026-12-02T14:51:12+00:00"
+   "visto_em": "2026-12-02T14:52:47+00:00"
   },
   {
    "id": "a39a31d1cf33",
@@ -5335,7 +5336,7 @@
    "faixa": "baixo",
    "metodo": "Triagem automática por palavras-chave; não substitui a análise da matriz da seção 8.",
    "primeira_vez_em": "2026-12-02T14:29:10+00:00",
-   "visto_em": "2026-12-02T14:51:12+00:00"
+   "visto_em": "2026-12-02T14:52:47+00:00"
   },
   {
    "id": "a43b4bff8294",
@@ -5371,7 +5372,7 @@
    "faixa": "baixo",
    "metodo": "Triagem automática por palavras-chave; não substitui a análise da matriz da seção 8.",
    "primeira_vez_em": "2026-12-02T14:25:46+00:00",
-   "visto_em": "2026-12-02T14:51:12+00:00"
+   "visto_em": "2026-12-02T14:52:47+00:00"
   },
   {
    "id": "b69755712198",
@@ -5406,7 +5407,7 @@
    "faixa": "baixo",
    "metodo": "Triagem automática por palavras-chave; não substitui a análise da matriz da seção 8.",
    "primeira_vez_em": "2026-12-02T14:29:10+00:00",
-   "visto_em": "2026-12-02T14:51:12+00:00"
+   "visto_em": "2026-12-02T14:52:47+00:00"
   },
   {
    "id": "3978bd0a75fd",
@@ -5529,7 +5530,7 @@
    "faixa": "baixo",
    "metodo": "Triagem automática por palavras-chave; não substitui a análise da matriz da seção 8.",
    "primeira_vez_em": "2026-12-02T14:29:10+00:00",
-   "visto_em": "2026-12-02T14:51:12+00:00"
+   "visto_em": "2026-12-02T14:52:47+00:00"
   },
   {
    "id": "342cef1ccf14",
@@ -5566,7 +5567,7 @@
    "faixa": "baixo",
    "metodo": "Triagem automática por palavras-chave; não substitui a análise da matriz da seção 8.",
    "primeira_vez_em": "2026-12-02T14:29:10+00:00",
-   "visto_em": "2026-12-02T14:51:12+00:00"
+   "visto_em": "2026-12-02T14:52:47+00:00"
   },
   {
    "id": "c53fa2cd3916",
@@ -5612,7 +5613,7 @@
    "faixa": "baixo",
    "metodo": "Triagem automática por palavras-chave; não substitui a análise da matriz da seção 8.",
    "primeira_vez_em": "2026-12-02T14:25:46+00:00",
-   "visto_em": "2026-12-02T14:51:12+00:00"
+   "visto_em": "2026-12-02T14:52:47+00:00"
   },
   {
    "id": "c1be0c636604",
@@ -5645,7 +5646,7 @@
    "faixa": "baixo",
    "metodo": "Triagem automática por palavras-chave; não substitui a análise da matriz da seção 8.",
    "primeira_vez_em": "2026-12-02T14:29:10+00:00",
-   "visto_em": "2026-12-02T14:51:12+00:00"
+   "visto_em": "2026-12-02T14:52:47+00:00"
   },
   {
    "id": "6dff063d62bc",
@@ -5715,7 +5716,7 @@
    "faixa": "baixo",
    "metodo": "Triagem automática por palavras-chave; não substitui a análise da matriz da seção 8.",
    "primeira_vez_em": "2026-12-02T14:25:46+00:00",
-   "visto_em": "2026-12-02T14:51:12+00:00"
+   "visto_em": "2026-12-02T14:52:47+00:00"
   },
   {
    "id": "5c9406547c20",
@@ -5750,7 +5751,7 @@
    "faixa": "baixo",
    "metodo": "Triagem automática por palavras-chave; não substitui a análise da matriz da seção 8.",
    "primeira_vez_em": "2026-12-02T14:25:46+00:00",
-   "visto_em": "2026-12-02T14:51:12+00:00"
+   "visto_em": "2026-12-02T14:52:47+00:00"
   },
   {
    "id": "0b087e8410e3",
@@ -5783,7 +5784,7 @@
    "faixa": "baixo",
    "metodo": "Triagem automática por palavras-chave; não substitui a análise da matriz da seção 8.",
    "primeira_vez_em": "2026-12-02T14:29:10+00:00",
-   "visto_em": "2026-12-02T14:51:12+00:00"
+   "visto_em": "2026-12-02T14:52:47+00:00"
   },
   {
    "id": "1678701dff2e",
@@ -5818,7 +5819,7 @@
    "faixa": "baixo",
    "metodo": "Triagem automática por palavras-chave; não substitui a análise da matriz da seção 8.",
    "primeira_vez_em": "2026-12-02T14:25:46+00:00",
-   "visto_em": "2026-12-02T14:51:12+00:00"
+   "visto_em": "2026-12-02T14:52:47+00:00"
   },
   {
    "id": "d5a95789957e",
@@ -5853,7 +5854,7 @@
    "faixa": "baixo",
    "metodo": "Triagem automática por palavras-chave; não substitui a análise da matriz da seção 8.",
    "primeira_vez_em": "2026-12-02T14:25:46+00:00",
-   "visto_em": "2026-12-02T14:51:12+00:00"
+   "visto_em": "2026-12-02T14:52:47+00:00"
   },
   {
    "id": "46c58f67b2fb",
@@ -5888,7 +5889,7 @@
    "faixa": "baixo",
    "metodo": "Triagem automática por palavras-chave; não substitui a análise da matriz da seção 8.",
    "primeira_vez_em": "2026-12-02T14:29:10+00:00",
-   "visto_em": "2026-12-02T14:51:12+00:00"
+   "visto_em": "2026-12-02T14:52:47+00:00"
   },
   {
    "id": "15d9f645b1bc",
@@ -5923,7 +5924,7 @@
    "faixa": "baixo",
    "metodo": "Triagem automática por palavras-chave; não substitui a análise da matriz da seção 8.",
    "primeira_vez_em": "2026-12-02T14:29:10+00:00",
-   "visto_em": "2026-12-02T14:51:12+00:00"
+   "visto_em": "2026-12-02T14:52:47+00:00"
   },
   {
    "id": "3431fb20d757",
@@ -5960,7 +5961,7 @@
    "faixa": "baixo",
    "metodo": "Triagem automática por palavras-chave; não substitui a análise da matriz da seção 8.",
    "primeira_vez_em": "2026-12-02T14:29:10+00:00",
-   "visto_em": "2026-12-02T14:51:12+00:00"
+   "visto_em": "2026-12-02T14:52:47+00:00"
   },
   {
    "id": "1374b4d464f8",
@@ -5998,7 +5999,7 @@
    "faixa": "baixo",
    "metodo": "Triagem automática por palavras-chave; não substitui a análise da matriz da seção 8.",
    "primeira_vez_em": "2026-12-02T14:25:46+00:00",
-   "visto_em": "2026-12-02T14:51:12+00:00"
+   "visto_em": "2026-12-02T14:52:47+00:00"
   },
   {
    "id": "206f95371b2f",
@@ -6035,7 +6036,7 @@
    "faixa": "baixo",
    "metodo": "Triagem automática por palavras-chave; não substitui a análise da matriz da seção 8.",
    "primeira_vez_em": "2026-12-02T14:25:46+00:00",
-   "visto_em": "2026-12-02T14:51:12+00:00"
+   "visto_em": "2026-12-02T14:52:47+00:00"
   },
   {
    "id": "8baeafe6c620",
@@ -6068,7 +6069,7 @@
    "faixa": "baixo",
    "metodo": "Triagem automática por palavras-chave; não substitui a análise da matriz da seção 8.",
    "primeira_vez_em": "2026-12-02T14:29:10+00:00",
-   "visto_em": "2026-12-02T14:51:12+00:00"
+   "visto_em": "2026-12-02T14:52:47+00:00"
   },
   {
    "id": "107361ed7553",
@@ -6103,7 +6104,7 @@
    "faixa": "baixo",
    "metodo": "Triagem automática por palavras-chave; não substitui a análise da matriz da seção 8.",
    "primeira_vez_em": "2026-12-02T14:25:46+00:00",
-   "visto_em": "2026-12-02T14:51:12+00:00"
+   "visto_em": "2026-12-02T14:52:47+00:00"
   },
   {
    "id": "dfcabe5daa1d",
@@ -6138,7 +6139,7 @@
    "faixa": "baixo",
    "metodo": "Triagem automática por palavras-chave; não substitui a análise da matriz da seção 8.",
    "primeira_vez_em": "2026-12-02T14:25:46+00:00",
-   "visto_em": "2026-12-02T14:51:12+00:00"
+   "visto_em": "2026-12-02T14:52:47+00:00"
   },
   {
    "id": "7223b9f2c9c3",
@@ -6173,7 +6174,7 @@
    "faixa": "baixo",
    "metodo": "Triagem automática por palavras-chave; não substitui a análise da matriz da seção 8.",
    "primeira_vez_em": "2026-12-02T14:25:46+00:00",
-   "visto_em": "2026-12-02T14:51:12+00:00"
+   "visto_em": "2026-12-02T14:52:47+00:00"
   },
   {
    "id": "84a702a8cf87",
@@ -6212,7 +6213,7 @@
    "faixa": "baixo",
    "metodo": "Triagem automática por palavras-chave; não substitui a análise da matriz da seção 8.",
    "primeira_vez_em": "2026-12-02T14:25:46+00:00",
-   "visto_em": "2026-12-02T14:51:12+00:00"
+   "visto_em": "2026-12-02T14:52:47+00:00"
   },
   {
    "id": "92b8a5499ddd",
@@ -6247,7 +6248,7 @@
    "faixa": "baixo",
    "metodo": "Triagem automática por palavras-chave; não substitui a análise da matriz da seção 8.",
    "primeira_vez_em": "2026-12-02T14:25:46+00:00",
-   "visto_em": "2026-12-02T14:51:12+00:00"
+   "visto_em": "2026-12-02T14:52:47+00:00"
   },
   {
    "id": "d7c890d68e66",
@@ -6286,7 +6287,7 @@
    "faixa": "baixo",
    "metodo": "Triagem automática por palavras-chave; não substitui a análise da matriz da seção 8.",
    "primeira_vez_em": "2026-12-02T14:25:46+00:00",
-   "visto_em": "2026-12-02T14:51:12+00:00"
+   "visto_em": "2026-12-02T14:52:47+00:00"
   },
   {
    "id": "bef4a241ba69",
@@ -6321,7 +6322,7 @@
    "faixa": "baixo",
    "metodo": "Triagem automática por palavras-chave; não substitui a análise da matriz da seção 8.",
    "primeira_vez_em": "2026-12-02T14:25:46+00:00",
-   "visto_em": "2026-12-02T14:51:12+00:00"
+   "visto_em": "2026-12-02T14:52:47+00:00"
   },
   {
    "id": "50d2f210efad",
@@ -6356,7 +6357,7 @@
    "faixa": "baixo",
    "metodo": "Triagem automática por palavras-chave; não substitui a análise da matriz da seção 8.",
    "primeira_vez_em": "2026-12-02T14:25:46+00:00",
-   "visto_em": "2026-12-02T14:51:12+00:00"
+   "visto_em": "2026-12-02T14:52:47+00:00"
   },
   {
    "id": "0d4ff84aa6c2",
@@ -6391,12 +6392,12 @@
    "faixa": "baixo",
    "metodo": "Triagem automática por palavras-chave; não substitui a análise da matriz da seção 8.",
    "primeira_vez_em": "2026-12-02T14:49:09+00:00",
-   "visto_em": "2026-12-02T14:51:12+00:00"
+   "visto_em": "2026-12-02T14:52:47+00:00"
   },
   {
    "id": "e0a9621f5c99",
    "titulo": "ALERJ deve destinar R$ 3,75 milhões para a saúde friburguense",
-   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPNkhhcFJYM2h2NW4zT1lXQnZEcElFWEhmaEx0UGt0VGNfVFNBSXhickpJaU5ZZFE3el8xQ0hVTVFXbFB2eXJwelVnTkwtdDczMGx2YWFIdkc0SDB1dHdTT0c5V1FheDZuOTBsTkJkSWZMeEk2aW1fbXFzdnpzbXpyNEhBSjlJUnZ6c0Z6Q1FFM0pMUERrS05YNGpaS1MzOE5GY3VZQ3pLRm5FN1NJbjFtV0p1eXloX3pSaHfSAb8BQVVfeXFMTUUwc0dFcDZyZmdEVDRVeGM4NWk1WDJlRG9yNzE4R05Cb1JEX1JvOVp1RHY3TGxWcFZwZUc1SVh5Y0ZHSGhLRUVSVnlRdWVZUXV1eXdYV3pYRjhxNktXaDBoYXpxSC1UZmlORVZRWGk1Y1I4WG1jODhQQ3B2OXJ3U2tEQVd5VEwwa3hVUklROXpXRUdqNFdkS2t5YkpYOExyM2w3WUxNRDhZeUZHamVBX3l1Sms2T2VHSXVwbzFnc0U?oc=5",
+   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNRTBzR0VwNnJmZ0RUNFV4Yzg1aTVYMmVEb3I3MThHTkJvUkRfUm85WnVEdjdMbFZwVnBlRzVJWHljRkdIaEtFRVJWeVF1ZVlRdXV5d1hXelhGOHE2S1doMGhhenFILVRmaU5FVlFYaTVjUjhYbWM4OFBDcHY5cndTa0RBV3lUTDBreFVSSVE5eldFR2o0V2RLa3liSlg4THIzbDdZTE1EOFl5RkdqZUFfeXVKazZPZUdJdXBvMWdzRdIBvwFBVV95cUxNRTBzR0VwNnJmZ0RUNFV4Yzg1aTVYMmVEb3I3MThHTkJvUkRfUm85WnVEdjdMbFZwVnBlRzVJWHljRkdIaEtFRVJWeVF1ZVlRdXV5d1hXelhGOHE2S1doMGhhenFILVRmaU5FVlFYaTVjUjhYbWM4OFBDcHY5cndTa0RBV3lUTDBreFVSSVE5eldFR2o0V2RLa3liSlg4THIzbDdZTE1EOFl5RkdqZUFfeXVKazZPZUdJdXBvMWdzRQ?oc=5",
    "veiculo": "O Dia",
    "resumo": "",
    "publicado_em": "2026-11-30T15:11:55+00:00",
@@ -6426,7 +6427,7 @@
    "faixa": "baixo",
    "metodo": "Triagem automática por palavras-chave; não substitui a análise da matriz da seção 8.",
    "primeira_vez_em": "2026-12-02T14:25:46+00:00",
-   "visto_em": "2026-12-02T14:51:12+00:00"
+   "visto_em": "2026-12-02T14:52:47+00:00"
   },
   {
    "id": "1d3eb9254762",
@@ -6461,7 +6462,7 @@
    "faixa": "baixo",
    "metodo": "Triagem automática por palavras-chave; não substitui a análise da matriz da seção 8.",
    "primeira_vez_em": "2026-12-02T14:25:46+00:00",
-   "visto_em": "2026-12-02T14:51:12+00:00"
+   "visto_em": "2026-12-02T14:52:47+00:00"
   },
   {
    "id": "eb34250ed186",
@@ -6500,7 +6501,7 @@
    "faixa": "baixo",
    "metodo": "Triagem automática por palavras-chave; não substitui a análise da matriz da seção 8.",
    "primeira_vez_em": "2026-12-02T14:25:46+00:00",
-   "visto_em": "2026-12-02T14:51:12+00:00"
+   "visto_em": "2026-12-02T14:52:47+00:00"
   },
   {
    "id": "4189e9ef6747",
@@ -6535,7 +6536,7 @@
    "faixa": "baixo",
    "metodo": "Triagem automática por palavras-chave; não substitui a análise da matriz da seção 8.",
    "primeira_vez_em": "2026-12-02T14:25:46+00:00",
-   "visto_em": "2026-12-02T14:51:12+00:00"
+   "visto_em": "2026-12-02T14:52:47+00:00"
   },
   {
    "id": "505bcc252b40",
@@ -6572,7 +6573,7 @@
    "faixa": "baixo",
    "metodo": "Triagem automática por palavras-chave; não substitui a análise da matriz da seção 8.",
    "primeira_vez_em": "2026-12-02T14:25:46+00:00",
-   "visto_em": "2026-12-02T14:51:12+00:00"
+   "visto_em": "2026-12-02T14:52:47+00:00"
   },
   {
    "id": "32a475fcbaa0",
@@ -6607,7 +6608,7 @@
    "faixa": "baixo",
    "metodo": "Triagem automática por palavras-chave; não substitui a análise da matriz da seção 8.",
    "primeira_vez_em": "2026-12-02T14:25:46+00:00",
-   "visto_em": "2026-12-02T14:51:12+00:00"
+   "visto_em": "2026-12-02T14:52:47+00:00"
   },
   {
    "id": "a13bd740ab10",
@@ -6648,7 +6649,7 @@
    "faixa": "baixo",
    "metodo": "Triagem automática por palavras-chave; não substitui a análise da matriz da seção 8.",
    "primeira_vez_em": "2026-12-02T14:25:46+00:00",
-   "visto_em": "2026-12-02T14:51:12+00:00"
+   "visto_em": "2026-12-02T14:52:47+00:00"
   },
   {
    "id": "95aa204fd116",
@@ -6656,28 +6657,16 @@
    "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOOW1kWGJleE9QZTFucHo3akJYRlBxT1BzUm9fdWtvcnc2QS1IMmVMR0lydDdwWXlCUFBYTGhzZVZBclRzejlTQlJZS3U4bDdER3BFeTJBcExqcy00TTRzREwxMkhjYnNjWDZaMU1zY2tOZ1ZQbk1tRkJkeXdyWFRJaU5NM0lPMEd3R2ZiS3BTRnZZSkFMTXhzMWE3MEtVZjh0?oc=5",
    "veiculo": "89 A Rádio Rock",
    "resumo": "",
-   "publicado_em": "2026-12-02T12:15:31+00:00",
+   "publicado_em": "2026-12-02T01:47:48+00:00",
    "veiculos": [
-    "89 A Rádio Rock",
-    "BOL",
-    "UOL"
+    "89 A Rádio Rock"
    ],
    "n_veiculos": 3,
    "outras_materias": [
     {
-     "titulo": "Chris Martin fará show beneficente em Belém nesta quinta, diz ex-governador",
-     "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOVnFJQjU4cGxmVEptTlB2QjAyRVdJVjJKTFNUVzI3SUZ3aXI5d2pGQTA0eUhUNXd3QXZHNkNqTjE3UnlfQ1hOdVhkcS1rN0s3TDF1TFFtSWZfZWJlYkxGOWEwT0xuTUtMSlNacVZMZ25ld3RmZ3VaaHhueGYtZU9SRVgwN0tpa3M0ZjV4S0pYQlBRaGdVQXpfenUtcU13aUFKRVVhZlJMWmxKc2xqR3ZUZmU0NUtTUmFVdzhj?oc=5",
-     "veiculo": "UOL"
-    },
-    {
      "titulo": "Chris Martin faz show beneficente em Belém",
      "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPemlXdTI1c2FGU1YxWnZKR0U0b3JYYmlVNjZiRXZ3ZVNHNXNuMjJVVnRZS1llNnZNSS1EVnVMWngyTHhfZTE5UXZheVVIT09xLXp2dkNPbGhGZmFEOXdSeElDY0lNWDh6b09ES2JiS3NWY1hQUkk5V01FTW5lSVBJY0V6UlFDMTR2TGFyV2NUV3JOSEtVSDBWY2F2ajdRdw?oc=5",
      "veiculo": "89 A Rádio Rock"
-    },
-    {
-     "titulo": "Chris Martin fará show beneficente em Belém nesta quinta, diz ex-governador",
-     "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxORUZQUGY1WVZLSXJSTTQ1WENuOWY5RlFQaGN5c1psWE1sZFVGRDFyZk5QNFcxUUpIQjRCbDNONDVYcW1UWTJnQTNCSzdMQndvUUFpcjV5RXhvX1V2M1dhOEQzOUQwQVpsUVZhRW5paldUb1JFdFVJbXpQaHlsbGVmRGk5Q2NGeFdWSFRFY1ppTUg0MHpmX1RrVmpRR1o5VFdLUGplLVo5ejJERzFDeW1BUU96T043bmpwNVd1d2ZRZzdDalXSAcMBQVVfeXFMTkVGUFBmNVlWS0lyUk00NVhDbjlmOUZRUGhjeXNabFhNbGRVRkQxcmZOUDRXMVFKSEI0QmwzTjQ1WHFtVFkyZ0EzQks3TEJ3b1FBaXI1eUV4b19VdjNXYThEMzlEMEFabFFWYUVuaWpXVG9SRXRVSW16UGh5bGxlZkRpOUNjRnhXVkhURWNaaU1INDB6Zl9Ua1ZqUUdaOVRXS1BqZS1aOXoyREcxQ3ltQVFPek9ON25qcDVXdXdmUWc3Q2pV?oc=5",
-     "veiculo": "BOL"
     }
    ],
    "em_alta": [
@@ -6705,7 +6694,7 @@
    "faixa": "baixo",
    "metodo": "Triagem automática por palavras-chave; não substitui a análise da matriz da seção 8.",
    "primeira_vez_em": "2026-12-02T14:49:09+00:00",
-   "visto_em": "2026-12-02T14:51:12+00:00"
+   "visto_em": "2026-12-02T14:52:47+00:00"
   },
   {
    "id": "8861b848ddcc",
@@ -6788,7 +6777,7 @@
    "faixa": "baixo",
    "metodo": "Triagem automática por palavras-chave; não substitui a análise da matriz da seção 8.",
    "primeira_vez_em": "2026-12-02T14:25:46+00:00",
-   "visto_em": "2026-12-02T14:51:12+00:00"
+   "visto_em": "2026-12-02T14:52:47+00:00"
   },
   {
    "id": "56e02bb240f2",
@@ -6858,7 +6847,7 @@
    "faixa": "baixo",
    "metodo": "Triagem automática por palavras-chave; não substitui a análise da matriz da seção 8.",
    "primeira_vez_em": "2026-12-02T14:25:46+00:00",
-   "visto_em": "2026-12-02T14:51:12+00:00"
+   "visto_em": "2026-12-02T14:52:47+00:00"
   },
   {
    "id": "39d1791919eb",
@@ -6903,7 +6892,7 @@
    "faixa": "baixo",
    "metodo": "Triagem automática por palavras-chave; não substitui a análise da matriz da seção 8.",
    "primeira_vez_em": "2026-12-02T14:25:46+00:00",
-   "visto_em": "2026-12-02T14:51:12+00:00"
+   "visto_em": "2026-12-02T14:52:47+00:00"
   },
   {
    "id": "68d66879b628",
@@ -6940,7 +6929,7 @@
    "faixa": "baixo",
    "metodo": "Triagem automática por palavras-chave; não substitui a análise da matriz da seção 8.",
    "primeira_vez_em": "2026-12-02T14:25:46+00:00",
-   "visto_em": "2026-12-02T14:51:12+00:00"
+   "visto_em": "2026-12-02T14:52:47+00:00"
   },
   {
    "id": "f3fb89404d09",
@@ -6992,7 +6981,7 @@
    "faixa": "baixo",
    "metodo": "Triagem automática por palavras-chave; não substitui a análise da matriz da seção 8.",
    "primeira_vez_em": "2026-12-02T14:25:46+00:00",
-   "visto_em": "2026-12-02T14:51:12+00:00"
+   "visto_em": "2026-12-02T14:52:47+00:00"
   },
   {
    "id": "c141bbfe6776",
@@ -7039,7 +7028,7 @@
    "faixa": "baixo",
    "metodo": "Triagem automática por palavras-chave; não substitui a análise da matriz da seção 8.",
    "primeira_vez_em": "2026-12-02T14:25:46+00:00",
-   "visto_em": "2026-12-02T14:51:12+00:00"
+   "visto_em": "2026-12-02T14:52:47+00:00"
   },
   {
    "id": "7e610392c2ca",
@@ -7078,7 +7067,7 @@
    "faixa": "baixo",
    "metodo": "Triagem automática por palavras-chave; não substitui a análise da matriz da seção 8.",
    "primeira_vez_em": "2026-12-02T14:25:46+00:00",
-   "visto_em": "2026-12-02T14:51:12+00:00"
+   "visto_em": "2026-12-02T14:52:47+00:00"
   },
   {
    "id": "4a80f7a1a140",
@@ -7117,7 +7106,7 @@
    "faixa": "baixo",
    "metodo": "Triagem automática por palavras-chave; não substitui a análise da matriz da seção 8.",
    "primeira_vez_em": "2026-12-02T14:49:09+00:00",
-   "visto_em": "2026-12-02T14:51:12+00:00"
+   "visto_em": "2026-12-02T14:52:47+00:00"
   },
   {
    "id": "0035d6a406c2",
@@ -7205,7 +7194,7 @@
    "outras_materias": [],
    "em_alta": [
     {
-     "termo": "Harry Styles",
+     "termo": "harry styles",
      "trafego": null,
      "origem": "X (Twitter) · Rio"
     }
@@ -7228,7 +7217,7 @@
    "faixa": "baixo",
    "metodo": "Triagem automática por palavras-chave; não substitui a análise da matriz da seção 8.",
    "primeira_vez_em": "2026-12-02T14:49:09+00:00",
-   "visto_em": "2026-12-02T14:51:12+00:00"
+   "visto_em": "2026-12-02T14:52:47+00:00"
   },
   {
    "id": "b5270df623d6",
@@ -7244,7 +7233,7 @@
    "outras_materias": [],
    "em_alta": [
     {
-     "termo": "Ferrugem",
+     "termo": "ferrugem",
      "trafego": null,
      "origem": "X (Twitter) · Rio"
     }
@@ -7267,7 +7256,7 @@
    "faixa": "baixo",
    "metodo": "Triagem automática por palavras-chave; não substitui a análise da matriz da seção 8.",
    "primeira_vez_em": "2026-12-02T14:49:09+00:00",
-   "visto_em": "2026-12-02T14:49:09+00:00"
+   "visto_em": "2026-12-02T14:52:47+00:00"
   },
   {
    "id": "de9bbd7cd481",
@@ -7283,7 +7272,7 @@
    "outras_materias": [],
    "em_alta": [
     {
-     "termo": "Harry Styles",
+     "termo": "harry styles",
      "trafego": null,
      "origem": "X (Twitter) · Rio"
     }
@@ -7308,7 +7297,7 @@
    "faixa": "baixo",
    "metodo": "Triagem automática por palavras-chave; não substitui a análise da matriz da seção 8.",
    "primeira_vez_em": "2026-12-02T14:49:09+00:00",
-   "visto_em": "2026-12-02T14:51:12+00:00"
+   "visto_em": "2026-12-02T14:52:47+00:00"
   },
   {
    "id": "abe54465526f",
@@ -7324,7 +7313,7 @@
    "outras_materias": [],
    "em_alta": [
     {
-     "termo": "Harry Styles",
+     "termo": "harry styles",
      "trafego": null,
      "origem": "X (Twitter) · Rio"
     }
@@ -7347,7 +7336,7 @@
    "faixa": "baixo",
    "metodo": "Triagem automática por palavras-chave; não substitui a análise da matriz da seção 8.",
    "primeira_vez_em": "2026-12-02T14:49:09+00:00",
-   "visto_em": "2026-12-02T14:51:12+00:00"
+   "visto_em": "2026-12-02T14:52:47+00:00"
   },
   {
    "id": "184efe04a125",
@@ -7363,7 +7352,7 @@
    "outras_materias": [],
    "em_alta": [
     {
-     "termo": "Harry Styles",
+     "termo": "harry styles",
      "trafego": null,
      "origem": "X (Twitter) · Rio"
     }
@@ -7386,7 +7375,7 @@
    "faixa": "baixo",
    "metodo": "Triagem automática por palavras-chave; não substitui a análise da matriz da seção 8.",
    "primeira_vez_em": "2026-12-02T14:49:09+00:00",
-   "visto_em": "2026-12-02T14:51:12+00:00"
+   "visto_em": "2026-12-02T14:52:47+00:00"
   },
   {
    "id": "733dd50c885f",
@@ -7402,7 +7391,7 @@
    "outras_materias": [],
    "em_alta": [
     {
-     "termo": "Harry Styles",
+     "termo": "harry styles",
      "trafego": null,
      "origem": "X (Twitter) · Rio"
     }
@@ -7425,7 +7414,7 @@
    "faixa": "baixo",
    "metodo": "Triagem automática por palavras-chave; não substitui a análise da matriz da seção 8.",
    "primeira_vez_em": "2026-12-02T14:49:09+00:00",
-   "visto_em": "2026-12-02T14:51:12+00:00"
+   "visto_em": "2026-12-02T14:52:47+00:00"
   },
   {
    "id": "80a94d3e55d9",
@@ -7463,7 +7452,7 @@
    "faixa": "baixo",
    "metodo": "Triagem automática por palavras-chave; não substitui a análise da matriz da seção 8.",
    "primeira_vez_em": "2026-12-02T14:25:46+00:00",
-   "visto_em": "2026-12-02T14:51:12+00:00"
+   "visto_em": "2026-12-02T14:52:47+00:00"
   },
   {
    "id": "dcb2f9e434bf",
@@ -7499,7 +7488,7 @@
    "faixa": "baixo",
    "metodo": "Triagem automática por palavras-chave; não substitui a análise da matriz da seção 8.",
    "primeira_vez_em": "2026-12-02T14:25:46+00:00",
-   "visto_em": "2026-12-02T14:51:12+00:00"
+   "visto_em": "2026-12-02T14:52:47+00:00"
   },
   {
    "id": "1a6f69fd9447",
@@ -7535,7 +7524,7 @@
    "faixa": "baixo",
    "metodo": "Triagem automática por palavras-chave; não substitui a análise da matriz da seção 8.",
    "primeira_vez_em": "2026-12-02T14:25:46+00:00",
-   "visto_em": "2026-12-02T14:51:12+00:00"
+   "visto_em": "2026-12-02T14:52:47+00:00"
   },
   {
    "id": "1168b779b5ab",
@@ -7571,7 +7560,7 @@
    "faixa": "baixo",
    "metodo": "Triagem automática por palavras-chave; não substitui a análise da matriz da seção 8.",
    "primeira_vez_em": "2026-12-02T14:25:46+00:00",
-   "visto_em": "2026-12-02T14:51:12+00:00"
+   "visto_em": "2026-12-02T14:52:47+00:00"
   },
   {
    "id": "0edd544e2dcd",
@@ -7637,7 +7626,7 @@
    "faixa": "baixo",
    "metodo": "Triagem automática por palavras-chave; não substitui a análise da matriz da seção 8.",
    "primeira_vez_em": "2026-12-02T14:25:46+00:00",
-   "visto_em": "2026-12-02T14:51:12+00:00"
+   "visto_em": "2026-12-02T14:52:47+00:00"
   },
   {
    "id": "c775f82f858f",
@@ -7673,7 +7662,7 @@
    "faixa": "baixo",
    "metodo": "Triagem automática por palavras-chave; não substitui a análise da matriz da seção 8.",
    "primeira_vez_em": "2026-12-02T14:25:46+00:00",
-   "visto_em": "2026-12-02T14:51:12+00:00"
+   "visto_em": "2026-12-02T14:52:47+00:00"
   },
   {
    "id": "3a68edbe3e85",
@@ -7706,7 +7695,7 @@
    "faixa": "baixo",
    "metodo": "Triagem automática por palavras-chave; não substitui a análise da matriz da seção 8.",
    "primeira_vez_em": "2026-12-02T14:25:46+00:00",
-   "visto_em": "2026-12-02T14:51:12+00:00"
+   "visto_em": "2026-12-02T14:52:47+00:00"
   },
   {
    "id": "4077f58fe0b3",
@@ -7738,7 +7727,7 @@
    "faixa": "baixo",
    "metodo": "Triagem automática por palavras-chave; não substitui a análise da matriz da seção 8.",
    "primeira_vez_em": "2026-12-02T14:25:46+00:00",
-   "visto_em": "2026-12-02T14:51:12+00:00"
+   "visto_em": "2026-12-02T14:52:47+00:00"
   },
   {
    "id": "63d23854ca4e",
@@ -7771,7 +7760,7 @@
    "faixa": "baixo",
    "metodo": "Triagem automática por palavras-chave; não substitui a análise da matriz da seção 8.",
    "primeira_vez_em": "2026-12-02T14:25:46+00:00",
-   "visto_em": "2026-12-02T14:51:12+00:00"
+   "visto_em": "2026-12-02T14:52:47+00:00"
   },
   {
    "id": "1b2fa3bd6e5c",
@@ -7807,7 +7796,7 @@
    "faixa": "baixo",
    "metodo": "Triagem automática por palavras-chave; não substitui a análise da matriz da seção 8.",
    "primeira_vez_em": "2026-12-02T14:25:46+00:00",
-   "visto_em": "2026-12-02T14:51:12+00:00"
+   "visto_em": "2026-12-02T14:52:47+00:00"
   },
   {
    "id": "9aa7754fc247",
@@ -7871,7 +7860,7 @@
    "faixa": "baixo",
    "metodo": "Triagem automática por palavras-chave; não substitui a análise da matriz da seção 8.",
    "primeira_vez_em": "2026-12-02T14:25:46+00:00",
-   "visto_em": "2026-12-02T14:51:12+00:00"
+   "visto_em": "2026-12-02T14:52:47+00:00"
   },
   {
    "id": "7331023977f7",
@@ -7881,17 +7870,10 @@
    "resumo": "",
    "publicado_em": "2026-12-02T13:07:45+00:00",
    "veiculos": [
-    "Correio da Lavoura",
     "Site da Baixada"
    ],
    "n_veiculos": 2,
-   "outras_materias": [
-    {
-     "titulo": "Ministério do Trabalho vai apertar fiscalização sobre idade de aprendizes no RJ em 2027",
-     "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPYTM1RVZuV0w4dldUSndWeDZROTFTTlpNNmpyb2hCMk9KaXRTa1dxSDRWT0tpd1N0dEM1TmJxUmFKZFQ3akNpTUxtWE1XdXlIcTQ1SkoxQlkwMmZwRGF0Mm5CQWExdTZoc3hfTnVrRVZqNDJzam5uV1lYZVVaLV81eWFxQnFGZm8?oc=5",
-     "veiculo": "Correio da Lavoura"
-    }
-   ],
+   "outras_materias": [],
    "em_alta": [],
    "rj": true,
    "referencias_rj": [
@@ -7909,7 +7891,7 @@
    "faixa": "baixo",
    "metodo": "Triagem automática por palavras-chave; não substitui a análise da matriz da seção 8.",
    "primeira_vez_em": "2026-12-02T14:49:09+00:00",
-   "visto_em": "2026-12-02T14:51:12+00:00"
+   "visto_em": "2026-12-02T14:52:47+00:00"
   },
   {
    "id": "560fd4ad7af6",
@@ -7917,18 +7899,13 @@
    "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPc2QyREI3OWUyV3FRR2I2QTlrcmxUSDZYVHl0bWc4Uzk1TGpnaU1tZ0x6SXV6a3BBVVRUYmV2N0lGNmtpMy1EX1ZfNWg3ajZXcTVlVHoyT3F3M1RYellNeDdublllbVhCMTV5TXBkT1gxOUwxR2pBdHNBZzdNQmptNVlDSU1HREVTQ3A3S0dDVmRkTmJCU0FUMFdXSzd0VEowNEMxdXYxaGhpY212b3czNGY3VVVNVGZJd1lUbmZXbkNQSW_SAcgBQVVfeXFMTzJTaHJSSEVQUTJGZlM2NWhaTm96cUp2cVl1UVE3YUhFMTZFT3UyR2NxeXlSc0dNSFpPZmF4eWMxRG93QWN2TW5Nc1VOOHBUT09ta3d3ZzRvZzVJNU1YS1lqMkQxS0xNWnhnZGxYS0t5NXIzUDZQT1pJLU9faDh1Q0Q1aG82LVJ4aFBhZGdTQ1pQODFHVkQyWVkzOXVsdC14a3pJMmRuM0J5WWJoMHNaQmxVNXpicnBqaE0tU2N3eElRdVdDLTdjalA?oc=5",
    "veiculo": "O Dia",
    "resumo": "",
-   "publicado_em": "2026-12-01T17:18:53+00:00",
+   "publicado_em": "2026-12-01T16:33:09+00:00",
    "veiculos": [
     "O Dia",
     "TV Prefeito"
    ],
    "n_veiculos": 2,
    "outras_materias": [
-    {
-     "titulo": "Polícia apura esquema de golpe contra idosos em agências bancárias",
-     "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQNWtFdDYtMF9yaU5xSG5fVmVhUFowVTR6dkdoUXlfZ0otVmR2ZG1RWXRqWkRsNFctZmQzOXhTbU9LdkktbjRWTHl2ck03Vm5CTFhrcmtWaFF3YUZKNzJzSEJzSkFfU1FWVk1mekpYbTd3V1FOWVkzVmZhd1d6R0RKMHBjYnppWWVTRUJ0dkFxcHBzQjNyaHFJ?oc=5",
-     "veiculo": "TV Prefeito"
-    },
     {
      "titulo": "Polícia apura esquema de golpe contra idosos em agências bancárias",
      "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPYTEyOWxjVGt1TE85QmlOMWx3b2txcGxqWUI2STU4aUNoV3dBd3VXUzBYdWxLX0UzQmFKRG16Z3FRcHBaVlZVT1RVdDBmQ3p0UlhxRDdRbWxvS3I1R0txODBJZVM5NWxiUjZRajhMOVBmZ0NUeDJTV2RkeTVPWERlMHd5ZEk2SEhKZnkwU0kxdGpwYUdk?oc=5",
@@ -7959,7 +7936,7 @@
    "faixa": "baixo",
    "metodo": "Triagem automática por palavras-chave; não substitui a análise da matriz da seção 8.",
    "primeira_vez_em": "2026-12-02T14:25:46+00:00",
-   "visto_em": "2026-12-02T14:51:12+00:00"
+   "visto_em": "2026-12-02T14:52:47+00:00"
   },
   {
    "id": "a1a5a777a633",
@@ -8053,7 +8030,7 @@
    "faixa": "baixo",
    "metodo": "Triagem automática por palavras-chave; não substitui a análise da matriz da seção 8.",
    "primeira_vez_em": "2026-12-02T14:25:46+00:00",
-   "visto_em": "2026-12-02T14:51:12+00:00"
+   "visto_em": "2026-12-02T14:52:47+00:00"
   },
   {
    "id": "2ff0535353b5",
@@ -8091,7 +8068,7 @@
    "faixa": "baixo",
    "metodo": "Triagem automática por palavras-chave; não substitui a análise da matriz da seção 8.",
    "primeira_vez_em": "2026-12-02T14:25:46+00:00",
-   "visto_em": "2026-12-02T14:51:12+00:00"
+   "visto_em": "2026-12-02T14:52:47+00:00"
   },
   {
    "id": "19bec53c7be8",
@@ -8141,7 +8118,7 @@
    "faixa": "baixo",
    "metodo": "Triagem automática por palavras-chave; não substitui a análise da matriz da seção 8.",
    "primeira_vez_em": "2026-12-02T14:25:46+00:00",
-   "visto_em": "2026-12-02T14:51:12+00:00"
+   "visto_em": "2026-12-02T14:52:47+00:00"
   },
   {
    "id": "14944c2e5f52",
@@ -8176,7 +8153,7 @@
    "faixa": "baixo",
    "metodo": "Triagem automática por palavras-chave; não substitui a análise da matriz da seção 8.",
    "primeira_vez_em": "2026-12-02T14:25:46+00:00",
-   "visto_em": "2026-12-02T14:51:12+00:00"
+   "visto_em": "2026-12-02T14:52:47+00:00"
   },
   {
    "id": "380bd444056b",
@@ -8248,7 +8225,38 @@
    "faixa": "baixo",
    "metodo": "Triagem automática por palavras-chave; não substitui a análise da matriz da seção 8.",
    "primeira_vez_em": "2026-12-02T14:25:46+00:00",
-   "visto_em": "2026-12-02T14:51:12+00:00"
+   "visto_em": "2026-12-02T14:52:47+00:00"
+  },
+  {
+   "id": "42a7d7edf0ea",
+   "titulo": "Prefeitura do Rio prorroga período de fiscalização educativa de bicicletas elétricas, patinetes e ciclomotores",
+   "link": "https://news.google.com/rss/articles/CBMigAJBVV95cUxPY19ILVNCRlBLOGNIVlFwWjZZQmJmY0p5M1VqVlVqVVd6SUhNZE9XbnFveGlBaVlCMHdFeS1HcUhacW9rclp6NFBpdmprSGVXdkRPQVp4TFA5ckI0dXdxbUljampLeEpqU0xqUE9Pa2c5MnJmRTdhaFhSTGZRV1ljdjhDUXpfU1dqNzZ5MGFzUzRjTHJGMUdJcUJ0UlFGeTA4LVU1UVFWdjlUWDdnQjdxdFNOckZLYWZUejRWTzhvaXlRN01VZzI1VmpYQXlCNVBXMDRfaTNOWEdJX1dtMXFZbGp6TUxPd1dsZXZ6Ry1NQ1E5WXFmWmhTamctdDV5eXR30gGPAkFVX3lxTE9SX2dpSEFxRjBxZkFmQ0tkMFM1RGdSUktUUkFaRkdEaWpzQW42MnNyRGhvcGktZjZNZXFXODgwSTcxYzRDNFJucHB1b2FRNE54Z183bXJBUnkwMEFYU2lSYmxUb01ldkRiUWhzUDJYVENBcHVoRk5DNDNDOVNUTUphb1Y5clQzdkFIc09OcVQzQzhuTjFuX1EzdGtHV3VsOEp2OWVBejZObFFwVXNmMDgyWGpUUFpjQ3FxMHVMbFJJV3NNZkNSM0w3UWRiM21Sell6SzItYlNaYnRJVlZIWC1LSHFDajczeVZELWNmMldadk9QM0M0Q0JMejIydk9Ed1B4b3Y0OGc2ZTNEanJhRkE?oc=5",
+   "veiculo": "CBN",
+   "resumo": "",
+   "publicado_em": "2026-12-02T13:46:47+00:00",
+   "veiculos": [
+    "CBN"
+   ],
+   "n_veiculos": 1,
+   "outras_materias": [],
+   "em_alta": [],
+   "rj": true,
+   "referencias_rj": [
+    "do Rio"
+   ],
+   "area": null,
+   "outras_areas": [],
+   "palavras_da_area": [],
+   "sinais_de_problema": [
+    "fiscalização"
+   ],
+   "competencia_provavel": null,
+   "alerj_semelhantes": [],
+   "potencial": 1.8,
+   "faixa": "baixo",
+   "metodo": "Triagem automática por palavras-chave; não substitui a análise da matriz da seção 8.",
+   "primeira_vez_em": "2026-12-02T14:52:47+00:00",
+   "visto_em": "2026-12-02T14:52:47+00:00"
   },
   {
    "id": "1046245759ca",
@@ -8320,7 +8328,7 @@
    "faixa": "baixo",
    "metodo": "Triagem automática por palavras-chave; não substitui a análise da matriz da seção 8.",
    "primeira_vez_em": "2026-12-02T14:25:46+00:00",
-   "visto_em": "2026-12-02T14:51:12+00:00"
+   "visto_em": "2026-12-02T14:52:47+00:00"
   },
   {
    "id": "ead67e349c6a",
@@ -8355,7 +8363,7 @@
    "faixa": "baixo",
    "metodo": "Triagem automática por palavras-chave; não substitui a análise da matriz da seção 8.",
    "primeira_vez_em": "2026-12-02T14:49:09+00:00",
-   "visto_em": "2026-12-02T14:51:12+00:00"
+   "visto_em": "2026-12-02T14:52:47+00:00"
   },
   {
    "id": "99ea127e81fb",
@@ -8421,7 +8429,7 @@
    "faixa": "baixo",
    "metodo": "Triagem automática por palavras-chave; não substitui a análise da matriz da seção 8.",
    "primeira_vez_em": "2026-12-02T14:25:46+00:00",
-   "visto_em": "2026-12-02T14:51:12+00:00"
+   "visto_em": "2026-12-02T14:52:47+00:00"
   },
   {
    "id": "42310df7a846",
@@ -8453,7 +8461,7 @@
    "faixa": "baixo",
    "metodo": "Triagem automática por palavras-chave; não substitui a análise da matriz da seção 8.",
    "primeira_vez_em": "2026-12-02T14:25:46+00:00",
-   "visto_em": "2026-12-02T14:51:12+00:00"
+   "visto_em": "2026-12-02T14:52:47+00:00"
   },
   {
    "id": "a41d16bca491",
@@ -8484,7 +8492,7 @@
    "faixa": "baixo",
    "metodo": "Triagem automática por palavras-chave; não substitui a análise da matriz da seção 8.",
    "primeira_vez_em": "2026-12-02T14:25:46+00:00",
-   "visto_em": "2026-12-02T14:51:12+00:00"
+   "visto_em": "2026-12-02T14:52:47+00:00"
   },
   {
    "id": "ffde1a6ff4c5",
@@ -8519,7 +8527,7 @@
    "faixa": "baixo",
    "metodo": "Triagem automática por palavras-chave; não substitui a análise da matriz da seção 8.",
    "primeira_vez_em": "2026-12-02T14:25:46+00:00",
-   "visto_em": "2026-12-02T14:51:12+00:00"
+   "visto_em": "2026-12-02T14:52:47+00:00"
   },
   {
    "id": "391fa27d5ec8",
@@ -8550,7 +8558,7 @@
    "faixa": "baixo",
    "metodo": "Triagem automática por palavras-chave; não substitui a análise da matriz da seção 8.",
    "primeira_vez_em": "2026-12-02T14:49:09+00:00",
-   "visto_em": "2026-12-02T14:51:12+00:00"
+   "visto_em": "2026-12-02T14:52:47+00:00"
   },
   {
    "id": "80561441de12",
@@ -8618,7 +8626,7 @@
    "faixa": "baixo",
    "metodo": "Triagem automática por palavras-chave; não substitui a análise da matriz da seção 8.",
    "primeira_vez_em": "2026-12-02T14:25:46+00:00",
-   "visto_em": "2026-12-02T14:51:12+00:00"
+   "visto_em": "2026-12-02T14:52:47+00:00"
   },
   {
    "id": "5a54f83d806e",
@@ -8650,7 +8658,7 @@
    "faixa": "baixo",
    "metodo": "Triagem automática por palavras-chave; não substitui a análise da matriz da seção 8.",
    "primeira_vez_em": "2026-12-02T14:25:46+00:00",
-   "visto_em": "2026-12-02T14:51:12+00:00"
+   "visto_em": "2026-12-02T14:52:47+00:00"
   },
   {
    "id": "2c8312833976",
@@ -8679,7 +8687,7 @@
    "faixa": "baixo",
    "metodo": "Triagem automática por palavras-chave; não substitui a análise da matriz da seção 8.",
    "primeira_vez_em": "2026-12-02T14:49:09+00:00",
-   "visto_em": "2026-12-02T14:51:12+00:00"
+   "visto_em": "2026-12-02T14:52:47+00:00"
   },
   {
    "id": "a0395a09838d",
@@ -8714,7 +8722,7 @@
    "faixa": "baixo",
    "metodo": "Triagem automática por palavras-chave; não substitui a análise da matriz da seção 8.",
    "primeira_vez_em": "2026-12-02T14:25:46+00:00",
-   "visto_em": "2026-12-02T14:51:12+00:00"
+   "visto_em": "2026-12-02T14:52:47+00:00"
   },
   {
    "id": "d5c46bafba77",
@@ -8743,7 +8751,7 @@
    "faixa": "baixo",
    "metodo": "Triagem automática por palavras-chave; não substitui a análise da matriz da seção 8.",
    "primeira_vez_em": "2026-12-02T14:29:10+00:00",
-   "visto_em": "2026-12-02T14:51:12+00:00"
+   "visto_em": "2026-12-02T14:52:47+00:00"
   },
   {
    "id": "c4672fc444f1",
@@ -8775,7 +8783,7 @@
    "faixa": "baixo",
    "metodo": "Triagem automática por palavras-chave; não substitui a análise da matriz da seção 8.",
    "primeira_vez_em": "2026-12-02T14:25:46+00:00",
-   "visto_em": "2026-12-02T14:51:12+00:00"
+   "visto_em": "2026-12-02T14:52:47+00:00"
   },
   {
    "id": "757116f32603",
@@ -8812,7 +8820,7 @@
    "faixa": "baixo",
    "metodo": "Triagem automática por palavras-chave; não substitui a análise da matriz da seção 8.",
    "primeira_vez_em": "2026-12-02T14:25:46+00:00",
-   "visto_em": "2026-12-02T14:51:12+00:00"
+   "visto_em": "2026-12-02T14:52:47+00:00"
   },
   {
    "id": "496dd4aa23f9",
@@ -8847,12 +8855,12 @@
    "faixa": "baixo",
    "metodo": "Triagem automática por palavras-chave; não substitui a análise da matriz da seção 8.",
    "primeira_vez_em": "2026-12-02T14:25:46+00:00",
-   "visto_em": "2026-12-02T14:51:12+00:00"
+   "visto_em": "2026-12-02T14:52:47+00:00"
   },
   {
    "id": "99d1615bd60e",
    "titulo": "AGORA É LEI: PESSOAS COM ESPONDILITE ANQUILOSANTE TERÃO PRIORIDADE EM FILAS DE ATENDIMENTO",
-   "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9DWlRVNDJhM3J6XzhELU1Db1g4dldQRFl0R0RGOVVqRUNaNXY3Vl9nSjFxVmJ3WjJXUExBWEdzY1ZQSHAtd0ZXcEMwM1FOYkd4bzdKb1JLNXo2T3FKcFp3U0Zn?oc=5",
+   "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE40WFM5YlpmSG13VEVScWUwWDk2MDNiT2V0MkVzbmRBM3Q5TVN4YjBtbkt5b2JXOE5ueWUtZW15TXdfektPdE9FVjFSY3hNV0dNNmhtRExmOVlJTmY5SzR5LQ?oc=5",
    "veiculo": "Alerj",
    "resumo": "",
    "publicado_em": "2026-11-30T14:32:00+00:00",
@@ -8882,7 +8890,7 @@
    "faixa": "baixo",
    "metodo": "Triagem automática por palavras-chave; não substitui a análise da matriz da seção 8.",
    "primeira_vez_em": "2026-12-02T14:25:46+00:00",
-   "visto_em": "2026-12-02T14:51:12+00:00"
+   "visto_em": "2026-12-02T14:52:47+00:00"
   },
   {
    "id": "ee20642ac30e",
@@ -8914,7 +8922,7 @@
    "faixa": "baixo",
    "metodo": "Triagem automática por palavras-chave; não substitui a análise da matriz da seção 8.",
    "primeira_vez_em": "2026-12-02T14:25:46+00:00",
-   "visto_em": "2026-12-02T14:51:12+00:00"
+   "visto_em": "2026-12-02T14:52:47+00:00"
   },
   {
    "id": "c4aa6dd00e8f",
@@ -8946,7 +8954,7 @@
    "faixa": "baixo",
    "metodo": "Triagem automática por palavras-chave; não substitui a análise da matriz da seção 8.",
    "primeira_vez_em": "2026-12-02T14:25:46+00:00",
-   "visto_em": "2026-12-02T14:51:12+00:00"
+   "visto_em": "2026-12-02T14:52:47+00:00"
   },
   {
    "id": "aa1998ddf566",
@@ -8979,7 +8987,7 @@
    "faixa": "baixo",
    "metodo": "Triagem automática por palavras-chave; não substitui a análise da matriz da seção 8.",
    "primeira_vez_em": "2026-12-02T14:25:46+00:00",
-   "visto_em": "2026-12-02T14:51:12+00:00"
+   "visto_em": "2026-12-02T14:52:47+00:00"
   },
   {
    "id": "1ab45f162dda",
@@ -9012,7 +9020,7 @@
    "faixa": "baixo",
    "metodo": "Triagem automática por palavras-chave; não substitui a análise da matriz da seção 8.",
    "primeira_vez_em": "2026-12-02T14:25:46+00:00",
-   "visto_em": "2026-12-02T14:51:12+00:00"
+   "visto_em": "2026-12-02T14:52:47+00:00"
   },
   {
    "id": "37ac42be7a0e",
@@ -9043,7 +9051,7 @@
    "faixa": "baixo",
    "metodo": "Triagem automática por palavras-chave; não substitui a análise da matriz da seção 8.",
    "primeira_vez_em": "2026-12-02T14:25:46+00:00",
-   "visto_em": "2026-12-02T14:29:10+00:00"
+   "visto_em": "2026-12-02T14:52:47+00:00"
   },
   {
    "id": "710d7894f68c",
@@ -9080,7 +9088,7 @@
    "faixa": "baixo",
    "metodo": "Triagem automática por palavras-chave; não substitui a análise da matriz da seção 8.",
    "primeira_vez_em": "2026-12-02T14:25:46+00:00",
-   "visto_em": "2026-12-02T14:51:12+00:00"
+   "visto_em": "2026-12-02T14:52:47+00:00"
   },
   {
    "id": "fc391976d21e",
@@ -9124,7 +9132,7 @@
    "faixa": "baixo",
    "metodo": "Triagem automática por palavras-chave; não substitui a análise da matriz da seção 8.",
    "primeira_vez_em": "2026-12-02T14:49:09+00:00",
-   "visto_em": "2026-12-02T14:51:12+00:00"
+   "visto_em": "2026-12-02T14:52:47+00:00"
   },
   {
    "id": "1d91c0da2bb7",
@@ -9160,7 +9168,7 @@
    "faixa": "baixo",
    "metodo": "Triagem automática por palavras-chave; não substitui a análise da matriz da seção 8.",
    "primeira_vez_em": "2026-12-02T14:29:10+00:00",
-   "visto_em": "2026-12-02T14:51:12+00:00"
+   "visto_em": "2026-12-02T14:52:47+00:00"
   },
   {
    "id": "65226ca845da",
@@ -9202,7 +9210,7 @@
    "faixa": "baixo",
    "metodo": "Triagem automática por palavras-chave; não substitui a análise da matriz da seção 8.",
    "primeira_vez_em": "2026-12-02T14:25:46+00:00",
-   "visto_em": "2026-12-02T14:51:12+00:00"
+   "visto_em": "2026-12-02T14:52:47+00:00"
   },
   {
    "id": "42c2bbf94c2b",
@@ -9238,7 +9246,7 @@
    "faixa": "baixo",
    "metodo": "Triagem automática por palavras-chave; não substitui a análise da matriz da seção 8.",
    "primeira_vez_em": "2026-12-02T14:29:10+00:00",
-   "visto_em": "2026-12-02T14:51:12+00:00"
+   "visto_em": "2026-12-02T14:52:47+00:00"
   },
   {
    "id": "dbc307ba5fcb",
@@ -9272,7 +9280,7 @@
    "faixa": "baixo",
    "metodo": "Triagem automática por palavras-chave; não substitui a análise da matriz da seção 8.",
    "primeira_vez_em": "2026-12-02T14:25:46+00:00",
-   "visto_em": "2026-12-02T14:51:12+00:00"
+   "visto_em": "2026-12-02T14:52:47+00:00"
   },
   {
    "id": "438bef3366dc",
@@ -9306,7 +9314,7 @@
    "faixa": "baixo",
    "metodo": "Triagem automática por palavras-chave; não substitui a análise da matriz da seção 8.",
    "primeira_vez_em": "2026-12-02T14:25:46+00:00",
-   "visto_em": "2026-12-02T14:51:12+00:00"
+   "visto_em": "2026-12-02T14:52:47+00:00"
   },
   {
    "id": "c09d0872606e",
@@ -9342,7 +9350,7 @@
    "faixa": "baixo",
    "metodo": "Triagem automática por palavras-chave; não substitui a análise da matriz da seção 8.",
    "primeira_vez_em": "2026-12-02T14:25:46+00:00",
-   "visto_em": "2026-12-02T14:51:12+00:00"
+   "visto_em": "2026-12-02T14:52:47+00:00"
   },
   {
    "id": "3596a09a2030",
@@ -9378,7 +9386,7 @@
    "faixa": "baixo",
    "metodo": "Triagem automática por palavras-chave; não substitui a análise da matriz da seção 8.",
    "primeira_vez_em": "2026-12-02T14:25:46+00:00",
-   "visto_em": "2026-12-02T14:51:12+00:00"
+   "visto_em": "2026-12-02T14:52:47+00:00"
   },
   {
    "id": "529ac6487a26",
@@ -9407,7 +9415,7 @@
    "faixa": "baixo",
    "metodo": "Triagem automática por palavras-chave; não substitui a análise da matriz da seção 8.",
    "primeira_vez_em": "2026-12-02T14:25:46+00:00",
-   "visto_em": "2026-12-02T14:51:12+00:00"
+   "visto_em": "2026-12-02T14:52:47+00:00"
   },
   {
    "id": "7d4f949f1837",
@@ -9445,7 +9453,7 @@
    "faixa": "baixo",
    "metodo": "Triagem automática por palavras-chave; não substitui a análise da matriz da seção 8.",
    "primeira_vez_em": "2026-12-02T14:29:10+00:00",
-   "visto_em": "2026-12-02T14:51:12+00:00"
+   "visto_em": "2026-12-02T14:52:47+00:00"
   },
   {
    "id": "ecd9f91a72ed",
@@ -9482,7 +9490,7 @@
    "faixa": "baixo",
    "metodo": "Triagem automática por palavras-chave; não substitui a análise da matriz da seção 8.",
    "primeira_vez_em": "2026-12-02T14:25:46+00:00",
-   "visto_em": "2026-12-02T14:51:12+00:00"
+   "visto_em": "2026-12-02T14:52:47+00:00"
   },
   {
    "id": "550b8cf222dc",
@@ -9518,7 +9526,7 @@
    "faixa": "baixo",
    "metodo": "Triagem automática por palavras-chave; não substitui a análise da matriz da seção 8.",
    "primeira_vez_em": "2026-12-02T14:25:46+00:00",
-   "visto_em": "2026-12-02T14:51:12+00:00"
+   "visto_em": "2026-12-02T14:52:47+00:00"
   },
   {
    "id": "2c2591ac133a",
@@ -9554,7 +9562,7 @@
    "faixa": "baixo",
    "metodo": "Triagem automática por palavras-chave; não substitui a análise da matriz da seção 8.",
    "primeira_vez_em": "2026-12-02T14:49:09+00:00",
-   "visto_em": "2026-12-02T14:51:12+00:00"
+   "visto_em": "2026-12-02T14:52:47+00:00"
   },
   {
    "id": "ddf4f6d5a633",
@@ -9588,7 +9596,7 @@
    "faixa": "baixo",
    "metodo": "Triagem automática por palavras-chave; não substitui a análise da matriz da seção 8.",
    "primeira_vez_em": "2026-12-02T14:25:46+00:00",
-   "visto_em": "2026-12-02T14:51:12+00:00"
+   "visto_em": "2026-12-02T14:52:47+00:00"
   },
   {
    "id": "214e9c0570df",
@@ -9596,13 +9604,12 @@
    "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQZGt3VlpKMC1aWEdvc0l3R25pdl9Ua2czNHJyemlBZjBUbUMzUVJhbk05ZkVSdXdtM2o5bmtfdkhMa3FkbkwxZjZYTndnZ3JrZTBLSXBEOUhONWd4Mk1lNk1GdDJrcDdjbThidHpSYW1TLTBFZ0VGZGdrbVVBbEFhaWRtczAxTmpKTW56MmEyb3JwOS11OEZtZDV6R3h6YTVpbVlGdU5qODJBWlpGQjl4eXlhVdIBwgFBVV95cUxOOHoxcHc3aEZkUUh6WUVjRUFTMVVWbGhuZ1pOLVdfZVl2T2QzUGg4VmRfN0JHemVBUDBLRndlSEZ0aHJuTS15Q1VFODdZcjVlREpkT3ZiVmJxZG5wTDEwLTJ3WG9paXRoUi05R2FuWnNpQlNrN0lQbXVnbUs5RzZsTzRoUmdMR0FMR1pSWTBNdzdKUm02YV8zMjJCcW1ZQTZVaHJCWU96S0xVUEdjNGpINHdqdzBsRTU3V3lGdy10QVRFZw?oc=5",
    "veiculo": "O GLOBO",
    "resumo": "",
-   "publicado_em": "2026-12-01T20:04:54+00:00",
+   "publicado_em": "2026-12-01T18:26:24+00:00",
    "veiculos": [
     "Correio do Povo Penedo",
     "Diário do Centro do Mundo",
     "InfoMoney",
     "O GLOBO",
-    "Plantão Brasil",
     "Poder360",
     "Revista Oeste",
     "WSCOM"
@@ -9650,7 +9657,7 @@
    "faixa": "baixo",
    "metodo": "Triagem automática por palavras-chave; não substitui a análise da matriz da seção 8.",
    "primeira_vez_em": "2026-12-02T14:25:46+00:00",
-   "visto_em": "2026-12-02T14:51:12+00:00"
+   "visto_em": "2026-12-02T14:52:47+00:00"
   },
   {
    "id": "5cb6b9e1f6da",
@@ -9683,7 +9690,7 @@
    "faixa": "baixo",
    "metodo": "Triagem automática por palavras-chave; não substitui a análise da matriz da seção 8.",
    "primeira_vez_em": "2026-12-02T14:49:09+00:00",
-   "visto_em": "2026-12-02T14:51:12+00:00"
+   "visto_em": "2026-12-02T14:52:47+00:00"
   },
   {
    "id": "b9bfff83ce2f",
@@ -9712,7 +9719,7 @@
    "faixa": "baixo",
    "metodo": "Triagem automática por palavras-chave; não substitui a análise da matriz da seção 8.",
    "primeira_vez_em": "2026-12-02T14:49:09+00:00",
-   "visto_em": "2026-12-02T14:51:12+00:00"
+   "visto_em": "2026-12-02T14:52:47+00:00"
   },
   {
    "id": "3c21f12a871d",
@@ -9741,7 +9748,7 @@
    "faixa": "baixo",
    "metodo": "Triagem automática por palavras-chave; não substitui a análise da matriz da seção 8.",
    "primeira_vez_em": "2026-12-02T14:49:09+00:00",
-   "visto_em": "2026-12-02T14:51:12+00:00"
+   "visto_em": "2026-12-02T14:52:47+00:00"
   },
   {
    "id": "f866c4aa6170",
@@ -9770,7 +9777,7 @@
    "faixa": "baixo",
    "metodo": "Triagem automática por palavras-chave; não substitui a análise da matriz da seção 8.",
    "primeira_vez_em": "2026-12-02T14:49:09+00:00",
-   "visto_em": "2026-12-02T14:51:12+00:00"
+   "visto_em": "2026-12-02T14:52:47+00:00"
   },
   {
    "id": "fd25691c261a",
@@ -9799,7 +9806,7 @@
    "faixa": "baixo",
    "metodo": "Triagem automática por palavras-chave; não substitui a análise da matriz da seção 8.",
    "primeira_vez_em": "2026-12-02T14:29:10+00:00",
-   "visto_em": "2026-12-02T14:51:12+00:00"
+   "visto_em": "2026-12-02T14:52:47+00:00"
   },
   {
    "id": "dd96343813ae",
@@ -9829,7 +9836,7 @@
    "faixa": "baixo",
    "metodo": "Triagem automática por palavras-chave; não substitui a análise da matriz da seção 8.",
    "primeira_vez_em": "2026-12-02T14:25:46+00:00",
-   "visto_em": "2026-12-02T14:51:12+00:00"
+   "visto_em": "2026-12-02T14:52:47+00:00"
   },
   {
    "id": "a24bf8c2711c",
@@ -9859,7 +9866,7 @@
    "faixa": "baixo",
    "metodo": "Triagem automática por palavras-chave; não substitui a análise da matriz da seção 8.",
    "primeira_vez_em": "2026-12-02T14:25:46+00:00",
-   "visto_em": "2026-12-02T14:51:12+00:00"
+   "visto_em": "2026-12-02T14:52:47+00:00"
   },
   {
    "id": "587114c51e26",
@@ -9889,7 +9896,7 @@
    "faixa": "baixo",
    "metodo": "Triagem automática por palavras-chave; não substitui a análise da matriz da seção 8.",
    "primeira_vez_em": "2026-12-02T14:25:46+00:00",
-   "visto_em": "2026-12-02T14:51:12+00:00"
+   "visto_em": "2026-12-02T14:52:47+00:00"
   },
   {
    "id": "84e2a0e14a25",
@@ -9919,7 +9926,7 @@
    "faixa": "baixo",
    "metodo": "Triagem automática por palavras-chave; não substitui a análise da matriz da seção 8.",
    "primeira_vez_em": "2026-12-02T14:29:10+00:00",
-   "visto_em": "2026-12-02T14:51:12+00:00"
+   "visto_em": "2026-12-02T14:52:47+00:00"
   },
   {
    "id": "ff1866dbf64f",
@@ -9946,7 +9953,7 @@
    "faixa": "baixo",
    "metodo": "Triagem automática por palavras-chave; não substitui a análise da matriz da seção 8.",
    "primeira_vez_em": "2026-12-02T14:29:10+00:00",
-   "visto_em": "2026-12-02T14:51:12+00:00"
+   "visto_em": "2026-12-02T14:52:47+00:00"
   },
   {
    "id": "94fbf84f4900",
@@ -10011,7 +10018,7 @@
    "faixa": "baixo",
    "metodo": "Triagem automática por palavras-chave; não substitui a análise da matriz da seção 8.",
    "primeira_vez_em": "2026-12-02T14:25:46+00:00",
-   "visto_em": "2026-12-02T14:51:12+00:00"
+   "visto_em": "2026-12-02T14:52:47+00:00"
   },
   {
    "id": "9d97e885262c",
@@ -10041,7 +10048,7 @@
    "faixa": "baixo",
    "metodo": "Triagem automática por palavras-chave; não substitui a análise da matriz da seção 8.",
    "primeira_vez_em": "2026-12-02T14:29:10+00:00",
-   "visto_em": "2026-12-02T14:51:12+00:00"
+   "visto_em": "2026-12-02T14:52:47+00:00"
   },
   {
    "id": "dbf931a4d511",
@@ -10074,7 +10081,7 @@
    "faixa": "baixo",
    "metodo": "Triagem automática por palavras-chave; não substitui a análise da matriz da seção 8.",
    "primeira_vez_em": "2026-12-02T14:25:46+00:00",
-   "visto_em": "2026-12-02T14:51:12+00:00"
+   "visto_em": "2026-12-02T14:52:47+00:00"
   },
   {
    "id": "f0427e778a3b",
@@ -10104,7 +10111,7 @@
    "faixa": "baixo",
    "metodo": "Triagem automática por palavras-chave; não substitui a análise da matriz da seção 8.",
    "primeira_vez_em": "2026-12-02T14:25:46+00:00",
-   "visto_em": "2026-12-02T14:51:12+00:00"
+   "visto_em": "2026-12-02T14:52:47+00:00"
   },
   {
    "id": "de955a1cd36a",
@@ -10133,7 +10140,7 @@
    "faixa": "baixo",
    "metodo": "Triagem automática por palavras-chave; não substitui a análise da matriz da seção 8.",
    "primeira_vez_em": "2026-12-02T14:29:10+00:00",
-   "visto_em": "2026-12-02T14:51:12+00:00"
+   "visto_em": "2026-12-02T14:52:47+00:00"
   },
   {
    "id": "dd3d49a8cdf3",
@@ -10196,7 +10203,7 @@
    "faixa": "baixo",
    "metodo": "Triagem automática por palavras-chave; não substitui a análise da matriz da seção 8.",
    "primeira_vez_em": "2026-12-02T14:25:46+00:00",
-   "visto_em": "2026-12-02T14:51:12+00:00"
+   "visto_em": "2026-12-02T14:52:47+00:00"
   },
   {
    "id": "7027746fe946",
@@ -10235,7 +10242,7 @@
    "faixa": "baixo",
    "metodo": "Triagem automática por palavras-chave; não substitui a análise da matriz da seção 8.",
    "primeira_vez_em": "2026-12-02T14:25:46+00:00",
-   "visto_em": "2026-12-02T14:51:12+00:00"
+   "visto_em": "2026-12-02T14:52:47+00:00"
   },
   {
    "id": "2e4f995ae438",
@@ -10264,7 +10271,7 @@
    "faixa": "baixo",
    "metodo": "Triagem automática por palavras-chave; não substitui a análise da matriz da seção 8.",
    "primeira_vez_em": "2026-12-02T14:25:46+00:00",
-   "visto_em": "2026-12-02T14:51:12+00:00"
+   "visto_em": "2026-12-02T14:52:47+00:00"
   },
   {
    "id": "0a3d1065020c",
@@ -10297,7 +10304,7 @@
    "faixa": "baixo",
    "metodo": "Triagem automática por palavras-chave; não substitui a análise da matriz da seção 8.",
    "primeira_vez_em": "2026-12-02T14:29:10+00:00",
-   "visto_em": "2026-12-02T14:51:12+00:00"
+   "visto_em": "2026-12-02T14:52:47+00:00"
   },
   {
    "id": "44b28124e18f",
@@ -10326,7 +10333,7 @@
    "faixa": "baixo",
    "metodo": "Triagem automática por palavras-chave; não substitui a análise da matriz da seção 8.",
    "primeira_vez_em": "2026-12-02T14:25:46+00:00",
-   "visto_em": "2026-12-02T14:51:12+00:00"
+   "visto_em": "2026-12-02T14:52:47+00:00"
   },
   {
    "id": "322ce02398c1",
@@ -10355,7 +10362,7 @@
    "faixa": "baixo",
    "metodo": "Triagem automática por palavras-chave; não substitui a análise da matriz da seção 8.",
    "primeira_vez_em": "2026-12-02T14:29:10+00:00",
-   "visto_em": "2026-12-02T14:51:12+00:00"
+   "visto_em": "2026-12-02T14:52:47+00:00"
   },
   {
    "id": "62f8ea4fd866",
@@ -10384,7 +10391,7 @@
    "faixa": "baixo",
    "metodo": "Triagem automática por palavras-chave; não substitui a análise da matriz da seção 8.",
    "primeira_vez_em": "2026-12-02T14:49:09+00:00",
-   "visto_em": "2026-12-02T14:51:12+00:00"
+   "visto_em": "2026-12-02T14:52:47+00:00"
   },
   {
    "id": "998b58c9722f",
@@ -10417,7 +10424,7 @@
    "faixa": "baixo",
    "metodo": "Triagem automática por palavras-chave; não substitui a análise da matriz da seção 8.",
    "primeira_vez_em": "2026-12-02T14:25:46+00:00",
-   "visto_em": "2026-12-02T14:51:12+00:00"
+   "visto_em": "2026-12-02T14:52:47+00:00"
   },
   {
    "id": "1afba3bda052",
@@ -10446,7 +10453,7 @@
    "faixa": "baixo",
    "metodo": "Triagem automática por palavras-chave; não substitui a análise da matriz da seção 8.",
    "primeira_vez_em": "2026-12-02T14:25:46+00:00",
-   "visto_em": "2026-12-02T14:51:12+00:00"
+   "visto_em": "2026-12-02T14:52:47+00:00"
   },
   {
    "id": "60322ee2c729",
@@ -10481,7 +10488,7 @@
    "faixa": "baixo",
    "metodo": "Triagem automática por palavras-chave; não substitui a análise da matriz da seção 8.",
    "primeira_vez_em": "2026-12-02T14:49:09+00:00",
-   "visto_em": "2026-12-02T14:51:12+00:00"
+   "visto_em": "2026-12-02T14:52:47+00:00"
   },
   {
    "id": "98f55bda80ab",
@@ -10510,7 +10517,7 @@
    "faixa": "baixo",
    "metodo": "Triagem automática por palavras-chave; não substitui a análise da matriz da seção 8.",
    "primeira_vez_em": "2026-12-02T14:25:46+00:00",
-   "visto_em": "2026-12-02T14:51:12+00:00"
+   "visto_em": "2026-12-02T14:52:47+00:00"
   },
   {
    "id": "59c1404fb5d2",
@@ -10569,7 +10576,7 @@
    "faixa": "baixo",
    "metodo": "Triagem automática por palavras-chave; não substitui a análise da matriz da seção 8.",
    "primeira_vez_em": "2026-12-02T14:25:46+00:00",
-   "visto_em": "2026-12-02T14:51:12+00:00"
+   "visto_em": "2026-12-02T14:52:47+00:00"
   },
   {
    "id": "c2f759be80a9",
@@ -10599,7 +10606,7 @@
    "faixa": "baixo",
    "metodo": "Triagem automática por palavras-chave; não substitui a análise da matriz da seção 8.",
    "primeira_vez_em": "2026-12-02T14:25:46+00:00",
-   "visto_em": "2026-12-02T14:51:12+00:00"
+   "visto_em": "2026-12-02T14:52:47+00:00"
   },
   {
    "id": "29e1d5b45e9c",
@@ -10628,7 +10635,7 @@
    "faixa": "baixo",
    "metodo": "Triagem automática por palavras-chave; não substitui a análise da matriz da seção 8.",
    "primeira_vez_em": "2026-12-02T14:49:09+00:00",
-   "visto_em": "2026-12-02T14:51:12+00:00"
+   "visto_em": "2026-12-02T14:52:47+00:00"
   },
   {
    "id": "bec1eaf21010",
@@ -10716,7 +10723,7 @@
    "faixa": "baixo",
    "metodo": "Triagem automática por palavras-chave; não substitui a análise da matriz da seção 8.",
    "primeira_vez_em": "2026-12-02T14:25:46+00:00",
-   "visto_em": "2026-12-02T14:51:12+00:00"
+   "visto_em": "2026-12-02T14:52:47+00:00"
   },
   {
    "id": "a075bcb4a213",
@@ -10807,7 +10814,7 @@
    "faixa": "baixo",
    "metodo": "Triagem automática por palavras-chave; não substitui a análise da matriz da seção 8.",
    "primeira_vez_em": "2026-12-02T14:25:46+00:00",
-   "visto_em": "2026-12-02T14:51:12+00:00"
+   "visto_em": "2026-12-02T14:52:47+00:00"
   },
   {
    "id": "a9479070097f",
@@ -10895,7 +10902,7 @@
    "faixa": "baixo",
    "metodo": "Triagem automática por palavras-chave; não substitui a análise da matriz da seção 8.",
    "primeira_vez_em": "2026-12-02T14:25:46+00:00",
-   "visto_em": "2026-12-02T14:51:12+00:00"
+   "visto_em": "2026-12-02T14:52:47+00:00"
   },
   {
    "id": "ca0a12c70d11",
@@ -10924,7 +10931,7 @@
    "faixa": "baixo",
    "metodo": "Triagem automática por palavras-chave; não substitui a análise da matriz da seção 8.",
    "primeira_vez_em": "2026-12-02T14:25:46+00:00",
-   "visto_em": "2026-12-02T14:51:12+00:00"
+   "visto_em": "2026-12-02T14:52:47+00:00"
   },
   {
    "id": "ac77a763fb1f",
@@ -10988,7 +10995,7 @@
    "faixa": "baixo",
    "metodo": "Triagem automática por palavras-chave; não substitui a análise da matriz da seção 8.",
    "primeira_vez_em": "2026-12-02T14:25:46+00:00",
-   "visto_em": "2026-12-02T14:51:12+00:00"
+   "visto_em": "2026-12-02T14:52:47+00:00"
   },
   {
    "id": "c032cd68d0dd",
@@ -11017,7 +11024,7 @@
    "faixa": "baixo",
    "metodo": "Triagem automática por palavras-chave; não substitui a análise da matriz da seção 8.",
    "primeira_vez_em": "2026-12-02T14:29:10+00:00",
-   "visto_em": "2026-12-02T14:51:12+00:00"
+   "visto_em": "2026-12-02T14:52:47+00:00"
   },
   {
    "id": "c4741f4243d6",
@@ -11046,7 +11053,7 @@
    "faixa": "baixo",
    "metodo": "Triagem automática por palavras-chave; não substitui a análise da matriz da seção 8.",
    "primeira_vez_em": "2026-12-02T14:29:10+00:00",
-   "visto_em": "2026-12-02T14:51:12+00:00"
+   "visto_em": "2026-12-02T14:52:47+00:00"
   },
   {
    "id": "28c30ee0a197",
@@ -11138,7 +11145,7 @@
    "faixa": "baixo",
    "metodo": "Triagem automática por palavras-chave; não substitui a análise da matriz da seção 8.",
    "primeira_vez_em": "2026-12-02T14:25:46+00:00",
-   "visto_em": "2026-12-02T14:51:12+00:00"
+   "visto_em": "2026-12-02T14:52:47+00:00"
   },
   {
    "id": "d670abdcb84a",
@@ -11197,7 +11204,7 @@
    "faixa": "baixo",
    "metodo": "Triagem automática por palavras-chave; não substitui a análise da matriz da seção 8.",
    "primeira_vez_em": "2026-12-02T14:25:46+00:00",
-   "visto_em": "2026-12-02T14:51:12+00:00"
+   "visto_em": "2026-12-02T14:52:47+00:00"
   },
   {
    "id": "f5d53b526384",
@@ -11256,7 +11263,7 @@
    "faixa": "baixo",
    "metodo": "Triagem automática por palavras-chave; não substitui a análise da matriz da seção 8.",
    "primeira_vez_em": "2026-12-02T14:25:46+00:00",
-   "visto_em": "2026-12-02T14:51:12+00:00"
+   "visto_em": "2026-12-02T14:52:47+00:00"
   },
   {
    "id": "bdbcaabb8f2a",
@@ -11380,7 +11387,7 @@
    "faixa": "baixo",
    "metodo": "Triagem automática por palavras-chave; não substitui a análise da matriz da seção 8.",
    "primeira_vez_em": "2026-12-02T14:25:46+00:00",
-   "visto_em": "2026-12-02T14:51:12+00:00"
+   "visto_em": "2026-12-02T14:52:47+00:00"
   },
   {
    "id": "0a205e84a204",
@@ -11469,7 +11476,7 @@
    "faixa": "baixo",
    "metodo": "Triagem automática por palavras-chave; não substitui a análise da matriz da seção 8.",
    "primeira_vez_em": "2026-12-02T14:25:46+00:00",
-   "visto_em": "2026-12-02T14:51:12+00:00"
+   "visto_em": "2026-12-02T14:52:47+00:00"
   },
   {
    "id": "375ae597ec92",
@@ -11498,7 +11505,7 @@
    "faixa": "baixo",
    "metodo": "Triagem automática por palavras-chave; não substitui a análise da matriz da seção 8.",
    "primeira_vez_em": "2026-12-02T14:25:46+00:00",
-   "visto_em": "2026-12-02T14:51:12+00:00"
+   "visto_em": "2026-12-02T14:52:47+00:00"
   },
   {
    "id": "86f5bd0129c4",
@@ -11528,7 +11535,7 @@
    "faixa": "baixo",
    "metodo": "Triagem automática por palavras-chave; não substitui a análise da matriz da seção 8.",
    "primeira_vez_em": "2026-12-02T14:25:46+00:00",
-   "visto_em": "2026-12-02T14:51:12+00:00"
+   "visto_em": "2026-12-02T14:52:47+00:00"
   },
   {
    "id": "4fd4eab81082",
@@ -11557,7 +11564,7 @@
    "faixa": "baixo",
    "metodo": "Triagem automática por palavras-chave; não substitui a análise da matriz da seção 8.",
    "primeira_vez_em": "2026-12-02T14:29:10+00:00",
-   "visto_em": "2026-12-02T14:51:12+00:00"
+   "visto_em": "2026-12-02T14:52:47+00:00"
   },
   {
    "id": "7ba060c59435",
@@ -11587,7 +11594,7 @@
    "faixa": "baixo",
    "metodo": "Triagem automática por palavras-chave; não substitui a análise da matriz da seção 8.",
    "primeira_vez_em": "2026-12-02T14:25:46+00:00",
-   "visto_em": "2026-12-02T14:51:12+00:00"
+   "visto_em": "2026-12-02T14:52:47+00:00"
   },
   {
    "id": "3bef2aea3793",
@@ -11674,7 +11681,7 @@
    "faixa": "baixo",
    "metodo": "Triagem automática por palavras-chave; não substitui a análise da matriz da seção 8.",
    "primeira_vez_em": "2026-12-02T14:25:46+00:00",
-   "visto_em": "2026-12-02T14:51:12+00:00"
+   "visto_em": "2026-12-02T14:52:47+00:00"
   },
   {
    "id": "b2c12a82a58e",
@@ -11703,7 +11710,7 @@
    "faixa": "baixo",
    "metodo": "Triagem automática por palavras-chave; não substitui a análise da matriz da seção 8.",
    "primeira_vez_em": "2026-12-02T14:25:46+00:00",
-   "visto_em": "2026-12-02T14:51:12+00:00"
+   "visto_em": "2026-12-02T14:52:47+00:00"
   },
   {
    "id": "0b845dec0947",
@@ -11736,7 +11743,7 @@
    "faixa": "baixo",
    "metodo": "Triagem automática por palavras-chave; não substitui a análise da matriz da seção 8.",
    "primeira_vez_em": "2026-12-02T14:49:09+00:00",
-   "visto_em": "2026-12-02T14:51:12+00:00"
+   "visto_em": "2026-12-02T14:52:47+00:00"
   },
   {
    "id": "15b5d4bfc362",
@@ -11765,7 +11772,7 @@
    "faixa": "baixo",
    "metodo": "Triagem automática por palavras-chave; não substitui a análise da matriz da seção 8.",
    "primeira_vez_em": "2026-12-02T14:25:46+00:00",
-   "visto_em": "2026-12-02T14:51:12+00:00"
+   "visto_em": "2026-12-02T14:52:47+00:00"
   },
   {
    "id": "4b05f5695443",
@@ -11794,7 +11801,7 @@
    "faixa": "baixo",
    "metodo": "Triagem automática por palavras-chave; não substitui a análise da matriz da seção 8.",
    "primeira_vez_em": "2026-12-02T14:25:46+00:00",
-   "visto_em": "2026-12-02T14:51:12+00:00"
+   "visto_em": "2026-12-02T14:52:47+00:00"
   },
   {
    "id": "6ebaaba779fc",
@@ -11824,7 +11831,7 @@
    "faixa": "baixo",
    "metodo": "Triagem automática por palavras-chave; não substitui a análise da matriz da seção 8.",
    "primeira_vez_em": "2026-12-02T14:25:46+00:00",
-   "visto_em": "2026-12-02T14:51:12+00:00"
+   "visto_em": "2026-12-02T14:52:47+00:00"
   },
   {
    "id": "be6db08f3c20",
@@ -11853,7 +11860,7 @@
    "faixa": "baixo",
    "metodo": "Triagem automática por palavras-chave; não substitui a análise da matriz da seção 8.",
    "primeira_vez_em": "2026-12-02T14:25:46+00:00",
-   "visto_em": "2026-12-02T14:51:12+00:00"
+   "visto_em": "2026-12-02T14:52:47+00:00"
   },
   {
    "id": "e3033a3b85a2",
@@ -11883,7 +11890,7 @@
    "faixa": "baixo",
    "metodo": "Triagem automática por palavras-chave; não substitui a análise da matriz da seção 8.",
    "primeira_vez_em": "2026-12-02T14:25:46+00:00",
-   "visto_em": "2026-12-02T14:51:12+00:00"
+   "visto_em": "2026-12-02T14:52:47+00:00"
   },
   {
    "id": "8863a7f95c82",
@@ -11912,7 +11919,7 @@
    "faixa": "baixo",
    "metodo": "Triagem automática por palavras-chave; não substitui a análise da matriz da seção 8.",
    "primeira_vez_em": "2026-12-02T14:25:46+00:00",
-   "visto_em": "2026-12-02T14:51:12+00:00"
+   "visto_em": "2026-12-02T14:52:47+00:00"
   },
   {
    "id": "8273b6d73f97",
@@ -11945,7 +11952,7 @@
    "faixa": "baixo",
    "metodo": "Triagem automática por palavras-chave; não substitui a análise da matriz da seção 8.",
    "primeira_vez_em": "2026-12-02T14:25:46+00:00",
-   "visto_em": "2026-12-02T14:51:12+00:00"
+   "visto_em": "2026-12-02T14:52:47+00:00"
   },
   {
    "id": "e48743178f6a",
@@ -11975,7 +11982,7 @@
    "faixa": "baixo",
    "metodo": "Triagem automática por palavras-chave; não substitui a análise da matriz da seção 8.",
    "primeira_vez_em": "2026-12-02T14:49:09+00:00",
-   "visto_em": "2026-12-02T14:51:12+00:00"
+   "visto_em": "2026-12-02T14:52:47+00:00"
   },
   {
    "id": "ad15c09f1929",
@@ -12004,7 +12011,7 @@
    "faixa": "baixo",
    "metodo": "Triagem automática por palavras-chave; não substitui a análise da matriz da seção 8.",
    "primeira_vez_em": "2026-12-02T14:25:46+00:00",
-   "visto_em": "2026-12-02T14:51:12+00:00"
+   "visto_em": "2026-12-02T14:52:47+00:00"
   },
   {
    "id": "a1cb6cfccc97",
@@ -12033,7 +12040,7 @@
    "faixa": "baixo",
    "metodo": "Triagem automática por palavras-chave; não substitui a análise da matriz da seção 8.",
    "primeira_vez_em": "2026-12-02T14:25:46+00:00",
-   "visto_em": "2026-12-02T14:51:12+00:00"
+   "visto_em": "2026-12-02T14:52:47+00:00"
   },
   {
    "id": "d799075cc1a1",
@@ -12062,7 +12069,7 @@
    "faixa": "baixo",
    "metodo": "Triagem automática por palavras-chave; não substitui a análise da matriz da seção 8.",
    "primeira_vez_em": "2026-12-02T14:25:46+00:00",
-   "visto_em": "2026-12-02T14:51:12+00:00"
+   "visto_em": "2026-12-02T14:52:47+00:00"
   },
   {
    "id": "1c0ae40d8d36",
@@ -12122,7 +12129,7 @@
    "faixa": "baixo",
    "metodo": "Triagem automática por palavras-chave; não substitui a análise da matriz da seção 8.",
    "primeira_vez_em": "2026-12-02T14:49:09+00:00",
-   "visto_em": "2026-12-02T14:51:12+00:00"
+   "visto_em": "2026-12-02T14:52:47+00:00"
   },
   {
    "id": "6233907957dc",
@@ -12155,7 +12162,7 @@
    "faixa": "baixo",
    "metodo": "Triagem automática por palavras-chave; não substitui a análise da matriz da seção 8.",
    "primeira_vez_em": "2026-12-02T14:25:46+00:00",
-   "visto_em": "2026-12-02T14:51:12+00:00"
+   "visto_em": "2026-12-02T14:52:47+00:00"
   },
   {
    "id": "627eba1551af",
@@ -12188,7 +12195,7 @@
    "faixa": "baixo",
    "metodo": "Triagem automática por palavras-chave; não substitui a análise da matriz da seção 8.",
    "primeira_vez_em": "2026-12-02T14:25:46+00:00",
-   "visto_em": "2026-12-02T14:51:12+00:00"
+   "visto_em": "2026-12-02T14:52:47+00:00"
   },
   {
    "id": "2d4ddc740067",
@@ -12218,7 +12225,7 @@
    "faixa": "baixo",
    "metodo": "Triagem automática por palavras-chave; não substitui a análise da matriz da seção 8.",
    "primeira_vez_em": "2026-12-02T14:25:46+00:00",
-   "visto_em": "2026-12-02T14:51:12+00:00"
+   "visto_em": "2026-12-02T14:52:47+00:00"
   },
   {
    "id": "f0b4bfd174bd",
@@ -12249,7 +12256,7 @@
    "faixa": "baixo",
    "metodo": "Triagem automática por palavras-chave; não substitui a análise da matriz da seção 8.",
    "primeira_vez_em": "2026-12-02T14:25:46+00:00",
-   "visto_em": "2026-12-02T14:51:12+00:00"
+   "visto_em": "2026-12-02T14:52:47+00:00"
   },
   {
    "id": "b05bb1342705",
@@ -12278,7 +12285,7 @@
    "faixa": "baixo",
    "metodo": "Triagem automática por palavras-chave; não substitui a análise da matriz da seção 8.",
    "primeira_vez_em": "2026-12-02T14:25:46+00:00",
-   "visto_em": "2026-12-02T14:51:12+00:00"
+   "visto_em": "2026-12-02T14:52:47+00:00"
   },
   {
    "id": "152515cb3ac9",
@@ -12307,7 +12314,7 @@
    "faixa": "baixo",
    "metodo": "Triagem automática por palavras-chave; não substitui a análise da matriz da seção 8.",
    "primeira_vez_em": "2026-12-02T14:25:46+00:00",
-   "visto_em": "2026-12-02T14:51:12+00:00"
+   "visto_em": "2026-12-02T14:52:47+00:00"
   },
   {
    "id": "ed4f62aeabb3",
@@ -12337,7 +12344,7 @@
    "faixa": "baixo",
    "metodo": "Triagem automática por palavras-chave; não substitui a análise da matriz da seção 8.",
    "primeira_vez_em": "2026-12-02T14:29:10+00:00",
-   "visto_em": "2026-12-02T14:51:12+00:00"
+   "visto_em": "2026-12-02T14:52:47+00:00"
   },
   {
    "id": "585375fbdec7",
@@ -12366,7 +12373,7 @@
    "faixa": "baixo",
    "metodo": "Triagem automática por palavras-chave; não substitui a análise da matriz da seção 8.",
    "primeira_vez_em": "2026-12-02T14:25:46+00:00",
-   "visto_em": "2026-12-02T14:51:12+00:00"
+   "visto_em": "2026-12-02T14:52:47+00:00"
   },
   {
    "id": "0fbbdbf5bd36",
@@ -12395,7 +12402,7 @@
    "faixa": "baixo",
    "metodo": "Triagem automática por palavras-chave; não substitui a análise da matriz da seção 8.",
    "primeira_vez_em": "2026-12-02T14:25:46+00:00",
-   "visto_em": "2026-12-02T14:51:12+00:00"
+   "visto_em": "2026-12-02T14:52:47+00:00"
   },
   {
    "id": "2ba3ee7a2420",
@@ -12458,7 +12465,7 @@
    "faixa": "baixo",
    "metodo": "Triagem automática por palavras-chave; não substitui a análise da matriz da seção 8.",
    "primeira_vez_em": "2026-12-02T14:25:46+00:00",
-   "visto_em": "2026-12-02T14:51:12+00:00"
+   "visto_em": "2026-12-02T14:52:47+00:00"
   },
   {
    "id": "6b09e246ab87",
@@ -12487,7 +12494,7 @@
    "faixa": "baixo",
    "metodo": "Triagem automática por palavras-chave; não substitui a análise da matriz da seção 8.",
    "primeira_vez_em": "2026-12-02T14:29:10+00:00",
-   "visto_em": "2026-12-02T14:51:12+00:00"
+   "visto_em": "2026-12-02T14:52:47+00:00"
   },
   {
    "id": "1de9f26f146e",
@@ -12516,7 +12523,7 @@
    "faixa": "baixo",
    "metodo": "Triagem automática por palavras-chave; não substitui a análise da matriz da seção 8.",
    "primeira_vez_em": "2026-12-02T14:25:46+00:00",
-   "visto_em": "2026-12-02T14:51:12+00:00"
+   "visto_em": "2026-12-02T14:52:47+00:00"
   },
   {
    "id": "0cfead79aacc",
@@ -12545,7 +12552,7 @@
    "faixa": "baixo",
    "metodo": "Triagem automática por palavras-chave; não substitui a análise da matriz da seção 8.",
    "primeira_vez_em": "2026-12-02T14:25:46+00:00",
-   "visto_em": "2026-12-02T14:29:10+00:00"
+   "visto_em": "2026-12-02T14:52:47+00:00"
   },
   {
    "id": "987daffa6486",
@@ -12574,7 +12581,7 @@
    "faixa": "baixo",
    "metodo": "Triagem automática por palavras-chave; não substitui a análise da matriz da seção 8.",
    "primeira_vez_em": "2026-12-02T14:29:10+00:00",
-   "visto_em": "2026-12-02T14:51:12+00:00"
+   "visto_em": "2026-12-02T14:52:47+00:00"
   },
   {
    "id": "87352159063f",
@@ -12641,7 +12648,7 @@
    "faixa": "baixo",
    "metodo": "Triagem automática por palavras-chave; não substitui a análise da matriz da seção 8.",
    "primeira_vez_em": "2026-12-02T14:25:46+00:00",
-   "visto_em": "2026-12-02T14:51:12+00:00"
+   "visto_em": "2026-12-02T14:52:47+00:00"
   },
   {
    "id": "05a37b7135cd",
@@ -12670,7 +12677,7 @@
    "faixa": "baixo",
    "metodo": "Triagem automática por palavras-chave; não substitui a análise da matriz da seção 8.",
    "primeira_vez_em": "2026-12-02T14:29:10+00:00",
-   "visto_em": "2026-12-02T14:51:12+00:00"
+   "visto_em": "2026-12-02T14:52:47+00:00"
   },
   {
    "id": "ccd4236fbcc5",
@@ -12697,7 +12704,7 @@
    "faixa": "baixo",
    "metodo": "Triagem automática por palavras-chave; não substitui a análise da matriz da seção 8.",
    "primeira_vez_em": "2026-12-02T14:25:46+00:00",
-   "visto_em": "2026-12-02T14:51:12+00:00"
+   "visto_em": "2026-12-02T14:52:47+00:00"
   },
   {
    "id": "fc6d69bf0c51",
@@ -12726,7 +12733,7 @@
    "faixa": "baixo",
    "metodo": "Triagem automática por palavras-chave; não substitui a análise da matriz da seção 8.",
    "primeira_vez_em": "2026-12-02T14:29:10+00:00",
-   "visto_em": "2026-12-02T14:51:12+00:00"
+   "visto_em": "2026-12-02T14:52:47+00:00"
   },
   {
    "id": "6ce1613f54a1",
@@ -12755,7 +12762,7 @@
    "faixa": "baixo",
    "metodo": "Triagem automática por palavras-chave; não substitui a análise da matriz da seção 8.",
    "primeira_vez_em": "2026-12-02T14:25:46+00:00",
-   "visto_em": "2026-12-02T14:51:12+00:00"
+   "visto_em": "2026-12-02T14:52:47+00:00"
   },
   {
    "id": "b907836aebaf",
@@ -12785,7 +12792,7 @@
    "faixa": "baixo",
    "metodo": "Triagem automática por palavras-chave; não substitui a análise da matriz da seção 8.",
    "primeira_vez_em": "2026-12-02T14:25:46+00:00",
-   "visto_em": "2026-12-02T14:51:12+00:00"
+   "visto_em": "2026-12-02T14:52:47+00:00"
   },
   {
    "id": "367411bd4c34",
@@ -12814,7 +12821,7 @@
    "faixa": "baixo",
    "metodo": "Triagem automática por palavras-chave; não substitui a análise da matriz da seção 8.",
    "primeira_vez_em": "2026-12-02T14:29:10+00:00",
-   "visto_em": "2026-12-02T14:51:12+00:00"
+   "visto_em": "2026-12-02T14:52:47+00:00"
   },
   {
    "id": "cae1699ccacb",
@@ -12843,7 +12850,7 @@
    "faixa": "baixo",
    "metodo": "Triagem automática por palavras-chave; não substitui a análise da matriz da seção 8.",
    "primeira_vez_em": "2026-12-02T14:25:46+00:00",
-   "visto_em": "2026-12-02T14:51:12+00:00"
+   "visto_em": "2026-12-02T14:52:47+00:00"
   },
   {
    "id": "4f3f66985088",
@@ -12873,7 +12880,7 @@
    "faixa": "baixo",
    "metodo": "Triagem automática por palavras-chave; não substitui a análise da matriz da seção 8.",
    "primeira_vez_em": "2026-12-02T14:25:46+00:00",
-   "visto_em": "2026-12-02T14:51:12+00:00"
+   "visto_em": "2026-12-02T14:52:47+00:00"
   },
   {
    "id": "06d06b859dcb",
@@ -12914,7 +12921,7 @@
    "faixa": "baixo",
    "metodo": "Triagem automática por palavras-chave; não substitui a análise da matriz da seção 8.",
    "primeira_vez_em": "2026-12-02T14:25:46+00:00",
-   "visto_em": "2026-12-02T14:51:12+00:00"
+   "visto_em": "2026-12-02T14:52:47+00:00"
   },
   {
    "id": "fa1981a239af",
@@ -12945,7 +12952,7 @@
    "faixa": "baixo",
    "metodo": "Triagem automática por palavras-chave; não substitui a análise da matriz da seção 8.",
    "primeira_vez_em": "2026-12-02T14:29:10+00:00",
-   "visto_em": "2026-12-02T14:51:12+00:00"
+   "visto_em": "2026-12-02T14:52:47+00:00"
   },
   {
    "id": "1b5cd1b41a20",
@@ -12974,7 +12981,7 @@
    "faixa": "baixo",
    "metodo": "Triagem automática por palavras-chave; não substitui a análise da matriz da seção 8.",
    "primeira_vez_em": "2026-12-02T14:25:46+00:00",
-   "visto_em": "2026-12-02T14:51:12+00:00"
+   "visto_em": "2026-12-02T14:52:47+00:00"
   },
   {
    "id": "e4540ab7198a",
@@ -13010,7 +13017,7 @@
    "faixa": "baixo",
    "metodo": "Triagem automática por palavras-chave; não substitui a análise da matriz da seção 8.",
    "primeira_vez_em": "2026-12-02T14:25:46+00:00",
-   "visto_em": "2026-12-02T14:51:12+00:00"
+   "visto_em": "2026-12-02T14:52:47+00:00"
   },
   {
    "id": "1dbb820523ae",
@@ -13040,7 +13047,7 @@
    "faixa": "baixo",
    "metodo": "Triagem automática por palavras-chave; não substitui a análise da matriz da seção 8.",
    "primeira_vez_em": "2026-12-02T14:25:46+00:00",
-   "visto_em": "2026-12-02T14:51:12+00:00"
+   "visto_em": "2026-12-02T14:52:47+00:00"
   },
   {
    "id": "7c42537d519d",
@@ -13069,7 +13076,7 @@
    "faixa": "baixo",
    "metodo": "Triagem automática por palavras-chave; não substitui a análise da matriz da seção 8.",
    "primeira_vez_em": "2026-12-02T14:25:46+00:00",
-   "visto_em": "2026-12-02T14:51:12+00:00"
+   "visto_em": "2026-12-02T14:52:47+00:00"
   },
   {
    "id": "db549d61361d",
@@ -13098,7 +13105,7 @@
    "faixa": "baixo",
    "metodo": "Triagem automática por palavras-chave; não substitui a análise da matriz da seção 8.",
    "primeira_vez_em": "2026-12-02T14:25:46+00:00",
-   "visto_em": "2026-12-02T14:51:12+00:00"
+   "visto_em": "2026-12-02T14:52:47+00:00"
   },
   {
    "id": "737992390d78",
@@ -13127,7 +13134,7 @@
    "faixa": "baixo",
    "metodo": "Triagem automática por palavras-chave; não substitui a análise da matriz da seção 8.",
    "primeira_vez_em": "2026-12-02T14:25:46+00:00",
-   "visto_em": "2026-12-02T14:51:12+00:00"
+   "visto_em": "2026-12-02T14:52:47+00:00"
   },
   {
    "id": "fbc40557783a",
@@ -13156,7 +13163,7 @@
    "faixa": "baixo",
    "metodo": "Triagem automática por palavras-chave; não substitui a análise da matriz da seção 8.",
    "primeira_vez_em": "2026-12-02T14:25:46+00:00",
-   "visto_em": "2026-12-02T14:51:12+00:00"
+   "visto_em": "2026-12-02T14:52:47+00:00"
   },
   {
    "id": "192a35bfe0a6",
@@ -13185,7 +13192,7 @@
    "faixa": "baixo",
    "metodo": "Triagem automática por palavras-chave; não substitui a análise da matriz da seção 8.",
    "primeira_vez_em": "2026-12-02T14:25:46+00:00",
-   "visto_em": "2026-12-02T14:51:12+00:00"
+   "visto_em": "2026-12-02T14:52:47+00:00"
   },
   {
    "id": "e3ffdb326662",
@@ -13224,7 +13231,7 @@
    "faixa": "baixo",
    "metodo": "Triagem automática por palavras-chave; não substitui a análise da matriz da seção 8.",
    "primeira_vez_em": "2026-12-02T14:25:46+00:00",
-   "visto_em": "2026-12-02T14:51:12+00:00"
+   "visto_em": "2026-12-02T14:52:47+00:00"
   },
   {
    "id": "6195adc61920",
@@ -13253,7 +13260,7 @@
    "faixa": "baixo",
    "metodo": "Triagem automática por palavras-chave; não substitui a análise da matriz da seção 8.",
    "primeira_vez_em": "2026-12-02T14:25:46+00:00",
-   "visto_em": "2026-12-02T14:29:10+00:00"
+   "visto_em": "2026-12-02T14:52:47+00:00"
   },
   {
    "id": "7459590cd423",
@@ -13280,7 +13287,7 @@
    "faixa": "baixo",
    "metodo": "Triagem automática por palavras-chave; não substitui a análise da matriz da seção 8.",
    "primeira_vez_em": "2026-12-02T14:25:46+00:00",
-   "visto_em": "2026-12-02T14:51:12+00:00"
+   "visto_em": "2026-12-02T14:52:47+00:00"
   },
   {
    "id": "c86af60bd887",
@@ -13313,7 +13320,7 @@
    "faixa": "baixo",
    "metodo": "Triagem automática por palavras-chave; não substitui a análise da matriz da seção 8.",
    "primeira_vez_em": "2026-12-02T14:25:46+00:00",
-   "visto_em": "2026-12-02T14:51:12+00:00"
+   "visto_em": "2026-12-02T14:52:47+00:00"
   },
   {
    "id": "89f4be28c9cf",
@@ -13337,7 +13344,7 @@
    "em_alta": [
     {
      "termo": "Taylor Swift",
-     "trafego": null,
+     "trafego": "70345",
      "origem": "X (Twitter) · Rio"
     }
    ],
@@ -13355,7 +13362,7 @@
    "faixa": "baixo",
    "metodo": "Triagem automática por palavras-chave; não substitui a análise da matriz da seção 8.",
    "primeira_vez_em": "2026-12-02T14:49:09+00:00",
-   "visto_em": "2026-12-02T14:51:12+00:00"
+   "visto_em": "2026-12-02T14:52:47+00:00"
   },
   {
    "id": "52ceb8bc4d8b",
@@ -13397,7 +13404,7 @@
    "faixa": "baixo",
    "metodo": "Triagem automática por palavras-chave; não substitui a análise da matriz da seção 8.",
    "primeira_vez_em": "2026-12-02T14:49:09+00:00",
-   "visto_em": "2026-12-02T14:51:12+00:00"
+   "visto_em": "2026-12-02T14:52:47+00:00"
   },
   {
    "id": "f245a41cdd23",
@@ -13427,7 +13434,7 @@
    "em_alta": [
     {
      "termo": "Spotify",
-     "trafego": null,
+     "trafego": "498348",
      "origem": "X (Twitter) · Rio"
     }
    ],
@@ -13443,7 +13450,7 @@
    "faixa": "baixo",
    "metodo": "Triagem automática por palavras-chave; não substitui a análise da matriz da seção 8.",
    "primeira_vez_em": "2026-12-02T14:49:09+00:00",
-   "visto_em": "2026-12-02T14:51:12+00:00"
+   "visto_em": "2026-12-02T14:52:47+00:00"
   },
   {
    "id": "60fd1a9f9252",
@@ -13478,7 +13485,7 @@
    "faixa": "baixo",
    "metodo": "Triagem automática por palavras-chave; não substitui a análise da matriz da seção 8.",
    "primeira_vez_em": "2026-12-02T14:25:46+00:00",
-   "visto_em": "2026-12-02T14:51:12+00:00"
+   "visto_em": "2026-12-02T14:52:47+00:00"
   },
   {
    "id": "cc9eef18ca07",
@@ -13513,7 +13520,7 @@
    "faixa": "baixo",
    "metodo": "Triagem automática por palavras-chave; não substitui a análise da matriz da seção 8.",
    "primeira_vez_em": "2026-12-02T14:25:46+00:00",
-   "visto_em": "2026-12-02T14:51:12+00:00"
+   "visto_em": "2026-12-02T14:52:47+00:00"
   },
   {
    "id": "26ed92279bad",
@@ -13551,6 +13558,41 @@
    "visto_em": "2026-12-02T14:51:12+00:00"
   },
   {
+   "id": "7fdfae0e77d5",
+   "titulo": "Batida frontal entre dois ônibus deixa três mortos e 18 feridos no Oeste de SC",
+   "link": "https://g1.globo.com/sc/santa-catarina/noticia/2026/12/02/acidente-onibus-mortos-oeste-sc.ghtml",
+   "veiculo": "G1",
+   "resumo": "",
+   "publicado_em": "2026-12-02T14:00:00+00:00",
+   "veiculos": [
+    "G1"
+   ],
+   "n_veiculos": 1,
+   "outras_materias": [],
+   "em_alta": [
+    {
+     "termo": "br-153",
+     "trafego": "1000+",
+     "origem": "Google Trends · Brasil"
+    }
+   ],
+   "rj": false,
+   "referencias_rj": [],
+   "area": null,
+   "outras_areas": [],
+   "palavras_da_area": [],
+   "sinais_de_problema": [
+    "mortos"
+   ],
+   "competencia_provavel": null,
+   "alerj_semelhantes": [],
+   "potencial": 0.2,
+   "faixa": "baixo",
+   "metodo": "Triagem automática por palavras-chave; não substitui a análise da matriz da seção 8.",
+   "primeira_vez_em": "2026-12-02T14:52:47+00:00",
+   "visto_em": "2026-12-02T14:52:47+00:00"
+  },
+  {
    "id": "03ddfb7f3890",
    "titulo": "Helder Barbalho: ‘Não é mais possível vermos a falta de estratégia no planejamento do dinheiro público’",
    "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNZkJYMGszdG9KUWE4OGlTNTdQTk1BY0c1VnRveThIWmR1TzRtcjBDMWl2ZG11MW55MGtqY29iOE1rUnVNd2Y0M3hSNUdpa0txbFFZaU5najlfaDFEbjZnQkxwdV9zaV9NTXI0SDFjV01EQ3lFTWljVExEN01iV3gzMUltNXJTVGRFU1Q3MlhaUV9UUGZqZW1vWHc2Y1pVMHJCZUFqWXFRNjRKcGI0MzJvU1lFX1ZJWkJIWUNBcTJKYl8yTllRdi1GOVR3czZCVWpacFE?oc=5",
@@ -13583,7 +13625,7 @@
    "faixa": "baixo",
    "metodo": "Triagem automática por palavras-chave; não substitui a análise da matriz da seção 8.",
    "primeira_vez_em": "2026-12-02T14:49:09+00:00",
-   "visto_em": "2026-12-02T14:51:12+00:00"
+   "visto_em": "2026-12-02T14:52:47+00:00"
   },
   {
    "id": "2c2fffc6e142",
@@ -13607,7 +13649,7 @@
    "em_alta": [
     {
      "termo": "Spotify",
-     "trafego": null,
+     "trafego": "498348",
      "origem": "X (Twitter) · Rio"
     }
    ],
@@ -13623,7 +13665,7 @@
    "faixa": "baixo",
    "metodo": "Triagem automática por palavras-chave; não substitui a análise da matriz da seção 8.",
    "primeira_vez_em": "2026-12-02T14:25:46+00:00",
-   "visto_em": "2026-12-02T14:51:12+00:00"
+   "visto_em": "2026-12-02T14:52:47+00:00"
   },
   {
    "id": "2c254675dd74",
@@ -13663,7 +13705,7 @@
    "faixa": "baixo",
    "metodo": "Triagem automática por palavras-chave; não substitui a análise da matriz da seção 8.",
    "primeira_vez_em": "2026-12-02T14:49:09+00:00",
-   "visto_em": "2026-12-02T14:51:12+00:00"
+   "visto_em": "2026-12-02T14:52:47+00:00"
   },
   {
    "id": "358e92b21e27",
@@ -13703,7 +13745,7 @@
    "faixa": "baixo",
    "metodo": "Triagem automática por palavras-chave; não substitui a análise da matriz da seção 8.",
    "primeira_vez_em": "2026-12-02T14:49:09+00:00",
-   "visto_em": "2026-12-02T14:51:12+00:00"
+   "visto_em": "2026-12-02T14:52:47+00:00"
   },
   {
    "id": "5e1e7295e8b1",
@@ -13743,7 +13785,7 @@
    "faixa": "baixo",
    "metodo": "Triagem automática por palavras-chave; não substitui a análise da matriz da seção 8.",
    "primeira_vez_em": "2026-12-02T14:49:09+00:00",
-   "visto_em": "2026-12-02T14:51:12+00:00"
+   "visto_em": "2026-12-02T14:52:47+00:00"
   },
   {
    "id": "8e56c3f23178",
@@ -13826,7 +13868,7 @@
   {
    "id": "0bfce34922c6",
    "titulo": "Paul Stanley diz respeitar totalmente Taylor Swift: “É um fenômeno”",
-   "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5tcjIybUpFb0xKeTM2ZkVXYmJvQXRueU55MmZubEhQLTQxUmFQTXVaSHQxb1N0SU41dXpGSWp2aGpwZ3V4RGo1allxQ3JWZFFsUThLUThqNkdPSXJmWlFHQnAxNHPSAWtBVV95cUxQcHZ2N25md0pnVkk4dlZkbGo5WU82ZlBGbXBRWFY4QmYtQzdsSTNkNDFNeUs1MkVtWVU0blNGOGxiUW5ZVWVUMEpieEZMZ3JDY3lwMTdtVTZEX3FReVlySU83bGN1U2hUUDJMVQ?oc=5",
+   "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9QTGlaLTJkWUVFOG4xWW5iM1dSd19BU1VtMmtQZmxyQVFIbmxNczV2UFNSQmxaUXF0cEFJZ2pYRERFOFBQcWhYdGZPRUdleGlXV2lVeVlLbDdEWGtQS3JNbG5RVHhGZ9IBa0FVX3lxTFBwdnY3bmZ3SmdWSTh2VmRsajlZTzZmUEZtcFFYVjhCZi1DN2xJM2Q0MU15SzUyRW1ZVTRuU0Y4bGJRbllVZVQwSmJ4RkxnckNjeXAxN21VNkRfcVF5WXJJTzdsY3VTaFRQMkxV?oc=5",
    "veiculo": "Wikimetal",
    "resumo": "",
    "publicado_em": "2026-12-02T13:10:57+00:00",
@@ -13845,7 +13887,7 @@
    "em_alta": [
     {
      "termo": "Taylor Swift",
-     "trafego": null,
+     "trafego": "70345",
      "origem": "X (Twitter) · Rio"
     }
    ],
@@ -13861,7 +13903,7 @@
    "faixa": "baixo",
    "metodo": "Triagem automática por palavras-chave; não substitui a análise da matriz da seção 8.",
    "primeira_vez_em": "2026-12-02T14:49:09+00:00",
-   "visto_em": "2026-12-02T14:51:12+00:00"
+   "visto_em": "2026-12-02T14:52:47+00:00"
   },
   {
    "id": "fef2e3e6cf68",
@@ -13885,7 +13927,7 @@
    "em_alta": [
     {
      "termo": "Spotify",
-     "trafego": null,
+     "trafego": "498348",
      "origem": "X (Twitter) · Rio"
     }
    ],
@@ -13901,7 +13943,7 @@
    "faixa": "baixo",
    "metodo": "Triagem automática por palavras-chave; não substitui a análise da matriz da seção 8.",
    "primeira_vez_em": "2026-12-02T14:49:09+00:00",
-   "visto_em": "2026-12-02T14:51:12+00:00"
+   "visto_em": "2026-12-02T14:52:47+00:00"
   },
   {
    "id": "cff926e7678d",
@@ -13965,7 +14007,7 @@
    "em_alta": [
     {
      "termo": "Taylor Swift",
-     "trafego": null,
+     "trafego": "70345",
      "origem": "X (Twitter) · Rio"
     }
    ],
@@ -13981,7 +14023,7 @@
    "faixa": "baixo",
    "metodo": "Triagem automática por palavras-chave; não substitui a análise da matriz da seção 8.",
    "primeira_vez_em": "2026-12-02T14:51:12+00:00",
-   "visto_em": "2026-12-02T14:51:12+00:00"
+   "visto_em": "2026-12-02T14:52:47+00:00"
   },
   {
    "id": "45b349d7f518",
@@ -14008,7 +14050,7 @@
    "faixa": "baixo",
    "metodo": "Triagem automática por palavras-chave; não substitui a análise da matriz da seção 8.",
    "primeira_vez_em": "2026-12-02T14:49:09+00:00",
-   "visto_em": "2026-12-02T14:51:12+00:00"
+   "visto_em": "2026-12-02T14:52:47+00:00"
   },
   {
    "id": "6abe9c0ff471",
@@ -14055,11 +14097,11 @@
    "em_alta": [
     {
      "termo": "Taylor Swift",
-     "trafego": null,
+     "trafego": "70345",
      "origem": "X (Twitter) · Rio"
     },
     {
-     "termo": "Julia Roberts",
+     "termo": "julia roberts",
      "trafego": null,
      "origem": "X (Twitter) · Rio"
     }
@@ -14076,7 +14118,7 @@
    "faixa": "baixo",
    "metodo": "Triagem automática por palavras-chave; não substitui a análise da matriz da seção 8.",
    "primeira_vez_em": "2026-12-02T14:49:09+00:00",
-   "visto_em": "2026-12-02T14:51:12+00:00"
+   "visto_em": "2026-12-02T14:52:47+00:00"
   },
   {
    "id": "6e32d691c8b1",
@@ -14109,7 +14151,7 @@
    "faixa": "baixo",
    "metodo": "Triagem automática por palavras-chave; não substitui a análise da matriz da seção 8.",
    "primeira_vez_em": "2026-12-02T14:49:09+00:00",
-   "visto_em": "2026-12-02T14:51:12+00:00"
+   "visto_em": "2026-12-02T14:52:47+00:00"
   },
   {
    "id": "2e0f080d1344",
@@ -14142,7 +14184,7 @@
    "faixa": "baixo",
    "metodo": "Triagem automática por palavras-chave; não substitui a análise da matriz da seção 8.",
    "primeira_vez_em": "2026-12-02T14:49:09+00:00",
-   "visto_em": "2026-12-02T14:51:12+00:00"
+   "visto_em": "2026-12-02T14:52:47+00:00"
   },
   {
    "id": "30b7473a0637",
@@ -14175,7 +14217,7 @@
    "faixa": "baixo",
    "metodo": "Triagem automática por palavras-chave; não substitui a análise da matriz da seção 8.",
    "primeira_vez_em": "2026-12-02T14:49:09+00:00",
-   "visto_em": "2026-12-02T14:51:12+00:00"
+   "visto_em": "2026-12-02T14:52:47+00:00"
   },
   {
    "id": "f375d552ac4c",
@@ -14208,7 +14250,7 @@
    "faixa": "baixo",
    "metodo": "Triagem automática por palavras-chave; não substitui a análise da matriz da seção 8.",
    "primeira_vez_em": "2026-12-02T14:49:09+00:00",
-   "visto_em": "2026-12-02T14:51:12+00:00"
+   "visto_em": "2026-12-02T14:52:47+00:00"
   },
   {
    "id": "47b21129b87d",
@@ -14235,7 +14277,7 @@
    "faixa": "baixo",
    "metodo": "Triagem automática por palavras-chave; não substitui a análise da matriz da seção 8.",
    "primeira_vez_em": "2026-12-02T14:25:46+00:00",
-   "visto_em": "2026-12-02T14:51:12+00:00"
+   "visto_em": "2026-12-02T14:52:47+00:00"
   },
   {
    "id": "5e0e7d14ba56",
@@ -14268,7 +14310,7 @@
    "faixa": "baixo",
    "metodo": "Triagem automática por palavras-chave; não substitui a análise da matriz da seção 8.",
    "primeira_vez_em": "2026-12-02T14:49:09+00:00",
-   "visto_em": "2026-12-02T14:51:12+00:00"
+   "visto_em": "2026-12-02T14:52:47+00:00"
   },
   {
    "id": "ce07dda0d1fd",
@@ -14301,7 +14343,7 @@
    "faixa": "baixo",
    "metodo": "Triagem automática por palavras-chave; não substitui a análise da matriz da seção 8.",
    "primeira_vez_em": "2026-12-02T14:49:09+00:00",
-   "visto_em": "2026-12-02T14:51:12+00:00"
+   "visto_em": "2026-12-02T14:52:47+00:00"
   },
   {
    "id": "e5e58c3530e1",
@@ -14334,7 +14376,7 @@
    "faixa": "baixo",
    "metodo": "Triagem automática por palavras-chave; não substitui a análise da matriz da seção 8.",
    "primeira_vez_em": "2026-12-02T14:49:09+00:00",
-   "visto_em": "2026-12-02T14:51:12+00:00"
+   "visto_em": "2026-12-02T14:52:47+00:00"
   },
   {
    "id": "687da1e7a83e",
@@ -14351,11 +14393,11 @@
    "em_alta": [
     {
      "termo": "Taylor Swift",
-     "trafego": null,
+     "trafego": "70345",
      "origem": "X (Twitter) · Rio"
     },
     {
-     "termo": "Julia Roberts",
+     "termo": "julia roberts",
      "trafego": null,
      "origem": "X (Twitter) · Rio"
     }
@@ -14372,7 +14414,7 @@
    "faixa": "baixo",
    "metodo": "Triagem automática por palavras-chave; não substitui a análise da matriz da seção 8.",
    "primeira_vez_em": "2026-12-02T14:49:09+00:00",
-   "visto_em": "2026-12-02T14:51:12+00:00"
+   "visto_em": "2026-12-02T14:52:47+00:00"
   },
   {
    "id": "151f44d36938",
@@ -14399,7 +14441,7 @@
    "faixa": "baixo",
    "metodo": "Triagem automática por palavras-chave; não substitui a análise da matriz da seção 8.",
    "primeira_vez_em": "2026-12-02T14:49:09+00:00",
-   "visto_em": "2026-12-02T14:51:12+00:00"
+   "visto_em": "2026-12-02T14:52:47+00:00"
   },
   {
    "id": "a8332549368a",
@@ -14442,8 +14484,8 @@
    "outras_materias": [],
    "em_alta": [
     {
-     "termo": "Billie",
-     "trafego": null,
+     "termo": "billie",
+     "trafego": "18807",
      "origem": "X (Twitter) · Rio"
     }
    ],
@@ -14459,7 +14501,7 @@
    "faixa": "baixo",
    "metodo": "Triagem automática por palavras-chave; não substitui a análise da matriz da seção 8.",
    "primeira_vez_em": "2026-12-02T14:49:09+00:00",
-   "visto_em": "2026-12-02T14:51:12+00:00"
+   "visto_em": "2026-12-02T14:52:47+00:00"
   },
   {
    "id": "ad3150d7097f",
@@ -14492,7 +14534,7 @@
    "faixa": "baixo",
    "metodo": "Triagem automática por palavras-chave; não substitui a análise da matriz da seção 8.",
    "primeira_vez_em": "2026-12-02T14:25:46+00:00",
-   "visto_em": "2026-12-02T14:51:12+00:00"
+   "visto_em": "2026-12-02T14:52:47+00:00"
   },
   {
    "id": "5967dc29d20d",
@@ -14525,7 +14567,7 @@
    "faixa": "baixo",
    "metodo": "Triagem automática por palavras-chave; não substitui a análise da matriz da seção 8.",
    "primeira_vez_em": "2026-12-02T14:25:46+00:00",
-   "visto_em": "2026-12-02T14:51:12+00:00"
+   "visto_em": "2026-12-02T14:52:47+00:00"
   },
   {
    "id": "c2fc788cfd34",
@@ -14595,7 +14637,7 @@
    "faixa": "baixo",
    "metodo": "Triagem automática por palavras-chave; não substitui a análise da matriz da seção 8.",
    "primeira_vez_em": "2026-12-02T14:49:09+00:00",
-   "visto_em": "2026-12-02T14:51:12+00:00"
+   "visto_em": "2026-12-02T14:52:47+00:00"
   },
   {
    "id": "09066b76fffa",
@@ -14628,7 +14670,7 @@
    "faixa": "baixo",
    "metodo": "Triagem automática por palavras-chave; não substitui a análise da matriz da seção 8.",
    "primeira_vez_em": "2026-12-02T14:49:09+00:00",
-   "visto_em": "2026-12-02T14:51:12+00:00"
+   "visto_em": "2026-12-02T14:52:47+00:00"
   },
   {
    "id": "58a25c801674",
@@ -14661,7 +14703,7 @@
    "faixa": "baixo",
    "metodo": "Triagem automática por palavras-chave; não substitui a análise da matriz da seção 8.",
    "primeira_vez_em": "2026-12-02T14:49:09+00:00",
-   "visto_em": "2026-12-02T14:51:12+00:00"
+   "visto_em": "2026-12-02T14:52:47+00:00"
   },
   {
    "id": "0245cff7ac0a",
@@ -14688,7 +14730,7 @@
    "faixa": "baixo",
    "metodo": "Triagem automática por palavras-chave; não substitui a análise da matriz da seção 8.",
    "primeira_vez_em": "2026-12-02T14:25:46+00:00",
-   "visto_em": "2026-12-02T14:51:12+00:00"
+   "visto_em": "2026-12-02T14:52:47+00:00"
   },
   {
    "id": "4aaa67196508",
@@ -14753,7 +14795,7 @@
    "faixa": "baixo",
    "metodo": "Triagem automática por palavras-chave; não substitui a análise da matriz da seção 8.",
    "primeira_vez_em": "2026-12-02T14:25:46+00:00",
-   "visto_em": "2026-12-02T14:51:12+00:00"
+   "visto_em": "2026-12-02T14:52:47+00:00"
   },
   {
    "id": "b3d0c56fe26f",
@@ -14818,7 +14860,7 @@
    "faixa": "baixo",
    "metodo": "Triagem automática por palavras-chave; não substitui a análise da matriz da seção 8.",
    "primeira_vez_em": "2026-12-02T14:25:46+00:00",
-   "visto_em": "2026-12-02T14:51:12+00:00"
+   "visto_em": "2026-12-02T14:52:47+00:00"
   },
   {
    "id": "57d389bec49d",
@@ -14979,7 +15021,7 @@
    "faixa": "baixo",
    "metodo": "Triagem automática por palavras-chave; não substitui a análise da matriz da seção 8.",
    "primeira_vez_em": "2026-12-02T14:49:09+00:00",
-   "visto_em": "2026-12-02T14:51:12+00:00"
+   "visto_em": "2026-12-02T14:52:47+00:00"
   },
   {
    "id": "f5ff0582eb61",
@@ -15012,7 +15054,7 @@
    "faixa": "baixo",
    "metodo": "Triagem automática por palavras-chave; não substitui a análise da matriz da seção 8.",
    "primeira_vez_em": "2026-12-02T14:49:09+00:00",
-   "visto_em": "2026-12-02T14:51:12+00:00"
+   "visto_em": "2026-12-02T14:52:47+00:00"
   },
   {
    "id": "8f0c8a8fa9c1",
@@ -15028,8 +15070,8 @@
    "outras_materias": [],
    "em_alta": [
     {
-     "termo": "Billie",
-     "trafego": null,
+     "termo": "billie",
+     "trafego": "18807",
      "origem": "X (Twitter) · Rio"
     }
    ],
@@ -15045,7 +15087,7 @@
    "faixa": "baixo",
    "metodo": "Triagem automática por palavras-chave; não substitui a análise da matriz da seção 8.",
    "primeira_vez_em": "2026-12-02T14:49:09+00:00",
-   "visto_em": "2026-12-02T14:51:12+00:00"
+   "visto_em": "2026-12-02T14:52:47+00:00"
   },
   {
    "id": "2df9ad68ca96",
@@ -15074,7 +15116,7 @@
    "faixa": "baixo",
    "metodo": "Triagem automática por palavras-chave; não substitui a análise da matriz da seção 8.",
    "primeira_vez_em": "2026-12-02T14:25:46+00:00",
-   "visto_em": "2026-12-02T14:51:12+00:00"
+   "visto_em": "2026-12-02T14:52:47+00:00"
   },
   {
    "id": "d2472ea17161",
@@ -15182,8 +15224,8 @@
    "outras_materias": [],
    "em_alta": [
     {
-     "termo": "Billie",
-     "trafego": null,
+     "termo": "billie",
+     "trafego": "18807",
      "origem": "X (Twitter) · Rio"
     }
    ],
@@ -15199,7 +15241,7 @@
    "faixa": "baixo",
    "metodo": "Triagem automática por palavras-chave; não substitui a análise da matriz da seção 8.",
    "primeira_vez_em": "2026-12-02T14:49:09+00:00",
-   "visto_em": "2026-12-02T14:51:12+00:00"
+   "visto_em": "2026-12-02T14:52:47+00:00"
   },
   {
    "id": "cc940d1b0ceb",
@@ -15343,7 +15385,7 @@
    "outras_materias": [],
    "em_alta": [
     {
-     "termo": "Ferrugem",
+     "termo": "ferrugem",
      "trafego": null,
      "origem": "X (Twitter) · Rio"
     },
@@ -15365,7 +15407,7 @@
    "faixa": "baixo",
    "metodo": "Triagem automática por palavras-chave; não substitui a análise da matriz da seção 8.",
    "primeira_vez_em": "2026-12-02T14:49:09+00:00",
-   "visto_em": "2026-12-02T14:51:12+00:00"
+   "visto_em": "2026-12-02T14:52:47+00:00"
   },
   {
    "id": "e65ed060e66d",
@@ -15381,7 +15423,7 @@
    "outras_materias": [],
    "em_alta": [
     {
-     "termo": "Ferrugem",
+     "termo": "ferrugem",
      "trafego": null,
      "origem": "X (Twitter) · Rio"
     }
@@ -15398,7 +15440,7 @@
    "faixa": "baixo",
    "metodo": "Triagem automática por palavras-chave; não substitui a análise da matriz da seção 8.",
    "primeira_vez_em": "2026-12-02T14:49:09+00:00",
-   "visto_em": "2026-12-02T14:51:12+00:00"
+   "visto_em": "2026-12-02T14:52:47+00:00"
   },
   {
    "id": "9391fbc1ed1f",
@@ -15414,7 +15456,7 @@
    "outras_materias": [],
    "em_alta": [
     {
-     "termo": "Ferrugem",
+     "termo": "ferrugem",
      "trafego": null,
      "origem": "X (Twitter) · Rio"
     }
@@ -15431,7 +15473,7 @@
    "faixa": "baixo",
    "metodo": "Triagem automática por palavras-chave; não substitui a análise da matriz da seção 8.",
    "primeira_vez_em": "2026-12-02T14:49:09+00:00",
-   "visto_em": "2026-12-02T14:51:12+00:00"
+   "visto_em": "2026-12-02T14:52:47+00:00"
   },
   {
    "id": "cd79642447a4",
@@ -15458,7 +15500,7 @@
    "faixa": "baixo",
    "metodo": "Triagem automática por palavras-chave; não substitui a análise da matriz da seção 8.",
    "primeira_vez_em": "2026-12-02T14:25:46+00:00",
-   "visto_em": "2026-12-02T14:51:12+00:00"
+   "visto_em": "2026-12-02T14:52:47+00:00"
   },
   {
    "id": "d8fca3ac8440",
@@ -15474,7 +15516,7 @@
    "outras_materias": [],
    "em_alta": [
     {
-     "termo": "Harry Styles",
+     "termo": "harry styles",
      "trafego": null,
      "origem": "X (Twitter) · Rio"
     }
@@ -15491,7 +15533,7 @@
    "faixa": "baixo",
    "metodo": "Triagem automática por palavras-chave; não substitui a análise da matriz da seção 8.",
    "primeira_vez_em": "2026-12-02T14:49:09+00:00",
-   "visto_em": "2026-12-02T14:51:12+00:00"
+   "visto_em": "2026-12-02T14:52:47+00:00"
   },
   {
    "id": "5c16be4c6d01",
@@ -15508,7 +15550,7 @@
    "em_alta": [
     {
      "termo": "Spotify",
-     "trafego": null,
+     "trafego": "498348",
      "origem": "X (Twitter) · Rio"
     }
    ],
@@ -15524,7 +15566,7 @@
    "faixa": "baixo",
    "metodo": "Triagem automática por palavras-chave; não substitui a análise da matriz da seção 8.",
    "primeira_vez_em": "2026-12-02T14:49:09+00:00",
-   "visto_em": "2026-12-02T14:51:12+00:00"
+   "visto_em": "2026-12-02T14:52:47+00:00"
   },
   {
    "id": "664796e7d024",
@@ -15627,8 +15669,8 @@
    "outras_materias": [],
    "em_alta": [
     {
-     "termo": "Billie",
-     "trafego": null,
+     "termo": "billie",
+     "trafego": "18807",
      "origem": "X (Twitter) · Rio"
     }
    ],
@@ -15644,7 +15686,7 @@
    "faixa": "baixo",
    "metodo": "Triagem automática por palavras-chave; não substitui a análise da matriz da seção 8.",
    "primeira_vez_em": "2026-12-02T14:49:09+00:00",
-   "visto_em": "2026-12-02T14:51:12+00:00"
+   "visto_em": "2026-12-02T14:52:47+00:00"
   },
   {
    "id": "ecd780f514a4",
@@ -15671,7 +15713,7 @@
    "faixa": "baixo",
    "metodo": "Triagem automática por palavras-chave; não substitui a análise da matriz da seção 8.",
    "primeira_vez_em": "2026-12-02T14:25:46+00:00",
-   "visto_em": "2026-12-02T14:51:12+00:00"
+   "visto_em": "2026-12-02T14:52:47+00:00"
   },
   {
    "id": "03dd0c52c77c",
@@ -15687,8 +15729,8 @@
    "outras_materias": [],
    "em_alta": [
     {
-     "termo": "Billie",
-     "trafego": null,
+     "termo": "billie",
+     "trafego": "18807",
      "origem": "X (Twitter) · Rio"
     }
    ],
@@ -15704,7 +15746,7 @@
    "faixa": "baixo",
    "metodo": "Triagem automática por palavras-chave; não substitui a análise da matriz da seção 8.",
    "primeira_vez_em": "2026-12-02T14:49:09+00:00",
-   "visto_em": "2026-12-02T14:51:12+00:00"
+   "visto_em": "2026-12-02T14:52:47+00:00"
   },
   {
    "id": "2809d3435117",
@@ -15731,7 +15773,7 @@
    "faixa": "baixo",
    "metodo": "Triagem automática por palavras-chave; não substitui a análise da matriz da seção 8.",
    "primeira_vez_em": "2026-12-02T14:25:46+00:00",
-   "visto_em": "2026-12-02T14:51:12+00:00"
+   "visto_em": "2026-12-02T14:52:47+00:00"
   },
   {
    "id": "86ee8c697a39",
@@ -15758,7 +15800,7 @@
    "faixa": "baixo",
    "metodo": "Triagem automática por palavras-chave; não substitui a análise da matriz da seção 8.",
    "primeira_vez_em": "2026-12-02T14:51:12+00:00",
-   "visto_em": "2026-12-02T14:51:12+00:00"
+   "visto_em": "2026-12-02T14:52:47+00:00"
   },
   {
    "id": "e7d66cd28a87",
@@ -15788,7 +15830,7 @@
    "faixa": "baixo",
    "metodo": "Triagem automática por palavras-chave; não substitui a análise da matriz da seção 8.",
    "primeira_vez_em": "2026-12-02T14:25:46+00:00",
-   "visto_em": "2026-12-02T14:51:12+00:00"
+   "visto_em": "2026-12-02T14:52:47+00:00"
   },
   {
    "id": "3a1add608629",
@@ -15831,7 +15873,7 @@
    "outras_materias": [],
    "em_alta": [
     {
-     "termo": "Ferrugem",
+     "termo": "ferrugem",
      "trafego": null,
      "origem": "X (Twitter) · Rio"
     },
@@ -15853,7 +15895,7 @@
    "faixa": "baixo",
    "metodo": "Triagem automática por palavras-chave; não substitui a análise da matriz da seção 8.",
    "primeira_vez_em": "2026-12-02T14:49:09+00:00",
-   "visto_em": "2026-12-02T14:51:12+00:00"
+   "visto_em": "2026-12-02T14:52:47+00:00"
   },
   {
    "id": "328df676f524",
@@ -15869,7 +15911,7 @@
    "outras_materias": [],
    "em_alta": [
     {
-     "termo": "Ferrugem",
+     "termo": "ferrugem",
      "trafego": null,
      "origem": "X (Twitter) · Rio"
     },
@@ -15891,7 +15933,7 @@
    "faixa": "baixo",
    "metodo": "Triagem automática por palavras-chave; não substitui a análise da matriz da seção 8.",
    "primeira_vez_em": "2026-12-02T14:49:09+00:00",
-   "visto_em": "2026-12-02T14:51:12+00:00"
+   "visto_em": "2026-12-02T14:52:47+00:00"
   },
   {
    "id": "4be07a17411c",
@@ -15940,8 +15982,8 @@
    "outras_materias": [],
    "em_alta": [
     {
-     "termo": "Billie",
-     "trafego": null,
+     "termo": "billie",
+     "trafego": "18807",
      "origem": "X (Twitter) · Rio"
     }
    ],
@@ -15957,7 +15999,7 @@
    "faixa": "baixo",
    "metodo": "Triagem automática por palavras-chave; não substitui a análise da matriz da seção 8.",
    "primeira_vez_em": "2026-12-02T14:49:09+00:00",
-   "visto_em": "2026-12-02T14:51:12+00:00"
+   "visto_em": "2026-12-02T14:52:47+00:00"
   },
   {
    "id": "d884931e3949",
@@ -15984,7 +16026,7 @@
    "faixa": "baixo",
    "metodo": "Triagem automática por palavras-chave; não substitui a análise da matriz da seção 8.",
    "primeira_vez_em": "2026-12-02T14:25:46+00:00",
-   "visto_em": "2026-12-02T14:51:12+00:00"
+   "visto_em": "2026-12-02T14:52:47+00:00"
   },
   {
    "id": "0c6497da085c",
@@ -16011,7 +16053,7 @@
    "faixa": "baixo",
    "metodo": "Triagem automática por palavras-chave; não substitui a análise da matriz da seção 8.",
    "primeira_vez_em": "2026-12-02T14:29:10+00:00",
-   "visto_em": "2026-12-02T14:51:12+00:00"
+   "visto_em": "2026-12-02T14:52:47+00:00"
   },
   {
    "id": "c6ee967f41fc",
@@ -16071,7 +16113,7 @@
    "faixa": "baixo",
    "metodo": "Triagem automática por palavras-chave; não substitui a análise da matriz da seção 8.",
    "primeira_vez_em": "2026-12-02T14:25:46+00:00",
-   "visto_em": "2026-12-02T14:51:12+00:00"
+   "visto_em": "2026-12-02T14:52:47+00:00"
   },
   {
    "id": "a81163192aef",
@@ -16098,7 +16140,7 @@
    "faixa": "baixo",
    "metodo": "Triagem automática por palavras-chave; não substitui a análise da matriz da seção 8.",
    "primeira_vez_em": "2026-12-02T14:25:46+00:00",
-   "visto_em": "2026-12-02T14:51:12+00:00"
+   "visto_em": "2026-12-02T14:52:47+00:00"
   },
   {
    "id": "a7b8fb352e94",
@@ -16125,7 +16167,7 @@
    "faixa": "baixo",
    "metodo": "Triagem automática por palavras-chave; não substitui a análise da matriz da seção 8.",
    "primeira_vez_em": "2026-12-02T14:51:12+00:00",
-   "visto_em": "2026-12-02T14:51:12+00:00"
+   "visto_em": "2026-12-02T14:52:47+00:00"
   },
   {
    "id": "e674ef99b29a",
@@ -16141,7 +16183,7 @@
    "outras_materias": [],
    "em_alta": [
     {
-     "termo": "Ferrugem",
+     "termo": "ferrugem",
      "trafego": null,
      "origem": "X (Twitter) · Rio"
     },
@@ -16163,7 +16205,7 @@
    "faixa": "baixo",
    "metodo": "Triagem automática por palavras-chave; não substitui a análise da matriz da seção 8.",
    "primeira_vez_em": "2026-12-02T14:49:09+00:00",
-   "visto_em": "2026-12-02T14:51:12+00:00"
+   "visto_em": "2026-12-02T14:52:47+00:00"
   },
   {
    "id": "0cd6cfd426c0",
@@ -16196,7 +16238,7 @@
    "faixa": "baixo",
    "metodo": "Triagem automática por palavras-chave; não substitui a análise da matriz da seção 8.",
    "primeira_vez_em": "2026-12-02T14:25:46+00:00",
-   "visto_em": "2026-12-02T14:51:12+00:00"
+   "visto_em": "2026-12-02T14:52:47+00:00"
   },
   {
    "id": "c0766a669bdb",
@@ -16217,8 +16259,8 @@
      "origem": "Google Trends · Brasil"
     },
     {
-     "termo": "Billie",
-     "trafego": null,
+     "termo": "billie",
+     "trafego": "18807",
      "origem": "X (Twitter) · Rio"
     }
    ],
@@ -16234,7 +16276,7 @@
    "faixa": "baixo",
    "metodo": "Triagem automática por palavras-chave; não substitui a análise da matriz da seção 8.",
    "primeira_vez_em": "2026-12-02T14:49:09+00:00",
-   "visto_em": "2026-12-02T14:51:12+00:00"
+   "visto_em": "2026-12-02T14:52:47+00:00"
   },
   {
    "id": "2f3a58540601",
@@ -16294,7 +16336,7 @@
    "faixa": "baixo",
    "metodo": "Triagem automática por palavras-chave; não substitui a análise da matriz da seção 8.",
    "primeira_vez_em": "2026-12-02T14:25:46+00:00",
-   "visto_em": "2026-12-02T14:51:12+00:00"
+   "visto_em": "2026-12-02T14:52:47+00:00"
   },
   {
    "id": "01aa0e65d0f1",
@@ -16321,7 +16363,7 @@
    "faixa": "baixo",
    "metodo": "Triagem automática por palavras-chave; não substitui a análise da matriz da seção 8.",
    "primeira_vez_em": "2026-12-02T14:25:46+00:00",
-   "visto_em": "2026-12-02T14:51:12+00:00"
+   "visto_em": "2026-12-02T14:52:47+00:00"
   },
   {
    "id": "f3d1da15ca69",
@@ -16375,7 +16417,7 @@
    "faixa": "baixo",
    "metodo": "Triagem automática por palavras-chave; não substitui a análise da matriz da seção 8.",
    "primeira_vez_em": "2026-12-02T14:25:46+00:00",
-   "visto_em": "2026-12-02T14:51:12+00:00"
+   "visto_em": "2026-12-02T14:52:47+00:00"
   },
   {
    "id": "4fe9ad711a77",
@@ -16391,7 +16433,7 @@
    "outras_materias": [],
    "em_alta": [
     {
-     "termo": "Harry Styles",
+     "termo": "harry styles",
      "trafego": null,
      "origem": "X (Twitter) · Rio"
     }
@@ -16408,7 +16450,7 @@
    "faixa": "baixo",
    "metodo": "Triagem automática por palavras-chave; não substitui a análise da matriz da seção 8.",
    "primeira_vez_em": "2026-12-02T14:49:09+00:00",
-   "visto_em": "2026-12-02T14:51:12+00:00"
+   "visto_em": "2026-12-02T14:52:47+00:00"
   },
   {
    "id": "51161c784f5c",
@@ -16435,7 +16477,7 @@
    "faixa": "baixo",
    "metodo": "Triagem automática por palavras-chave; não substitui a análise da matriz da seção 8.",
    "primeira_vez_em": "2026-12-02T14:51:12+00:00",
-   "visto_em": "2026-12-02T14:51:12+00:00"
+   "visto_em": "2026-12-02T14:52:47+00:00"
   },
   {
    "id": "d4893f2762be",
@@ -16462,7 +16504,7 @@
    "faixa": "baixo",
    "metodo": "Triagem automática por palavras-chave; não substitui a análise da matriz da seção 8.",
    "primeira_vez_em": "2026-12-02T14:25:46+00:00",
-   "visto_em": "2026-12-02T14:51:12+00:00"
+   "visto_em": "2026-12-02T14:52:47+00:00"
   },
   {
    "id": "0e8350e5137f",
@@ -16489,7 +16531,7 @@
    "faixa": "baixo",
    "metodo": "Triagem automática por palavras-chave; não substitui a análise da matriz da seção 8.",
    "primeira_vez_em": "2026-12-02T14:51:12+00:00",
-   "visto_em": "2026-12-02T14:51:12+00:00"
+   "visto_em": "2026-12-02T14:52:47+00:00"
   },
   {
    "id": "994996a57635",
@@ -16522,7 +16564,7 @@
    "faixa": "baixo",
    "metodo": "Triagem automática por palavras-chave; não substitui a análise da matriz da seção 8.",
    "primeira_vez_em": "2026-12-02T14:49:09+00:00",
-   "visto_em": "2026-12-02T14:49:09+00:00"
+   "visto_em": "2026-12-02T14:52:47+00:00"
   },
   {
    "id": "f03a7dfe3050",
@@ -16576,7 +16618,7 @@
    "faixa": "baixo",
    "metodo": "Triagem automática por palavras-chave; não substitui a análise da matriz da seção 8.",
    "primeira_vez_em": "2026-12-02T14:25:46+00:00",
-   "visto_em": "2026-12-02T14:51:12+00:00"
+   "visto_em": "2026-12-02T14:52:47+00:00"
   },
   {
    "id": "f3f011a44a87",
@@ -16592,7 +16634,7 @@
    "outras_materias": [],
    "em_alta": [
     {
-     "termo": "Harry Styles",
+     "termo": "harry styles",
      "trafego": null,
      "origem": "X (Twitter) · Rio"
     }
@@ -16609,7 +16651,7 @@
    "faixa": "baixo",
    "metodo": "Triagem automática por palavras-chave; não substitui a análise da matriz da seção 8.",
    "primeira_vez_em": "2026-12-02T14:49:09+00:00",
-   "visto_em": "2026-12-02T14:51:12+00:00"
+   "visto_em": "2026-12-02T14:52:47+00:00"
   },
   {
    "id": "dbbfc5c2f304",
@@ -16671,7 +16713,7 @@
    "faixa": "baixo",
    "metodo": "Triagem automática por palavras-chave; não substitui a análise da matriz da seção 8.",
    "primeira_vez_em": "2026-12-02T14:49:09+00:00",
-   "visto_em": "2026-12-02T14:49:09+00:00"
+   "visto_em": "2026-12-02T14:52:47+00:00"
   },
   {
    "id": "d63e6bf3e9f6",
@@ -16698,7 +16740,7 @@
    "faixa": "baixo",
    "metodo": "Triagem automática por palavras-chave; não substitui a análise da matriz da seção 8.",
    "primeira_vez_em": "2026-12-02T14:51:12+00:00",
-   "visto_em": "2026-12-02T14:51:12+00:00"
+   "visto_em": "2026-12-02T14:52:47+00:00"
   },
   {
    "id": "ecee005d2980",
@@ -16727,7 +16769,7 @@
    "faixa": "baixo",
    "metodo": "Triagem automática por palavras-chave; não substitui a análise da matriz da seção 8.",
    "primeira_vez_em": "2026-12-02T14:25:46+00:00",
-   "visto_em": "2026-12-02T14:51:12+00:00"
+   "visto_em": "2026-12-02T14:52:47+00:00"
   },
   {
    "id": "56b932933f86",
@@ -16754,7 +16796,7 @@
    "faixa": "baixo",
    "metodo": "Triagem automática por palavras-chave; não substitui a análise da matriz da seção 8.",
    "primeira_vez_em": "2026-12-02T14:25:46+00:00",
-   "visto_em": "2026-12-02T14:51:12+00:00"
+   "visto_em": "2026-12-02T14:52:47+00:00"
   },
   {
    "id": "026203561e7c",
@@ -16781,7 +16823,7 @@
    "faixa": "baixo",
    "metodo": "Triagem automática por palavras-chave; não substitui a análise da matriz da seção 8.",
    "primeira_vez_em": "2026-12-02T14:25:46+00:00",
-   "visto_em": "2026-12-02T14:49:09+00:00"
+   "visto_em": "2026-12-02T14:52:47+00:00"
   },
   {
    "id": "ab50b2d38603",
@@ -16814,7 +16856,7 @@
    "faixa": "baixo",
    "metodo": "Triagem automática por palavras-chave; não substitui a análise da matriz da seção 8.",
    "primeira_vez_em": "2026-12-02T14:49:09+00:00",
-   "visto_em": "2026-12-02T14:51:12+00:00"
+   "visto_em": "2026-12-02T14:52:47+00:00"
   },
   {
    "id": "4e55f3de5dc3",
@@ -16841,7 +16883,7 @@
    "faixa": "baixo",
    "metodo": "Triagem automática por palavras-chave; não substitui a análise da matriz da seção 8.",
    "primeira_vez_em": "2026-12-02T14:25:46+00:00",
-   "visto_em": "2026-12-02T14:51:12+00:00"
+   "visto_em": "2026-12-02T14:52:47+00:00"
   },
   {
    "id": "0dbb41aed561",
@@ -16868,7 +16910,7 @@
    "faixa": "baixo",
    "metodo": "Triagem automática por palavras-chave; não substitui a análise da matriz da seção 8.",
    "primeira_vez_em": "2026-12-02T14:25:46+00:00",
-   "visto_em": "2026-12-02T14:51:12+00:00"
+   "visto_em": "2026-12-02T14:52:47+00:00"
   },
   {
    "id": "47478dd96432",
@@ -16895,7 +16937,7 @@
    "faixa": "baixo",
    "metodo": "Triagem automática por palavras-chave; não substitui a análise da matriz da seção 8.",
    "primeira_vez_em": "2026-12-02T14:25:46+00:00",
-   "visto_em": "2026-12-02T14:51:12+00:00"
+   "visto_em": "2026-12-02T14:52:47+00:00"
   },
   {
    "id": "5843978ebe4a",
@@ -16922,7 +16964,7 @@
    "faixa": "baixo",
    "metodo": "Triagem automática por palavras-chave; não substitui a análise da matriz da seção 8.",
    "primeira_vez_em": "2026-12-02T14:49:09+00:00",
-   "visto_em": "2026-12-02T14:51:12+00:00"
+   "visto_em": "2026-12-02T14:52:47+00:00"
   },
   {
    "id": "5be2254cc387",
@@ -16938,7 +16980,7 @@
    "outras_materias": [],
    "em_alta": [
     {
-     "termo": "Ferrugem",
+     "termo": "ferrugem",
      "trafego": null,
      "origem": "X (Twitter) · Rio"
     }
@@ -16955,7 +16997,7 @@
    "faixa": "baixo",
    "metodo": "Triagem automática por palavras-chave; não substitui a análise da matriz da seção 8.",
    "primeira_vez_em": "2026-12-02T14:49:09+00:00",
-   "visto_em": "2026-12-02T14:51:12+00:00"
+   "visto_em": "2026-12-02T14:52:47+00:00"
   },
   {
    "id": "756a5b07aad9",
@@ -16982,7 +17024,7 @@
    "faixa": "baixo",
    "metodo": "Triagem automática por palavras-chave; não substitui a análise da matriz da seção 8.",
    "primeira_vez_em": "2026-12-02T14:25:46+00:00",
-   "visto_em": "2026-12-02T14:49:09+00:00"
+   "visto_em": "2026-12-02T14:52:47+00:00"
   },
   {
    "id": "6aa33155ca62",
@@ -16999,7 +17041,7 @@
    "em_alta": [
     {
      "termo": "Warren Buffett",
-     "trafego": null,
+     "trafego": "341445",
      "origem": "X (Twitter) · Rio"
     }
    ],
@@ -17015,7 +17057,7 @@
    "faixa": "baixo",
    "metodo": "Triagem automática por palavras-chave; não substitui a análise da matriz da seção 8.",
    "primeira_vez_em": "2026-12-02T14:25:46+00:00",
-   "visto_em": "2026-12-02T14:51:12+00:00"
+   "visto_em": "2026-12-02T14:52:47+00:00"
   },
   {
    "id": "b2e31acb2b47",
@@ -17042,7 +17084,7 @@
    "faixa": "baixo",
    "metodo": "Triagem automática por palavras-chave; não substitui a análise da matriz da seção 8.",
    "primeira_vez_em": "2026-12-02T14:25:46+00:00",
-   "visto_em": "2026-12-02T14:51:12+00:00"
+   "visto_em": "2026-12-02T14:52:47+00:00"
   },
   {
    "id": "f7b0afa8b5a2",
@@ -17069,7 +17111,7 @@
    "faixa": "baixo",
    "metodo": "Triagem automática por palavras-chave; não substitui a análise da matriz da seção 8.",
    "primeira_vez_em": "2026-12-02T14:49:09+00:00",
-   "visto_em": "2026-12-02T14:51:12+00:00"
+   "visto_em": "2026-12-02T14:52:47+00:00"
   },
   {
    "id": "f44530e18aa1",
@@ -17096,7 +17138,7 @@
    "faixa": "baixo",
    "metodo": "Triagem automática por palavras-chave; não substitui a análise da matriz da seção 8.",
    "primeira_vez_em": "2026-12-02T14:25:46+00:00",
-   "visto_em": "2026-12-02T14:51:12+00:00"
+   "visto_em": "2026-12-02T14:52:47+00:00"
   },
   {
    "id": "b0b14f146a1e",
@@ -17129,7 +17171,7 @@
    "faixa": "baixo",
    "metodo": "Triagem automática por palavras-chave; não substitui a análise da matriz da seção 8.",
    "primeira_vez_em": "2026-12-02T14:49:09+00:00",
-   "visto_em": "2026-12-02T14:51:12+00:00"
+   "visto_em": "2026-12-02T14:52:47+00:00"
   },
   {
    "id": "07d031ef1e5b",
@@ -17183,7 +17225,7 @@
    "faixa": "baixo",
    "metodo": "Triagem automática por palavras-chave; não substitui a análise da matriz da seção 8.",
    "primeira_vez_em": "2026-12-02T14:25:46+00:00",
-   "visto_em": "2026-12-02T14:51:12+00:00"
+   "visto_em": "2026-12-02T14:52:47+00:00"
   },
   {
    "id": "19373fda027e",
@@ -17212,7 +17254,7 @@
    "faixa": "baixo",
    "metodo": "Triagem automática por palavras-chave; não substitui a análise da matriz da seção 8.",
    "primeira_vez_em": "2026-12-02T14:25:46+00:00",
-   "visto_em": "2026-12-02T14:51:12+00:00"
+   "visto_em": "2026-12-02T14:52:47+00:00"
   },
   {
    "id": "546c1cbd8014",
@@ -17239,7 +17281,7 @@
    "faixa": "baixo",
    "metodo": "Triagem automática por palavras-chave; não substitui a análise da matriz da seção 8.",
    "primeira_vez_em": "2026-12-02T14:25:46+00:00",
-   "visto_em": "2026-12-02T14:51:12+00:00"
+   "visto_em": "2026-12-02T14:52:47+00:00"
   },
   {
    "id": "4c6c9ac117ca",
@@ -17255,7 +17297,7 @@
    "outras_materias": [],
    "em_alta": [
     {
-     "termo": "Julia Roberts",
+     "termo": "julia roberts",
      "trafego": null,
      "origem": "X (Twitter) · Rio"
     }
@@ -17272,7 +17314,7 @@
    "faixa": "baixo",
    "metodo": "Triagem automática por palavras-chave; não substitui a análise da matriz da seção 8.",
    "primeira_vez_em": "2026-12-02T14:49:09+00:00",
-   "visto_em": "2026-12-02T14:51:12+00:00"
+   "visto_em": "2026-12-02T14:52:47+00:00"
   },
   {
    "id": "e459ed4cac30",
@@ -17299,7 +17341,7 @@
    "faixa": "baixo",
    "metodo": "Triagem automática por palavras-chave; não substitui a análise da matriz da seção 8.",
    "primeira_vez_em": "2026-12-02T14:25:46+00:00",
-   "visto_em": "2026-12-02T14:51:12+00:00"
+   "visto_em": "2026-12-02T14:52:47+00:00"
   },
   {
    "id": "adc8058354c0",
@@ -17362,7 +17404,7 @@
    "faixa": "baixo",
    "metodo": "Triagem automática por palavras-chave; não substitui a análise da matriz da seção 8.",
    "primeira_vez_em": "2026-12-02T14:25:46+00:00",
-   "visto_em": "2026-12-02T14:51:12+00:00"
+   "visto_em": "2026-12-02T14:52:47+00:00"
   },
   {
    "id": "9d047f4311e4",
@@ -17389,7 +17431,7 @@
    "faixa": "baixo",
    "metodo": "Triagem automática por palavras-chave; não substitui a análise da matriz da seção 8.",
    "primeira_vez_em": "2026-12-02T14:49:09+00:00",
-   "visto_em": "2026-12-02T14:51:12+00:00"
+   "visto_em": "2026-12-02T14:52:47+00:00"
   },
   {
    "id": "4fbdda21ceca",
@@ -17449,7 +17491,7 @@
    "faixa": "baixo",
    "metodo": "Triagem automática por palavras-chave; não substitui a análise da matriz da seção 8.",
    "primeira_vez_em": "2026-12-02T14:49:09+00:00",
-   "visto_em": "2026-12-02T14:51:12+00:00"
+   "visto_em": "2026-12-02T14:52:47+00:00"
   },
   {
    "id": "ab5856eca355",
@@ -17465,7 +17507,7 @@
    "outras_materias": [],
    "em_alta": [
     {
-     "termo": "Julia Roberts",
+     "termo": "julia roberts",
      "trafego": null,
      "origem": "X (Twitter) · Rio"
     }
@@ -17482,7 +17524,7 @@
    "faixa": "baixo",
    "metodo": "Triagem automática por palavras-chave; não substitui a análise da matriz da seção 8.",
    "primeira_vez_em": "2026-12-02T14:49:09+00:00",
-   "visto_em": "2026-12-02T14:51:12+00:00"
+   "visto_em": "2026-12-02T14:52:47+00:00"
   },
   {
    "id": "caf5a5a5c128",
@@ -17515,7 +17557,7 @@
    "faixa": "baixo",
    "metodo": "Triagem automática por palavras-chave; não substitui a análise da matriz da seção 8.",
    "primeira_vez_em": "2026-12-02T14:49:09+00:00",
-   "visto_em": "2026-12-02T14:51:12+00:00"
+   "visto_em": "2026-12-02T14:52:47+00:00"
   },
   {
    "id": "5e7ddd240bce",
@@ -17542,7 +17584,7 @@
    "faixa": "baixo",
    "metodo": "Triagem automática por palavras-chave; não substitui a análise da matriz da seção 8.",
    "primeira_vez_em": "2026-12-02T14:25:46+00:00",
-   "visto_em": "2026-12-02T14:51:12+00:00"
+   "visto_em": "2026-12-02T14:52:47+00:00"
   },
   {
    "id": "48449a68c187",
@@ -17587,7 +17629,7 @@
    "outras_materias": [],
    "em_alta": [
     {
-     "termo": "Julia Roberts",
+     "termo": "julia roberts",
      "trafego": null,
      "origem": "X (Twitter) · Rio"
     }
@@ -17604,7 +17646,7 @@
    "faixa": "baixo",
    "metodo": "Triagem automática por palavras-chave; não substitui a análise da matriz da seção 8.",
    "primeira_vez_em": "2026-12-02T14:49:09+00:00",
-   "visto_em": "2026-12-02T14:51:12+00:00"
+   "visto_em": "2026-12-02T14:52:47+00:00"
   },
   {
    "id": "d655259caf21",
@@ -17637,7 +17679,7 @@
    "faixa": "baixo",
    "metodo": "Triagem automática por palavras-chave; não substitui a análise da matriz da seção 8.",
    "primeira_vez_em": "2026-12-02T14:49:09+00:00",
-   "visto_em": "2026-12-02T14:51:12+00:00"
+   "visto_em": "2026-12-02T14:52:47+00:00"
   },
   {
    "id": "f17ad881e7cc",
@@ -17666,7 +17708,7 @@
    "faixa": "baixo",
    "metodo": "Triagem automática por palavras-chave; não substitui a análise da matriz da seção 8.",
    "primeira_vez_em": "2026-12-02T14:25:46+00:00",
-   "visto_em": "2026-12-02T14:51:12+00:00"
+   "visto_em": "2026-12-02T14:52:47+00:00"
   },
   {
    "id": "3ccd399cc941",
@@ -17696,7 +17738,7 @@
    "faixa": "baixo",
    "metodo": "Triagem automática por palavras-chave; não substitui a análise da matriz da seção 8.",
    "primeira_vez_em": "2026-12-02T14:25:46+00:00",
-   "visto_em": "2026-12-02T14:51:12+00:00"
+   "visto_em": "2026-12-02T14:52:47+00:00"
   },
   {
    "id": "8707d60e6d9d",
@@ -17723,7 +17765,7 @@
    "faixa": "baixo",
    "metodo": "Triagem automática por palavras-chave; não substitui a análise da matriz da seção 8.",
    "primeira_vez_em": "2026-12-02T14:25:46+00:00",
-   "visto_em": "2026-12-02T14:51:12+00:00"
+   "visto_em": "2026-12-02T14:52:47+00:00"
   },
   {
    "id": "87be3e78e58f",
@@ -17753,7 +17795,7 @@
    "faixa": "baixo",
    "metodo": "Triagem automática por palavras-chave; não substitui a análise da matriz da seção 8.",
    "primeira_vez_em": "2026-12-02T14:25:46+00:00",
-   "visto_em": "2026-12-02T14:51:12+00:00"
+   "visto_em": "2026-12-02T14:52:47+00:00"
   },
   {
    "id": "64a80e8bdb1b",
@@ -17780,7 +17822,7 @@
    "faixa": "baixo",
    "metodo": "Triagem automática por palavras-chave; não substitui a análise da matriz da seção 8.",
    "primeira_vez_em": "2026-12-02T14:49:09+00:00",
-   "visto_em": "2026-12-02T14:51:12+00:00"
+   "visto_em": "2026-12-02T14:52:47+00:00"
   },
   {
    "id": "cb4b09b0b70a",
@@ -17807,7 +17849,7 @@
    "faixa": "baixo",
    "metodo": "Triagem automática por palavras-chave; não substitui a análise da matriz da seção 8.",
    "primeira_vez_em": "2026-12-02T14:25:46+00:00",
-   "visto_em": "2026-12-02T14:51:12+00:00"
+   "visto_em": "2026-12-02T14:52:47+00:00"
   },
   {
    "id": "8397da02cf9c",
@@ -17834,7 +17876,7 @@
    "faixa": "baixo",
    "metodo": "Triagem automática por palavras-chave; não substitui a análise da matriz da seção 8.",
    "primeira_vez_em": "2026-12-02T14:25:46+00:00",
-   "visto_em": "2026-12-02T14:51:12+00:00"
+   "visto_em": "2026-12-02T14:52:47+00:00"
   },
   {
    "id": "eaef943caf1d",
@@ -17863,7 +17905,7 @@
    "faixa": "baixo",
    "metodo": "Triagem automática por palavras-chave; não substitui a análise da matriz da seção 8.",
    "primeira_vez_em": "2026-12-02T14:25:46+00:00",
-   "visto_em": "2026-12-02T14:51:12+00:00"
+   "visto_em": "2026-12-02T14:52:47+00:00"
   },
   {
    "id": "9f3505c7aad9",
@@ -17892,7 +17934,7 @@
    "faixa": "baixo",
    "metodo": "Triagem automática por palavras-chave; não substitui a análise da matriz da seção 8.",
    "primeira_vez_em": "2026-12-02T14:25:46+00:00",
-   "visto_em": "2026-12-02T14:51:12+00:00"
+   "visto_em": "2026-12-02T14:52:47+00:00"
   },
   {
    "id": "9afa941ca379",
@@ -17922,7 +17964,7 @@
    "faixa": "baixo",
    "metodo": "Triagem automática por palavras-chave; não substitui a análise da matriz da seção 8.",
    "primeira_vez_em": "2026-12-02T14:25:46+00:00",
-   "visto_em": "2026-12-02T14:51:12+00:00"
+   "visto_em": "2026-12-02T14:52:47+00:00"
   },
   {
    "id": "6a2321bb8182",
@@ -17949,7 +17991,7 @@
    "faixa": "baixo",
    "metodo": "Triagem automática por palavras-chave; não substitui a análise da matriz da seção 8.",
    "primeira_vez_em": "2026-12-02T14:25:46+00:00",
-   "visto_em": "2026-12-02T14:51:12+00:00"
+   "visto_em": "2026-12-02T14:52:47+00:00"
   },
   {
    "id": "951ddab7edd9",
@@ -17976,7 +18018,7 @@
    "faixa": "baixo",
    "metodo": "Triagem automática por palavras-chave; não substitui a análise da matriz da seção 8.",
    "primeira_vez_em": "2026-12-02T14:25:46+00:00",
-   "visto_em": "2026-12-02T14:51:12+00:00"
+   "visto_em": "2026-12-02T14:52:47+00:00"
   },
   {
    "id": "30def036a3d1",
@@ -18003,7 +18045,7 @@
    "faixa": "baixo",
    "metodo": "Triagem automática por palavras-chave; não substitui a análise da matriz da seção 8.",
    "primeira_vez_em": "2026-12-02T14:25:46+00:00",
-   "visto_em": "2026-12-02T14:51:12+00:00"
+   "visto_em": "2026-12-02T14:52:47+00:00"
   },
   {
    "id": "3f73ed83a227",
@@ -18034,7 +18076,7 @@
    "faixa": "baixo",
    "metodo": "Triagem automática por palavras-chave; não substitui a análise da matriz da seção 8.",
    "primeira_vez_em": "2026-12-02T14:25:46+00:00",
-   "visto_em": "2026-12-02T14:51:12+00:00"
+   "visto_em": "2026-12-02T14:52:47+00:00"
   },
   {
    "id": "230cde505802",
@@ -18063,7 +18105,7 @@
    "faixa": "baixo",
    "metodo": "Triagem automática por palavras-chave; não substitui a análise da matriz da seção 8.",
    "primeira_vez_em": "2026-12-02T14:29:10+00:00",
-   "visto_em": "2026-12-02T14:51:12+00:00"
+   "visto_em": "2026-12-02T14:52:47+00:00"
   },
   {
    "id": "ef4dae096faf",
@@ -18090,7 +18132,7 @@
    "faixa": "baixo",
    "metodo": "Triagem automática por palavras-chave; não substitui a análise da matriz da seção 8.",
    "primeira_vez_em": "2026-12-02T14:25:46+00:00",
-   "visto_em": "2026-12-02T14:51:12+00:00"
+   "visto_em": "2026-12-02T14:52:47+00:00"
   },
   {
    "id": "4ba2329d64a5",
@@ -18117,7 +18159,7 @@
    "faixa": "baixo",
    "metodo": "Triagem automática por palavras-chave; não substitui a análise da matriz da seção 8.",
    "primeira_vez_em": "2026-12-02T14:25:46+00:00",
-   "visto_em": "2026-12-02T14:51:12+00:00"
+   "visto_em": "2026-12-02T14:52:47+00:00"
   },
   {
    "id": "4b2874bc9dbb",
@@ -18144,7 +18186,7 @@
    "faixa": "baixo",
    "metodo": "Triagem automática por palavras-chave; não substitui a análise da matriz da seção 8.",
    "primeira_vez_em": "2026-12-02T14:25:46+00:00",
-   "visto_em": "2026-12-02T14:51:12+00:00"
+   "visto_em": "2026-12-02T14:52:47+00:00"
   },
   {
    "id": "f9eaeef2198e",
@@ -18173,7 +18215,7 @@
    "faixa": "baixo",
    "metodo": "Triagem automática por palavras-chave; não substitui a análise da matriz da seção 8.",
    "primeira_vez_em": "2026-12-02T14:25:46+00:00",
-   "visto_em": "2026-12-02T14:51:12+00:00"
+   "visto_em": "2026-12-02T14:52:47+00:00"
   },
   {
    "id": "31571665e122",
@@ -18202,7 +18244,7 @@
    "faixa": "baixo",
    "metodo": "Triagem automática por palavras-chave; não substitui a análise da matriz da seção 8.",
    "primeira_vez_em": "2026-12-02T14:25:46+00:00",
-   "visto_em": "2026-12-02T14:51:12+00:00"
+   "visto_em": "2026-12-02T14:52:47+00:00"
   },
   {
    "id": "064818fd18b0",
@@ -18231,7 +18273,7 @@
    "faixa": "baixo",
    "metodo": "Triagem automática por palavras-chave; não substitui a análise da matriz da seção 8.",
    "primeira_vez_em": "2026-12-02T14:25:46+00:00",
-   "visto_em": "2026-12-02T14:51:12+00:00"
+   "visto_em": "2026-12-02T14:52:47+00:00"
   },
   {
    "id": "f3f9c35e1886",
@@ -18260,7 +18302,7 @@
    "faixa": "baixo",
    "metodo": "Triagem automática por palavras-chave; não substitui a análise da matriz da seção 8.",
    "primeira_vez_em": "2026-12-02T14:25:46+00:00",
-   "visto_em": "2026-12-02T14:51:12+00:00"
+   "visto_em": "2026-12-02T14:52:47+00:00"
   },
   {
    "id": "1a4b5d0c3f52",
@@ -18289,7 +18331,7 @@
    "faixa": "baixo",
    "metodo": "Triagem automática por palavras-chave; não substitui a análise da matriz da seção 8.",
    "primeira_vez_em": "2026-12-02T14:25:46+00:00",
-   "visto_em": "2026-12-02T14:51:12+00:00"
+   "visto_em": "2026-12-02T14:52:47+00:00"
   },
   {
    "id": "c7e96818ad55",
@@ -18322,7 +18364,7 @@
    "faixa": "baixo",
    "metodo": "Triagem automática por palavras-chave; não substitui a análise da matriz da seção 8.",
    "primeira_vez_em": "2026-12-02T14:25:46+00:00",
-   "visto_em": "2026-12-02T14:51:12+00:00"
+   "visto_em": "2026-12-02T14:52:47+00:00"
   },
   {
    "id": "662dd3bbf23f",
@@ -18349,7 +18391,7 @@
    "faixa": "baixo",
    "metodo": "Triagem automática por palavras-chave; não substitui a análise da matriz da seção 8.",
    "primeira_vez_em": "2026-12-02T14:25:46+00:00",
-   "visto_em": "2026-12-02T14:51:12+00:00"
+   "visto_em": "2026-12-02T14:52:47+00:00"
   },
   {
    "id": "b3b46a8933f3",
@@ -18384,7 +18426,7 @@
    "faixa": "baixo",
    "metodo": "Triagem automática por palavras-chave; não substitui a análise da matriz da seção 8.",
    "primeira_vez_em": "2026-12-02T14:25:46+00:00",
-   "visto_em": "2026-12-02T14:51:12+00:00"
+   "visto_em": "2026-12-02T14:52:47+00:00"
   },
   {
    "id": "8b82e0448bdd",
@@ -18413,7 +18455,7 @@
    "faixa": "baixo",
    "metodo": "Triagem automática por palavras-chave; não substitui a análise da matriz da seção 8.",
    "primeira_vez_em": "2026-12-02T14:25:46+00:00",
-   "visto_em": "2026-12-02T14:51:12+00:00"
+   "visto_em": "2026-12-02T14:52:47+00:00"
   },
   {
    "id": "57cb68fb01a5",
@@ -18440,7 +18482,7 @@
    "faixa": "baixo",
    "metodo": "Triagem automática por palavras-chave; não substitui a análise da matriz da seção 8.",
    "primeira_vez_em": "2026-12-02T14:25:46+00:00",
-   "visto_em": "2026-12-02T14:51:12+00:00"
+   "visto_em": "2026-12-02T14:52:47+00:00"
   }
  ]
 }

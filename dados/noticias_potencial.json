@@ -1,5 +1,5 @@
 {
- "atualizado_em": "2026-12-02T14:51:12+00:00",
+ "atualizado_em": "2026-12-02T14:52:47+00:00",
  "janela_dias": 7,
  "fontes": [
   {
@@ -15,12 +15,12 @@
   {
    "nome": "Google Notícias · problemas no RJ",
    "url": "https://news.google.com/rss/search?q=%22Rio%20de%20Janeiro%22%20%28den%C3%BAncia%20OR%20golpe%20OR%20v%C3%ADtimas%20OR%20%22falta%20de%22%20OR%20abuso%20OR%20irregular%20OR%20fiscaliza%C3%A7%C3%A3o%20OR%20protesto%29%20when%3A2d&hl=pt-BR&gl=BR&ceid=BR:pt-419",
-   "itens_lidos": 100
+   "itens_lidos": 94
   },
   {
    "nome": "Google Notícias · Alerj e leis",
    "url": "https://news.google.com/rss/search?q=%28Alerj%20OR%20%22lei%20estadual%22%20OR%20%22projeto%20de%20lei%22%29%20Rio%20when%3A3d&hl=pt-BR&gl=BR&ceid=BR:pt-419",
-   "itens_lidos": 39
+   "itens_lidos": 43
   },
   {
    "nome": "Google Notícias · Rio (seção)",
@@ -50,12 +50,12 @@
   {
    "nome": "X (Twitter) · em alta no Rio",
    "url": "https://trends24.in/brazil/rio-de-janeiro/",
-   "itens_lidos": 0
+   "itens_lidos": 30
   },
   {
    "nome": "X (Twitter) · em alta no Rio (getdaytrends)",
    "url": "https://getdaytrends.com/brazil/rio-de-janeiro/",
-   "itens_lidos": 30
+   "itens_lidos": 0
   }
  ],
  "aviso": "Triagem automática. Competência e semelhança na ALERJ são indicações preliminares; confirme antes de protocolar.",
@@ -135,7 +135,7 @@
    "faixa": "alto",
    "metodo": "Triagem automática por palavras-chave; não substitui a análise da matriz da seção 8.",
    "primeira_vez_em": "2026-12-02T14:25:46+00:00",
-   "visto_em": "2026-12-02T14:51:12+00:00"
+   "visto_em": "2026-12-02T14:52:47+00:00"
   },
   {
    "id": "b93aec9a79f0",
@@ -210,7 +210,7 @@
    "faixa": "alto",
    "metodo": "Triagem automática por palavras-chave; não substitui a análise da matriz da seção 8.",
    "primeira_vez_em": "2026-12-02T14:25:46+00:00",
-   "visto_em": "2026-12-02T14:51:12+00:00"
+   "visto_em": "2026-12-02T14:52:47+00:00"
   },
   {
    "id": "1391a6346ed0",
@@ -223,7 +223,6 @@
     "Agenda do Poder",
     "G1 Rio",
     "Jornal Correio do Brasil",
-    "Povo na Rua",
     "Super Rádio Tupi"
    ],
    "n_veiculos": 6,
@@ -237,11 +236,6 @@
      "titulo": "Operação no Rio mira a golpe da ‘falsa ajuda’ em caixas eletrônicos e busca 4 foragidos",
      "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTFByaGhyc0VpeTd4WXRENzRTMUtabTFoOTZpYkUza284djlpcHUxcTFGbjlyQnRlUHJJYVIwdExDOHJuREdDUEtZTkhEaG5GWTVWSjFSQ1hJTVUycjQ4ZFllVWhVTzBQTHFvVkZFbmY3ekdCSTlS?oc=5",
      "veiculo": "Agenda do Poder"
-    },
-    {
-     "titulo": "Golpe da falsa ajuda em caixas no Rio mira idosos e tem 4 foragid",
-     "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNNTN1X0JJU05UNTRpU211ZUpmWFphZDV6ZmJ5bjVaa2otc3hpOExETUpYSEVqd2NUckQ5UGp6Z3VVUGFaSEhsX3BwNzZUR09XbDZsVUlBT284aHpZNGkzTXR4RERsck5BSExNR1loQ3BPOURKazg2N0NjeDFSNVc4eENCODltdw?oc=5",
-     "veiculo": "Povo na Rua"
     },
     {
      "titulo": "Polícia procura 4 foragidos por golpe da ‘falsa ajuda’ contra idosos em caixas eletrônicos",
@@ -279,7 +273,7 @@
    "faixa": "alto",
    "metodo": "Triagem automática por palavras-chave; não substitui a análise da matriz da seção 8.",
    "primeira_vez_em": "2026-12-02T14:25:46+00:00",
-   "visto_em": "2026-12-02T14:51:12+00:00"
+   "visto_em": "2026-12-02T14:52:47+00:00"
   },
   {
    "id": "a8b5075147a5",
@@ -334,7 +328,7 @@
    "faixa": "alto",
    "metodo": "Triagem automática por palavras-chave; não substitui a análise da matriz da seção 8.",
    "primeira_vez_em": "2026-12-02T14:25:46+00:00",
-   "visto_em": "2026-12-02T14:51:12+00:00"
+   "visto_em": "2026-12-02T14:52:47+00:00"
   },
   {
    "id": "a975e7f1df57",
@@ -396,7 +390,7 @@
    "faixa": "alto",
    "metodo": "Triagem automática por palavras-chave; não substitui a análise da matriz da seção 8.",
    "primeira_vez_em": "2026-12-02T14:25:46+00:00",
-   "visto_em": "2026-12-02T14:51:12+00:00"
+   "visto_em": "2026-12-02T14:52:47+00:00"
   },
   {
    "id": "f8a8e46d5cb1",
@@ -447,7 +441,7 @@
    "faixa": "alto",
    "metodo": "Triagem automática por palavras-chave; não substitui a análise da matriz da seção 8.",
    "primeira_vez_em": "2026-12-02T14:25:46+00:00",
-   "visto_em": "2026-12-02T14:51:12+00:00"
+   "visto_em": "2026-12-02T14:52:47+00:00"
   },
   {
    "id": "e1489b44f6c8",
@@ -504,7 +498,7 @@
    "faixa": "alto",
    "metodo": "Triagem automática por palavras-chave; não substitui a análise da matriz da seção 8.",
    "primeira_vez_em": "2026-12-02T14:25:46+00:00",
-   "visto_em": "2026-12-02T14:51:12+00:00"
+   "visto_em": "2026-12-02T14:52:47+00:00"
   },
   {
    "id": "92017448f969",
@@ -572,7 +566,7 @@
    "faixa": "alto",
    "metodo": "Triagem automática por palavras-chave; não substitui a análise da matriz da seção 8.",
    "primeira_vez_em": "2026-12-02T14:25:46+00:00",
-   "visto_em": "2026-12-02T14:51:12+00:00"
+   "visto_em": "2026-12-02T14:52:47+00:00"
   },
   {
    "id": "e24697aca394",
@@ -614,7 +608,7 @@
    "faixa": "alto",
    "metodo": "Triagem automática por palavras-chave; não substitui a análise da matriz da seção 8.",
    "primeira_vez_em": "2026-12-02T14:49:09+00:00",
-   "visto_em": "2026-12-02T14:51:12+00:00"
+   "visto_em": "2026-12-02T14:52:47+00:00"
   },
   {
    "id": "4f0ce08ee796",
@@ -622,31 +616,18 @@
    "link": "https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/mp-denuncia-lutador-de-jiu-jitsu-por-tentativa-de-feminicidio",
    "veiculo": "Agência Brasil",
    "resumo": "O Ministério Público do Estado do Rio de Janeiro, denunciou à Justiça o lutador de jiu-jítsu Lucas Portela Fontana Gomes, de 32 anos, por duas tentativas de feminicídio e pelos crimes de violação de domicílio, ameaça e resistência. Os ataques às mulheres ocorreram na madrugada do dia 5 de novembro, em um prédio na Tijuca , zona norte do Rio, onde o agressor também residia. Notícias relacionadas: A",
-   "publicado_em": "2026-12-02T10:55:16+00:00",
+   "publicado_em": "2026-12-02T10:30:00+00:00",
    "veiculos": [
-    "Agência Brasil",
-    "O Tempo"
+    "Agência Brasil"
    ],
    "n_veiculos": 2,
-   "outras_materias": [
-    {
-     "titulo": "MP denuncia lutador de jiu-jítsu por tentativa de feminicídio",
-     "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPbEVfSGdHZ1JrcENNanU1ZjRxbGkwWlpJdXZzdDloTkRGNjJnTzNTc2tGSGVwdGxtM0pXTzRBTEstaFlNamFfdGZDa052R2hRYkhVNF9NYy1SaFdzVnJZclAxWldJWjVBYTRtaXVRV1NpZlNOVE8yT28tXzM0bEpyNURuay1uYXRqcnZhakNnbXlYb0VCN1RVQ3hEQWN6eWhxR1JoRkdqd1NuTlQ4WXlLWEZtdC00Rnc?oc=5",
-     "veiculo": "Agência Brasil"
-    },
-    {
-     "titulo": "Lutador de jiu-jítsu é denunciado por tentativas de feminicídio no Rio",
-     "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQMkFHTTBVLWlGay1FbzZfUGNUWU9BWU9TZTFFa0FUdllyRUJVamJ6RDh3STFfcHY5czVkVl80WjF5LVk1VVVmMVY5LWk2N3JpUU0tRVJkUjRJZG9JX2FLSVhVZ2gySmV0dkc0UnJaRlQzaFp1VVZKOE5OenBwQVltZ1R2eWZPTkItM1RxMS1QZGNxVU5YaUY2dGpUWkJhSnczWEdlRno1Y1BuOUxmRUIzWDFEZWp4VFJX?oc=5",
-     "veiculo": "O Tempo"
-    }
-   ],
+   "outras_materias": [],
    "em_alta": [],
    "rj": true,
    "referencias_rj": [
     "Rio de Janeiro",
     "Zona Norte",
     "estado do Rio",
-    "no Rio",
     "do Rio",
     "Tijuca"
    ],
@@ -672,7 +653,7 @@
    "faixa": "médio",
    "metodo": "Triagem automática por palavras-chave; não substitui a análise da matriz da seção 8.",
    "primeira_vez_em": "2026-12-02T14:25:46+00:00",
-   "visto_em": "2026-12-02T14:51:12+00:00"
+   "visto_em": "2026-12-02T14:52:47+00:00"
   },
   {
    "id": "3b1fcb80979c",
@@ -726,7 +707,7 @@
    "faixa": "médio",
    "metodo": "Triagem automática por palavras-chave; não substitui a análise da matriz da seção 8.",
    "primeira_vez_em": "2026-12-02T14:25:46+00:00",
-   "visto_em": "2026-12-02T14:51:12+00:00"
+   "visto_em": "2026-12-02T14:52:47+00:00"
   },
   {
    "id": "77f93fc84277",
@@ -768,7 +749,7 @@
    "faixa": "médio",
    "metodo": "Triagem automática por palavras-chave; não substitui a análise da matriz da seção 8.",
    "primeira_vez_em": "2026-12-02T14:25:46+00:00",
-   "visto_em": "2026-12-02T14:51:12+00:00"
+   "visto_em": "2026-12-02T14:52:47+00:00"
   },
   {
    "id": "f398f512a11d",
@@ -831,7 +812,7 @@
    "faixa": "médio",
    "metodo": "Triagem automática por palavras-chave; não substitui a análise da matriz da seção 8.",
    "primeira_vez_em": "2026-12-02T14:25:46+00:00",
-   "visto_em": "2026-12-02T14:51:12+00:00"
+   "visto_em": "2026-12-02T14:52:47+00:00"
   },
   {
    "id": "568c87f4d4ad",
@@ -875,7 +856,7 @@
    "faixa": "médio",
    "metodo": "Triagem automática por palavras-chave; não substitui a análise da matriz da seção 8.",
    "primeira_vez_em": "2026-12-02T14:25:46+00:00",
-   "visto_em": "2026-12-02T14:51:12+00:00"
+   "visto_em": "2026-12-02T14:52:47+00:00"
   },
   {
    "id": "caf389b21cd6",
@@ -925,7 +906,7 @@
    "faixa": "médio",
    "metodo": "Triagem automática por palavras-chave; não substitui a análise da matriz da seção 8.",
    "primeira_vez_em": "2026-12-02T14:25:46+00:00",
-   "visto_em": "2026-12-02T14:51:12+00:00"
+   "visto_em": "2026-12-02T14:52:47+00:00"
   },
   {
    "id": "b7f7c0100f02",
@@ -1018,7 +999,7 @@
    "faixa": "médio",
    "metodo": "Triagem automática por palavras-chave; não substitui a análise da matriz da seção 8.",
    "primeira_vez_em": "2026-12-02T14:25:46+00:00",
-   "visto_em": "2026-12-02T14:51:12+00:00"
+   "visto_em": "2026-12-02T14:52:47+00:00"
   },
   {
    "id": "cbea48484c90",
@@ -1060,7 +1041,7 @@
    "faixa": "médio",
    "metodo": "Triagem automática por palavras-chave; não substitui a análise da matriz da seção 8.",
    "primeira_vez_em": "2026-12-02T14:25:46+00:00",
-   "visto_em": "2026-12-02T14:51:12+00:00"
+   "visto_em": "2026-12-02T14:52:47+00:00"
   },
   {
    "id": "731984ca6c57",
@@ -1105,7 +1086,7 @@
    "faixa": "médio",
    "metodo": "Triagem automática por palavras-chave; não substitui a análise da matriz da seção 8.",
    "primeira_vez_em": "2026-12-02T14:25:46+00:00",
-   "visto_em": "2026-12-02T14:51:12+00:00"
+   "visto_em": "2026-12-02T14:52:47+00:00"
   },
   {
    "id": "15f2836a1315",
@@ -1148,7 +1129,7 @@
    "faixa": "médio",
    "metodo": "Triagem automática por palavras-chave; não substitui a análise da matriz da seção 8.",
    "primeira_vez_em": "2026-12-02T14:25:46+00:00",
-   "visto_em": "2026-12-02T14:51:12+00:00"
+   "visto_em": "2026-12-02T14:52:47+00:00"
   },
   {
    "id": "3563e0d0d5e4",
@@ -1197,7 +1178,7 @@
    "faixa": "médio",
    "metodo": "Triagem automática por palavras-chave; não substitui a análise da matriz da seção 8.",
    "primeira_vez_em": "2026-12-02T14:25:46+00:00",
-   "visto_em": "2026-12-02T14:51:12+00:00"
+   "visto_em": "2026-12-02T14:52:47+00:00"
   },
   {
    "id": "3d228ca64d8c",
@@ -1249,7 +1230,7 @@
    "faixa": "médio",
    "metodo": "Triagem automática por palavras-chave; não substitui a análise da matriz da seção 8.",
    "primeira_vez_em": "2026-12-02T14:25:46+00:00",
-   "visto_em": "2026-12-02T14:51:12+00:00"
+   "visto_em": "2026-12-02T14:52:47+00:00"
   },
   {
    "id": "43ce43834333",
@@ -1305,7 +1286,7 @@
    "faixa": "médio",
    "metodo": "Triagem automática por palavras-chave; não substitui a análise da matriz da seção 8.",
    "primeira_vez_em": "2026-12-02T14:25:46+00:00",
-   "visto_em": "2026-12-02T14:51:12+00:00"
+   "visto_em": "2026-12-02T14:52:47+00:00"
   },
   {
    "id": "2d4da1d75c88",
@@ -1354,7 +1335,7 @@
    "faixa": "médio",
    "metodo": "Triagem automática por palavras-chave; não substitui a análise da matriz da seção 8.",
    "primeira_vez_em": "2026-12-02T14:25:46+00:00",
-   "visto_em": "2026-12-02T14:51:12+00:00"
+   "visto_em": "2026-12-02T14:52:47+00:00"
   },
   {
    "id": "070af93291e7",
@@ -1399,7 +1380,7 @@
    "faixa": "médio",
    "metodo": "Triagem automática por palavras-chave; não substitui a análise da matriz da seção 8.",
    "primeira_vez_em": "2026-12-02T14:25:46+00:00",
-   "visto_em": "2026-12-02T14:51:12+00:00"
+   "visto_em": "2026-12-02T14:52:47+00:00"
   },
   {
    "id": "547eeae1c8c4",
@@ -1446,7 +1427,7 @@
    "faixa": "médio",
    "metodo": "Triagem automática por palavras-chave; não substitui a análise da matriz da seção 8.",
    "primeira_vez_em": "2026-12-02T14:51:12+00:00",
-   "visto_em": "2026-12-02T14:51:12+00:00"
+   "visto_em": "2026-12-02T14:52:47+00:00"
   },
   {
    "id": "93a28853c6ef",
@@ -1492,7 +1473,7 @@
    "faixa": "médio",
    "metodo": "Triagem automática por palavras-chave; não substitui a análise da matriz da seção 8.",
    "primeira_vez_em": "2026-12-02T14:25:46+00:00",
-   "visto_em": "2026-12-02T14:51:12+00:00"
+   "visto_em": "2026-12-02T14:52:47+00:00"
   },
   {
    "id": "a24feae0b3d1",
@@ -1531,7 +1512,7 @@
    "faixa": "médio",
    "metodo": "Triagem automática por palavras-chave; não substitui a análise da matriz da seção 8.",
    "primeira_vez_em": "2026-12-02T14:49:09+00:00",
-   "visto_em": "2026-12-02T14:51:12+00:00"
+   "visto_em": "2026-12-02T14:52:47+00:00"
   },
   {
    "id": "b5cd4e555aa1",
@@ -1571,7 +1552,7 @@
    "faixa": "médio",
    "metodo": "Triagem automática por palavras-chave; não substitui a análise da matriz da seção 8.",
    "primeira_vez_em": "2026-12-02T14:25:46+00:00",
-   "visto_em": "2026-12-02T14:51:12+00:00"
+   "visto_em": "2026-12-02T14:52:47+00:00"
   },
   {
    "id": "c382cd627740",
@@ -1609,7 +1590,7 @@
    "faixa": "médio",
    "metodo": "Triagem automática por palavras-chave; não substitui a análise da matriz da seção 8.",
    "primeira_vez_em": "2026-12-02T14:25:46+00:00",
-   "visto_em": "2026-12-02T14:51:12+00:00"
+   "visto_em": "2026-12-02T14:52:47+00:00"
   },
   {
    "id": "736a0076209d",
@@ -1647,7 +1628,7 @@
    "faixa": "médio",
    "metodo": "Triagem automática por palavras-chave; não substitui a análise da matriz da seção 8.",
    "primeira_vez_em": "2026-12-02T14:25:46+00:00",
-   "visto_em": "2026-12-02T14:51:12+00:00"
+   "visto_em": "2026-12-02T14:52:47+00:00"
   },
   {
    "id": "e3399c96737c",
@@ -1685,7 +1666,7 @@
    "faixa": "médio",
    "metodo": "Triagem automática por palavras-chave; não substitui a análise da matriz da seção 8.",
    "primeira_vez_em": "2026-12-02T14:25:46+00:00",
-   "visto_em": "2026-12-02T14:51:12+00:00"
+   "visto_em": "2026-12-02T14:52:47+00:00"
   },
   {
    "id": "93ac983d01ca",
@@ -1723,7 +1704,7 @@
    "faixa": "médio",
    "metodo": "Triagem automática por palavras-chave; não substitui a análise da matriz da seção 8.",
    "primeira_vez_em": "2026-12-02T14:29:10+00:00",
-   "visto_em": "2026-12-02T14:51:12+00:00"
+   "visto_em": "2026-12-02T14:52:47+00:00"
   },
   {
    "id": "57cc25fd3fe1",
@@ -1764,7 +1745,7 @@
    "faixa": "médio",
    "metodo": "Triagem automática por palavras-chave; não substitui a análise da matriz da seção 8.",
    "primeira_vez_em": "2026-12-02T14:25:46+00:00",
-   "visto_em": "2026-12-02T14:51:12+00:00"
+   "visto_em": "2026-12-02T14:52:47+00:00"
   },
   {
    "id": "8f05d7427383",
@@ -1802,7 +1783,7 @@
    "faixa": "médio",
    "metodo": "Triagem automática por palavras-chave; não substitui a análise da matriz da seção 8.",
    "primeira_vez_em": "2026-12-02T14:25:46+00:00",
-   "visto_em": "2026-12-02T14:51:12+00:00"
+   "visto_em": "2026-12-02T14:52:47+00:00"
   },
   {
    "id": "064daa023818",
@@ -1848,7 +1829,7 @@
    "faixa": "médio",
    "metodo": "Triagem automática por palavras-chave; não substitui a análise da matriz da seção 8.",
    "primeira_vez_em": "2026-12-02T14:25:46+00:00",
-   "visto_em": "2026-12-02T14:51:12+00:00"
+   "visto_em": "2026-12-02T14:52:47+00:00"
   },
   {
    "id": "dd68bb177e0a",
@@ -1877,7 +1858,7 @@
    "faixa": "médio",
    "metodo": "Triagem automática por palavras-chave; não substitui a análise da matriz da seção 8.",
    "primeira_vez_em": "2026-12-02T14:29:10+00:00",
-   "visto_em": "2026-12-02T14:51:12+00:00"
+   "visto_em": "2026-12-02T14:52:47+00:00"
   },
   {
    "id": "d3053575756e",
@@ -1921,7 +1902,7 @@
    "faixa": "médio",
    "metodo": "Triagem automática por palavras-chave; não substitui a análise da matriz da seção 8.",
    "primeira_vez_em": "2026-12-02T14:25:46+00:00",
-   "visto_em": "2026-12-02T14:51:12+00:00"
+   "visto_em": "2026-12-02T14:52:47+00:00"
   },
   {
    "id": "f6c52677cc04",
@@ -1967,7 +1948,7 @@
    "faixa": "médio",
    "metodo": "Triagem automática por palavras-chave; não substitui a análise da matriz da seção 8.",
    "primeira_vez_em": "2026-12-02T14:25:46+00:00",
-   "visto_em": "2026-12-02T14:51:12+00:00"
+   "visto_em": "2026-12-02T14:52:47+00:00"
   },
   {
    "id": "c2b72d06a378",
@@ -2016,7 +1997,7 @@
    "faixa": "médio",
    "metodo": "Triagem automática por palavras-chave; não substitui a análise da matriz da seção 8.",
    "primeira_vez_em": "2026-12-02T14:25:46+00:00",
-   "visto_em": "2026-12-02T14:51:12+00:00"
+   "visto_em": "2026-12-02T14:52:47+00:00"
   },
   {
    "id": "807c46ac1245",
@@ -2061,7 +2042,7 @@
    "faixa": "médio",
    "metodo": "Triagem automática por palavras-chave; não substitui a análise da matriz da seção 8.",
    "primeira_vez_em": "2026-12-02T14:25:46+00:00",
-   "visto_em": "2026-12-02T14:51:12+00:00"
+   "visto_em": "2026-12-02T14:52:47+00:00"
   },
   {
    "id": "40481414f7ff",
@@ -2100,7 +2081,7 @@
    "faixa": "médio",
    "metodo": "Triagem automática por palavras-chave; não substitui a análise da matriz da seção 8.",
    "primeira_vez_em": "2026-12-02T14:25:46+00:00",
-   "visto_em": "2026-12-02T14:51:12+00:00"
+   "visto_em": "2026-12-02T14:52:47+00:00"
   },
   {
    "id": "005ed47f64a3",
@@ -2156,7 +2137,7 @@
    "faixa": "médio",
    "metodo": "Triagem automática por palavras-chave; não substitui a análise da matriz da seção 8.",
    "primeira_vez_em": "2026-12-02T14:25:46+00:00",
-   "visto_em": "2026-12-02T14:51:12+00:00"
+   "visto_em": "2026-12-02T14:52:47+00:00"
   },
   {
    "id": "3d3f43c8cae7",
@@ -2199,7 +2180,7 @@
    "faixa": "médio",
    "metodo": "Triagem automática por palavras-chave; não substitui a análise da matriz da seção 8.",
    "primeira_vez_em": "2026-12-02T14:25:46+00:00",
-   "visto_em": "2026-12-02T14:51:12+00:00"
+   "visto_em": "2026-12-02T14:52:47+00:00"
   },
   {
    "id": "4d2069c61c33",
@@ -2292,7 +2273,7 @@
    "faixa": "médio",
    "metodo": "Triagem automática por palavras-chave; não substitui a análise da matriz da seção 8.",
    "primeira_vez_em": "2026-12-02T14:25:46+00:00",
-   "visto_em": "2026-12-02T14:51:12+00:00"
+   "visto_em": "2026-12-02T14:52:47+00:00"
   },
   {
    "id": "5b47609b7eee",
@@ -2327,7 +2308,7 @@
    "faixa": "médio",
    "metodo": "Triagem automática por palavras-chave; não substitui a análise da matriz da seção 8.",
    "primeira_vez_em": "2026-12-02T14:29:10+00:00",
-   "visto_em": "2026-12-02T14:51:12+00:00"
+   "visto_em": "2026-12-02T14:52:47+00:00"
   },
   {
    "id": "0210b80de827",
@@ -2366,7 +2347,7 @@
    "faixa": "médio",
    "metodo": "Triagem automática por palavras-chave; não substitui a análise da matriz da seção 8.",
    "primeira_vez_em": "2026-12-02T14:25:46+00:00",
-   "visto_em": "2026-12-02T14:51:12+00:00"
+   "visto_em": "2026-12-02T14:52:47+00:00"
   },
   {
    "id": "c2d19b49ba3b",
@@ -2404,7 +2385,7 @@
    "faixa": "médio",
    "metodo": "Triagem automática por palavras-chave; não substitui a análise da matriz da seção 8.",
    "primeira_vez_em": "2026-12-02T14:25:46+00:00",
-   "visto_em": "2026-12-02T14:51:12+00:00"
+   "visto_em": "2026-12-02T14:52:47+00:00"
   },
   {
    "id": "789c1f982c7a",
@@ -2444,7 +2425,7 @@
    "faixa": "médio",
    "metodo": "Triagem automática por palavras-chave; não substitui a análise da matriz da seção 8.",
    "primeira_vez_em": "2026-12-02T14:25:46+00:00",
-   "visto_em": "2026-12-02T14:51:12+00:00"
+   "visto_em": "2026-12-02T14:52:47+00:00"
   }
  ]
 }
