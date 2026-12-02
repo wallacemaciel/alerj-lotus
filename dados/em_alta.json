@@ -1,8 +1,30 @@
 {
- "atualizado_em": "2026-12-02T14:25:46+00:00",
+ "atualizado_em": "2026-12-02T14:29:10+00:00",
  "fonte": "Google Trends (Brasil)",
  "total": 10,
  "assuntos": [
+  {
+   "termo": "br-153",
+   "trafego": "1000+",
+   "publicado_em": "2026-12-02T14:00:00+00:00",
+   "noticias": [
+    {
+     "titulo": "Moradoras de Panambi que iam a espetáculo do Cirque du Soleil em excursão morrem em acidente entre dois ônibus na BR-153 em SC",
+     "link": "https://g1.globo.com/rs/rio-grande-do-sul/noticia/2026/12/02/vitimas-rs-acidente-onibus-br-153-santa-catarina.ghtml",
+     "veiculo": "G1"
+    },
+    {
+     "titulo": "Três pessoas morrem em acidente envolvendo ônibus de empresa de turismo do RS em Santa Catarina",
+     "link": "https://gauchazh.clicrbs.com.br/transito/noticia/2026/12/tres-pessoas-morrem-em-acidente-entre-dois-onibus-na-br-153-em-santa-catarina-cmx5zwq2u00ir01h1v2u0mm7t.html",
+     "veiculo": "GZH"
+    },
+    {
+     "titulo": "Colisão entre dois ônibus deixa três mortos na BR-153 em Santa Catarina; um dos veículos seria da empresa gaúcha Park Tur",
+     "link": "https://www.terra.com.br/noticias/brasil/colisao-entre-dois-onibus-deixa-tres-mortos-na-br-153-em-santa-catarina-um-dos-veiculos-seria-da-empresa-gaucha-park-tur,3b325932383dfba11211d09f6f92d3149g2077e4.html",
+     "veiculo": "Terra"
+    }
+   ]
+  },
   {
    "termo": "anastasia potapova",
    "trafego": "200+",
@@ -27,7 +49,7 @@
   },
   {
    "termo": "ester expósito",
-   "trafego": "200+",
+   "trafego": "500+",
    "publicado_em": "2026-12-02T13:50:00+00:00",
    "noticias": [
     {
@@ -129,9 +151,9 @@
      "veiculo": "Agenda do Poder"
     },
     {
-     "titulo": "Mulher presa em Cabo Frio aplicou o 'Boa Noite Cinderela' em ao menos oito turistas estrangeiros no Rio",
-     "link": "https://extra.globo.com/rio/casos-de-policia/noticia/2026/12/mulher-presa-em-cabo-frio-aplicou-o-boa-noite-cinderela-em-ao-menos-oito-turistas-estrangeiros-no-rio.ghtml",
-     "veiculo": "Extra online"
+     "titulo": "Polícia prende mulher por aplicar 'Boa noite, Cinderela' em Cabo Frio",
+     "link": "https://g1.globo.com/rj/rio-de-janeiro/bom-dia-rio/video/policia-prende-mulher-por-aplicar-boa-noite-cinderela-em-cabo-frio-15299489.ghtml",
+     "veiculo": "G1"
     }
    ]
   },
@@ -198,28 +220,6 @@
      "titulo": "Filhos do presidente do STJ atuam na defesa do Master no próprio tribunal",
      "link": "https://diariodopoder.com.br/brasil-e-regioes/ttc-brasil/filhos-do-presidente-do-stj-atuam-na-defesa-do-master-no-proprio-tribunal",
      "veiculo": "Diário do Poder"
-    }
-   ]
-  },
-  {
-   "termo": "ponte serrada",
-   "trafego": "500+",
-   "publicado_em": "2026-12-02T13:20:00+00:00",
-   "noticias": [
-    {
-     "titulo": "Moradoras de Panambi que iam a espetáculo do Cirque du Soleil em excursão morrem em acidente entre dois ônibus na BR-153 em SC",
-     "link": "https://g1.globo.com/rs/rio-grande-do-sul/noticia/2026/12/02/vitimas-rs-acidente-onibus-br-153-santa-catarina.ghtml",
-     "veiculo": "G1"
-    },
-    {
-     "titulo": "Três pessoas morrem em acidente envolvendo ônibus de empresa de turismo do RS em Santa Catarina",
-     "link": "https://gauchazh.clicrbs.com.br/transito/noticia/2026/12/tres-pessoas-morrem-em-acidente-entre-dois-onibus-na-br-153-em-santa-catarina-cmx5zwq2u00ir01h1v2u0mm7t.html",
-     "veiculo": "GZH"
-    },
-    {
-     "titulo": "Colisão entre dois ônibus deixa três mortos na BR-153 em Santa Catarina; um dos veículos seria da empresa gaúcha Park Tur",
-     "link": "https://www.terra.com.br/noticias/brasil/colisao-entre-dois-onibus-deixa-tres-mortos-na-br-153-em-santa-catarina-um-dos-veiculos-seria-da-empresa-gaucha-park-tur,3b325932383dfba11211d09f6f92d3149g2077e4.html",
-     "veiculo": "Terra"
     }
    ]
   }

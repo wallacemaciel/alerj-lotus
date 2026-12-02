@@ -1,5 +1,5 @@
 {
- "atualizado_em": "2026-12-02T14:25:46+00:00",
+ "atualizado_em": "2026-12-02T14:29:10+00:00",
  "janela_dias": 7,
  "fontes": [
   {
@@ -15,7 +15,7 @@
   {
    "nome": "Google Notícias · problemas no RJ",
    "url": "https://news.google.com/rss/search?q=%22Rio%20de%20Janeiro%22%20%28den%C3%BAncia%20OR%20golpe%20OR%20v%C3%ADtimas%20OR%20%22falta%20de%22%20OR%20abuso%20OR%20irregular%20OR%20fiscaliza%C3%A7%C3%A3o%20OR%20protesto%29%20when%3A2d&hl=pt-BR&gl=BR&ceid=BR:pt-419",
-   "itens_lidos": 95
+   "itens_lidos": 96
   },
   {
    "nome": "Google Notícias · Alerj e leis",
@@ -25,7 +25,7 @@
   {
    "nome": "Google Notícias · Rio (seção)",
    "url": "https://news.google.com/rss/headlines/section/geo/Rio%20de%20Janeiro?hl=pt-BR&gl=BR&ceid=BR:pt-419",
-   "itens_lidos": 0
+   "itens_lidos": 70
   },
   {
    "nome": "Google Notícias · Brasil (destaques)",
@@ -49,7 +49,7 @@
   }
  ],
  "aviso": "Triagem automática. Competência e semelhança na ALERJ são indicações preliminares; confirme antes de protocolar.",
- "total": 39,
+ "total": 44,
  "noticias": [
   {
    "id": "b93aec9a79f0",
@@ -67,6 +67,11 @@
    ],
    "n_veiculos": 5,
    "outras_materias": [
+    {
+     "titulo": "Polícia investiga caso de adolescentes vítimas de violência sexual no Complexo do Alemão",
+     "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPTUxxdE1lOHVvajltVlZSZjhaVXQtWWItYmhFWWVQRVZSWXNWTnV3aTlSbzM2aFRKNF9lMENIbm04XzhhaFBOZng4aDhEczF5R2xQVlk5ZWt3MU1lZWFuSDZETFJiRTNldWNDckdXUk5BNWVHV195eUhOWlFEbldDdnN5Z1gzN3dwaWlOLWk4RFdBR1hYRHZxV2tQMXZrYmZXMTh5dGc5SjJxN0hWT2FuN0o3VDBLb2FJUGVNWjVvWFV0ZXZwUHpuaEJQRjBFQURteXdR?oc=5",
+     "veiculo": "R7"
+    },
     {
      "titulo": "Polícia investiga abuso sexual contra adolescentes mineiras no Complexo do Alemão",
      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNZ2lQSE5OeVpDUXhqRy14aWFWTXhfbW5TdXBpaHdVY0NHQmVVOXNyWmpBUzRxTW1RQ190eWg0b2xGRVdFNzN1YzA1STU1X29vNXdzbG51eFI1SjJWN3lrMjhqZEtqQjY3SnJNeUFaMzhBZkxEOHlTcFZhX1U0LUJjWjVqcWFfWVFxSzd2VV9ncFpxcXFZNzNnSXdfTFVVV1VyUUVSWEpRcmxhTjNGdFU5U1N5YmzSAcMBQVVfeXFMTk16OW01TU9fYXlNclplNFlIb1RqcWZOV0Y3TmVDWVZNa1ZFdlNxQVYzdnpDaEl1VEFiUDhFWXB4NE9MVVR0QU1GRU84RGZWdXRlTTN3dlJfVVNwVm1mXzU0Q2djZ2lWNmM0NDFOQmg2UmVpTkdrdFpDbnBJbVhQbkR2T0hvbE12WVlKU2VhT3ltdW02eC13TF9wZlBCajEycFd3Nlc3Sm5LaFVTZzNYckd0cHVrYzVUZkN3ekY0cU1seEF3?oc=5",
@@ -119,7 +124,7 @@
    "faixa": "alto",
    "metodo": "Triagem automática por palavras-chave; não substitui a análise da matriz da seção 8.",
    "primeira_vez_em": "2026-12-02T14:25:46+00:00",
-   "visto_em": "2026-12-02T14:25:46+00:00"
+   "visto_em": "2026-12-02T14:29:10+00:00"
   },
   {
    "id": "1391a6346ed0",
@@ -188,7 +193,7 @@
    "faixa": "alto",
    "metodo": "Triagem automática por palavras-chave; não substitui a análise da matriz da seção 8.",
    "primeira_vez_em": "2026-12-02T14:25:46+00:00",
-   "visto_em": "2026-12-02T14:25:46+00:00"
+   "visto_em": "2026-12-02T14:29:10+00:00"
   },
   {
    "id": "70dcbd438118",
@@ -258,7 +263,7 @@
    "faixa": "alto",
    "metodo": "Triagem automática por palavras-chave; não substitui a análise da matriz da seção 8.",
    "primeira_vez_em": "2026-12-02T14:25:46+00:00",
-   "visto_em": "2026-12-02T14:25:46+00:00"
+   "visto_em": "2026-12-02T14:29:10+00:00"
   },
   {
    "id": "a8b5075147a5",
@@ -268,7 +273,6 @@
    "resumo": "Polícia prende mulher por aplicar 'Boa noite, Cinderela' em Cabo Frio B A Polícia Civil prendeu, na última segunda-feira (1º), Laryssa Ellen Santos de Oliveira, de 21 anos, investigada por dopar e roubar um turista inglês no Rio de Janeiro — no golpe conhecido como “Boa noite, Cinderela”. Laryssa era considerada foragida e foi localizada por agentes da Delegacia Especial de Apoio ao Turismo (Deat)",
    "publicado_em": "2026-12-02T13:40:00+00:00",
    "veiculos": [
-    "Extra online",
     "G1",
     "G1 Rio"
    ],
@@ -280,21 +284,22 @@
      "veiculo": "G1"
     },
     {
+     "titulo": "Polícia prende mulher por aplicar ‘Boa noite, Cinderela’ em estrangeiros no Rio; jovem mandou beijo ao chegar à delegacia",
+     "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPLWlSQmZMdkZJMktJLUhDZGpkYVZQNk1zR1NuZGxWVGh5OGNHVkhkeU5CSlgzMWN1bEZTbkt3N0tJNVlnVUo3bVpGWTNRMDlyVEgtdnRqSjhzY0xLMW1fT3pWMmczRkVqM0hqQUtwZXRIYW10MmtwakFnRlZvZmFmTXZWN0J1ZkN0VWludVl2MG0wMHMzeF9xYzk0QUVSNlZtekFMNGp3QVpSNXVHMUYtc3NxMnHSAcMBQVVfeXFMUHJTUkc4SVVvczRpNkJiRDRSMUdBaEE5T2FwNVRZQmU0UDAzZ1U4dTlXM2I4UlNYRXBnMlhVX0hPbHlqaG9INmp2NmpsT3RfSVAwMWN6UGZ6cmxjenVkNV9FMGthZWZTb1dFUmdiMkUtR2R3TTQ2WE9TcnRzVDMzRlZwTzNaVHRkOU5rVFJ3a2F3SGJFZk96ZGJPdFZlWVlJUHR6cG03UjRCNE5YMTRwZ1JULWlKZERfZ3NYam04NE1HQnNj?oc=5",
+     "veiculo": "G1"
+    },
+    {
      "titulo": "Polícia prende mulher por aplicar 'Boa noite, Cinderela' em Cabo Frio",
      "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxNTE9yeUE4cDBRSEIyRlY1ZGdmWWE5WFF1WnBreEMyM0s1UnNSTXJuNlF3RUZXVWtsNnk3dW05Y3FzbXNtS0lkOHd4NWJnRFRDSllKX3k5SW9ySVpEV2xBZkN5YU04bGczemZiOC1CUktUVHNkVkpPYXFWREpRU1FCaGRXSnRfWVN6d0dxNnBqNXY0Qzk1dlFPMDRMZ0t5R214b3RRSU5GdHpJUElyRTJNZE5MbmwwT1RHbmVZX1R5S3ZQQ3hwV0V4Z1ZDRDVBbXBKTHVTTWRWYUVWd1NEanFSMk1oMNIB4wFBVV95cUxNTE9yeUE4cDBRSEIyRlY1ZGdmWWE5WFF1WnBreEMyM0s1UnNSTXJuNlF3RUZXVWtsNnk3dW05Y3FzbXNtS0lkOHd4NWJnRFRDSllKX3k5SW9ySVpEV2xBZkN5YU04bGczemZiOC1CUktUVHNkVkpPYXFWREpRU1FCaGRXSnRfWVN6d0dxNnBqNXY0Qzk1dlFPMDRMZ0t5R214b3RRSU5GdHpJUElyRTJNZE5MbmwwT1RHbmVZX1R5S3ZQQ3hwV0V4Z1ZDRDVBbXBKTHVTTWRWYUVWd1NEanFSMk1oMA?oc=5",
      "veiculo": "G1"
     },
     {
-     "titulo": "Mulher presa em Cabo Frio aplicou o 'Boa Noite Cinderela' em ao menos oito turistas estrangeiros no Rio",
-     "link": "https://extra.globo.com/rio/casos-de-policia/noticia/2026/12/mulher-presa-em-cabo-frio-aplicou-o-boa-noite-cinderela-em-ao-menos-oito-turistas-estrangeiros-no-rio.ghtml",
-     "veiculo": "Extra online"
+     "titulo": "Polícia prende mulher por aplicar 'Boa noite, Cinderela' em Cabo Frio",
+     "link": "https://g1.globo.com/rj/rio-de-janeiro/bom-dia-rio/video/policia-prende-mulher-por-aplicar-boa-noite-cinderela-em-cabo-frio-15299489.ghtml",
+     "veiculo": "G1"
     }
    ],
    "em_alta": [
-    {
-     "termo": "beijo",
-     "trafego": "1000+"
-    },
     {
      "termo": "boa noite, cinderela",
      "trafego": "200+"
@@ -308,8 +313,8 @@
    ],
    "area": "Segurança pública",
    "outras_areas": [
-    "Cultura, esporte e turismo",
-    "Consumidor"
+    "Consumidor",
+    "Cultura, esporte e turismo"
    ],
    "palavras_da_area": [
     "polícia",
@@ -328,7 +333,7 @@
    "faixa": "alto",
    "metodo": "Triagem automática por palavras-chave; não substitui a análise da matriz da seção 8.",
    "primeira_vez_em": "2026-12-02T14:25:46+00:00",
-   "visto_em": "2026-12-02T14:25:46+00:00"
+   "visto_em": "2026-12-02T14:29:10+00:00"
   },
   {
    "id": "a975e7f1df57",
@@ -390,7 +395,7 @@
    "faixa": "alto",
    "metodo": "Triagem automática por palavras-chave; não substitui a análise da matriz da seção 8.",
    "primeira_vez_em": "2026-12-02T14:25:46+00:00",
-   "visto_em": "2026-12-02T14:25:46+00:00"
+   "visto_em": "2026-12-02T14:29:10+00:00"
   },
   {
    "id": "f8a8e46d5cb1",
@@ -441,7 +446,64 @@
    "faixa": "alto",
    "metodo": "Triagem automática por palavras-chave; não substitui a análise da matriz da seção 8.",
    "primeira_vez_em": "2026-12-02T14:25:46+00:00",
-   "visto_em": "2026-12-02T14:25:46+00:00"
+   "visto_em": "2026-12-02T14:29:10+00:00"
+  },
+  {
+   "id": "e1489b44f6c8",
+   "titulo": "Professor espancado no Centro do Rio sai de coma, dizem amigos: 'Começando a interagir'",
+   "link": "https://g1.globo.com/rj/rio-de-janeiro/noticia/2026/12/01/professor-espancado-no-centro-do-rio-estado-de-saude.ghtml",
+   "veiculo": "G1 Rio",
+   "resumo": "Professor espancado após defender mulher foi perseguido 11 segundos depois da PM deixar o Amigos do professor André Aires, que foi espancado no Centro depois de defender uma mulher vítima de violência, afirmam que ele saiu do coma e começou a interagir com as pessoas ao redor dele. André segue internado na Unidade de Tratamento Intensivo do Hospital Miguel Couto, na Gávea, com quadro de saúde está",
+   "publicado_em": "2026-12-01T19:57:04+00:00",
+   "veiculos": [
+    "G1",
+    "G1 Rio",
+    "UOL Notícias"
+   ],
+   "n_veiculos": 3,
+   "outras_materias": [
+    {
+     "titulo": "Professor espancado ao defender mulher no Rio sai de coma, dizem amigos",
+     "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNcmg4VUstWWNPc296ZDRCdktUOTJfdmNqREx3MUlTRVM5QjByMk51eGdDTkl5Z2ZyNTRHTE9QUHJWZ2V6NGp3NkpYbWYxWlEzWDNwZ2laZTN1Szg3Wk1EdUt3ZUdhdzcyMXBvN2VpN21HWWpZSkNmTHVaMFVpcnUxb0ZtV042SElyVUNyV250ZmtNYTY0NzNBYnBhRFFpajVqV1RFeDJMeVpEVzhJaVlfLWhoRjhRdlFsSXhtOEc3NzM4SWNFWFcxSFBQS1ZmcjFzUlNOdUdnbGF3RDVh?oc=5",
+     "veiculo": "UOL Notícias"
+    },
+    {
+     "titulo": "Professor espancado no Centro do Rio sai de coma, dizem amigos: 'Começando a interagir'",
+     "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPSUVzekZDdjBDaFNxNVctUmVhZERfX3JUQjNsd3p4WVNha3BlVXI2V3pGMGFZSlFSVVgyNUx0NTkxRS1vSG5KVDRjTlhXMDRSWjZ2N1BPR0duZGU3N3ExUkVjbkNidW9yV1ZZUElVRkwzQTR2MmpkQTB6bzRYSVRpXy0tMFBKOU00cHZ2RzVPU2VFSzV6U3A0VjY5QWdhTWs3VnNoMm4wUFdSSk1PcEhocnJKT0l5TGvSAcYBQVVfeXFMTjVCM1ZGTF9ZMHZ4emxCLXVacEpQRnN2UGdoQ2d2UE9lMEktNDlQUE9QdTY4emxoY3FuRDI3WDBlUDRZckEyWFJvdUJ3X2lmSWMwMjFscHRvelN1S3h2YmtiMFg1NWUxQTJELVRoZEJkSnlzVnAyTUFYSWxfRWppb0d2ZWhhQkpqY2g0bkd5MHhSNS1EZE5aTlp1WGFxNjBDdl9fQVRWNXU0TkVPUkFDdzJoTHpSNEVMal9hT0Q0bGN5YlAxS3ZR?oc=5",
+     "veiculo": "G1"
+    }
+   ],
+   "em_alta": [],
+   "rj": true,
+   "referencias_rj": [
+    "no Rio",
+    "do Rio",
+    "Centro do Rio"
+   ],
+   "area": "Saúde",
+   "outras_areas": [
+    "Educação",
+    "Segurança pública"
+   ],
+   "palavras_da_area": [
+    "hospital",
+    "saúde"
+   ],
+   "sinais_de_problema": [
+    "vítima",
+    "violência"
+   ],
+   "competencia_provavel": {
+    "tipo": "Concorrente e comum",
+    "fundamento": "CF art. 24, XII (defesa da saúde) e art. 23, II",
+    "alerta": "Criar atribuição ou estrutura na Secretaria de Saúde esbarra na iniciativa do Governador (CF art. 61, § 1º, II, por simetria); o Tema 917 do STF admite lei parlamentar que gere despesa sem mexer na estrutura dos órgãos."
+   },
+   "alerj_semelhantes": [],
+   "potencial": 7.2,
+   "faixa": "alto",
+   "metodo": "Triagem automática por palavras-chave; não substitui a análise da matriz da seção 8.",
+   "primeira_vez_em": "2026-12-02T14:25:46+00:00",
+   "visto_em": "2026-12-02T14:29:10+00:00"
   },
   {
    "id": "92017448f969",
@@ -504,7 +566,7 @@
    "faixa": "alto",
    "metodo": "Triagem automática por palavras-chave; não substitui a análise da matriz da seção 8.",
    "primeira_vez_em": "2026-12-02T14:25:46+00:00",
-   "visto_em": "2026-12-02T14:25:46+00:00"
+   "visto_em": "2026-12-02T14:29:10+00:00"
   },
   {
    "id": "4f0ce08ee796",
@@ -556,7 +618,7 @@
    "faixa": "médio",
    "metodo": "Triagem automática por palavras-chave; não substitui a análise da matriz da seção 8.",
    "primeira_vez_em": "2026-12-02T14:25:46+00:00",
-   "visto_em": "2026-12-02T14:25:46+00:00"
+   "visto_em": "2026-12-02T14:29:10+00:00"
   },
   {
    "id": "3b1fcb80979c",
@@ -571,6 +633,11 @@
    ],
    "n_veiculos": 2,
    "outras_materias": [
+    {
+     "titulo": "Ciclista morre após ser atropelada por ônibus no Leblon, na Zona Sul do Rio",
+     "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQanRjSGEtTlNGeV9JdzE0azRHTDhpaXB4UkszT2REV1FqTnBEZjRlcFFDdUdqbmFqSlBkODRtdHBaMGVnRnJCSkFtRWw4dzJVdk95U2ZvQmdKWlN4Sk9XMjgwaVZWUVNqTXZoRFJ2d2NOYndTc250Q3AxVHVnSmlUckZHaWpKSDhEQ2FsTkRSSy16QmIxU0FrdHViRll1anpsNU9tWlF1TTFrRGpCQVVkVkY4ZWJkR3lIY0lmR1VoLTdreEl6Z19xeGN6N2NxaTByaDdXd9IB4wFBVV95cUxPTURpMHY2V0l6QmpzcGN4aVM2SHhPeEpsT1FPUGdhUUFZYld3cnZ3LUp5dlU5YWF6TWJDVnQwY2NGMXlLcFZGNGw4SE1zRlNKQVFLODktWjBGaGh3QkVXRDFUSTBJOG9rUUV3S0lmbHFuc2hsblRyZlR6RXkydjNoS29pckVFOGw5MnNCRnpwcmRPdnZLLW5rVnNDZWhNdGJaMU9EQkc3OFBnbGtvVERDSGh4VlpnRGNfcDlZMVhPUi1jbGptV0tRM1R5dEYtNC1sbE9PbnVCdldLaVJGZlRYNE9IRQ?oc=5",
+     "veiculo": "G1"
+    },
     {
      "titulo": "Ciclista morre após ser atropelada por ônibus no Leblon, na Zona Sul do Rio",
      "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQanRjSGEtTlNGeV9JdzE0azRHTDhpaXB4UkszT2REV1FqTnBEZjRlcFFDdUdqbmFqSlBkODRtdHBaMGVnRnJCSkFtRWw4dzJVdk95U2ZvQmdKWlN4Sk9XMjgwaVZWUVNqTXZoRFJ2d2NOYndTc250Q3AxVHVnSmlUckZHaWpKSDhEQ2FsTkRSSy16QmIxU0FrdHViRll1anpsNU9tWlF1TTFrRGpCQVVkVkY4ZWJkR3lIY0lmR1VoLTdreEl6Z19xeGN6N2NxaTByaDdXd9IB4wFBVV95cUxPTURpMHY2V0l6QmpzcGN4aVM2SHhPeEpsT1FPUGdhUUFZYld3cnZ3LUp5dlU5YWF6TWJDVnQwY2NGMXlLcFZGNGw4SE1zRlNKQVFLODktWjBGaGh3QkVXRDFUSTBJOG9rUUV3S0lmbHFuc2hsblRyZlR6RXkydjNoS29pckVFOGw5MnNCRnpwcmRPdnZLLW5rVnNDZWhNdGJaMU9EQkc3OFBnbGtvVERDSGh4VlpnRGNfcDlZMVhPUi1jbGptV0tRM1R5dEYtNC1sbE9PbnVCdldLaVJGZlRYNE9IRQ?oc=5",
@@ -605,7 +672,7 @@
    "faixa": "médio",
    "metodo": "Triagem automática por palavras-chave; não substitui a análise da matriz da seção 8.",
    "primeira_vez_em": "2026-12-02T14:25:46+00:00",
-   "visto_em": "2026-12-02T14:25:46+00:00"
+   "visto_em": "2026-12-02T14:29:10+00:00"
   },
   {
    "id": "77f93fc84277",
@@ -647,7 +714,7 @@
    "faixa": "médio",
    "metodo": "Triagem automática por palavras-chave; não substitui a análise da matriz da seção 8.",
    "primeira_vez_em": "2026-12-02T14:25:46+00:00",
-   "visto_em": "2026-12-02T14:25:46+00:00"
+   "visto_em": "2026-12-02T14:29:10+00:00"
   },
   {
    "id": "f398f512a11d",
@@ -710,7 +777,7 @@
    "faixa": "médio",
    "metodo": "Triagem automática por palavras-chave; não substitui a análise da matriz da seção 8.",
    "primeira_vez_em": "2026-12-02T14:25:46+00:00",
-   "visto_em": "2026-12-02T14:25:46+00:00"
+   "visto_em": "2026-12-02T14:29:10+00:00"
   },
   {
    "id": "568c87f4d4ad",
@@ -754,7 +821,7 @@
    "faixa": "médio",
    "metodo": "Triagem automática por palavras-chave; não substitui a análise da matriz da seção 8.",
    "primeira_vez_em": "2026-12-02T14:25:46+00:00",
-   "visto_em": "2026-12-02T14:25:46+00:00"
+   "visto_em": "2026-12-02T14:29:10+00:00"
   },
   {
    "id": "caf389b21cd6",
@@ -804,7 +871,7 @@
    "faixa": "médio",
    "metodo": "Triagem automática por palavras-chave; não substitui a análise da matriz da seção 8.",
    "primeira_vez_em": "2026-12-02T14:25:46+00:00",
-   "visto_em": "2026-12-02T14:25:46+00:00"
+   "visto_em": "2026-12-02T14:29:10+00:00"
   },
   {
    "id": "b7f7c0100f02",
@@ -846,7 +913,7 @@
    "faixa": "médio",
    "metodo": "Triagem automática por palavras-chave; não substitui a análise da matriz da seção 8.",
    "primeira_vez_em": "2026-12-02T14:25:46+00:00",
-   "visto_em": "2026-12-02T14:25:46+00:00"
+   "visto_em": "2026-12-02T14:29:10+00:00"
   },
   {
    "id": "cbea48484c90",
@@ -888,7 +955,7 @@
    "faixa": "médio",
    "metodo": "Triagem automática por palavras-chave; não substitui a análise da matriz da seção 8.",
    "primeira_vez_em": "2026-12-02T14:25:46+00:00",
-   "visto_em": "2026-12-02T14:25:46+00:00"
+   "visto_em": "2026-12-02T14:29:10+00:00"
   },
   {
    "id": "731984ca6c57",
@@ -933,50 +1000,7 @@
    "faixa": "médio",
    "metodo": "Triagem automática por palavras-chave; não substitui a análise da matriz da seção 8.",
    "primeira_vez_em": "2026-12-02T14:25:46+00:00",
-   "visto_em": "2026-12-02T14:25:46+00:00"
-  },
-  {
-   "id": "e1489b44f6c8",
-   "titulo": "Professor espancado no Centro do Rio sai de coma, dizem amigos: 'Começando a interagir'",
-   "link": "https://g1.globo.com/rj/rio-de-janeiro/noticia/2026/12/01/professor-espancado-no-centro-do-rio-estado-de-saude.ghtml",
-   "veiculo": "G1 Rio",
-   "resumo": "Professor espancado após defender mulher foi perseguido 11 segundos depois da PM deixar o Amigos do professor André Aires, que foi espancado no Centro depois de defender uma mulher vítima de violência, afirmam que ele saiu do coma e começou a interagir com as pessoas ao redor dele. André segue internado na Unidade de Tratamento Intensivo do Hospital Miguel Couto, na Gávea, com quadro de saúde está",
-   "publicado_em": "2026-12-01T18:39:16+00:00",
-   "veiculos": [
-    "G1 Rio"
-   ],
-   "n_veiculos": 1,
-   "outras_materias": [],
-   "em_alta": [],
-   "rj": true,
-   "referencias_rj": [
-    "do Rio",
-    "Centro do Rio"
-   ],
-   "area": "Saúde",
-   "outras_areas": [
-    "Educação",
-    "Segurança pública"
-   ],
-   "palavras_da_area": [
-    "hospital",
-    "saúde"
-   ],
-   "sinais_de_problema": [
-    "vítima",
-    "violência"
-   ],
-   "competencia_provavel": {
-    "tipo": "Concorrente e comum",
-    "fundamento": "CF art. 24, XII (defesa da saúde) e art. 23, II",
-    "alerta": "Criar atribuição ou estrutura na Secretaria de Saúde esbarra na iniciativa do Governador (CF art. 61, § 1º, II, por simetria); o Tema 917 do STF admite lei parlamentar que gere despesa sem mexer na estrutura dos órgãos."
-   },
-   "alerj_semelhantes": [],
-   "potencial": 6.0,
-   "faixa": "médio",
-   "metodo": "Triagem automática por palavras-chave; não substitui a análise da matriz da seção 8.",
-   "primeira_vez_em": "2026-12-02T14:25:46+00:00",
-   "visto_em": "2026-12-02T14:25:46+00:00"
+   "visto_em": "2026-12-02T14:29:10+00:00"
   },
   {
    "id": "15f2836a1315",
@@ -1019,7 +1043,7 @@
    "faixa": "médio",
    "metodo": "Triagem automática por palavras-chave; não substitui a análise da matriz da seção 8.",
    "primeira_vez_em": "2026-12-02T14:25:46+00:00",
-   "visto_em": "2026-12-02T14:25:46+00:00"
+   "visto_em": "2026-12-02T14:29:10+00:00"
   },
   {
    "id": "3563e0d0d5e4",
@@ -1069,7 +1093,7 @@
    "faixa": "médio",
    "metodo": "Triagem automática por palavras-chave; não substitui a análise da matriz da seção 8.",
    "primeira_vez_em": "2026-12-02T14:25:46+00:00",
-   "visto_em": "2026-12-02T14:25:46+00:00"
+   "visto_em": "2026-12-02T14:29:10+00:00"
   },
   {
    "id": "3d228ca64d8c",
@@ -1084,6 +1108,11 @@
    ],
    "n_veiculos": 2,
    "outras_materias": [
+    {
+     "titulo": "Justiça do RJ julga mulher que responde por morte de 'rival' com bombons envenenados por ciúmes de ex-companheiro",
+     "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQdDA3VXdiVFNkMVFXemRmZGdDRTRyYnRWUEhVSW9yNUJubEg4cVBacWJ2YS1OazVHMl8xcDBFMkVYQkxJVW53SWJZb0RQZTcwX0lNeC05YkJNRG04SmY4MXE2TnJuOHpJb2pqYng0V25SM211SDN4WnpaWi14UUt2QVpfdkVDWExOY1U2U3ZqWGNDaTBLY01pbi0yek9DY05TRUFhUm04cFFLd2MydXZoaDVVQU5DVy1nYjFUX2tOWHQ1VnfSAdIBQVVfeXFMUGZPdWhmYlVnejVrVmxSMXlfTnlnSTJrT0VWM29YRUEzZHNadmIxODVZcmZHcjFWRVZWUUxhYjdKN21kalFoc19fVkkyVTFHd1Y0UXpyMXVPVlJFS0lYWDJJaVFoMi1pc01JNWIwMTU4TG5tSmJFb1lnekJwYWc0cUhmbTNZNVJza19yRDhaTHJTd3hOOUJwZlJKLVU4WmV1WnJJV3lMclB3MTFESVFBc1pCeEVQNzhydFZJWUNSZVpGaEJ3NzQ1bkViTFNLMEM3N1BR?oc=5",
+     "veiculo": "G1"
+    },
     {
      "titulo": "Justiça do RJ julga mulher que responde por morte de 'rival' com bombons envenenados por ciúmes de ex-companheiro",
      "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQdDA3VXdiVFNkMVFXemRmZGdDRTRyYnRWUEhVSW9yNUJubEg4cVBacWJ2YS1OazVHMl8xcDBFMkVYQkxJVW53SWJZb0RQZTcwX0lNeC05YkJNRG04SmY4MXE2TnJuOHpJb2pqYng0V25SM211SDN4WnpaWi14UUt2QVpfdkVDWExOY1U2U3ZqWGNDaTBLY01pbi0yek9DY05TRUFhUm04cFFLd2MydXZoaDVVQU5DVy1nYjFUX2tOWHQ1VnfSAdIBQVVfeXFMUGZPdWhmYlVnejVrVmxSMXlfTnlnSTJrT0VWM29YRUEzZHNadmIxODVZcmZHcjFWRVZWUUxhYjdKN21kalFoc19fVkkyVTFHd1Y0UXpyMXVPVlJFS0lYWDJJaVFoMi1pc01JNWIwMTU4TG5tSmJFb1lnekJwYWc0cUhmbTNZNVJza19yRDhaTHJTd3hOOUJwZlJKLVU4WmV1WnJJV3lMclB3MTFESVFBc1pCeEVQNzhydFZJWUNSZVpGaEJ3NzQ1bkViTFNLMEM3N1BR?oc=5",
@@ -1116,7 +1145,7 @@
    "faixa": "médio",
    "metodo": "Triagem automática por palavras-chave; não substitui a análise da matriz da seção 8.",
    "primeira_vez_em": "2026-12-02T14:25:46+00:00",
-   "visto_em": "2026-12-02T14:25:46+00:00"
+   "visto_em": "2026-12-02T14:29:10+00:00"
   },
   {
    "id": "43ce43834333",
@@ -1131,6 +1160,11 @@
    ],
    "n_veiculos": 2,
    "outras_materias": [
+    {
+     "titulo": "Menina de 10 anos engravida após estupro no RJ: entenda o que diz a lei sobre o aborto legal",
+     "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOLXEtRzczXzBEanhqbmJ2UVJDenhra185bjFoM2tBZEI0X2hMdVdJZmh5bmF6TjFnZlBNMXRLQXlGUm5vdmdOMk1MX0hjWWxfaXdOSDhjdU5iSnRuclgyMGhOU2FUM0NmNVRnZnBOT1IzX2R0RjBCTEpHQUE2cURPb1NTYnp0d0FkVC1QdnliRjd2Nk5EcWxwNE5HQVJ4S2NEOGtEUDAzN2R4VWRp0gG7AUFVX3lxTFBtR2FsZkxTZmpEUmZvbnB2dkxqdUxjVnEtempvUGJURWMtRUJkZmlnZmUxOE1xdmJRaUp5OHhvaDh0LVh2Y1haTTJOVGp1NWNwVmlYM3loeUs2cUlfZnh5WFlGbmxqbnpKdGJGc3RUWEctRnJrZ0tKWnI1WklZWWR6VFZSNnA5VmhXN2NkSm5JeXJiZVo0REw2RWFPMXFkNG5xck5FSlZKZjIzRWJwcUdvb1RrMGdKeHpjVGM?oc=5",
+     "veiculo": "G1"
+    },
     {
      "titulo": "Menina de 10 anos engravida após estupro no RJ: entenda o que diz a lei sobre o aborto legal",
      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOLXEtRzczXzBEanhqbmJ2UVJDenhra185bjFoM2tBZEI0X2hMdVdJZmh5bmF6TjFnZlBNMXRLQXlGUm5vdmdOMk1MX0hjWWxfaXdOSDhjdU5iSnRuclgyMGhOU2FUM0NmNVRnZnBOT1IzX2R0RjBCTEpHQUE2cURPb1NTYnp0d0FkVC1QdnliRjd2Nk5EcWxwNE5HQVJ4S2NEOGtEUDAzN2R4VWRp0gG7AUFVX3lxTFBtR2FsZkxTZmpEUmZvbnB2dkxqdUxjVnEtempvUGJURWMtRUJkZmlnZmUxOE1xdmJRaUp5OHhvaDh0LVh2Y1haTTJOVGp1NWNwVmlYM3loeUs2cUlfZnh5WFlGbmxqbnpKdGJGc3RUWEctRnJrZ0tKWnI1WklZWWR6VFZSNnA5VmhXN2NkSm5JeXJiZVo0REw2RWFPMXFkNG5xck5FSlZKZjIzRWJwcUdvb1RrMGdKeHpjVGM?oc=5",
@@ -1167,7 +1201,56 @@
    "faixa": "médio",
    "metodo": "Triagem automática por palavras-chave; não substitui a análise da matriz da seção 8.",
    "primeira_vez_em": "2026-12-02T14:25:46+00:00",
-   "visto_em": "2026-12-02T14:25:46+00:00"
+   "visto_em": "2026-12-02T14:29:10+00:00"
+  },
+  {
+   "id": "2d4da1d75c88",
+   "titulo": "Conta de água fica mais cara no RJ a partir desta terça; reajustes chegam a 7,74%",
+   "link": "https://g1.globo.com/rj/rio-de-janeiro/noticia/2026/12/01/conta-de-agua-fica-mais-cara-no-rj-a-partir-desta-terca.ghtml",
+   "veiculo": "G1 Rio",
+   "resumo": "Conta de água vai ficar mais cara no estado do Rio de Janeiro A conta de água fica mais cara no estado do Rio de Janeiro a partir desta terça-feira (1º). A Agência Reguladora de Energia e Saneamento Básico do Estado do Rio de Janeiro (Agenersa) definiu, na segunda-feira (30), os índices de reajuste, que variam de acordo com a concessionária e a região atendida. Para os clientes da Águas do Rio, o ",
+   "publicado_em": "2026-12-01T20:31:44+00:00",
+   "veiculos": [
+    "Extra online",
+    "G1 Rio"
+   ],
+   "n_veiculos": 2,
+   "outras_materias": [
+    {
+     "titulo": "Conta de água no Rio fica mais cara nesta terça-feira. Aumento varia entre 5,26% e 7,74%",
+     "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxOZUZJaHY2bDhGbXpZTjFSWFMwMkxIZWhhUHBNNVk2bG5VYzMtUndyYmhKZ2s2ZEQtNGFOdlpfQkxwcVdWODRLTkI2VGNzVmJuV0F1NGlmNXlFbFF1TG9wbExySU0yZDhna05FYjMyUXQzNm9KMDFOQ3B6WGVEUlRqWE5MY21qY2ZrUHlVRjhfVkI1bzc1bUlfcmx6eVRxR2JXOG9OaDhCR2tyeEc5TU9MclhPWTIxNHVRRUh0ZldTSzE5MHBDT1lIYk52bGNtQVBwR3YxVXZQc3hYMmUycnlqRk5hcy1fbWPSAfYBQVVfeXFMUFZmQTFMV3BCcUhjTzJRbW9LbEplaDN3NExvb3RfZE5MTWtCWHRfbjJGVEJVcWhiOEM3c0FXcE1TMTFvQ3dzSFp2MHRlc1hQdWFFQk9nOGVtbEJXX0FPbF9OalZjeUExWDhWVlZyNi1vLTUzMExfdEtZeDFSeTFTQWN5cVBoZ0hnd2M1ZjkxVUh0UElJNUR5SUh5Y3hPQlRqOU1xRlMtTWpNNi1fdEtXLVdsaTQ1NTJsTlJ4TWdNcG5reGpfYjkxZDZ3X0tIbjJJb3lfdkVNQ0hHLW96TGZZeE13ZXc0RDhaS1A1dmlIVF9qcW5rNWd3?oc=5",
+     "veiculo": "Extra online"
+    }
+   ],
+   "em_alta": [],
+   "rj": true,
+   "referencias_rj": [
+    "Rio de Janeiro",
+    "estado do Rio",
+    "no Rio",
+    "do Rio",
+    "RJ"
+   ],
+   "area": "Serviços públicos (luz, água, gás)",
+   "outras_areas": [],
+   "palavras_da_area": [
+    "Águas do Rio",
+    "conta de água"
+   ],
+   "sinais_de_problema": [
+    "aumento"
+   ],
+   "competencia_provavel": {
+    "tipo": "Misto",
+    "fundamento": "Energia é da União (CF art. 22, IV); saneamento e gás canalizado têm titularidade estadual/municipal (CF art. 25, § 2º; art. 30, V)",
+    "alerta": "O STF costuma derrubar lei estadual que interfere em contratos de concessão federal (energia). Para água e gás, avalie o contrato estadual e a Agenersa."
+   },
+   "alerj_semelhantes": [],
+   "potencial": 5.8,
+   "faixa": "médio",
+   "metodo": "Triagem automática por palavras-chave; não substitui a análise da matriz da seção 8.",
+   "primeira_vez_em": "2026-12-02T14:25:46+00:00",
+   "visto_em": "2026-12-02T14:29:10+00:00"
   },
   {
    "id": "070af93291e7",
@@ -1182,6 +1265,11 @@
    ],
    "n_veiculos": 2,
    "outras_materias": [
+    {
+     "titulo": "Mulher espera há mais de 20 dias por transferência para fazer angioplastia antes de amputação de dedo no RJ",
+     "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPaW9uSmUxWFAzQmFfUWtvakg1R0Y0anBqNFotaGVpLW9HUi13QXNTZlBUTDRTamRtQ3lFQ21ra0NlUldlS2R5ZHRLUTE0SUowZk5yMHJIOVZCSHNMX2JOZkJSNkpXSGNuUUhJLTJUNmgyVGxIeFNvTU5BOF9xcGxjSVpoaUNZeThCM0loaV9KeXV6VS1sLVhzYWVUYklTaUFGT1ZJOEo2RzdfeFnSAboBQVVfeXFMTlNyajdWdjQtXzV5UkZqUFR4UU9xOTNXUkRPZjA0ZVVuTm5TbnNSTDYwaEtub1A1SWdhYWczMUhkQWZRUDRGaktkUWdRMjVkRUpHNkRWa3RUQWM2QVpUVlEtckRicGFxVTFINkVfSVlQRUdfRnZ2aTVrQm9SaTZGNUpSWjBCRFBFN2ZUNWdrcEpBbTk0UGZZS3dPXzVEUVlqSUEwa1gxVS14Z3d1VDdxbzNpOGFTYkxFLXRn?oc=5",
+     "veiculo": "G1"
+    },
     {
      "titulo": "Mulher espera há mais de 20 dias por transferência para fazer angioplastia antes de amputação de dedo no RJ",
      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPaW9uSmUxWFAzQmFfUWtvakg1R0Y0anBqNFotaGVpLW9HUi13QXNTZlBUTDRTamRtQ3lFQ21ra0NlUldlS2R5ZHRLUTE0SUowZk5yMHJIOVZCSHNMX2JOZkJSNkpXSGNuUUhJLTJUNmgyVGxIeFNvTU5BOF9xcGxjSVpoaUNZeThCM0loaV9KeXV6VS1sLVhzYWVUYklTaUFGT1ZJOEo2RzdfeFnSAboBQVVfeXFMTlNyajdWdjQtXzV5UkZqUFR4UU9xOTNXUkRPZjA0ZVVuTm5TbnNSTDYwaEtub1A1SWdhYWczMUhkQWZRUDRGaktkUWdRMjVkRUpHNkRWa3RUQWM2QVpUVlEtckRicGFxVTFINkVfSVlQRUdfRnZ2aTVrQm9SaTZGNUpSWjBCRFBFN2ZUNWdrcEpBbTk0UGZZS3dPXzVEUVlqSUEwa1gxVS14Z3d1VDdxbzNpOGFTYkxFLXRn?oc=5",
@@ -1212,7 +1300,7 @@
    "faixa": "médio",
    "metodo": "Triagem automática por palavras-chave; não substitui a análise da matriz da seção 8.",
    "primeira_vez_em": "2026-12-02T14:25:46+00:00",
-   "visto_em": "2026-12-02T14:25:46+00:00"
+   "visto_em": "2026-12-02T14:29:10+00:00"
   },
   {
    "id": "93a28853c6ef",
@@ -1258,12 +1346,12 @@
    "faixa": "médio",
    "metodo": "Triagem automática por palavras-chave; não substitui a análise da matriz da seção 8.",
    "primeira_vez_em": "2026-12-02T14:25:46+00:00",
-   "visto_em": "2026-12-02T14:25:46+00:00"
+   "visto_em": "2026-12-02T14:29:10+00:00"
   },
   {
    "id": "59d836b1bd52",
    "titulo": "Rio recebe sistema antidrone para combater crime organizado",
-   "link": "https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/rio-recebe-sistema-antidrone-para-combater-crime-organizado",
+   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNYlktZFQ5ejJkR2xxM3ZhZDZGbmxYamRja001UkFQRWdMbDZKVDcwaWtvVjgzb2hDYXVFMzBQRG1Ic3BmbndITEUwMi1zbGhyTFpoRHRSYVJub1NuYVJWRk1nVkJqTkNDZUxKdThHbFV2LXg4a0JHREFycVQwdGE4VmZqZXY2TTlvOVRZRHlMVXZVckhIUUNUR1lLSWpuSUN4cURZeXZ5dktrcGxkN0J1OHgwN2lCbkE?oc=5",
    "veiculo": "Agência Brasil",
    "resumo": "A Secretaria Nacional de Segurança Pública (Senasp) entregou à Polícia Militar do Rio de Janeiro (PMRJ), o sistema antidrone EnforceAir2 para combater o crime organizado. Com investimento de R$ 3,6 milhões, a solução tecnológica tem funcionalidade estacionária e móvel para detectar, identificar, acompanhar e neutralizar drones não autorizados. Notícias relacionadas: PM do Rio vai comprar drones pa",
    "publicado_em": "2026-12-02T13:07:00+00:00",
@@ -1275,7 +1363,7 @@
    "outras_materias": [
     {
      "titulo": "Rio recebe sistema antidrone para combater crime organizado",
-     "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNYlktZFQ5ejJkR2xxM3ZhZDZGbmxYamRja001UkFQRWdMbDZKVDcwaWtvVjgzb2hDYXVFMzBQRG1Ic3BmbndITEUwMi1zbGhyTFpoRHRSYVJub1NuYVJWRk1nVkJqTkNDZUxKdThHbFV2LXg4a0JHREFycVQwdGE4VmZqZXY2TTlvOVRZRHlMVXZVckhIUUNUR1lLSWpuSUN4cURZeXZ5dktrcGxkN0J1OHgwN2lCbkE?oc=5",
+     "link": "https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/rio-recebe-sistema-antidrone-para-combater-crime-organizado",
      "veiculo": "Agência Brasil"
     },
     {
@@ -1309,7 +1397,7 @@
    "faixa": "médio",
    "metodo": "Triagem automática por palavras-chave; não substitui a análise da matriz da seção 8.",
    "primeira_vez_em": "2026-12-02T14:25:46+00:00",
-   "visto_em": "2026-12-02T14:25:46+00:00"
+   "visto_em": "2026-12-02T14:29:10+00:00"
   },
   {
    "id": "b5cd4e555aa1",
@@ -1349,7 +1437,7 @@
    "faixa": "médio",
    "metodo": "Triagem automática por palavras-chave; não substitui a análise da matriz da seção 8.",
    "primeira_vez_em": "2026-12-02T14:25:46+00:00",
-   "visto_em": "2026-12-02T14:25:46+00:00"
+   "visto_em": "2026-12-02T14:29:10+00:00"
   },
   {
    "id": "c382cd627740",
@@ -1387,7 +1475,7 @@
    "faixa": "médio",
    "metodo": "Triagem automática por palavras-chave; não substitui a análise da matriz da seção 8.",
    "primeira_vez_em": "2026-12-02T14:25:46+00:00",
-   "visto_em": "2026-12-02T14:25:46+00:00"
+   "visto_em": "2026-12-02T14:29:10+00:00"
   },
   {
    "id": "736a0076209d",
@@ -1425,7 +1513,7 @@
    "faixa": "médio",
    "metodo": "Triagem automática por palavras-chave; não substitui a análise da matriz da seção 8.",
    "primeira_vez_em": "2026-12-02T14:25:46+00:00",
-   "visto_em": "2026-12-02T14:25:46+00:00"
+   "visto_em": "2026-12-02T14:29:10+00:00"
   },
   {
    "id": "e3399c96737c",
@@ -1463,7 +1551,45 @@
    "faixa": "médio",
    "metodo": "Triagem automática por palavras-chave; não substitui a análise da matriz da seção 8.",
    "primeira_vez_em": "2026-12-02T14:25:46+00:00",
-   "visto_em": "2026-12-02T14:25:46+00:00"
+   "visto_em": "2026-12-02T14:29:10+00:00"
+  },
+  {
+   "id": "93ac983d01ca",
+   "titulo": "Dezembro começa com risco de temporais no RS, chuva em SP e RJ e calor de 40°C no PI; veja previsão",
+   "link": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxQQ0cyTkhEcG5IaTFnb29LUjM2ZXppamkxSEgyVUpOUkQyMjNabHI1RlBQWFhOWFo3YXBRNG9lZGJfZF9TZUF4c2w3RnBpUTI2dFFrUS1xN3VkVEx4SzFKbW0tYlBzdzUwRWhGS3RZd2stSE5NbUpNaHlrZVd1Vld6aDh4bkxEYkxjZWEwc0l4aUQ0cUktN0lJczR3dl9MT0dQd1c1WGJjaGxZZlpFSDU1QmJkWXFVNVRWeXRQUWM2QTRrVlhvRm1PeWNXZmhWN1dfWEN1MldIRUx6b3RNUzFZSlN2VEk4bWN0NGc2TDlXYkd2Vm5IMFJzR01R0gGIAkFVX3lxTE9HOUlDLWg1dWFVdE9QXzQtUndYRUtuN1dxbzd3TmFpSGFPN000SXhRUkVySm0tdnd2dFpRWE5DQmtqWHoxdVRrdXR6VlNCaVFDYmFfdmt3WnVQS2lhVnhYb0JVRVA3VjFiRWpYQ2NiS0NhR0M4dEFWU1NRaFNEYllWTElHcU9VS0wzR3BGRU05OEJqMGdES21POS1uaGdBdnI1bUxuUHdzc3g1ZDg2YVpDc1lQOWdyR1hSX3ctU1BxNlZ6ckl3Szg4V3ZjaWVWdEFHQjZoQ1N2Nk4xY3BpUE5UcVhZWERSblRTRmw0SEt3UkxPMkJRUndpX093YjVfdGlJLVgxRzJzWQ?oc=5",
+   "veiculo": "O GLOBO",
+   "resumo": "",
+   "publicado_em": "2026-12-01T03:00:00+00:00",
+   "veiculos": [
+    "O GLOBO"
+   ],
+   "n_veiculos": 1,
+   "outras_materias": [],
+   "em_alta": [],
+   "rj": true,
+   "referencias_rj": [
+    "RJ"
+   ],
+   "area": "Defesa civil e chuvas",
+   "outras_areas": [],
+   "palavras_da_area": [
+    "chuva"
+   ],
+   "sinais_de_problema": [
+    "calor",
+    "risco"
+   ],
+   "competencia_provavel": {
+    "tipo": "Comum",
+    "fundamento": "CF art. 23, IX e XI e art. 144, § 5º (Corpo de Bombeiros)",
+    "alerta": "Normas gerais de defesa civil são da União (CF art. 22, XXVIII); planos e obras dependem do Executivo."
+   },
+   "alerj_semelhantes": [],
+   "potencial": 5.5,
+   "faixa": "médio",
+   "metodo": "Triagem automática por palavras-chave; não substitui a análise da matriz da seção 8.",
+   "primeira_vez_em": "2026-12-02T14:29:10+00:00",
+   "visto_em": "2026-12-02T14:29:10+00:00"
   },
   {
    "id": "57cc25fd3fe1",
@@ -1504,7 +1630,7 @@
    "faixa": "médio",
    "metodo": "Triagem automática por palavras-chave; não substitui a análise da matriz da seção 8.",
    "primeira_vez_em": "2026-12-02T14:25:46+00:00",
-   "visto_em": "2026-12-02T14:25:46+00:00"
+   "visto_em": "2026-12-02T14:29:10+00:00"
   },
   {
    "id": "8f05d7427383",
@@ -1542,7 +1668,7 @@
    "faixa": "médio",
    "metodo": "Triagem automática por palavras-chave; não substitui a análise da matriz da seção 8.",
    "primeira_vez_em": "2026-12-02T14:25:46+00:00",
-   "visto_em": "2026-12-02T14:25:46+00:00"
+   "visto_em": "2026-12-02T14:29:10+00:00"
   },
   {
    "id": "064daa023818",
@@ -1588,7 +1714,52 @@
    "faixa": "médio",
    "metodo": "Triagem automática por palavras-chave; não substitui a análise da matriz da seção 8.",
    "primeira_vez_em": "2026-12-02T14:25:46+00:00",
-   "visto_em": "2026-12-02T14:25:46+00:00"
+   "visto_em": "2026-12-02T14:29:10+00:00"
+  },
+  {
+   "id": "dd68bb177e0a",
+   "titulo": "PF prende homem com peças para montagem de fuzil em agência dos Correios no Rio",
+   "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQZ2xNLTUzbzdCS0hpcnZJbnJtcUxNVFUtY0RVU0xYdnIyaFZwMlBfdjNUSzJLcEVWZmFIOU42Z0ZINUlpMndLWDJ5WUVFdWN3N1B2NEd0V29LV0cweG9vMDVKR3VrYWJSMzFYQkFCemFnTUNxejViMnpyMWhjSlJsa3RDWTRkT0p4OUhabFNGd3hVUnI4Sm9nOUxvVVlOcEhfSUtvV1ZtZFZYc1VEYzh1X29LNzY0a2hIX2M0WHRocDAyS0Z1VGRz?oc=5",
+   "veiculo": "R7",
+   "resumo": "",
+   "publicado_em": "2026-12-02T09:08:28+00:00",
+   "veiculos": [
+    "GOV.BR",
+    "R7"
+   ],
+   "n_veiculos": 2,
+   "outras_materias": [
+    {
+     "titulo": "PF prende homem em flagrante por receber peças de fuzil no Rio de Janeiro — Polícia Federal",
+     "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQZUNqYnJ3SVh2eDlIVE0weDZqYk11ZE5hZDZXWF9XMlFTTVdTRVhicmxyUm9nRk9XcWhSZENWeWpVa09nd3N0QkhSUkphLWJIdjdRc3ZjbWU0RjdXcjl4Ri13S0sxdUhtQTJKLW5sb016MnFDSkhsM2kzS2xSRlJyM3JlZWFuTGVGaENuS24xLVU1dWs4ZHR4dFNadTV4QkVZSGlyOFJRQ1FlQVUzNXB4Yy0zOENWdTUzQnVVb0twb0tLR2RSYXc?oc=5",
+     "veiculo": "GOV.BR"
+    }
+   ],
+   "em_alta": [],
+   "rj": true,
+   "referencias_rj": [
+    "Rio de Janeiro",
+    "no Rio"
+   ],
+   "area": "Segurança pública",
+   "outras_areas": [],
+   "palavras_da_area": [
+    "polícia"
+   ],
+   "sinais_de_problema": [
+    "flagrante"
+   ],
+   "competencia_provavel": {
+    "tipo": "Estadual (atuação) com limites",
+    "fundamento": "CF art. 144, §§ 5º e 6º (polícias subordinadas ao Governador) e art. 24, XVI",
+    "alerta": "Crimes e penas são da União (CF art. 22, I). Organização das polícias e da Seap é de iniciativa do Governador."
+   },
+   "alerj_semelhantes": [],
+   "potencial": 5.3,
+   "faixa": "médio",
+   "metodo": "Triagem automática por palavras-chave; não substitui a análise da matriz da seção 8.",
+   "primeira_vez_em": "2026-12-02T14:29:10+00:00",
+   "visto_em": "2026-12-02T14:29:10+00:00"
   },
   {
    "id": "d3053575756e",
@@ -1632,7 +1803,7 @@
    "faixa": "médio",
    "metodo": "Triagem automática por palavras-chave; não substitui a análise da matriz da seção 8.",
    "primeira_vez_em": "2026-12-02T14:25:46+00:00",
-   "visto_em": "2026-12-02T14:25:46+00:00"
+   "visto_em": "2026-12-02T14:29:10+00:00"
   },
   {
    "id": "f6c52677cc04",
@@ -1678,7 +1849,7 @@
    "faixa": "médio",
    "metodo": "Triagem automática por palavras-chave; não substitui a análise da matriz da seção 8.",
    "primeira_vez_em": "2026-12-02T14:25:46+00:00",
-   "visto_em": "2026-12-02T14:25:46+00:00"
+   "visto_em": "2026-12-02T14:29:10+00:00"
   },
   {
    "id": "807c46ac1245",
@@ -1723,7 +1894,7 @@
    "faixa": "médio",
    "metodo": "Triagem automática por palavras-chave; não substitui a análise da matriz da seção 8.",
    "primeira_vez_em": "2026-12-02T14:25:46+00:00",
-   "visto_em": "2026-12-02T14:25:46+00:00"
+   "visto_em": "2026-12-02T14:29:10+00:00"
   },
   {
    "id": "40481414f7ff",
@@ -1762,7 +1933,7 @@
    "faixa": "médio",
    "metodo": "Triagem automática por palavras-chave; não substitui a análise da matriz da seção 8.",
    "primeira_vez_em": "2026-12-02T14:25:46+00:00",
-   "visto_em": "2026-12-02T14:25:46+00:00"
+   "visto_em": "2026-12-02T14:29:10+00:00"
   },
   {
    "id": "005ed47f64a3",
@@ -1777,6 +1948,11 @@
    ],
    "n_veiculos": 2,
    "outras_materias": [
+    {
+     "titulo": "Operação da PM na Zona Oeste do Rio tem quatro presos, barricadas em chamas e escolas afetadas",
+     "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNSm9xODVMTm5FempFQ3VkQ0h3Umx5aDIwMTF0ZFNacUZlMkM4eVdvZ2dXX0dIVV9qejB2VXFxWjVYT3BNY3A3N25CbS0zeWhZLUVoRHEyMF9rV2tvU2tmX2p0c3BPT25adkExV2NsMmlVeEk5RVZ4QWZvTFpPSVB4TEttekZNRk9BeVZFZjBqU1BXbENMU2J4QXk1d0c3VU5IZHJNbHF6ZU0wcXlJbkotRdIBvwFBVV95cUxQTjRlZENXWTBtMk9RZzZXQ1psQXVUWGpobDZyQW5YTU93aEFFTjk2d29hSm1ia2tCbTBGeXJiU0R2VDNxWDlNQ0M0dG10ck5MNDAybXRvbVZSLUJ3eENJWWRWQWp4QmloQnVoSUp6bk9jal80V2RlVW1fdllvbklOR2FBamFDVmR1WnhNUFhIWkhWaDA0UUEzcU0tcG4yOXpVM2Npd3VkRWZBaXRSNGR0MHUwZ0k3S0lBdlJKTnZ3WQ?oc=5",
+     "veiculo": "G1"
+    },
     {
      "titulo": "Operação da PM na Zona Oeste do Rio tem quatro presos, barricadas em chamas e escolas afetadas",
      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNSm9xODVMTm5FempFQ3VkQ0h3Umx5aDIwMTF0ZFNacUZlMkM4eVdvZ2dXX0dIVV9qejB2VXFxWjVYT3BNY3A3N25CbS0zeWhZLUVoRHEyMF9rV2tvU2tmX2p0c3BPT25adkExV2NsMmlVeEk5RVZ4QWZvTFpPSVB4TEttekZNRk9BeVZFZjBqU1BXbENMU2J4QXk1d0c3VU5IZHJNbHF6ZU0wcXlJbkotRdIBvwFBVV95cUxQTjRlZENXWTBtMk9RZzZXQ1psQXVUWGpobDZyQW5YTU93aEFFTjk2d29hSm1ia2tCbTBGeXJiU0R2VDNxWDlNQ0M0dG10ck5MNDAybXRvbVZSLUJ3eENJWWRWQWp4QmloQnVoSUp6bk9jal80V2RlVW1fdllvbklOR2FBamFDVmR1WnhNUFhIWkhWaDA0UUEzcU0tcG4yOXpVM2Npd3VkRWZBaXRSNGR0MHUwZ0k3S0lBdlJKTnZ3WQ?oc=5",
@@ -1808,7 +1984,85 @@
    "faixa": "médio",
    "metodo": "Triagem automática por palavras-chave; não substitui a análise da matriz da seção 8.",
    "primeira_vez_em": "2026-12-02T14:25:46+00:00",
-   "visto_em": "2026-12-02T14:25:46+00:00"
+   "visto_em": "2026-12-02T14:29:10+00:00"
+  },
+  {
+   "id": "3d3f43c8cae7",
+   "titulo": "Liesa mantém rebaixamento no Grupo Especial para o Carnaval 2027 e anuncia acesso de duas escolas",
+   "link": "https://g1.globo.com/rj/rio-de-janeiro/carnaval/2027/noticia/2026/12/01/liesa-mantem-rebaixamento-no-grupo-especial-para-o-carnaval-2027-e-chegada-de-duas-escolas-prefeitura-vai-definir-formato-do-segundo-acesso.ghtml",
+   "veiculo": "G1 Rio",
+   "resumo": "Liesa mantém rebaixamento no Grupo Especial para o Carnaval 2027 e anuncia acesso de duas escolas A Liga Independente das Escolas de Samba (Liesa) e os 12 presidentes das agremiações do Grupo Especial aprovaram a manutenção do regulamento para o Carnaval de 2027. Com a decisão, o rebaixamento está mantido: uma escola cairá para a Série Ouro. Por outro lado, duas escolas vão subir para a elite do s",
+   "publicado_em": "2026-12-01T21:47:41+00:00",
+   "veiculos": [
+    "G1 Rio",
+    "O GLOBO"
+   ],
+   "n_veiculos": 2,
+   "outras_materias": [
+    {
+     "titulo": "Liesa mantém rebaixamento no carnaval de 2027 e amplia acesso ao Grupo Especial para duas escolas",
+     "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxQMUF5NGJuTk4wcTQwNU9RQlpNLU5ZTVNYN3hUejExR1NTa0puSVJsOV9hcW9weHlKblI1Z3IzNTBjWHVqZjNaazdLZ0JsRmlHWXNMLTVMU2laalM4RlV3UzhkVExQSEZRRGl3WnJQcHZBYVB5MmtHSjN2YjdFS2pPZWE5UHJmV2JvT2gxcmd6WWpjdXRMQjJzYzZaaTdJU19MMTBZVkFhaEZmc1hMenoxdVZWTmNOMlpsbDl1VWhXQ1RLYmNxMG5oUVVlLWotdWE0VlhqcE1LSVRPc1kta3NPcWU0eEZ2d9IB9AFBVV95cUxOTWlMSEZpQld6aEJ4Y1hiSnpSUmU5OW1MMjY1aUV3WC1fb3ExYWwySFAtbjBET29tWGpfNktUdzVUcGl1b3dVckVPaDlqSmY4cXozeXVFcGZ4RF9jbm9PakJhdWpLNlNaaG8wc3Vvbl93Tk90R05CWFRrejFGZGxkd2JNLXJHREZ0MDc3dGV6NzFYcnRyX01aTkpxRHN0ckJCb015MkhHWXRqMDBFVE16UWZqUDRUVG1kbnBLX1FoZkNvbFhiOU5QMzMzU2kyM2pWdkZZSktvdHpaVmlsSFlkMkl6UlJoYXN3anhJQkoycHNJTFpa?oc=5",
+     "veiculo": "O GLOBO"
+    }
+   ],
+   "em_alta": [],
+   "rj": true,
+   "referencias_rj": [],
+   "area": "Educação",
+   "outras_areas": [
+    "Cultura, esporte e turismo"
+   ],
+   "palavras_da_area": [
+    "escola",
+    "escolas"
+   ],
+   "sinais_de_problema": [],
+   "competencia_provavel": {
+    "tipo": "Concorrente",
+    "fundamento": "CF art. 24, IX (educação e ensino)",
+    "alerta": "Diretrizes e bases da educação são da União (CF art. 22, XXIV). Currículo e rotina das escolas da rede estadual dependem do Executivo."
+   },
+   "alerj_semelhantes": [],
+   "potencial": 5.1,
+   "faixa": "médio",
+   "metodo": "Triagem automática por palavras-chave; não substitui a análise da matriz da seção 8.",
+   "primeira_vez_em": "2026-12-02T14:25:46+00:00",
+   "visto_em": "2026-12-02T14:29:10+00:00"
+  },
+  {
+   "id": "5b47609b7eee",
+   "titulo": "Morro do Andaraí tem tiroteio durante operação policial",
+   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQWnE5R2hFN01ZdlFYdlZSdDI2STZIS0t0b1kzM3ZKNW9OUDdteHFHQVpTQ1QyR2M3Um0zOUNXaWhfYUo0ZjI3dmRPdE8tQml3ZFhSeXNHcTFTZzZIXzZrRWVycUVxT0VHTXJteUh0Z0JhVjkxMF9ET0dvRE96XzdQNGxRWWNKelp2bDFETWU3dGhQaHhhaF9HczJjbjN5dzhIa0dkN0VxbWtoWFl3V0HSAbwBQVVfeXFMUDEyR3pxcXFzY29haVFZTFBkUUlTSlE0MW0tWlVRN3o3UzlZWXRFNDdFVmcxZmpvVDViMFdjOWY0N0tzQXAzSUt2cEh5THFYTDBhcnV5MF9TaGlhdFlMVjdNdDkxQlJPT0gxVmQwcEdma0N6NTJmSGoxb24tTDI1YXIybHFad3BKVlRIMXNHSDJRZEtQSEMyS0xDZlZpdzBtWlMzOGZhdHFyejl1RGFEeTY1Ti1PdGR0WTRrMGM?oc=5",
+   "veiculo": "O GLOBO",
+   "resumo": "",
+   "publicado_em": "2026-12-01T10:04:56+00:00",
+   "veiculos": [
+    "O GLOBO"
+   ],
+   "n_veiculos": 1,
+   "outras_materias": [],
+   "em_alta": [],
+   "rj": true,
+   "referencias_rj": [],
+   "area": "Segurança pública",
+   "outras_areas": [],
+   "palavras_da_area": [
+    "tiroteio",
+    "policial",
+    "operação policial"
+   ],
+   "sinais_de_problema": [],
+   "competencia_provavel": {
+    "tipo": "Estadual (atuação) com limites",
+    "fundamento": "CF art. 144, §§ 5º e 6º (polícias subordinadas ao Governador) e art. 24, XVI",
+    "alerta": "Crimes e penas são da União (CF art. 22, I). Organização das polícias e da Seap é de iniciativa do Governador."
+   },
+   "alerj_semelhantes": [],
+   "potencial": 5.0,
+   "faixa": "médio",
+   "metodo": "Triagem automática por palavras-chave; não substitui a análise da matriz da seção 8.",
+   "primeira_vez_em": "2026-12-02T14:29:10+00:00",
+   "visto_em": "2026-12-02T14:29:10+00:00"
   },
   {
    "id": "0210b80de827",
@@ -1847,7 +2101,7 @@
    "faixa": "médio",
    "metodo": "Triagem automática por palavras-chave; não substitui a análise da matriz da seção 8.",
    "primeira_vez_em": "2026-12-02T14:25:46+00:00",
-   "visto_em": "2026-12-02T14:25:46+00:00"
+   "visto_em": "2026-12-02T14:29:10+00:00"
   },
   {
    "id": "c2d19b49ba3b",
@@ -1885,7 +2139,7 @@
    "faixa": "médio",
    "metodo": "Triagem automática por palavras-chave; não substitui a análise da matriz da seção 8.",
    "primeira_vez_em": "2026-12-02T14:25:46+00:00",
-   "visto_em": "2026-12-02T14:25:46+00:00"
+   "visto_em": "2026-12-02T14:29:10+00:00"
   },
   {
    "id": "789c1f982c7a",
@@ -1925,7 +2179,7 @@
    "faixa": "médio",
    "metodo": "Triagem automática por palavras-chave; não substitui a análise da matriz da seção 8.",
    "primeira_vez_em": "2026-12-02T14:25:46+00:00",
-   "visto_em": "2026-12-02T14:25:46+00:00"
+   "visto_em": "2026-12-02T14:29:10+00:00"
   }
  ]
 }
