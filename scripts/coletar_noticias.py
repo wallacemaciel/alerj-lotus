@@ -53,15 +53,14 @@ def gnews(q):
 
 # (nome, url, tipo, é do RJ por definição)
 FONTES = [
-    ("Google Notícias · Rio de Janeiro", gnews('"Rio de Janeiro" when:1d'), "noticias", True),
-    ("Google Notícias · Estado do Rio", gnews('("estado do Rio" OR "governo do Rio" OR Alerj OR "Baixada Fluminense" OR Niterói OR "São Gonçalo" OR "Duque de Caxias" OR "Nova Iguaçu") when:2d'), "noticias", True),
-    ("Google Notícias · problemas no RJ", gnews('"Rio de Janeiro" (denúncia OR golpe OR vítimas OR "falta de" OR abuso OR irregular OR fiscalização OR protesto) when:2d'), "noticias", True),
-    ("Google Notícias · Alerj e leis", gnews('(Alerj OR "lei estadual" OR "projeto de lei") Rio when:3d'), "noticias", True),
+    ("Google Notícias · Rio de Janeiro", gnews('"Rio de Janeiro" when:1d'), "noticias", False),
+    ("Google Notícias · Estado do Rio", gnews('("estado do Rio" OR "governo do Rio" OR Alerj OR "Baixada Fluminense" OR Niterói OR "São Gonçalo" OR "Duque de Caxias" OR "Nova Iguaçu") when:2d'), "noticias", False),
+    ("Google Notícias · problemas no RJ", gnews('"Rio de Janeiro" (denúncia OR golpe OR vítimas OR "falta de" OR abuso OR irregular OR fiscalização OR protesto) when:2d'), "noticias", False),
+    ("Google Notícias · Alerj e leis", gnews('(Alerj OR "lei estadual" OR "projeto de lei") Rio when:3d'), "noticias", False),
     ("Google Notícias · Rio (seção)", "https://news.google.com/rss/headlines/section/geo/Rio%20de%20Janeiro?hl=pt-BR&gl=BR&ceid=BR:pt-419", "noticias", True),
     ("Google Notícias · Brasil (destaques)", "https://news.google.com/rss?hl=pt-BR&gl=BR&ceid=BR:pt-419", "noticias", False),
     ("G1 Rio", "https://g1.globo.com/dynamo/rj/rio-de-janeiro/rss2.xml", "noticias", True),
     ("Agência Brasil", "https://agenciabrasil.ebc.com.br/rss/ultimasnoticias/feed.xml", "noticias", False),
-    ("O Dia · Rio", "https://odia.ig.com.br/rio-de-janeiro/rss.xml", "noticias", True),
     ("Google Trends · em alta no Brasil", "https://trends.google.com/trending/rss?geo=BR", "tendencias", False),
 ]
 
@@ -229,7 +228,12 @@ MUNICIPIOS_RJ = ["Rio de Janeiro", "Niterói", "São Gonçalo", "Duque de Caxias
                  "Paraty", "Três Rios", "Vassouras", "Valença", "Itaperuna", "São Fidélis", "Paracambi",
                  "Barra do Piraí", "Mangaratiba", "Casimiro de Abreu", "Baixada Fluminense", "Região dos Lagos",
                  "Região Serrana", "Zona Norte", "Zona Oeste", "Zona Sul", "estado do Rio", "Alerj", "fluminense",
-                 "Cláudio Castro", "governo do Rio", "Governo do Estado"]
+                 "Cláudio Castro", "governo do Rio", "Governo do Estado", "no Rio", "do Rio", "RJ", "carioca",
+                 "cariocas", "Tijuca", "Copacabana", "Leblon", "Barra da Tijuca", "Complexo do Alemão", "Maré",
+                 "Rocinha", "Centro do Rio", "Ponte Rio-Niterói", "MPRJ", "TJRJ", "TCE-RJ", "Cedae", "SuperVia"]
+
+# expressões que contêm palavras-gatilho mas não são problema público
+FALSOS = ["golpe de estado", "golpe de mestre", "trama golpista", "golpe de 2023", "8 de janeiro", "golpe de vista"]
 
 
 # ---------------------------------------------------------------- rede
@@ -385,9 +389,11 @@ def avaliar(grupo, trends, alerj):
     itens = sorted(grupo["itens"], key=lambda i: (not i["rj_fonte"], -(len(i["resumo"]))))
     principal = itens[0]
     texto = norm(" ".join(i["titulo"] + " " + i["resumo"] for i in itens))
+    for f in FALSOS:
+        texto = texto.replace(norm(f), " ")
     veiculos = sorted({i["veiculo"] for i in itens if i["veiculo"]})
     rj_termos = contem(texto, MUNICIPIOS_RJ)
-    rj = bool(rj_termos) or any(i["rj_fonte"] and not i["agregador"].startswith("Google Notícias · Brasil") for i in itens)
+    rj = bool(rj_termos) or any(i["rj_fonte"] for i in itens)
 
     areas = []
     for nome, a in AREAS.items():
