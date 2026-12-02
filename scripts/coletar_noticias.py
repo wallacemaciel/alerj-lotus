@@ -349,14 +349,15 @@ def ler_x(bruto, nome_fonte):
     t = bruto.decode("utf-8", "ignore")
     out, vistos = [], set()
     if "trends24" in nome_fonte or "trend-card" in t:
-        bloco = re.search(r'(?is)<ol[^>]*class="[^"]*trend-card__list[^"]*"[^>]*>(.*?)</ol>', t)
+        # o site às vezes escreve os atributos sem aspas (class=trend-card__list)
+        bloco = re.search(r'(?is)<ol[^>]*trend-card__list[^>]*>(.*?)</ol>', t)
         corpo = bloco.group(1) if bloco else ""
         for li in re.findall(r"(?is)<li[^>]*>(.*?)</li>", corpo):
             a = re.search(r"(?is)<a[^>]*>(.*?)</a>", li)
             if not a:
                 continue
             termo = limpar_html(a.group(1))
-            cont = re.search(r'data-count="(\d+)"', li) or re.search(r'(?is)class="[^"]*tweet-count[^"]*"[^>]*>([^<]+)<', li)
+            cont = re.search(r'data-count=["\']?(\d+)', li) or re.search(r'(?is)tweet-count[^>]*>([^<]+)<', li)
             if termo and termo.lower() not in vistos:
                 vistos.add(termo.lower())
                 out.append({"termo": termo, "trafego": cont.group(1).strip() if cont else None})
