@@ -1,0 +1,123 @@
+{
+ "executado_em": "2026-12-02T14:52:47+00:00",
+ "itens_lidos": 640,
+ "grupos_novos": 448,
+ "acumulado_7_dias": 529,
+ "potencial_alto_ou_medio": 50,
+ "em_alta": 40,
+ "em_alta_x_rio": 30,
+ "por_fonte": {
+  "Google Notícias · Rio de Janeiro": 100,
+  "Google Notícias · Estado do Rio": 100,
+  "Google Notícias · problemas no RJ": 94,
+  "Google Notícias · Alerj e leis": 43,
+  "Google Notícias · Rio (seção)": 70,
+  "Google Notícias · Brasil (destaques)": 34,
+  "G1 Rio": 100,
+  "Agência Brasil": 10,
+  "Google Trends · em alta no Brasil": 10,
+  "X (Twitter) · em alta no Rio": 30
+ },
+ "requisicoes": [
+  {
+   "url": "https://news.google.com/rss/search?q=%22Rio%20de%20Janeiro%22%20when%3A1d&hl=pt-BR&gl=BR&ceid=BR:pt-419",
+   "status": 200,
+   "bytes": 172338
+  },
+  {
+   "url": "https://news.google.com/rss/search?q=%28%22estado%20do%20Rio%22%20OR%20%22governo%20do%20Rio%22%20OR%20Alerj%20OR%20%22Baixada%20Fluminense%22%20OR%20Niter%C3%B3i%20OR%20%22S%C3%A3o%20Gon%C3%A7alo%22%20OR%20%22Duque%20de%20Caxias%22%20OR%20%22Nova%20Igua%C3%A7u%22%29%20when%3A2d&hl=pt-BR&gl=BR&ceid=BR:pt-419",
+   "status": 200,
+   "bytes": 158312
+  },
+  {
+   "url": "https://news.google.com/rss/search?q=%22Rio%20de%20Janeiro%22%20%28den%C3%BAncia%20OR%20golpe%20OR%20v%C3%ADtimas%20OR%20%22falta%20de%22%20OR%20abuso%20OR%20irregular%20OR%20fiscaliza%C3%A7%C3%A3o%20OR%20protesto%29%20when%3A2d&hl=pt-BR&gl=BR&ceid=BR:pt-419",
+   "status": 200,
+   "bytes": 161997
+  },
+  {
+   "url": "https://news.google.com/rss/search?q=%28Alerj%20OR%20%22lei%20estadual%22%20OR%20%22projeto%20de%20lei%22%29%20Rio%20when%3A3d&hl=pt-BR&gl=BR&ceid=BR:pt-419",
+   "status": 200,
+   "bytes": 57627
+  },
+  {
+   "url": "https://news.google.com/rss/headlines/section/geo/Rio%20de%20Janeiro?hl=pt-BR&gl=BR&ceid=BR:pt-419",
+   "status": 200,
+   "bytes": 135288
+  },
+  {
+   "url": "https://news.google.com/rss?hl=pt-BR&gl=BR&ceid=BR:pt-419",
+   "status": 200,
+   "bytes": 138450
+  },
+  {
+   "url": "https://g1.globo.com/dynamo/rj/rio-de-janeiro/rss2.xml",
+   "status": 200,
+   "bytes": 406791
+  },
+  {
+   "url": "https://agenciabrasil.ebc.com.br/rss/ultimasnoticias/feed.xml",
+   "status": 200,
+   "bytes": 68358
+  },
+  {
+   "url": "https://trends.google.com/trending/rss?geo=BR",
+   "status": 200,
+   "bytes": 23056
+  },
+  {
+   "url": "https://trends24.in/brazil/rio-de-janeiro/",
+   "status": 200,
+   "bytes": 264950
+  },
+  {
+   "url": "https://news.google.com/rss/search?q=%22Spotify%22%20when%3A1d&hl=pt-BR&gl=BR&ceid=BR:pt-419",
+   "status": 200,
+   "bytes": 143028
+  },
+  {
+   "url": "https://news.google.com/rss/search?q=%22GF%E0%B8%96%E0%B8%B9%E0%B8%81%E0%B8%81%E0%B8%A7%E0%B9%88%E0%B8%B2%E0%B8%8A%E0%B8%B1%E0%B8%A7%E0%B8%A3%E0%B9%8Cx%20Freen%20Becky%22%20when%3A1d&hl=pt-BR&gl=BR&ceid=BR:pt-419",
+   "status": 200,
+   "bytes": 1312
+  },
+  {
+   "url": "https://news.google.com/rss/search?q=%22Taylor%20Swift%22%20when%3A1d&hl=pt-BR&gl=BR&ceid=BR:pt-419",
+   "status": 200,
+   "bytes": 23024
+  },
+  {
+   "url": "https://news.google.com/rss/search?q=%22GRABFOOD%20AND%20FREENBECKY%22%20when%3A1d&hl=pt-BR&gl=BR&ceid=BR:pt-419",
+   "status": 200,
+   "bytes": 1184
+  },
+  {
+   "url": "https://news.google.com/rss/search?q=%22ferrugem%22%20when%3A1d&hl=pt-BR&gl=BR&ceid=BR:pt-419",
+   "status": 200,
+   "bytes": 39450
+  },
+  {
+   "url": "https://news.google.com/rss/search?q=%22harry%20styles%22%20when%3A1d&hl=pt-BR&gl=BR&ceid=BR:pt-419",
+   "status": 200,
+   "bytes": 27658
+  },
+  {
+   "url": "https://news.google.com/rss/search?q=%22Helder%22%20when%3A1d&hl=pt-BR&gl=BR&ceid=BR:pt-419",
+   "status": 200,
+   "bytes": 22688
+  },
+  {
+   "url": "https://news.google.com/rss/search?q=%22julia%20roberts%22%20when%3A1d&hl=pt-BR&gl=BR&ceid=BR:pt-419",
+   "status": 200,
+   "bytes": 8215
+  },
+  {
+   "url": "https://news.google.com/rss/search?q=%22billie%22%20when%3A1d&hl=pt-BR&gl=BR&ceid=BR:pt-419",
+   "status": 200,
+   "bytes": 10363
+  },
+  {
+   "url": "https://news.google.com/rss/search?q=%22Alcione%22%20when%3A1d&hl=pt-BR&gl=BR&ceid=BR:pt-419",
+   "status": 200,
+   "bytes": 22213
+  }
+ ]
+}
