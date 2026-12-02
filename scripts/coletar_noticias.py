@@ -62,7 +62,13 @@ FONTES = [
     ("G1 Rio", "https://g1.globo.com/dynamo/rj/rio-de-janeiro/rss2.xml", "noticias", True),
     ("Agência Brasil", "https://agenciabrasil.ebc.com.br/rss/ultimasnoticias/feed.xml", "noticias", False),
     ("Google Trends · em alta no Brasil", "https://trends.google.com/trending/rss?geo=BR", "tendencias", False),
+    # Assuntos do momento no X (Twitter) no Rio. A API oficial de tendências do X é paga; estas
+    # páginas públicas republicam a lista de "Assuntos do momento" por cidade. A segunda só é lida
+    # se a primeira falhar.
+    ("X (Twitter) · em alta no Rio", "https://trends24.in/brazil/rio-de-janeiro/", "x", False),
+    ("X (Twitter) · em alta no Rio (getdaytrends)", "https://getdaytrends.com/brazil/rio-de-janeiro/", "x", False),
 ]
+MAX_X_BUSCAS = 10  # assuntos do X que ganham uma busca no Google Notícias
 
 # ---------------------------------------------------------------- texto
 
@@ -324,10 +330,43 @@ def ler_trends(bruto):
                                  "link": (u.text or "").strip() if u is not None else "",
                                  "veiculo": limpar_html(s.text if s is not None else "")})
         if termo:
-            out.append({"termo": termo, "trafego": (trafego.text or "").strip() if trafego is not None else None,
+            out.append({"termo": termo, "origem": "Google Trends · Brasil",
+                        "trafego": (trafego.text or "").strip() if trafego is not None else None,
                         "publicado_em": data_iso(filho(it, "pubDate").text if filho(it, "pubDate") is not None else None),
                         "noticias": noticias})
     return out
+
+
+def termo_legivel(termo):
+    """#SaudeNoRio -> Saude No Rio (para buscar e comparar)."""
+    t = termo.lstrip("#")
+    t = re.sub(r"(?<=[a-zà-ú])(?=[A-ZÀ-Ú])", " ", t)
+    return re.sub(r"[_]+", " ", t).strip()
+
+
+def ler_x(bruto, nome_fonte):
+    """Lista de assuntos do momento no X, da hora mais recente."""
+    t = bruto.decode("utf-8", "ignore")
+    out, vistos = [], set()
+    if "trends24" in nome_fonte or "trend-card" in t:
+        bloco = re.search(r'(?is)<ol[^>]*class="[^"]*trend-card__list[^"]*"[^>]*>(.*?)</ol>', t)
+        corpo = bloco.group(1) if bloco else ""
+        for li in re.findall(r"(?is)<li[^>]*>(.*?)</li>", corpo):
+            a = re.search(r"(?is)<a[^>]*>(.*?)</a>", li)
+            if not a:
+                continue
+            termo = limpar_html(a.group(1))
+            cont = re.search(r'data-count="(\d+)"', li) or re.search(r'(?is)class="[^"]*tweet-count[^"]*"[^>]*>([^<]+)<', li)
+            if termo and termo.lower() not in vistos:
+                vistos.add(termo.lower())
+                out.append({"termo": termo, "trafego": cont.group(1).strip() if cont else None})
+    if not out:  # getdaytrends e outros: links para /trend/
+        for a in re.findall(r'(?is)<a[^>]*href="[^"]*/trend/[^"]*"[^>]*>(.*?)</a>', t):
+            termo = limpar_html(a)
+            if termo and termo.lower() not in vistos:
+                vistos.add(termo.lower())
+                out.append({"termo": termo, "trafego": None})
+    return [{**x, "publicado_em": None, "noticias": [], "origem": "X (Twitter) · Rio"} for x in out[:30]]
 
 
 # ------------------------------------------------------------ agrupamento
@@ -406,11 +445,11 @@ def avaliar(grupo, trends, alerj):
 
     em_alta = []
     for t in trends:
-        tt = tokens(t["termo"])
+        tt = tokens(termo_legivel(t["termo"]))
         nt = set().union(*(tokens(n["titulo"]) for n in t["noticias"])) if t["noticias"] else set()
         # termo de uma palavra só ("beijo", "tribunal") casa com muita coisa: exige as notícias do termo
         if (len(tt) >= 2 and tt <= grupo["tk"]) or (nt and len(nt & grupo["tk"]) >= 4):
-            em_alta.append({"termo": t["termo"], "trafego": t["trafego"]})
+            em_alta.append({"termo": t["termo"], "trafego": t["trafego"], "origem": t.get("origem")})
 
     nota = 0.0
     if areas:
@@ -479,8 +518,10 @@ def main():
     agora = agora_dt.isoformat(timespec="seconds")
     corte = (agora_dt - timedelta(days=JANELA_DIAS)).isoformat(timespec="seconds")
 
-    itens, trends, por_fonte = [], [], {}
+    itens, trends, x_rio, por_fonte = [], [], [], {}
     for nome, url, tipo, rj in FONTES:
+        if tipo == "x" and x_rio:
+            continue  # já leu os assuntos do X na fonte anterior
         bruto = baixar(url)
         if not bruto:
             por_fonte[nome] = 0
@@ -488,6 +529,9 @@ def main():
         if tipo == "tendencias":
             trends = ler_trends(bruto)
             por_fonte[nome] = len(trends)
+        elif tipo == "x":
+            x_rio = ler_x(bruto, nome)
+            por_fonte[nome] = len(x_rio)
         else:
             lidos = [i for i in ler_rss(bruto, nome, rj) if not i["publicado_em"] or i["publicado_em"] >= corte]
             por_fonte[nome] = len(lidos)
@@ -500,6 +544,16 @@ def main():
                 itens.append({"titulo": n["titulo"], "link": n["link"], "veiculo": n["veiculo"],
                               "agregador": "Google Trends", "publicado_em": t["publicado_em"],
                               "resumo": "", "rj_fonte": False})
+
+    # cada assunto do X ganha uma busca no Google Notícias, para achar o fato por trás da hashtag
+    for t in [x for x in x_rio if not contem(norm(termo_legivel(x["termo"])), RUIDO)][:MAX_X_BUSCAS]:
+        bruto = baixar(gnews('"' + termo_legivel(t["termo"]) + '" when:1d'))
+        lidos = ler_rss(bruto, "Google Notícias · assunto do X", False)[:8] if bruto else []
+        t["noticias"] = [{"titulo": i["titulo"], "link": i["link"], "veiculo": i["veiculo"]} for i in lidos]
+        for i in lidos:
+            i["agregador"] = "X em alta: " + t["termo"]
+        itens.extend(lidos)
+    trends = trends + x_rio
 
     alerj = carregar_alerj()
     novas = [avaliar(g, trends, alerj) for g in agrupar(itens)]
@@ -524,10 +578,11 @@ def main():
              "aviso": "Triagem automática. Competência e semelhança na ALERJ são indicações preliminares; confirme antes de protocolar."}
     salvar(ARQ, {**sobre, "total": len(todas), "noticias": todas})
     salvar(ARQ_POT, {**sobre, "total": len(potencial), "noticias": potencial})
-    salvar(ARQ_ALTA, {"atualizado_em": agora, "fonte": "Google Trends (Brasil)", "total": len(trends), "assuntos": trends})
+    salvar(ARQ_ALTA, {"atualizado_em": agora, "fonte": "Google Trends (Brasil) e assuntos do momento no X (Rio de Janeiro)",
+                      "total": len(trends), "assuntos": trends})
     resumo = {"executado_em": agora, "itens_lidos": len(itens), "grupos_novos": len(novas),
               "acumulado_7_dias": len(todas), "potencial_alto_ou_medio": len(potencial),
-              "em_alta": len(trends), "por_fonte": por_fonte, "requisicoes": log}
+              "em_alta": len(trends), "em_alta_x_rio": len(x_rio), "por_fonte": por_fonte, "requisicoes": log}
     salvar(os.path.join(DIAG, "noticias_ultima_execucao.json"), resumo)
     print(json.dumps({k: v for k, v in resumo.items() if k != "requisicoes"}, ensure_ascii=False))
     if not itens:
