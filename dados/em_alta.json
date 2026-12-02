@@ -1,16 +1,127 @@
 {
- "atualizado_em": "2026-12-02T14:29:10+00:00",
- "fonte": "Google Trends (Brasil)",
- "total": 10,
+ "atualizado_em": "2026-12-02T14:49:09+00:00",
+ "fonte": "Google Trends (Brasil) e assuntos do momento no X (Rio de Janeiro)",
+ "total": 40,
  "assuntos": [
   {
+   "termo": "lucas moura",
+   "origem": "Google Trends · Brasil",
+   "trafego": "200+",
+   "publicado_em": "2026-12-02T14:30:00+00:00",
+   "noticias": [
+    {
+     "titulo": "Lucas Moura já se despede de funcionários do São Paulo em meio à iminente saída e conversas com time do México",
+     "link": "https://www.espn.com.br/futebol/sao-paulo/artigo/_/id/17589810/sao-paulo-lucas-moura-ja-se-despede-de-funcionarios-em-meio-a-iminente-saida-e-conversas-com-time-do-mexico",
+     "veiculo": "ESPN Brasil"
+    },
+    {
+     "titulo": "Lucas discursou no vestiário após São Paulo x Remo, agradeceu e deixou futuro em aberto",
+     "link": "https://ge.globo.com/futebol/times/sao-paulo/noticia/2026/12/01/lucas-discursou-no-vestiario-apos-sao-paulo-x-remo-agradeceu-e-deixou-futuro-em-aberto.ghtml",
+     "veiculo": "ge"
+    },
+    {
+     "titulo": "Fora contra o Athletico-PR, Lucas pode ter se despedido do São Paulo contra o Remo",
+     "link": "https://www.gazetaesportiva.com/times/sao-paulo/fora-contra-o-athletico-pr-lucas-pode-ter-se-despedido-do-sao-paulo-contra-o-remo/",
+     "veiculo": "Gazeta Esportiva"
+    }
+   ]
+  },
+  {
+   "termo": "alain carpentier",
+   "origem": "Google Trends · Brasil",
+   "trafego": "200+",
+   "publicado_em": "2026-12-02T14:30:00+00:00",
+   "noticias": [
+    {
+     "titulo": "122 patients ont été implantés : Alain Carpentier, pionnier français du cœur artificiel, est mort",
+     "link": "https://www.rtl.fr/actu/sante/122-patients-ont-ete-implantes-alain-carpentier-pionnier-francais-du-coeur-artificiel-est-mort-7900702957",
+     "veiculo": "RTL"
+    },
+    {
+     "titulo": "« C’est un type qui avait une idée tous les matins » : le professeur Alain Carpentier, inventeur du cœur artificiel, est décédé",
+     "link": "https://www.leparisien.fr/societe/sante/cest-un-type-qui-avait-une-idee-tous-les-matins-le-professeur-alain-carpentier-inventeur-du-coeur-artificiel-est-decede-02-12-2026-LAXMLUCH55AQRPRVQXLN6GUHC4.php",
+     "veiculo": "Le Parisien"
+    },
+    {
+     "titulo": "La mort d’Alain Carpentier, pionnier de la chirurgie cardiaque et du cœur artificiel",
+     "link": "https://www.lemonde.fr/disparitions/article/2026/12/02/la-mort-d-alain-carpentier-pionnier-de-la-chirurgie-cardiaque-et-du-c-ur-artificiel_6817564_3382.html",
+     "veiculo": "Le Monde.fr"
+    }
+   ]
+  },
+  {
+   "termo": "gabriel caipira",
+   "origem": "Google Trends · Brasil",
+   "trafego": "200+",
+   "publicado_em": "2026-12-02T14:20:00+00:00",
+   "noticias": [
+    {
+     "titulo": "Corinthians acerta saída de lateral antes do fim do ano",
+     "link": "https://www.jornalcruzeiro.com.br/trends/2026/12/768954-corinthians-acerta-saida-de-lateral-antes-do-fim-do-ano.html",
+     "veiculo": "Jornal Cruzeiro do Sul"
+    },
+    {
+     "titulo": "Lateral rescinde contrato com o Corinthians e se despede após 12 anos",
+     "link": "https://www.meutimao.com.br/noticias-do-corinthians/545282/lateral-rescinde-contrato-com-o-corinthians-e-se-despede-apos-12-anos",
+     "veiculo": "Meu Timão"
+    }
+   ]
+  },
+  {
+   "termo": "cinegrafista",
+   "origem": "Google Trends · Brasil",
+   "trafego": "200+",
+   "publicado_em": "2026-12-02T14:20:00+00:00",
+   "noticias": [
+    {
+     "titulo": "Acidente da Chapecoense: filho de cinegrafista critica Globo por esquecer pai em reportagem",
+     "link": "https://veja.abril.com.br/cultura/acidente-da-chapecoense-filho-de-cinegrafista-critica-globo-por-esquecer-pai-em-reportagem/",
+     "veiculo": "VEJA"
+    },
+    {
+     "titulo": "Outro Canal: Filho de cinegrafista critica Globo por não homenagear pai nos 10 anos da tragédia da Chape",
+     "link": "https://f5.folha.uol.com.br/colunistas/outro-canal/2026/11/filho-de-cinegrafista-critica-globo-por-nao-homenagear-pai-nos-10-anos-da-tragedia-da-chape.shtml",
+     "veiculo": "UOL"
+    },
+    {
+     "titulo": "'Zero surpresa. Convivi com quem comanda o brinquedo': filho de cinegrafista da Globo morto na tragédia do voo da Chapecoense em 2016 ataca emissora por omissão ao pai em homenagem; jornalista ganha apoio de Tiago Leifert e mais famosos: 'Melhor",
+     "link": "https://www.terra.com.br/diversao/tv/zero-surpresa-convivi-com-quem-comanda-o-brinquedo-filho-de-cinegrafista-da-globo-morto-na-tragedia-do-voo-da-chapecoense-em-2016-ataca-emissora-por-omissao-ao-pai-em-homenagem-jornalista-ganha-apoio-de-tiago-leifert-e-mais-famosos-melhor-com-quem-trabalhei,3658e578071f306d26327cba6b4d99b1bu8xb590.html",
+     "veiculo": "Terra"
+    }
+   ]
+  },
+  {
+   "termo": "record",
+   "origem": "Google Trends · Brasil",
+   "trafego": "5000+",
+   "publicado_em": "2026-12-02T14:00:00+00:00",
+   "noticias": [
+    {
+     "titulo": "Outro Canal: Record dispensa jornalista e apresentadora Thais Furlan após 21 anos na emissora",
+     "link": "https://f5.folha.uol.com.br/colunistas/outro-canal/2026/12/record-dispensa-jornalista-e-apresentadora-thais-furlan-apos-21-anos-na-emissora.shtml",
+     "veiculo": "UOL"
+    },
+    {
+     "titulo": "Apresentadora é demitida da Record após 21 anos na emissora",
+     "link": "https://veja.abril.com.br/cultura/apresentadora-e-demitida-da-record-apos-21-anos-na-emissora/",
+     "veiculo": "VEJA"
+    },
+    {
+     "titulo": "Famosa deixa a Record após mais de 20 anos; veja o motivo",
+     "link": "https://www.terra.com.br/diversao/tv/famosa-deixa-a-record-apos-mais-de-20-anos-veja-o-motivo,a04da98328035602eb0fa156d40f4a6497zxkm94.html",
+     "veiculo": "Terra"
+    }
+   ]
+  },
+  {
    "termo": "br-153",
+   "origem": "Google Trends · Brasil",
    "trafego": "1000+",
    "publicado_em": "2026-12-02T14:00:00+00:00",
    "noticias": [
     {
-     "titulo": "Moradoras de Panambi que iam a espetáculo do Cirque du Soleil em excursão morrem em acidente entre dois ônibus na BR-153 em SC",
-     "link": "https://g1.globo.com/rs/rio-grande-do-sul/noticia/2026/12/02/vitimas-rs-acidente-onibus-br-153-santa-catarina.ghtml",
+     "titulo": "Acidente entre dois ônibus no Oeste de SC deixa mortos",
+     "link": "https://g1.globo.com/sc/santa-catarina/noticia/2026/12/02/acidente-onibus-mortos-oeste-sc.ghtml",
      "veiculo": "G1"
     },
     {
@@ -27,6 +138,7 @@
   },
   {
    "termo": "anastasia potapova",
+   "origem": "Google Trends · Brasil",
    "trafego": "200+",
    "publicado_em": "2026-12-02T14:00:00+00:00",
    "noticias": [
@@ -49,13 +161,14 @@
   },
   {
    "termo": "ester expósito",
+   "origem": "Google Trends · Brasil",
    "trafego": "500+",
    "publicado_em": "2026-12-02T13:50:00+00:00",
    "noticias": [
     {
-     "titulo": "El Xokas ataca a Ester Expósito y Mbappé le responde",
-     "link": "https://as.com/tikitakas/famosos/el-xokas-ataca-a-ester-exposito-y-mbappe-le-responde-f202612-n/",
-     "veiculo": "Diario AS"
+     "titulo": "Mbappé defiende a Ester Expósito después de que El Xokas la llame “rojaza”: “No puedo estar más orgulloso de ella”",
+     "link": "https://elpais.com/gente/2026-12-02/mbappe-defiende-a-ester-exposito-despues-de-que-el-xokas-la-llame-rojaza-no-puedo-estar-mas-orgulloso-de-ella.html",
+     "veiculo": "EL PAÍS"
     },
     {
      "titulo": "Las juventudes del PP dan por iniciada la \"etapa gloriosa de España\" después de que Mbappé \"rabie\" por los comentarios machistas contra Ester Expósito",
@@ -70,7 +183,31 @@
    ]
   },
   {
+   "termo": "andre jardine",
+   "origem": "Google Trends · Brasil",
+   "trafego": "500+",
+   "publicado_em": "2026-12-02T13:50:00+00:00",
+   "noticias": [
+    {
+     "titulo": "Clube de André Jardine nos Emirados procura Leonardo Jardim, de saída do Flamengo",
+     "link": "https://oglobo.globo.com/blogs/diogo-dantas/coluna/2026/12/clube-de-andre-jardine-nos-emirados-procura-leonardo-jardim-de-saida-do-flamengo.ghtml",
+     "veiculo": "O GLOBO"
+    },
+    {
+     "titulo": "Técnico campeão pela Seleção Brasileira deve ficar livre no mercado e ganha apoio da torcida do São Paulo",
+     "link": "https://www.terra.com.br/esportes/sao-paulo/tecnico-campeao-pela-selecao-brasileira-deve-ficar-livre-no-mercado-e-ganha-apoio-da-torcida-do-sao-paulo,2b7ce2089bf5936ddb65381df6ae2a9corf3rimp.html",
+     "veiculo": "Terra"
+    },
+    {
+     "titulo": "André Jardine é cogitado para ser treinador do São Paulo, diz Cicinho",
+     "link": "https://www.band.com.br/esportes/futebol/times/sao-paulo/andre-jardine-e-cogitado-para-ser-treinador-do-sao-paulo-diz-cicinho",
+     "veiculo": "Band"
+    }
+   ]
+  },
+  {
    "termo": "previsão do tempo guarulhos",
+   "origem": "Google Trends · Brasil",
    "trafego": "500+",
    "publicado_em": "2026-12-02T13:50:00+00:00",
    "noticias": [
@@ -92,136 +229,527 @@
    ]
   },
   {
-   "termo": "andre jardine",
-   "trafego": "200+",
-   "publicado_em": "2026-12-02T13:50:00+00:00",
+   "termo": "Spotify",
+   "trafego": null,
+   "publicado_em": null,
    "noticias": [
     {
-     "titulo": "André Jardine podría regresar al futbol mexicano",
-     "link": "https://onefootball.com/es/noticias/andre-jardine-podria-regresar-al-futbol-mexicano-43878779",
-     "veiculo": "OneFootball"
+     "titulo": "Spotify Wrapped 2026: como fazer sua retrospectiva de músicas mais ouvidas",
+     "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNVC1lNnM1N0JyYzB3VTBjVkxwU2hQdVhSaGJhYUQ1U19aNHh6cG9MV1VvOEpQVGs1cThpSGhOQnBKd2VBd3JTeGdQNFRodWYxM2g5S0FFRlVvZUg5RWIxbUo1T2dtWUxiZU5HeGJDa3FIWktsUmRHZkRiVjN3SHhXVGFVMXZnUENEZklPQkwwOThNV2d2VE9GWnR30gGoAUFVX3lxTFBsQUxUMjRuZkJCbWpQS1ZMUW43aVM1bTVVZ2NWQ0xXSUN5WldfcFplVGNhWG5xc0tiRDBobVpuWkxULWhkWlRMeWNUWXFSYmg3b294YlUtNkd4V0ZqN1hIVUEyLXJhYk14Rm5TbzdMVUozVFUzSkt4UjR6ZHhYN1VwRldKVmtjR2JDT1RsTHJrWlVEd3VIWFh5aGdEN2luZ1g4Z1FkT2xDYw?oc=5",
+     "veiculo": "G1"
     },
     {
-     "titulo": "André Jardine, fuera del Shabab Al-Ahli; antiguo DT de Pumas será su relevo en Dubai",
-     "link": "https://heraldodemexico.com.mx/deportes/2026/12/2/andre-jardine-fuera-del-shabab-al-ahli-antiguo-dt-de-pumas-sera-su-relevo-en-dubai-2926589.html",
-     "veiculo": "El Heraldo de México"
+     "titulo": "Spotify Wrapped 2026 é liberado com novidades; confira como acessar o seu",
+     "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOZHFaOEJ5VGM0UTEwVUJGaVVIbDI1dHZmdEhEc3BKVWlMamM0TXZidlJUcjZFaS1nR2ZfLUNESXFqdHhPLUhwVG9oRDl3NEw2Z05kVEppNzh5eUVhR0ktVm1RX1VaM3hNWEF3X1FCc3k5UzQtcHdZanBVWFlVSzdaZ0dVb1hDZXVtZUQtTzZrdC1Scm9RX0FUQlVvOHp4aDVNcVBranQ5YXNXUmdIS2RwR2l1TWpCdFF3QmstVjJ5UVREaG1PQjhZZFZrNkFKUms?oc=5",
+     "veiculo": "Estadão"
     },
     {
-     "titulo": "Francisco Suinaga confirma si quiere a André Jardine en el Toluca o no",
-     "link": "https://www.tudn.com/futbol/liga-mx/francisco-suinaga-confirma-si-quiere-a-andre-jardine-en-el-toluca-o-no-video",
-     "veiculo": "TUDN"
+     "titulo": "Spotify divulga Wrapped 2026 com os mais ouvidos do ano; veja ranking completo",
+     "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPQkY1eGk1OGNOZmJQMVczOWxxSkRQUF9YZHRhUGt5SXFKaTR4bWwwT05meWJNekVBZlNBZEtILWRjVF94Z0k5T0J2ZDRKbVV6SFp3Nzhud1E3bXNSbVBnQjc5MmxaMzRJcGhVVjcwUGFUU2Z6b2FUSXB3VkJDaFdzSzJiMHJhSWNWQ0VaQzdFZ0NrUmVUckstUW43RC14b3ptVnc?oc=5",
+     "veiculo": "Exame"
+    },
+    {
+     "titulo": "Spotify Wrapped: app divulga lista de músicas e artistas mais ouvidos",
+     "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQRnpMX3YwODcxVW9HNUFtT0x6cDFfV0ZKazVXaVhPQW5QdDZuWm9VUTVJdGZVWjlnTEdqSGlwZEJ2dHRFdExPdHJCMGhYS2xfUjRwNlNLeXRzc0d6LVpUNHhxenVURjkwdmk4SVNMZmg3Z1NXVFlqMFV6VnVyZTdnZ2hublRGYm9oMkpKWmlEQ2FjV0Z5R1JFdFFVRmdCNWY4RHNVdU43RHBNQTg0MVE?oc=5",
+     "veiculo": "CNN Brasil"
+    },
+    {
+     "titulo": "Os 10 podcasts mais ouvidos do Brasil no Spotify em 2026",
+     "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOUlViZXl1WUo4MkNld1NxWFAzSTM2STJrcVNWOGVCM1k4S1dBNERZSVlWeWVOSXhpcGU2TXpjY0cyMjFLdllUMWNLWHVDZVZIenhnQTJmUVVSOWJPWnpJSFBkN1JxNGpYZzc2QWJ2ZXpGZ0VWbXV1MVVGQk9GeEUtWHpYOHk2X3ZrTHBKbVdUaF9sTWxkTk1z?oc=5",
+     "veiculo": "Meio e Mensagem"
+    },
+    {
+     "titulo": "Spotify revela hits e artistas mais ouvidos em 2026; lista do Brasil é dominada por funk e sertanejo",
+     "link": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxOdXVRUl84Tk1RTzk2eVFhYVlsMW9ibEMwY09fU2ZyN3phVWZOU1lBMXVXaTFLNGs1S2FiU1c1eS15Q1JaeDlid2drR3lCaEhNcTRJMlBQQWtPNlNHSFp2X0hTYzNOX0laNDdnU244ZU5HdTlVMERFT2lFYndSSllNWlQ1bFQxeHgya0ZaMmtqbUZTa1p5SXJ2UG1lODlnVVJvbURhdUw3RVZCNkZ1OWpPNFpCa1lxT2VYbHozNmhCTzhqUTRoRGdSc3RRMm9CckdMMFVnc29fNjN1N2xpeERkN0QwSDRhR1lCenhHX1g0eEU4LTTSAYICQVVfeXFMTksxQ3EyNE1la0ItQVZaQ2RsVW5KeHNkUzg4NEdvM3JMYlpYMUI2cTQyZ1E0NWlkNkxMTDI2QzBZMElIa0xMVWNlODFLc2tjdFJGZ1BlbzBzLWhHZ2ZSMjdub1JKZ3hUcVd6X3RDMV9kLXBoWGN2ZkJaWjhJMXlHSFUxVWtvS056TGl0VEtHRUg5d3RLb3RwWVZPZUVfM2hJejdsWk5QVkFXSUNKTTdUQjRoVm9aZEtpelhVYXBwdEM1Zlo3ajRYWnFGb1gzV1V3c1ZTRzRlQzhqUUlVU3VZOFhiZDl3QkN1ZzZRbmc2VVdyREI2MUdlVHBwUmE1aDhRbUZ3?oc=5",
+     "veiculo": "G1"
+    },
+    {
+     "titulo": "Spotify Wrapped 2026: veja como ver sua retrospectiva musical",
+     "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQRVVpZy1UOThBT2ZwRjY4eXlSQWpZMU5mdmtoNExockVGQkxOSV9MRThWUlVWNUtYcVBQT1I3UnYzWi0yZkQ1c1QtTVd6UUtJV0JMazNqYlRpTlZwQXVJRW5scmN2VUZ6SENfbUZiTWQxRmlYaC1NellqVXhITnRFVFlJNE1lTk9OdGNMTmZoSTFuYXprUGxrdm9wLXVWT2l1Tkl3b0JR?oc=5",
+     "veiculo": "NSC Total"
+    },
+    {
+     "titulo": "Spotify Wrapped 2026: veja como acessar e os rankings de músicas e artistas mais ouvidos no ano",
+     "link": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxPZ0xQdHpFSjZJNlFBYkxEa1RKTjBYcGczSE5nMUpmM05GU2tNdVZ1U084YTZhUHNaLXk5TkY0cm13a2wwU3o1bkJrcmpMOXp4alBIOTNvLUx5dHlGMXhPUUNNeHR1QjE1ekF0RENOX2tuRW5fYkpkMThPa2ROSmx2ZjEyRVQ3dXlFQ1V4WGp0NEw3NUdPYjd5R1NENUpmc3hfUHBvRVdBNTJDLTJkLWtoRG5yRld5ekRmYjVsYVVIN0doOVA5bVd0cnZPOHNvSG5uaXU0d1R3OUFCWjlIdVNoYXdQNHlYSGJqUHM0Z0c3QTUtXzBtWU5vZklqd0E4X1plajdRdzhvd0tRUXc?oc=5",
+     "veiculo": "GZH"
     }
-   ]
+   ],
+   "origem": "X (Twitter) · Rio"
   },
   {
-   "termo": "beijo",
-   "trafego": "1000+",
-   "publicado_em": "2026-12-02T13:40:00+00:00",
+   "termo": "#GFถูกกว่าชัวร์xFreenBecky",
+   "trafego": null,
+   "publicado_em": null,
+   "noticias": [],
+   "origem": "X (Twitter) · Rio"
+  },
+  {
+   "termo": "GRABFOOD AND FREENBECKY",
+   "trafego": null,
+   "publicado_em": null,
+   "noticias": [],
+   "origem": "X (Twitter) · Rio"
+  },
+  {
+   "termo": "Taylor Swift",
+   "trafego": null,
+   "publicado_em": null,
    "noticias": [
     {
-     "titulo": "Adriane Galisteu surpreendeu ao revelar o que exige do marido para manter a chama da relação. A apresentadora fez a revelação durante episódio recente do seu programa @circulodefogo.pod, no YouTube. Ela contou como Alexandre Iódice, com quem e",
-     "link": "https://www.instagram.com/p/DgaYDI1oNEK/",
+     "titulo": "É a vida de uma showgirl, né, amores?! ✨ Taylor Swift estrela a capa da nova edição da revista The Hollywood Reporter. Descrita como a mulher mais poderosa do entretenimento, a cantora concedeu sua primeira entrevista de capa em anos, para ninguém",
+     "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5jTHJjTElqZzBXcWZhb3Uxa2ZDVW5WX1plS3RNNmJDSXN4ZUszVUo3YWkyVzZpcHJ0QzFLcEQ5bVBuQTMxWlNFbWUzNUNSZWNnUGc?oc=5",
      "veiculo": "Instagram"
     },
     {
-     "titulo": "Adriane Galisteu diz que exige beijo de língua do marido: 'Ele fica com uma raiva'",
-     "link": "https://revistaquem.globo.com/noticias/noticia/2026/12/adriane-galisteu-diz-que-exige-do-marido-beijo-de-lingua-selinho-a-gente-da-em-amiga-e-amigo.ghtml",
+     "titulo": "Taylor Swift é a Artista do Ano da Billboard em 2026 e amplia o próprio recorde",
+     "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQZ0lMYWVybjl3ek9ScnprZ0h5c1o5RHlqOGViM2o0cGJuUzEyVXBmQjJxUkVuMlN5eVZCclRmeC1PUjgxR1BUMENJT3BfUy1VV1RlRG1uenZWM3ZySVdRQTE3VWpJS2JXNmRXanA4eXhDaTN3NlhNX3pRQ3JLc3JHMDBLM2RNQ0pSTHFhTVJ3SlhCMi1idFMzN0dfTUtFbUdRNXU3N0paYUUzSjg?oc=5",
+     "veiculo": "Taylor Swift Brasil"
+    },
+    {
+     "titulo": "Taylor Swift Gets Personal With Julia Roberts: “I’ll Live or Die by Being in Control”",
+     "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFB5RU1Rc1JNMDdWdzFqNGdxVHU4M2xjbDIxWEkxbWVUZVAxN3EwVTFRQVBMUFBRSlBPRzZub0RidnFBMG5hc3JHWFNoaXZ4VU1hTEpISlpISDVnUUhIRGNPcVF5WkE0dkVsZ3c?oc=5",
+     "veiculo": "IMDb"
+    },
+    {
+     "titulo": "Paul Stanley diz respeitar totalmente Taylor Swift: “É um fenômeno”",
+     "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9QTGlaLTJkWUVFOG4xWW5iM1dSd19BU1VtMmtQZmxyQVFIbmxNczV2UFNSQmxaUXF0cEFJZ2pYRERFOFBQcWhYdGZPRUdleGlXV2lVeVlLbDdEWGtQS3JNbG5RVHhGZ9IBa0FVX3lxTFBwdnY3bmZ3SmdWSTh2VmRsajlZTzZmUEZtcFFYVjhCZi1DN2xJM2Q0MU15SzUyRW1ZVTRuU0Y4bGJRbllVZVQwSmJ4RkxnckNjeXAxN21VNkRfcVF5WXJJTzdsY3VTaFRQMkxV?oc=5",
+     "veiculo": "Wikimetal"
+    },
+    {
+     "titulo": "KISS: Paul Stanley elogia Taylor Swift e rebate críticas de nepotismo",
+     "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQMTlJcGpneW9zMlMzbGpnbS1oVHZzY2RTMmVZVmZxcXluY2ktbWtsaHE0cEdvb281TUxTcHFfNVMtVjI2Tm9yOVAxMlQ1TkVpdFNQTlNHMmRZS2VidWJBdVFEbWNyMTdwSnVCUi1YZTlzdmc2VUN2a0J6Z21Wb3NqQUU2Rm8xXy1tdDNJTGFhQy1Tc3h5YXc?oc=5",
+     "veiculo": "Kiss FM"
+    },
+    {
+     "titulo": "Taylor Swift é eleita a artista do ano de 2026 pela Billboard",
+     "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPQzN2SW5BZlZZbXdNc1RQZ0pETm1lTUdja0s0bTRiYUpXSm9KZ0g3cVZwc215bjJ4THdGME5WMVc4ZTNhdHlwd09oMGctYllfQlEwcVAyQmpXSVphc0wxX21sVGk0VmVpbUpPeDJNS3hoZGJYY082RWxwcUdPVXl5TGd2Z3hTa2dhQThaN24xV0FmQ0FHMjdsNnVuanM?oc=5",
+     "veiculo": "Alpha FM 101.7"
+    },
+    {
+     "titulo": "Taylor Swift pode fazer nova turnê em 2028; veja o que se sabe",
+     "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPR2xFa21jVXVidFpWSWxWVHVlSDladWI5Ym5nckRHRWFTVWc5aTJmYk9SZnV2Tll0T09TSWJvOGRkU3pDd0kwM3FaTFRka0VSWURnNGlYZEswNjg2aFBrTnd5RWJ1eUw5TmZLUzFIVzRqR0V1WkVyNGRUVkJuVlNfcGhIWU16d3c5MTZDSlh4MnFSQQ?oc=5",
+     "veiculo": "Caderno Pop"
+    },
+    {
+     "titulo": "Taylor Swift pode fazer turnê em 2028, revela site",
+     "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFBOVmtxVG9vZE43Z0RUTElDZ2o2a3NsMHVLMmx0cTlBNWVOWW1pTEk5dGlXaDhMNTJ3ako0LTNuQkQwOHlVZ2NsSGNudmNjOTNGLTZjc3ZxdmlNSGJTN1ptLVptaG53aXU0QktTZTFDNVh4Zw?oc=5",
+     "veiculo": "POPLine"
+    }
+   ],
+   "origem": "X (Twitter) · Rio"
+  },
+  {
+   "termo": "Ferrugem",
+   "trafego": null,
+   "publicado_em": null,
+   "noticias": [
+    {
+     "titulo": "Fiquei muito nervoso e até desafinei no começo, diz Ferrugem sobre tributo a Alcione",
+     "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQLWNwdFVSdzZuaVZxOGM3OS1obzVTZlNGTlFKVlk2cFNIWUE3MGVWRGRyaWFJWWJRWlVOaGk2b19rUHlUZ0ZGRkFDWUhJaV95a25xUnhxTWxNTGgzY3VJbTJuQ0FkbW5kMU9qWjR3bTkwaDQ1ZFdPMFRsRi1GNktCdDVnbkZ3MVZmUXlqaV9xaHYwOUlNejlJdUpNNllQUlZFZnJVanRldlZlQy1BV2lITGFvX1NWVTZpcWxrX2JNMEtHNFVHaEFCdVF1dno?oc=5",
+     "veiculo": "UOL"
+    },
+    {
+     "titulo": "Ferrugem canta bem o repertório de Alcione, mas oferece visão reduzida do legado da cantora em álbum ao vivo",
+     "link": "https://news.google.com/rss/articles/CBMilAJBVV95cUxNMkI3aFAtck1GVXNJUEJlNE5hd3pFdlBWdFVyU0h0bWZZYnk1NDFyd3J0ZWVxYUowX2Z3N1NxQ3FCN19Ebjl6N0hGamJoclBxeFpNV2RNbmRtMm1oNlpkMkJvQ29NZlk1YmtmNFV4alZDczdHc0k5eXhCdF92SThqNnlSaVNxdXBmQU0tOWp0aXlEY2l5ZkhzTUlZLTg3MkEzZVh4UmVkQmdoTThya3Q0NlpCQkk1emRNN0hhN1JWYWF0cHFLTXJFUWpMckZmVWJrWE91VDd0UVhja1l0dUpFb1IyRHpLNE5SVFZ5b0wxMlo0S09lSk9pMFJBX1drQ3A2YUo2T210YnJxUExsMGtHdERQT3nSAaMCQVVfeXFMUFA0a2JZRzFaaUVPWGpSa1BOaXBwMXJjZHdGOWJHVU5sMGM1UW9BUVFLalRSc1ZOZjhoWjBjTXoyVzI5OEpScnkxZ0toUE56NDlJWFJzdWVaeWdBMFQ4eGtiU1lsMmFWelZWd1VPQTljR3RoRDVja2llangzaWdUTVJKNnlraEdkWWVTNG1lb0dWcFIyTjlsczJMNVJWdTh4YUJsaG16Sk1ZbjZYemI5dVZEVGtTN1BYN0k5LTdUMkdWOXdlYWM5T3JYTXQtYkVPaDhIZzhDeW5LLUJMNnhoeFdfVGVsVzl6YUt6X25kenVTOHUxY3RtZG1WRmE0ek44UnFiX3gtcDVKSmJ2clJkNG8wSFRGdGJQVmp0Y2ZnNXVXV3RV?oc=5",
+     "veiculo": "G1"
+    },
+    {
+     "titulo": "El Niño pode agravar ferrugem asiática na soja",
+     "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxONTlJS2xXYm1ZSUNFQnl2OEJnUlNUX0x3WEhkaEJ1YVI1TW8yT2pKVjkzaXFpOU8xb29oNkdVVklFS250ZEV6clpLdkF4c0otckVEWWZQZVVjS1N0aWtzU0VRQUZ5ZTlPdzlaOHJEUkIzdHhLTXNONUZ3Wmp1b1lBdl9OdTVPNGZxYVJScnBEYnUwX3ZmTjRRNG1FRQ?oc=5",
+     "veiculo": "Agrolink"
+    },
+    {
+     "titulo": "Ferrugem e Alcione dividem o palco em novo capítulo do projeto ‘Legado’",
+     "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9kWFNFSUNQX0Z1WTgwQk92RXpLbVFGWENyOFZSZUFCQWpWUDYxTV94bTBXWUk3d3Z0VWJmQmFYeGo1X0RYbXhSR3ZIT3NSZnNOYXhSQjMzcWxqV0tGdldQT0RzZlZOUmlvLWJnRkRZUDN3SjQ2bzlTcg?oc=5",
+     "veiculo": "Billboard Brasil"
+    },
+    {
+     "titulo": "FERRUGEM GRAVA VÍDEO NA BARRA NO PRÓXIMO FIM DE SEMANA",
+     "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQQXRfZFRDNFZmb1FlV2hXVEQ5RTljZlp0VXRMSEhLM2JoS1lkVkVLeC1wTWtiVDNXcWpTUHpBcmRCUjdxV1NSeDR2QktQRHV4VkpLTzJha3FrZUM0eE9jeUlVa2JJYzYtRFRCdTVZOHU1Nm9pdkhnNVdvcFhVSUcxR19YUTZrU3EwUFE?oc=5",
+     "veiculo": "Rio Já"
+    },
+    {
+     "titulo": "Presença de umidade aumenta incidência de ferrugem asiática no Paraná",
+     "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOUVJMTUZmSUFVRW9XcTVXVktfN0ZpLUg1ajJMVHA1R0dhb0xTZWk4aGUyZHJ5MTQwME1oeTE5X3FTa3ZheXlrWkFCdzFWZVVrMVRENXJ0bTdiTXlSUGh5eUNJdWdtV0pnckt0UDBWaFRfNDhHczhTVGpoNGlkWVBtY2x2Z2pJQ0VMdldSUDFYVkRyRFNlQ005MXBwSS1RMXdLZ2xsQW50MFF0VkE?oc=5",
+     "veiculo": "Notícias Agrícolas"
+    },
+    {
+     "titulo": "Ferrugem lança projeto em homenagem a Alcione no dia 2 de dezembro",
+     "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQVGcwZUhaWkRqUU82QWNrR3BYNi10NHJta2lWbVZDVGloUFpKWDBPSHQ1QnNxcnd3SW8xeTF4N2Q0bG1KUGdDMEE5ZDZzQ2drT0E2S1hEWjhjSmc1dEE2a1c3Ulh1bUFHeXlOMDY2bTF0REV0SThkNFJha1Q4MHZiWHYtc2hxcjNveDI1bmgwV2tLUlJTWGl3blJWcUNBTURtWXltN09Uck82Y3ZYSTJKc2U3M3dqT0tQdEV3VjBuN0JzYWtpQWc?oc=5",
+     "veiculo": "Jornal de Brasília"
+    },
+    {
+     "titulo": "Paraná registra 23 focos de ferrugem da soja, e chuva pode atrasar pulverização no oeste",
+     "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPSmZrYVZLWlM3SEViY1FiZUtSMGVOdjZteUwyMXA1N0ZmREpNMUR1aTgzMl9kMXVENEVmNkpRclhETmh6bDh2RVU1V0h5VFlXRW55RmVOdHF5Z2N4eC1wMDVKUHJ2ODFoWmIwUXd4QUxDUTllSUZ2bkdfaHhPLWVlcUN2NTNyNDVyVzRsQ3RUNXdzQWZzRG1BVUJhRUVBQmVCemxVRXdWbzlMZGNHLXhZUENTOHg4RWNCLWpjbXJ5QWl4RGpvV20tWVltNVhrSF9JeG5HTA?oc=5",
+     "veiculo": "www.meteored.com.br"
+    }
+   ],
+   "origem": "X (Twitter) · Rio"
+  },
+  {
+   "termo": "Harry Styles",
+   "trafego": null,
+   "publicado_em": null,
+   "noticias": [
+    {
+     "titulo": "Harry Styles virou sorvete, Bruno Mars ganhou mesa: quando o pop coloca restaurantes na rota dos fãs",
+     "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxNbFo4cW85VUtHd0Fock5vb2pHRmRJQnBzcGVxa3gyZW44S2FXV2hEVEdWdVZrdVJkUEEtZWR2NnBNN2h1c0ZhVnJIS1dLOFdkVERVVGdGNTdwb0FkNEkxTzg4TW9JdWZRSHk4MElJQWRwdFF1S0NyUWFjU1JzYWdLd2NzMmkxb0pma3NaUFJKM1d1ZUR4djg0cVZpNXl0dDU1eVM2R1RCeF9pR09NLVJySjhDTDUwZW9YTFNfV3hjSTVjZU83SHpFV2dESXZuQlhCVHM0aHZMUUpMY3JTRDlwN19RWDZUdFhEajdF0gHwAUFVX3lxTFB2WEQ4Mm5ZTElHTlBRcDY4RFZta01CX25zQnpxWV8wSEYxMUVUSXBWZ3hxTmZLdHY2dXh3U2NIZk0wZHZYa2twQjJ0YTlKcVA4UlJ2ak1yOWVMSVM2QnVqOVNSQkRaYUx2S1IzT3FmV2lucjd0S01jRVl4c0pPVlVWM3BLWG05VXdqWjJ3aGRSME9DdjZfck5heVJhM2RzRGFJV25yQldnOUlfZWxXMXpwMk1zMjNjU3JLcE9yX3pabzREUWQ0S2FhYUNTbzZVVDJ6WGZQcFh6ejFRcDhlSUlzeFlJWGRqd1F3TV9tVnBQag?oc=5",
+     "veiculo": "Estadão"
+    },
+    {
+     "titulo": "A fã de Harry Styles que caiu de uma arquibancada durante o show do cantor em Melbourne, na Austrália, no último sábado (28), teve uma atualização sobre seu estado de saúde. Nesta terça-feira (1º), o apresentador Smallzy, da rádio KIIS!, falou sobre o ca",
+     "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1CZFVZREFkUXJkTVNYVjNRVTFxeWotaDdNWm1yM0ZtVDVrNUFKZ2RDX0wycDlWWWRlaE1PbnNZdGV5M01YV2kyMlE4Z2RLanFXdmc?oc=5",
+     "veiculo": "Instagram"
+    },
+    {
+     "titulo": "Fã de Harry Styles é hospitalizada após cair de arquibancada ao posar para foto em show",
+     "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNZElweE83dng5SzhaRnB4WUthbXp4bmc4MW5lemFFbzdRdEdHaGptM09QbkIxNm1JNG0zWUYycF84U080WndjTWcxTnIzMFA1ZjJCY2lXN1FvRldkNVBIU2lJT2FiTkJCYnhFOFdsc0FwdVVsVWNycm9fREQ5NmpRTnozZUc5TU1lb3U2NmtqbGxfOHgzUTdFU295dDdvLTFfc20tQUdhdldvMXlWanRyS0tBQ1pFV3d6cUhkOGxuMTdQWkZFNF9nR3Rvb083dw?oc=5",
+     "veiculo": "Capricho"
+    },
+    {
+     "titulo": "Figurino de Harry Styles faz o cantor ser comparado ao Bob Esponja em show: ‘Não consigo desver’",
+     "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOQzcyd3lPZElyakVxUm8zZVNHR1FJVHl4TG1QaVYxLVU5Vm8xdXJVYXppcm9KZmZHNW8wYUx1aHRaV2xRM2lfWXBVX1FaUlN1OVpmWXZCbXlmc2hvdEVUYnZmbXpmRUNxc0F3aTJOd3luMndQNVpmTmlaQjF3Z1B5d1E1NWNYZV9zMEUyUHo0XzZFbFcydEY0cWV2M2RDN2w3ZlZMOXFST0FHMXhrMm5BbEF3NUZrSE0taS1uR2ZPQmJERmV0a3E5Rg?oc=5",
+     "veiculo": "Rolling Stone Brasil"
+    },
+    {
+     "titulo": "Passageiros da Linha 9-Esmeralda de trens enfrentaram problemas em São Paulo",
+     "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOQ2lfanlSb1FKc2M1Um9IeEVRZ29tREVoOHpmRHRiX0F3MkoyaE1WZ2Y3Q1hfRkVoYTRhWkFRc0lPcmJsLXdSVklId0lheVpsbFloV29EVnJHcHJMRXc5NmZiemZmdXZvUDFUSGIzQlgxbHBUZ3Izejl6STZncjBPLUxFektQYnY5ZnhXd0JkRE12M3RXd0NKMC00dnJHVF95SkxqWHpFdUlOeXBEWVBXdlpIQVhreHlLNnJSMlZvelBfSWE5eFRwS0tn0gHKAUFVX3lxTE5DaV9qeVJvUUpzYzVSb0h4RVFnb21ERWg4emZEdGJfQXcySjJoTVZnZjdDWF9GRWhhNGFaQVFzSU9yYmwtd1JWSUh3SWF5WmxsWWhXb0RWckdwckxFdzk2ZmJ6ZmZ1dm9QMVRIYjNCWDFscFRncjN6OXpJNmdyME8tTEV6S1BidjlmeFd3QmRETXYzdFd3Q0owLTR2ckdUX3lKTGpYekV1SU55cERZUFd2WkhBWGt4eUs2clIyVm96UF9JYTl4VHBLS2c?oc=5",
+     "veiculo": "CBN"
+    },
+    {
+     "titulo": "Olivia Rodrigo, Tinashe, Madonna: quais são as 20 melhores músicas de 2026?",
+     "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNdTNPVlUwcEtUc2p5X081YXViakJERzF2SXI3LWFQOVM5Z3lWUUR5b2h4UXFyZHJYWTN3MG9Pc0F5b2poWW1qM2MtLUI0SHVuNGdBSG82QThwaGRmd3BkNXdoMThtd29JdmtMVlR5TXc2ZGZfNE1LX1MtMGFlT3lCTjJ2SDNXaGtfN3E3c3Q4ODRWZUpsNEo0aHNmUTFJY1RKa0EzRng3dG5vTV8yOFVaYkZnX3N1aWJqbTV5UGt30gG-AUFVX3lxTE11M09WVTBwS1RzanlfTzVhdWJqQkRHMXZJcjctYVA5UzlneVZRRHlvaHhRcXJkclhZM3cwb09zQXlvamhZbWozYy0tQjRIdW40Z0FIbzZBOHBoZGZ3cGQ1d2gxOG13b0l2a0xWVHlNdzZkZl80TUtfUy0wYWVPeUJOMnZIM1doa183cTdzdDg4NFZlSmw0SjRoc2ZRMUljVEprQTNGeDd0bm9NXzI4VVpiRmdfc3VpYmptNXlQa3c?oc=5",
+     "veiculo": "Renascença"
+    },
+    {
+     "titulo": "Emma Corrin reinventa o estilo de época na divulgação de 'Orgulho e Preconceito'",
+     "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxNMjJmcEJqZXcwTHQxdXFPZ0tvNVdnRDVvdlVVOHF1VjRNempiZmRueHhtTjB1aVdTQ1BlWF9ZSXRhc05ia0R4SS1GeGFhbHdMRFRvX1plalZabnduU3locVRoY3kxU25NR3ZEMVVrUTVwQl9LWkRPU0V6YWNZWGVCeTAxSkotQTc1eFdrbmtTZzF6NXdrRFlJX3JocUJVSHhDQVVoSVVLcDFidU1kcktaM3lBZ0d1c1l5U0R0WGFKZm9DUW80OEdCRTNpbFFTcHZ2MTM2MGVHSE00OEFKQjRzVHNWd05iLTdR0gHoAUFVX3lxTE0yMmZwQmpldzBMdDF1cU9nS281V2dENW92VVU4cXVWNE16amJmZG54eG1OMHVpV1NDUGVYX1lJdGFzTmJrRHhJLUZ4YWFsd0xEVG9fWmVqVlpud25TeWhxVGhjeTFTbk1HdkQxVWtRNXBCX0taRE9TRXphY1lYZUJ5MDFKSi1BNzV4V2tua1NnMXo1d2tEWUlfcmhxQlVIeENBVWhJVUtwMWJ1TWRyS1ozeUFnR3VzWXlTRHRYYUpmb0NRbzQ4R0JFM2lsUVNwdnYxMzYwZUdITTQ4QUpCNHNUc1Z3TmItN1E?oc=5",
      "veiculo": "Globo"
     },
     {
-     "titulo": "Adriane Galisteu revela exigência íntima ao marido: 'Ele fica tenso'",
-     "link": "https://odia.ig.com.br/diversao/celebridades/2026/12/7327628-adriane-galisteu-revela-exigencia-intima-ao-marido-ele-fica-tenso.html",
-     "veiculo": "O Dia"
+     "titulo": "Dave Grohl e David Byrne ajudam o LCD Soundsystem a celebrar seu 100º show de residência em Nova York",
+     "link": "https://news.google.com/rss/articles/CBMilgJBVV95cUxNQWw0Y0F3bUZ4czBGZElyTnVHcVhjeENDNkZMN1FEYU1vM0hsblZCakNaeW4wNlBoR2tOZjhHWFJWeURFX25IdGZNdDJIVE4tUVQ1ZWpWdGU4bVVsWGR4elhOa2s2UDlxdkhhVGc5aWhnR3NYTTg4a29vY0ZjZlZkaWU2UTExeDZFQmY5bkNvbE1XQ3N5ZXN3SXpYaFI1RHhSSVI3VklnY3JzWXVxaW1SY2hwOFJ3bGNqTExnbzllMmNBTmNsazkwbERGeklGa3lPbmg0Y1R2T0YwXzdWSTVSVTZ1MDZBRmZOTm52Vm5oNG9MbGNUOG01STFNclRJRDZtaVZiR0h1a2duRU1IbmdPbktaR2lnZw?oc=5",
+     "veiculo": "Terra"
     }
-   ]
+   ],
+   "origem": "X (Twitter) · Rio"
   },
   {
-   "termo": "boa noite, cinderela",
-   "trafego": "200+",
-   "publicado_em": "2026-12-02T13:40:00+00:00",
+   "termo": "Helder",
+   "trafego": null,
+   "publicado_em": null,
    "noticias": [
     {
-     "titulo": "Polícia prende mulher por aplicar ‘Boa noite, Cinderela’ em estrangeiros no Rio; jovem mandou beijo ao chegar à delegacia",
-     "link": "https://g1.globo.com/rj/rio-de-janeiro/bom-dia-rio/noticia/2026/12/02/policia-prende-boa-noite-cinderela-rio.ghtml",
+     "titulo": "Helder Barbalho: ‘Não é mais possível vermos a falta de estratégia no planejamento do dinheiro público’",
+     "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNZkJYMGszdG9KUWE4OGlTNTdQTk1BY0c1VnRveThIWmR1TzRtcjBDMWl2ZG11MW55MGtqY29iOE1rUnVNd2Y0M3hSNUdpa0txbFFZaU5najlfaDFEbjZnQkxwdV9zaV9NTXI0SDFjV01EQ3lFTWljVExEN01iV3gzMUltNXJTVGRFU1Q3MlhaUV9UUGZqZW1vWHc2Y1pVMHJCZUFqWXFRNjRKcGI0MzJvU1lFX1ZJWkJIWUNBcTJKYl8yTllRdi1GOVR3czZCVWpacFE?oc=5",
+     "veiculo": "VEJA"
+    },
+    {
+     "titulo": "MISSA DE AÇÃO DE GRAÇAS - SEISC",
+     "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOeFJjVWN4allfNVBBOWZ2S2hSNlJhazZhbDRwVGJ2Zjk1QVdMcjRwbEJvTjdGcF9LTmlnT2tGN0ZIZzNXWEtIaE0tQzBPZFBwQjZsVDNyT203Z3AxdFRaOVdXR2lqS2llVVd0VU1sU3pHWmVJQ2pONHRpMklIR3NVbUNzNTRDZjlMV3dHeEtHYW5KVzhh?oc=5",
+     "veiculo": "Assembleia Legislativa do Estado de Mato Grosso"
+    },
+    {
+     "titulo": "UFRGS promove mostra dedicada à produção atual da música de concerto",
+     "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNa3NVZXFXdmI0LUQ3MzRNVEloYUpzeG1VS19acDFFVVczdXk1SDNzTkkweWctUkNkZVFjUlo0a2dqTDlIczFZQjNobTlock94ejVnV09SX2dielhsTkQ0clczU21yU1o2MUt5Q3JIVjVaVHhRcFRJUlNwZVhOdDZCU0hkZTJkRlVFTkJVaF8wRFVWWWd6VFMxMDhXTU15R2tTbk15U1o0LWFQTUxqT2U5aUhRbGxjZw?oc=5",
+     "veiculo": "Sul 21"
+    },
+    {
+     "titulo": "Chris Martin plays benefit show in Belém",
+     "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOOW1kWGJleE9QZTFucHo3akJYRlBxT1BzUm9fdWtvcnc2QS1IMmVMR0lydDdwWXlCUFBYTGhzZVZBclRzejlTQlJZS3U4bDdER3BFeTJBcExqcy00TTRzREwxMkhjYnNjWDZaMU1zY2tOZ1ZQbk1tRkJkeXdyWFRJaU5NM0lPMEd3R2ZiS3BTRnZZSkFMTXhzMWE3MEtVZjh0?oc=5",
+     "veiculo": "89 A Rádio Rock"
+    },
+    {
+     "titulo": "Padre Eduardo Severino é destinado à Paróquia Cristo Rei, em Fortaleza",
+     "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNX3BPSWxFSUFnU1hnVFV0RlVNRC1ENmNwSmhaLTctZDA3cjNPN2REVFdwVkhyWlNzelZzdEhLVWVib19FdlI2ZjdpeXhGWERDamF3NmEwNy1tTlpCaVBJRmNQWVk5QW9WTllySlRCUVZjZEh3SzhGY0Y2RlNsWS1rdWltUUpkRXM2dlpnOUNHR0RsMGhxYXhOZmhLajlWUjVUQkNnVUo3X1pLZDJ4NHZLR1RVZWdBS1NPVG9MRGpBLUI1c3kyRWpPSQ?oc=5",
+     "veiculo": "O POVO"
+    },
+    {
+     "titulo": "Chris Martin faz show beneficente em Belém",
+     "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPemlXdTI1c2FGU1YxWnZKR0U0b3JYYmlVNjZiRXZ3ZVNHNXNuMjJVVnRZS1llNnZNSS1EVnVMWngyTHhfZTE5UXZheVVIT09xLXp2dkNPbGhGZmFEOXdSeElDY0lNWDh6b09ES2JiS3NWY1hQUkk5V01FTW5lSVBJY0V6UlFDMTR2TGFyV2NUV3JOSEtVSDBWY2F2ajdRdw?oc=5",
+     "veiculo": "89 A Rádio Rock"
+    },
+    {
+     "titulo": "Preços das casas sobem 3,4% a longo prazo na Madeira, mas descem 0,6% a curto",
+     "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOS2VjR0ExaEc2VlRtNHp6bUhnWTZkRUJfRkhORHZpTG9oOWhiQWsyNEp2STlKcnRRQ2ROcVlEQUFySnVHSUowRG9wRU1WZjB0WWVHSTEzSTFhakI2MzdtVGd5S0diZ2oyZ2s5M0xRcU5QVlRib0lETXRpb3lBMERuSUJUQjBTWXVESHFZYlR0R3kxeTdDUVZuclJaVm9iTkMwelNZbklVWlhoYnkySXlVYVpzR19Bdw?oc=5",
+     "veiculo": "dnoticias.pt"
+    },
+    {
+     "titulo": "Vereador exige digitalização para acelerar licenciamento de habitações no Funchal",
+     "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQeUtQOFlONWh0VVppQWwwZDJGZlNmSTZ5MmFUYzZoVVJmZll4VXoxLXVMRmpBNFZfYVk4OFdaX0N3dWx5dkt3WVNXUlZQOGw1OGh6VngzekNjV25Zd3cxcUdWWHJJZDZZYnhMTUJxel9RQTh2MFJrcWVQZ1Z2LUxhQ3FibGpFNWphdWhVTS1FNldEUlF1ZjdKbVViQjUwbWNacXJ5QkVMWGxGN0JiNHR5ZnZ1cW9XbnlMNkVKMC1JbW5zdw?oc=5",
+     "veiculo": "dnoticias.pt"
+    }
+   ],
+   "origem": "X (Twitter) · Rio"
+  },
+  {
+   "termo": "Julia Roberts",
+   "trafego": null,
+   "publicado_em": null,
+   "noticias": [
+    {
+     "titulo": "Taylor Swift Gets Personal With Julia Roberts: “I’ll Live or Die by Being in Control”",
+     "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFB5RU1Rc1JNMDdWdzFqNGdxVHU4M2xjbDIxWEkxbWVUZVAxN3EwVTFRQVBMUFBRSlBPRzZub0RidnFBMG5hc3JHWFNoaXZ4VU1hTEpISlpISDVnUUhIRGNPcVF5WkE0dkVsZ3c?oc=5",
+     "veiculo": "IMDb"
+    },
+    {
+     "titulo": "Com fortuna de R$ 1,67 bilhão, atriz transforma rancho de 13 hectares em refúgio sustentável nos EUA",
+     "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNR3ppakNSeTBCM3U1VE5pdHVYd2dxUDFDZjUtbG15T0JhbnpoREJ6WDZkbm9YZV9hc2p6Q25tNFo0S2wtUHZIb1RlcXFVVVlxZ2tiQ2JJcnhqZjBKb1YtRnZUSDFjdEpNNmF6ZDRGX3ZLU2VJQlhlMFJ1OWxzQVRCYWRkQ3pHSVlhSnlhUFd4cVJ3WmkyeFIzVmlhUGxWcmlJbHhZbUlOWE5Xem5FY3NCbUNUOHRtZzFScldZMmlha0JUOTVfVmVUT2hFaGVFMHltVE11WDhEM1k?oc=5",
+     "veiculo": "CARAS Brasil"
+    },
+    {
+     "titulo": "É a vida de uma showgirl, né, amores?! ✨ Taylor Swift estrela a capa da nova edição da revista The Hollywood Reporter. Descrita como a mulher mais poderosa do entretenimento, a cantora concedeu sua primeira entrevista de capa em anos, para ninguém",
+     "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5jTHJjTElqZzBXcWZhb3Uxa2ZDVW5WX1plS3RNNmJDSXN4ZUszVUo3YWkyVzZpcHJ0QzFLcEQ5bVBuQTMxWlNFbWUzNUNSZWNnUGc?oc=5",
+     "veiculo": "Instagram"
+    },
+    {
+     "titulo": "Pluto TV em dezembro: veja os lançamentos e novidades de 2026",
+     "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPMldFTUJxYlNhMTRsUDVMdm0tX3ZtZzJ2UW5pYTZZS0s2WWE5aUV4WWc2MlY4UXQ5ZTRsQno3VUNHTEQ5Y01selJKQ1ZvSGxIQ3RneGRjRVA1QlNyeE9OU1p2dVNlVUJabnVzMVFwNkVpc0c5SV9LTmpUODduUXBSWThrdlpOZEtsbTN4MkZmZ1XSAZYBQVVfeXFMUHpPNjBXZEJSVDktWVZZVkpqYlkzYldGZjJSbmQxME9LVmdFcEQ4dW5mTjR5WTRPYnhfd3pkeFVzMHFJa1Y2T3dOWXAtR2dmSU5VNUVsUWg5SVRpeGR0aG9jUUMwZUhuVVhsdWdxa1k5WjI0anR3Sy1QcHRabXdqLUxVaFhUTlZaTl9oZVcxaWlESTZyeW1n?oc=5",
+     "veiculo": "Oficina da Net"
+    },
+    {
+     "titulo": "Longe de Hollywood: como é o rancho sustentável de 13 hectares de Julia Roberts no Novo México",
+     "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQb1pvc2FMU0RqdlVZZ0F3UXpCdnN6dVBucEJZX2RUbHNsNk1waW9Xc0c4eXo4WHdjN1JGWE5hQkZmd1ZFQk4waHVNenY1NHdUb1h1b1IxbU5VOGQ3TGNfX2R6MC0tcFNla29fWm1XR0xFZDVyMGlqa1VNVkdSTEsyNzVtc3FlTWl4bDZIa0tLeVFrWjZpQ3hZR2hRZ1RSM0NhRDlvYTJJcGsxYVdFUlh2WkpoOEFkZUczNTJ6TlhOUHBHWkx2amcxUWRZcDdoN0JYd2RVaw?oc=5",
+     "veiculo": "Cliquef5"
+    }
+   ],
+   "origem": "X (Twitter) · Rio"
+  },
+  {
+   "termo": "Billie",
+   "trafego": null,
+   "publicado_em": null,
+   "noticias": [
+    {
+     "titulo": "Michael Jackson pensava em “Billie Jean” e nem percebeu que seu carro estava pegando fogo",
+     "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNUUlDT2hLZ2NJamlibUwyM3pPdEd2bWM0THMweEZLOV9sZldBSkdVZGJ3NDgweVk5enNFaWRYbFBianE3Ni1mZVRlTUJCX0VmYllISzl5d3JzRGkzRnR1NC1jSmJWUXBnTUI0ZUxDa1RYUW1ZekR0YlNma29MaGt5TTBSbVVtXzVoX0ozOEhIdE5STlNMMXpqUFhsc2ZWQmVwMkluUE1XajNNb285OFE?oc=5",
+     "veiculo": "Rádio CDL FM"
+    },
+    {
+     "titulo": "Earth Song: o single natalino de Michael Jackson que conquistou o Reino Unido em 1995",
+     "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOOWhlMWdvN21MM0xHNjh6dHZWYzg3ZHBmWXdsOEpfbHdheHQxWkNLbGNEVUhDOEcwaFNLTng2dFVyZGFsUWFtOU9nOGRGZ0VkMEZVMklHNkRIUlVHZUF2X1NEbnJwUzhMUlF0UkFNNml1ZTBKQ1FVUm5lX3BIQVJsSS1wXzZSSDZCTkNsVUhoRWwxVmZoTEFjV0MtdE4wYVFHT25RMnJINlg5QVVmNHZoaDNVQWhydTA?oc=5",
+     "veiculo": "MJ Beats"
+    },
+    {
+     "titulo": "Joe Locke no clipe inédito do ACLAMADO drama biográfico ‘Elsinore’; Confira!",
+     "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPMmRvV0FnYWNSbExpd0VfcUFGVnRVZWhGdm9YNE03b1g3d0YtamVzUHJtdm9CSkt2RndKb0FOVHFPWE1haE1PYjJSR2UtaVJsQWpwd2pkRVV1LXhXUFVzUFhOWnRZcFhSVTlXVmFWVFVtd3hua3diSXE5UmpETFpHWV9IaGZlYVBONDJsaGJScjgweGYwdFhySGl5OUdqSmk0Q05RazJR?oc=5",
+     "veiculo": "CinePOP Cinema"
+    },
+    {
+     "titulo": "Morto há 17 anos, Michael Jackson está entre os mais ouvidos do Spotify",
+     "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOdHdlMFY0NG1wR1NyNDVnOUZoRU12dzRWM2ZpRjlIcC0ySWZIbFZKLVpKczNoVTRpa2JVQnBkUFVJUDI5eFVmWEJLZGFRdWpMcmEzOVk0X3BvVm5hZms4OFFNNHVaNlVWYktmOVdSbkRiZzZLcE1MQTdVOXVzdzdtZ2lUaEEyZlN5ZkFIQW16SWdmVzlmV1pRODJJdFQyVHJjYlZXdmJFVWpPV3J4NlhTR25MX2ZiWjJxZVRLWFI3Sk1mam8?oc=5",
+     "veiculo": "UOL"
+    },
+    {
+     "titulo": "Spotify Wrapped 2026: os mais ouvidos no mundo e no Brasil",
+     "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQS09SZUlLMjRITlI4eHlxWWlJakhUNE1vQnpQQUtkWVNMUy1sa1J2YzA1RXJEblRRSUktc3h1SDFHeGRpM3pLYkE0X1N5S1RuZm4zVjUwYnhqWkdIN3FvMnFEX0w5Rl9hS2xjVWxxNEpZSzE1cXJMUDNLQndKTnZpemZxcDJkT3NRdGhFQnhqSUdzbzY5a0doZ1BGRUZyc2xla0pHTkFCWkR3NF83MDdPZ3czN3pLT1ZmcUVKcFpHOFBXS0JVSXFSV0dxamlsZw?oc=5",
+     "veiculo": "Moodgate"
+    },
+    {
+     "titulo": "Ténis: federação austríaca insatisfeita por Potapova disputar torneio na Rússia",
+     "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQN2hReVlJWEdfcUxaTGNxZ0gzdWNGTXRJVlVKcXU5UmpabjRveHZiaDg2MHBlaGN1VlhzZVlsMGZ5YmE3a0MyYy1PaFZJRldDaXFrSFIyN2RWUTU4U2thRWo4YjBSaG43YWtORVhiMlFvdDc5UHp4Rm1RRUlwaTdYUHQycjZBbWwwYmlwUWhwX01mYzRfcHlDRVJpMk5lN0gzZ1cybUhxQkFMX0RQMjVqS2xXR2RkUUVUa0FUUHdSSWI?oc=5",
+     "veiculo": "Maisfutebol"
+    },
+    {
+     "titulo": "Spotify Wrapped 2026, Bad Bunny classificado em 1º lugar globalmente, Geolier classificado em 1º lugar na Itália",
+     "link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxNdl9RT0Zkc0FpR0wtV0FtWXY5cjh4SGVFWlp4SjR6WWpYZkp1Z0xSbUgyMWZQNTFENEdDYnc5ZmNVbUE2V0I0SlRuSHI1WVJneVdUdUY5TE1BVDJDQTJXUklLa2ktUkFpOU10aUJ6TE80WTEtdk5XUjRWa0JtTW5LTHI4XzVOZVJub3BlYzRHQjVEVllrRUJNWkdMMXZfV25FRjREa0phOWoxRFVtYWtoNDJFbkdhS2RGSGgxUE9rMkozMndyUHk5czhkcmZxOGRhSWk4MDhTOURCM3RKMlcwejhvRDFyNWtmV3lyQ2RkYw?oc=5",
+     "veiculo": "www.segundabase.com.br"
+    },
+    {
+     "titulo": "Ténis: Áustria convoca Potapova para reunião por torneio",
+     "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOTHhwX0VBVGd0MWswVzdxMzU5VjEyeVFHaVJ5U1dEZjJGTkJheXFBcG9Ub3NBVzJYY3ZPRktQR1M2cEM1SlNkT2Z2R0Vsc2RyaVBVWFFFbVY0UXItY3ZfYXRJT3VQRnNGRkRwQy1SQjR1eTRabDVIUVBvZjg5cWt1ZldFV25fTU1qSEl4aGhzbkFKejNyQTJ4ZWo0eHM?oc=5",
+     "veiculo": "diadejogo.pt"
+    }
+   ],
+   "origem": "X (Twitter) · Rio"
+  },
+  {
+   "termo": "Alcione",
+   "trafego": null,
+   "publicado_em": null,
+   "noticias": [
+    {
+     "titulo": "Fiquei muito nervoso e até desafinei no começo, diz Ferrugem sobre tributo a Alcione",
+     "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQLWNwdFVSdzZuaVZxOGM3OS1obzVTZlNGTlFKVlk2cFNIWUE3MGVWRGRyaWFJWWJRWlVOaGk2b19rUHlUZ0ZGRkFDWUhJaV95a25xUnhxTWxNTGgzY3VJbTJuQ0FkbW5kMU9qWjR3bTkwaDQ1ZFdPMFRsRi1GNktCdDVnbkZ3MVZmUXlqaV9xaHYwOUlNejlJdUpNNllQUlZFZnJVanRldlZlQy1BV2lITGFvX1NWVTZpcWxrX2JNMEtHNFVHaEFCdVF1dno?oc=5",
+     "veiculo": "UOL"
+    },
+    {
+     "titulo": "Ferrugem canta bem o repertório de Alcione, mas oferece visão reduzida do legado da cantora em álbum ao vivo",
+     "link": "https://news.google.com/rss/articles/CBMilAJBVV95cUxNMkI3aFAtck1GVXNJUEJlNE5hd3pFdlBWdFVyU0h0bWZZYnk1NDFyd3J0ZWVxYUowX2Z3N1NxQ3FCN19Ebjl6N0hGamJoclBxeFpNV2RNbmRtMm1oNlpkMkJvQ29NZlk1YmtmNFV4alZDczdHc0k5eXhCdF92SThqNnlSaVNxdXBmQU0tOWp0aXlEY2l5ZkhzTUlZLTg3MkEzZVh4UmVkQmdoTThya3Q0NlpCQkk1emRNN0hhN1JWYWF0cHFLTXJFUWpMckZmVWJrWE91VDd0UVhja1l0dUpFb1IyRHpLNE5SVFZ5b0wxMlo0S09lSk9pMFJBX1drQ3A2YUo2T210YnJxUExsMGtHdERQT3nSAaMCQVVfeXFMUFA0a2JZRzFaaUVPWGpSa1BOaXBwMXJjZHdGOWJHVU5sMGM1UW9BUVFLalRSc1ZOZjhoWjBjTXoyVzI5OEpScnkxZ0toUE56NDlJWFJzdWVaeWdBMFQ4eGtiU1lsMmFWelZWd1VPQTljR3RoRDVja2llangzaWdUTVJKNnlraEdkWWVTNG1lb0dWcFIyTjlsczJMNVJWdTh4YUJsaG16Sk1ZbjZYemI5dVZEVGtTN1BYN0k5LTdUMkdWOXdlYWM5T3JYTXQtYkVPaDhIZzhDeW5LLUJMNnhoeFdfVGVsVzl6YUt6X25kenVTOHUxY3RtZG1WRmE0ek44UnFiX3gtcDVKSmJ2clJkNG8wSFRGdGJQVmp0Y2ZnNXVXV3RV?oc=5",
      "veiculo": "G1"
     },
     {
-     "titulo": "Mulher investigada por dopar e roubar turista inglês é presa em Cabo Frio; vídeo",
-     "link": "https://agendadopoder.com.br/mulher-investigada-por-dopar-e-roubar-turista-ingles-e-presa-em-cabo-frio-video/",
-     "veiculo": "Agenda do Poder"
+     "titulo": "Ferrugem e Alcione dividem o palco em novo capítulo do projeto ‘Legado’",
+     "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9kWFNFSUNQX0Z1WTgwQk92RXpLbVFGWENyOFZSZUFCQWpWUDYxTV94bTBXWUk3d3Z0VWJmQmFYeGo1X0RYbXhSR3ZIT3NSZnNOYXhSQjMzcWxqV0tGdldQT0RzZlZOUmlvLWJnRkRZUDN3SjQ2bzlTcg?oc=5",
+     "veiculo": "Billboard Brasil"
     },
     {
-     "titulo": "Polícia prende mulher por aplicar 'Boa noite, Cinderela' em Cabo Frio",
-     "link": "https://g1.globo.com/rj/rio-de-janeiro/bom-dia-rio/video/policia-prende-mulher-por-aplicar-boa-noite-cinderela-em-cabo-frio-15299489.ghtml",
-     "veiculo": "G1"
+     "titulo": "Ferrugem lança projeto em homenagem a Alcione no dia 2 de dezembro",
+     "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQVGcwZUhaWkRqUU82QWNrR3BYNi10NHJta2lWbVZDVGloUFpKWDBPSHQ1QnNxcnd3SW8xeTF4N2Q0bG1KUGdDMEE5ZDZzQ2drT0E2S1hEWjhjSmc1dEE2a1c3Ulh1bUFHeXlOMDY2bTF0REV0SThkNFJha1Q4MHZiWHYtc2hxcjNveDI1bmgwV2tLUlJTWGl3blJWcUNBTURtWXltN09Uck82Y3ZYSTJKc2U3M3dqT0tQdEV3VjBuN0JzYWtpQWc?oc=5",
+     "veiculo": "Jornal de Brasília"
+    },
+    {
+     "titulo": "Ferrugem bate recorde de pré-saves no pagode com tributo a Alcione: \"Agora eu tô ansioso também\"",
+     "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNOWpadkY2QkZXSnY4S2t5RjI2VGpqNE0wTkRkWGlsb0dqWjliUVZVUThNaGh3YnR1NTh4ckNVWDQzdEZGM1V2NVV2ODQxaENFWXAxUzFmRG1hc21EQkV6SEhnc3VKcU1wVVNkcGJ0TGJBM3hISGZvOUptV0pQai1hNHQ5WThac3pWc2NHag?oc=5",
+     "veiculo": "POPLine"
+    },
+    {
+     "titulo": "Veja imagens de 'Legado: Ferrugem Canta Alcione' - 30/11/2026 - F5",
+     "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOTXNHNlhBTVF4bi1GRC0yTVV2UG5Dd2IyTXFrdGY0eVpRSWhOM0V5R2JyMWtweWotRGNSSVROVm44d2N0NXdfWWhuM2tYYkl0TV9mRjRjR2JNQk5ZaE9jM21GblV6SFExbENLUkdnS3NxbURuU2hoeWtSNlRjc3hocHhINC13Si1ENHdxa3FrS2JUVkRhX2lKUUt5RDdrdmRiampjaXZ2X1QyMmM?oc=5",
+     "veiculo": "UOL"
+    },
+    {
+     "titulo": "Gaby Amarantos revela que convenceu produtora a realizar cinebiografia de Alcione",
+     "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQSnl0bS1aajhybHo1Tk1aTE4xbkhzOXh2Z3ZRZTBybzFiNDNiWUIxMmRITHhYRXV2LXNBMDgydjdwaG9tMHlUVmxCT19nVWstdW9hWXNwX05ibGJSY21HYzk0bjdfcXlBLW00d0NyUUdwVG45SDZxRVFHNUlhaWRSWnlmdExUaFFBMXhzbVhKVWZRUlkwTm8xVHVuMlNkUTQ2LUZISUhnRjlRcmhpZXdKQlNCZlI?oc=5",
+     "veiculo": "africanizeoficial.com.br"
+    },
+    {
+     "titulo": "Ferrugem quebra recorde de pré-saves e grava homenagem especial para Alcione",
+     "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPOGpadzVaYWVFbERxOFNwdEtZVGswZG8wekpfa05sNERieDJzRWZsQWhjYnZRS0hPLS04cDFPeDdHaWFTSVBQa0VCbUtKSjNYb1c3Tk9JOURfeFRZVllnb3dPOHhwU3ljV3BXcmdRQllha1lNeWN1YUU3Ync2d2trenV6czhOQ3RicnM4RVdLYUNUYmg2c0JSdldTYU56WEVhdTFraGZGS1IyTU9SYWVaX0hWU1V5NDQ?oc=5",
+     "veiculo": "bra1.com.br"
     }
-   ]
+   ],
+   "origem": "X (Twitter) · Rio"
   },
   {
-   "termo": "wizc3",
-   "trafego": "200+",
-   "publicado_em": "2026-12-02T13:30:00+00:00",
-   "noticias": [
-    {
-     "titulo": "Wiz encerra participação na Inter Seguros e vende fatia por R$ 418 milhões",
-     "link": "https://economia.uol.com.br/noticias/redacao/2026/12/01/wiz-conclui-venda-da-fatia-na-inter-seguros-por-r-4177-milhoes.ghtm",
-     "veiculo": "UOL Economia"
-    },
-    {
-     "titulo": "Inter & Co assume 100% da Inter Seguros",
-     "link": "https://br.advfn.com/jornal/2026/12/inter-amp-co-assume-100-da-inter-seguros",
-     "veiculo": "ADVFN"
-    },
-    {
-     "titulo": "Fato relevante Wiz Co (WIZC3): o desfecho da venda da Inter Seguros",
-     "link": "https://www.ativovirtual.com.br/avnews/artigos/fato-relevante-wiz-co-wizc3-o-desfecho-da-venda-da-inter-seguros",
-     "veiculo": "ativovirtual.com.br"
-    }
-   ]
+   "termo": "#BUYMYBOSSEP1",
+   "trafego": null,
+   "publicado_em": null,
+   "noticias": [],
+   "origem": "X (Twitter) · Rio"
   },
   {
-   "termo": "climatempo são paulo",
-   "trafego": "200+",
-   "publicado_em": "2026-12-02T13:30:00+00:00",
-   "noticias": [
-    {
-     "titulo": "Inmet emite alertas de chuva e tempestade para Baixada Santista e Vale do Ribeira; veja a previsão",
-     "link": "https://g1.globo.com/sp/santos-regiao/noticia/2026/11/30/inmet-emite-alertas-de-chuva-e-tempestade-para-baixada-santista-e-vale-do-ribeira-veja-a-previsao.ghtml",
-     "veiculo": "G1"
-    },
-    {
-     "titulo": "Inmet emite alerta de chuvas para quase 290 cidades de MG e do RJ",
-     "link": "https://agenciabrasil.ebc.com.br/radioagencia-nacional/geral/audio/2026-11/inmet-emite-alerta-de-chuvas-para-quase-290-cidades-de-mg-e-do-rj",
-     "veiculo": "Agência Brasil"
-    },
-    {
-     "titulo": "Inmet emite alerta de chuvas e risco de alagamentos em 11 estados",
-     "link": "https://mais.opovo.com.br/jornal/farol/2026/11/30/inmet-emite-alerta-de-chuvas-e-risco-de-alagamentos-em-11-estados.html",
-     "veiculo": "O POVO+"
-    }
-   ]
+   "termo": "Shawn",
+   "trafego": null,
+   "publicado_em": null,
+   "noticias": [],
+   "origem": "X (Twitter) · Rio"
   },
   {
-   "termo": "tribunal",
-   "trafego": "1000+",
-   "publicado_em": "2026-12-02T13:30:00+00:00",
-   "noticias": [
-    {
-     "titulo": "Filhos do presidente do STJ defendem Master e família de Vorcaro na corte",
-     "link": "https://noticias.uol.com.br/politica/ultimas-noticias/2026/12/02/vorcaro-banco-master-defesa-filhos-presidente-stj-luis-felipe-salomao.htm",
-     "veiculo": "UOL Notícias"
-    },
-    {
-     "titulo": "Filho de presidente do STJ cotado para o STF chamava Vorcaro de ‘liderança’ e advogou para o Master",
-     "link": "https://oglobo.globo.com/blogs/malu-gaspar/post/2026/12/filho-de-presidente-do-stj-cotado-para-o-stf-chamava-vorcaro-de-lideranca-e-advogou-para-o-master.ghtml",
-     "veiculo": "O GLOBO"
-    },
-    {
-     "titulo": "Filhos do presidente do STJ atuam na defesa do Master no próprio tribunal",
-     "link": "https://diariodopoder.com.br/brasil-e-regioes/ttc-brasil/filhos-do-presidente-do-stj-atuam-na-defesa-do-master-no-proprio-tribunal",
-     "veiculo": "Diário do Poder"
-    }
-   ]
+   "termo": "chappell",
+   "trafego": null,
+   "publicado_em": null,
+   "noticias": [],
+   "origem": "X (Twitter) · Rio"
+  },
+  {
+   "termo": "8% OFF",
+   "trafego": null,
+   "publicado_em": null,
+   "noticias": [],
+   "origem": "X (Twitter) · Rio"
+  },
+  {
+   "termo": "Triplex",
+   "trafego": null,
+   "publicado_em": null,
+   "noticias": [],
+   "origem": "X (Twitter) · Rio"
+  },
+  {
+   "termo": "Anthony Mackie",
+   "trafego": null,
+   "publicado_em": null,
+   "noticias": [],
+   "origem": "X (Twitter) · Rio"
+  },
+  {
+   "termo": "Apple Music",
+   "trafego": null,
+   "publicado_em": null,
+   "noticias": [],
+   "origem": "X (Twitter) · Rio"
+  },
+  {
+   "termo": "O PIB",
+   "trafego": null,
+   "publicado_em": null,
+   "noticias": [],
+   "origem": "X (Twitter) · Rio"
+  },
+  {
+   "termo": "Hozier",
+   "trafego": null,
+   "publicado_em": null,
+   "noticias": [],
+   "origem": "X (Twitter) · Rio"
+  },
+  {
+   "termo": "Anvisa",
+   "trafego": null,
+   "publicado_em": null,
+   "noticias": [],
+   "origem": "X (Twitter) · Rio"
+  },
+  {
+   "termo": "TTPD",
+   "trafego": null,
+   "publicado_em": null,
+   "noticias": [],
+   "origem": "X (Twitter) · Rio"
+  },
+  {
+   "termo": "Salomão",
+   "trafego": null,
+   "publicado_em": null,
+   "noticias": [],
+   "origem": "X (Twitter) · Rio"
+  },
+  {
+   "termo": "5sos",
+   "trafego": null,
+   "publicado_em": null,
+   "noticias": [],
+   "origem": "X (Twitter) · Rio"
+  },
+  {
+   "termo": "gabriel uzumaki",
+   "trafego": null,
+   "publicado_em": null,
+   "noticias": [],
+   "origem": "X (Twitter) · Rio"
+  },
+  {
+   "termo": "Sabrina Carpenter",
+   "trafego": null,
+   "publicado_em": null,
+   "noticias": [],
+   "origem": "X (Twitter) · Rio"
+  },
+  {
+   "termo": "flora matos",
+   "trafego": null,
+   "publicado_em": null,
+   "noticias": [],
+   "origem": "X (Twitter) · Rio"
+  },
+  {
+   "termo": "Bruna Marquezine",
+   "trafego": null,
+   "publicado_em": null,
+   "noticias": [],
+   "origem": "X (Twitter) · Rio"
+  },
+  {
+   "termo": "Warren Buffett",
+   "trafego": null,
+   "publicado_em": null,
+   "noticias": [],
+   "origem": "X (Twitter) · Rio"
+  },
+  {
+   "termo": "Britney Spears",
+   "trafego": null,
+   "publicado_em": null,
+   "noticias": [],
+   "origem": "X (Twitter) · Rio"
+  },
+  {
+   "termo": "Tinashe",
+   "trafego": null,
+   "publicado_em": null,
+   "noticias": [],
+   "origem": "X (Twitter) · Rio"
   }
  ]
 }

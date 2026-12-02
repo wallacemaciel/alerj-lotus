@@ -1,5 +1,5 @@
 {
- "atualizado_em": "2026-12-02T14:29:10+00:00",
+ "atualizado_em": "2026-12-02T14:49:09+00:00",
  "janela_dias": 7,
  "fontes": [
   {
@@ -15,12 +15,12 @@
   {
    "nome": "Google Notícias · problemas no RJ",
    "url": "https://news.google.com/rss/search?q=%22Rio%20de%20Janeiro%22%20%28den%C3%BAncia%20OR%20golpe%20OR%20v%C3%ADtimas%20OR%20%22falta%20de%22%20OR%20abuso%20OR%20irregular%20OR%20fiscaliza%C3%A7%C3%A3o%20OR%20protesto%29%20when%3A2d&hl=pt-BR&gl=BR&ceid=BR:pt-419",
-   "itens_lidos": 96
+   "itens_lidos": 99
   },
   {
    "nome": "Google Notícias · Alerj e leis",
    "url": "https://news.google.com/rss/search?q=%28Alerj%20OR%20%22lei%20estadual%22%20OR%20%22projeto%20de%20lei%22%29%20Rio%20when%3A3d&hl=pt-BR&gl=BR&ceid=BR:pt-419",
-   "itens_lidos": 44
+   "itens_lidos": 39
   },
   {
    "nome": "Google Notícias · Rio (seção)",
@@ -46,11 +46,97 @@
    "nome": "Google Trends · em alta no Brasil",
    "url": "https://trends.google.com/trending/rss?geo=BR",
    "itens_lidos": 10
+  },
+  {
+   "nome": "X (Twitter) · em alta no Rio",
+   "url": "https://trends24.in/brazil/rio-de-janeiro/",
+   "itens_lidos": 0
+  },
+  {
+   "nome": "X (Twitter) · em alta no Rio (getdaytrends)",
+   "url": "https://getdaytrends.com/brazil/rio-de-janeiro/",
+   "itens_lidos": 30
   }
  ],
  "aviso": "Triagem automática. Competência e semelhança na ALERJ são indicações preliminares; confirme antes de protocolar.",
- "total": 44,
+ "total": 49,
  "noticias": [
+  {
+   "id": "70dcbd438118",
+   "titulo": "Lutador que espancou vizinhas em prédio na Tijuca é denunciado por 2 tentativas de feminicídio",
+   "link": "https://g1.globo.com/rj/rio-de-janeiro/bom-dia-rio/noticia/2026/12/02/denuncia-lutador-tijuca.ghtml",
+   "veiculo": "G1 Rio",
+   "resumo": "Lutador que espancou vizinhas é denunciado por 2 tentativas de feminicídio O Ministério Público do Rio de Janeiro (MPRJ) denunciou o lutador de jiu-jítsu Lucas Portela Fontana Gomes por 2 tentativas de feminicídio após as agressões a vizinhas em um condomínio na Tijuca, na Zona Norte do Rio de Janeiro. Os ataques aconteceram em 5 de novembro, e um deles foi registrado pela câmera de segurança de u",
+   "publicado_em": "2026-12-02T14:05:38+00:00",
+   "veiculos": [
+    "CNN Brasil",
+    "G1",
+    "G1 Rio",
+    "R7",
+    "Rádio Itatiaia"
+   ],
+   "n_veiculos": 5,
+   "outras_materias": [
+    {
+     "titulo": "Lutador que espancou vizinhas em prédio na Tijuca é denunciado por 2 tentativas de feminicídio",
+     "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOLXhKajdwd01PdEpCeE9ENDd2dFg2WWVrUGs0U3Zfcmljdl9YaVVKOWNVSjRsTjlWdk5BdEtnR3lwWi1JZkVkbG9ON3A2aFY1ZkduYkdGcHZiSkxGbEYwRVRDUmFhVm42c0xkZWdKeC15dGhnYmptWUNnU1RnN0NwQUhORnRObWZZeW5DbzJBT2h5NlZPTDBnMllhM0ZZODRm0gGvAUFVX3lxTFA4WnMxaUh5TG1xRmQ5ZkItZzdWTzdlV25xekswVDBkYnpxcjNmX25BOXA3M01PcHlFNnVXdl9EWUlYbGhNVEpCQW1EY0d3U2R1enlOaEd2VEhEOWlfSlpEQVBoaExMT05qZ1VZTDRjdXdCSXRqU2lXWEZoXzhRTkw1X1FRZk9SaWhpSjgxY3RJSnM0cEprVzdTUjZOQktPYl8wdl9pd1dMSUZsd0JqR0k?oc=5",
+     "veiculo": "G1"
+    },
+    {
+     "titulo": "MP denuncia lutador que espancou vizinhas em prédio no Rio",
+     "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNT0dzTEI3VVNpQXlNY3JyMHN5NWFPaEk3eGZYdDU0dEtGWGp1cWJEb25mbnMzeGpFRnFLMnVPa0h2ZVllbTd5MzRIR3pIUldCQjVySXhkQUw2WHhxQkhhSkNVYUhxQXAzbmdUc2FzaFhwZDI4Rk9faFdNcXdVelAyc1FUb0wzMkM5SE1UOXBMODRldmZ6b2FOQzJTeEdQQjlxWU53Mk55OHV0QkdE?oc=5",
+     "veiculo": "CNN Brasil"
+    },
+    {
+     "titulo": "Lutador que espancou vizinhas é denunciado por 2 tentativas de feminicídio",
+     "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxOT1ZjTXV4TzBUWWpTMlFxUlZBQTVHaDk5bG1oVk5oTE90MEkyV1l1cXNZcnI1aDhMRlRWMS15Rm1YSDBpaUYxd2xrbFhzTTlZNE9fMElmcEFDWElJaHFMNlNSS2o3em9MMzdXYXFGR29uVEl3M2d5TzJwTWJtVTJmdHlCRkx5cTAzcUttWWxYa1RnNlJXMmE0bTNEdlQ2RzlRWGwtUm1OSHBUdER5Zy1iSElZS21XN2R0a08zaEhhTzdFZ2dVMGJyME04aU1GS2xXOG9wQkNUUDBRZ09tanFj0gHuAUFVX3lxTFBYcmQwZ0NFbVlpd3JIVXVGOFRTVFNCWE4zelhrWllNX2ZQZlZQV05iWWVvS242Sm9KblpRb01VRUtPQ0ZhWU9XUlh2VGI2YnN6TzdUS2dydFVJdWlicUhxSFo1QUhyQTZnZFMyNDNCeGo0azNtT1RvOElfOWt5Q0t0NXZPQ29vRzZNQzlYVWxpZUpuSk1uMDZNcjdCZzJONmVCVVZhT3ZoaDlBai1oZTk4bEJpRHhsenhDZkRwSUgzQ002ZDRObzdUZmcwc1NhTkZnV1BFMHNSbVFCeEZ3Umk2N0VhSXR6dmF3c1dQbEE?oc=5",
+     "veiculo": "G1"
+    },
+    {
+     "titulo": "Lutador é denunciado por duas tentativas de feminicídio após ataques na Tijuca, no Rio",
+     "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPUk1uc01sS29WZUxRQm1IRGtYbi1jUEd6WGFyV1RFc2U5Z294NWs3SzhVemk1dXd6eDdkeWhPMmJxR2ZGUnU1VzhkU3ljMFRpNGdWV3lXSUJsVlhnZXRLXzdlMnM4N1ZnTzM4YUF5RXFTR21VNTQ3QVlRek1KQnZKY3lZR0FGZTc2MXIyYmtlaERmY2VuNXRiVmltdXNoUjZwakdXVHFCcFdZWXRIR3ZBYmZTeDNVaFBlSFNfZUlYbHFyRE1rZWtXRHhrUFoyXzQ?oc=5",
+     "veiculo": "R7"
+    },
+    {
+     "titulo": "MP denuncia lutador que espancou vizinhas em prédio no Rio",
+     "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNT0dzTEI3VVNpQXlNY3JyMHN5NWFPaEk3eGZYdDU0dEtGWGp1cWJEb25mbnMzeGpFRnFLMnVPa0h2ZVllbTd5MzRIR3pIUldCQjVySXhkQUw2WHhxQkhhSkNVYUhxQXAzbmdUc2FzaFhwZDI4Rk9faFdNcXdVelAyc1FUb0wzMkM5SE1UOXBMODRldmZ6b2FOQzJTeEdQQjlxWU53Mk55OHV0QkdE?oc=5",
+     "veiculo": "CNN Brasil"
+    }
+   ],
+   "em_alta": [],
+   "rj": true,
+   "referencias_rj": [
+    "Rio de Janeiro",
+    "Zona Norte",
+    "no Rio",
+    "do Rio",
+    "Tijuca",
+    "MPRJ"
+   ],
+   "area": "Mulheres",
+   "outras_areas": [
+    "Gestão pública e transparência"
+   ],
+   "palavras_da_area": [
+    "feminicídio"
+   ],
+   "sinais_de_problema": [
+    "denúncia",
+    "denuncia",
+    "denunciou"
+   ],
+   "competencia_provavel": {
+    "tipo": "Concorrente e comum",
+    "fundamento": "CF art. 226, § 8º, art. 23 e art. 24, XII e XV",
+    "alerta": "Tipos penais e processo são da União (CF art. 22, I). Cabem políticas de prevenção, acolhimento e informação."
+   },
+   "alerj_semelhantes": [],
+   "potencial": 8.7,
+   "faixa": "alto",
+   "metodo": "Triagem automática por palavras-chave; não substitui a análise da matriz da seção 8.",
+   "primeira_vez_em": "2026-12-02T14:25:46+00:00",
+   "visto_em": "2026-12-02T14:49:09+00:00"
+  },
   {
    "id": "b93aec9a79f0",
    "titulo": "Polícia investiga abuso sexual contra adolescentes mineiras no Complexo do Alemão",
@@ -124,7 +210,7 @@
    "faixa": "alto",
    "metodo": "Triagem automática por palavras-chave; não substitui a análise da matriz da seção 8.",
    "primeira_vez_em": "2026-12-02T14:25:46+00:00",
-   "visto_em": "2026-12-02T14:29:10+00:00"
+   "visto_em": "2026-12-02T14:49:09+00:00"
   },
   {
    "id": "1391a6346ed0",
@@ -193,77 +279,7 @@
    "faixa": "alto",
    "metodo": "Triagem automática por palavras-chave; não substitui a análise da matriz da seção 8.",
    "primeira_vez_em": "2026-12-02T14:25:46+00:00",
-   "visto_em": "2026-12-02T14:29:10+00:00"
-  },
-  {
-   "id": "70dcbd438118",
-   "titulo": "Lutador que espancou vizinhas em prédio na Tijuca é denunciado por 2 tentativas de feminicídio",
-   "link": "https://g1.globo.com/rj/rio-de-janeiro/bom-dia-rio/noticia/2026/12/02/denuncia-lutador-tijuca.ghtml",
-   "veiculo": "G1 Rio",
-   "resumo": "Lutador que espancou vizinhas é denunciado por 2 tentativas de feminicídio O Ministério Público do Rio de Janeiro (MPRJ) denunciou o lutador de jiu-jítsu Lucas Portela Fontana Gomes por 2 tentativas de feminicídio após as agressões a vizinhas em um condomínio na Tijuca, na Zona Norte do Rio de Janeiro. Os ataques aconteceram em 5 de novembro, e um deles foi registrado pela câmera de segurança de u",
-   "publicado_em": "2026-12-02T12:28:29+00:00",
-   "veiculos": [
-    "CNN Brasil",
-    "G1",
-    "G1 Rio",
-    "Rádio Itatiaia"
-   ],
-   "n_veiculos": 4,
-   "outras_materias": [
-    {
-     "titulo": "Lutador que espancou vizinhas em prédio na Tijuca é denunciado por 2 tentativas de feminicídio",
-     "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOLXhKajdwd01PdEpCeE9ENDd2dFg2WWVrUGs0U3Zfcmljdl9YaVVKOWNVSjRsTjlWdk5BdEtnR3lwWi1JZkVkbG9ON3A2aFY1ZkduYkdGcHZiSkxGbEYwRVRDUmFhVm42c0xkZWdKeC15dGhnYmptWUNnU1RnN0NwQUhORnRObWZZeW5DbzJBT2h5NlZPTDBnMllhM0ZZODRm0gGvAUFVX3lxTFA4WnMxaUh5TG1xRmQ5ZkItZzdWTzdlV25xekswVDBkYnpxcjNmX25BOXA3M01PcHlFNnVXdl9EWUlYbGhNVEpCQW1EY0d3U2R1enlOaEd2VEhEOWlfSlpEQVBoaExMT05qZ1VZTDRjdXdCSXRqU2lXWEZoXzhRTkw1X1FRZk9SaWhpSjgxY3RJSnM0cEprVzdTUjZOQktPYl8wdl9pd1dMSUZsd0JqR0k?oc=5",
-     "veiculo": "G1"
-    },
-    {
-     "titulo": "MP denuncia lutador que espancou vizinhas em prédio no Rio",
-     "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNT0dzTEI3VVNpQXlNY3JyMHN5NWFPaEk3eGZYdDU0dEtGWGp1cWJEb25mbnMzeGpFRnFLMnVPa0h2ZVllbTd5MzRIR3pIUldCQjVySXhkQUw2WHhxQkhhSkNVYUhxQXAzbmdUc2FzaFhwZDI4Rk9faFdNcXdVelAyc1FUb0wzMkM5SE1UOXBMODRldmZ6b2FOQzJTeEdQQjlxWU53Mk55OHV0QkdE?oc=5",
-     "veiculo": "CNN Brasil"
-    },
-    {
-     "titulo": "MP denuncia lutador que espancou vizinhas em prédio no Rio",
-     "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNT0dzTEI3VVNpQXlNY3JyMHN5NWFPaEk3eGZYdDU0dEtGWGp1cWJEb25mbnMzeGpFRnFLMnVPa0h2ZVllbTd5MzRIR3pIUldCQjVySXhkQUw2WHhxQkhhSkNVYUhxQXAzbmdUc2FzaFhwZDI4Rk9faFdNcXdVelAyc1FUb0wzMkM5SE1UOXBMODRldmZ6b2FOQzJTeEdQQjlxWU53Mk55OHV0QkdE?oc=5",
-     "veiculo": "CNN Brasil"
-    },
-    {
-     "titulo": "Lutador que espancou vizinhas em prédio no Rio é denunciado pelo MP",
-     "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPWE04ejdnOXlOLVJ3M3l6OG01X05NQzdLa0lWVjBoZG1XT0ZFSDU3NjNvNTBVUFdxSzdTdWlmVEFPQ202Y1A4S3g3REk2NkRMb0EtVGpLWnUxM25KTDNwS1lpaTVBbmlkMkJMbmJEV01VOXNmY1Etc1I1YTViWlBoVUJqd2NiSUpiV2FIY0JCc2E1cVRmNWRj?oc=5",
-     "veiculo": "Rádio Itatiaia"
-    }
-   ],
-   "em_alta": [],
-   "rj": true,
-   "referencias_rj": [
-    "Rio de Janeiro",
-    "Zona Norte",
-    "no Rio",
-    "do Rio",
-    "Tijuca",
-    "MPRJ"
-   ],
-   "area": "Mulheres",
-   "outras_areas": [
-    "Gestão pública e transparência"
-   ],
-   "palavras_da_area": [
-    "feminicídio"
-   ],
-   "sinais_de_problema": [
-    "denúncia",
-    "denuncia",
-    "denunciou"
-   ],
-   "competencia_provavel": {
-    "tipo": "Concorrente e comum",
-    "fundamento": "CF art. 226, § 8º, art. 23 e art. 24, XII e XV",
-    "alerta": "Tipos penais e processo são da União (CF art. 22, I). Cabem políticas de prevenção, acolhimento e informação."
-   },
-   "alerj_semelhantes": [],
-   "potencial": 8.1,
-   "faixa": "alto",
-   "metodo": "Triagem automática por palavras-chave; não substitui a análise da matriz da seção 8.",
-   "primeira_vez_em": "2026-12-02T14:25:46+00:00",
-   "visto_em": "2026-12-02T14:29:10+00:00"
+   "visto_em": "2026-12-02T14:49:09+00:00"
   },
   {
    "id": "a8b5075147a5",
@@ -271,7 +287,7 @@
    "link": "https://g1.globo.com/rj/rio-de-janeiro/bom-dia-rio/noticia/2026/12/02/policia-prende-boa-noite-cinderela-rio.ghtml",
    "veiculo": "G1 Rio",
    "resumo": "Polícia prende mulher por aplicar 'Boa noite, Cinderela' em Cabo Frio B A Polícia Civil prendeu, na última segunda-feira (1º), Laryssa Ellen Santos de Oliveira, de 21 anos, investigada por dopar e roubar um turista inglês no Rio de Janeiro — no golpe conhecido como “Boa noite, Cinderela”. Laryssa era considerada foragida e foi localizada por agentes da Delegacia Especial de Apoio ao Turismo (Deat)",
-   "publicado_em": "2026-12-02T13:40:00+00:00",
+   "publicado_em": "2026-12-02T11:52:19+00:00",
    "veiculos": [
     "G1",
     "G1 Rio"
@@ -287,24 +303,9 @@
      "titulo": "Polícia prende mulher por aplicar ‘Boa noite, Cinderela’ em estrangeiros no Rio; jovem mandou beijo ao chegar à delegacia",
      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPLWlSQmZMdkZJMktJLUhDZGpkYVZQNk1zR1NuZGxWVGh5OGNHVkhkeU5CSlgzMWN1bEZTbkt3N0tJNVlnVUo3bVpGWTNRMDlyVEgtdnRqSjhzY0xLMW1fT3pWMmczRkVqM0hqQUtwZXRIYW10MmtwakFnRlZvZmFmTXZWN0J1ZkN0VWludVl2MG0wMHMzeF9xYzk0QUVSNlZtekFMNGp3QVpSNXVHMUYtc3NxMnHSAcMBQVVfeXFMUHJTUkc4SVVvczRpNkJiRDRSMUdBaEE5T2FwNVRZQmU0UDAzZ1U4dTlXM2I4UlNYRXBnMlhVX0hPbHlqaG9INmp2NmpsT3RfSVAwMWN6UGZ6cmxjenVkNV9FMGthZWZTb1dFUmdiMkUtR2R3TTQ2WE9TcnRzVDMzRlZwTzNaVHRkOU5rVFJ3a2F3SGJFZk96ZGJPdFZlWVlJUHR6cG03UjRCNE5YMTRwZ1JULWlKZERfZ3NYam04NE1HQnNj?oc=5",
      "veiculo": "G1"
-    },
-    {
-     "titulo": "Polícia prende mulher por aplicar 'Boa noite, Cinderela' em Cabo Frio",
-     "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxNTE9yeUE4cDBRSEIyRlY1ZGdmWWE5WFF1WnBreEMyM0s1UnNSTXJuNlF3RUZXVWtsNnk3dW05Y3FzbXNtS0lkOHd4NWJnRFRDSllKX3k5SW9ySVpEV2xBZkN5YU04bGczemZiOC1CUktUVHNkVkpPYXFWREpRU1FCaGRXSnRfWVN6d0dxNnBqNXY0Qzk1dlFPMDRMZ0t5R214b3RRSU5GdHpJUElyRTJNZE5MbmwwT1RHbmVZX1R5S3ZQQ3hwV0V4Z1ZDRDVBbXBKTHVTTWRWYUVWd1NEanFSMk1oMNIB4wFBVV95cUxNTE9yeUE4cDBRSEIyRlY1ZGdmWWE5WFF1WnBreEMyM0s1UnNSTXJuNlF3RUZXVWtsNnk3dW05Y3FzbXNtS0lkOHd4NWJnRFRDSllKX3k5SW9ySVpEV2xBZkN5YU04bGczemZiOC1CUktUVHNkVkpPYXFWREpRU1FCaGRXSnRfWVN6d0dxNnBqNXY0Qzk1dlFPMDRMZ0t5R214b3RRSU5GdHpJUElyRTJNZE5MbmwwT1RHbmVZX1R5S3ZQQ3hwV0V4Z1ZDRDVBbXBKTHVTTWRWYUVWd1NEanFSMk1oMA?oc=5",
-     "veiculo": "G1"
-    },
-    {
-     "titulo": "Polícia prende mulher por aplicar 'Boa noite, Cinderela' em Cabo Frio",
-     "link": "https://g1.globo.com/rj/rio-de-janeiro/bom-dia-rio/video/policia-prende-mulher-por-aplicar-boa-noite-cinderela-em-cabo-frio-15299489.ghtml",
-     "veiculo": "G1"
     }
    ],
-   "em_alta": [
-    {
-     "termo": "boa noite, cinderela",
-     "trafego": "200+"
-    }
-   ],
+   "em_alta": [],
    "rj": true,
    "referencias_rj": [
     "Rio de Janeiro",
@@ -333,7 +334,7 @@
    "faixa": "alto",
    "metodo": "Triagem automática por palavras-chave; não substitui a análise da matriz da seção 8.",
    "primeira_vez_em": "2026-12-02T14:25:46+00:00",
-   "visto_em": "2026-12-02T14:29:10+00:00"
+   "visto_em": "2026-12-02T14:49:09+00:00"
   },
   {
    "id": "a975e7f1df57",
@@ -395,7 +396,7 @@
    "faixa": "alto",
    "metodo": "Triagem automática por palavras-chave; não substitui a análise da matriz da seção 8.",
    "primeira_vez_em": "2026-12-02T14:25:46+00:00",
-   "visto_em": "2026-12-02T14:29:10+00:00"
+   "visto_em": "2026-12-02T14:49:09+00:00"
   },
   {
    "id": "f8a8e46d5cb1",
@@ -446,7 +447,7 @@
    "faixa": "alto",
    "metodo": "Triagem automática por palavras-chave; não substitui a análise da matriz da seção 8.",
    "primeira_vez_em": "2026-12-02T14:25:46+00:00",
-   "visto_em": "2026-12-02T14:29:10+00:00"
+   "visto_em": "2026-12-02T14:49:09+00:00"
   },
   {
    "id": "e1489b44f6c8",
@@ -463,14 +464,14 @@
    "n_veiculos": 3,
    "outras_materias": [
     {
-     "titulo": "Professor espancado ao defender mulher no Rio sai de coma, dizem amigos",
-     "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNcmg4VUstWWNPc296ZDRCdktUOTJfdmNqREx3MUlTRVM5QjByMk51eGdDTkl5Z2ZyNTRHTE9QUHJWZ2V6NGp3NkpYbWYxWlEzWDNwZ2laZTN1Szg3Wk1EdUt3ZUdhdzcyMXBvN2VpN21HWWpZSkNmTHVaMFVpcnUxb0ZtV042SElyVUNyV250ZmtNYTY0NzNBYnBhRFFpajVqV1RFeDJMeVpEVzhJaVlfLWhoRjhRdlFsSXhtOEc3NzM4SWNFWFcxSFBQS1ZmcjFzUlNOdUdnbGF3RDVh?oc=5",
-     "veiculo": "UOL Notícias"
-    },
-    {
      "titulo": "Professor espancado no Centro do Rio sai de coma, dizem amigos: 'Começando a interagir'",
      "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPSUVzekZDdjBDaFNxNVctUmVhZERfX3JUQjNsd3p4WVNha3BlVXI2V3pGMGFZSlFSVVgyNUx0NTkxRS1vSG5KVDRjTlhXMDRSWjZ2N1BPR0duZGU3N3ExUkVjbkNidW9yV1ZZUElVRkwzQTR2MmpkQTB6bzRYSVRpXy0tMFBKOU00cHZ2RzVPU2VFSzV6U3A0VjY5QWdhTWs3VnNoMm4wUFdSSk1PcEhocnJKT0l5TGvSAcYBQVVfeXFMTjVCM1ZGTF9ZMHZ4emxCLXVacEpQRnN2UGdoQ2d2UE9lMEktNDlQUE9QdTY4emxoY3FuRDI3WDBlUDRZckEyWFJvdUJ3X2lmSWMwMjFscHRvelN1S3h2YmtiMFg1NWUxQTJELVRoZEJkSnlzVnAyTUFYSWxfRWppb0d2ZWhhQkpqY2g0bkd5MHhSNS1EZE5aTlp1WGFxNjBDdl9fQVRWNXU0TkVPUkFDdzJoTHpSNEVMal9hT0Q0bGN5YlAxS3ZR?oc=5",
      "veiculo": "G1"
+    },
+    {
+     "titulo": "Professor espancado ao defender mulher no Rio sai de coma, dizem amigos",
+     "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNcmg4VUstWWNPc296ZDRCdktUOTJfdmNqREx3MUlTRVM5QjByMk51eGdDTkl5Z2ZyNTRHTE9QUHJWZ2V6NGp3NkpYbWYxWlEzWDNwZ2laZTN1Szg3Wk1EdUt3ZUdhdzcyMXBvN2VpN21HWWpZSkNmTHVaMFVpcnUxb0ZtV042SElyVUNyV250ZmtNYTY0NzNBYnBhRFFpajVqV1RFeDJMeVpEVzhJaVlfLWhoRjhRdlFsSXhtOEc3NzM4SWNFWFcxSFBQS1ZmcjFzUlNOdUdnbGF3RDVh?oc=5",
+     "veiculo": "UOL Notícias"
     }
    ],
    "em_alta": [],
@@ -503,7 +504,7 @@
    "faixa": "alto",
    "metodo": "Triagem automática por palavras-chave; não substitui a análise da matriz da seção 8.",
    "primeira_vez_em": "2026-12-02T14:25:46+00:00",
-   "visto_em": "2026-12-02T14:29:10+00:00"
+   "visto_em": "2026-12-02T14:49:09+00:00"
   },
   {
    "id": "92017448f969",
@@ -520,6 +521,11 @@
    ],
    "n_veiculos": 4,
    "outras_materias": [
+    {
+     "titulo": "Reajuste do pedágio da Ponte Rio-Niterói é adiado",
+     "link": "https://g1.globo.com/rj/rio-de-janeiro/noticia/2026/11/30/reajuste-do-pedagio-da-ponte-rio-niteroi-e-adiado.ghtml",
+     "veiculo": "G1 Rio"
+    },
     {
      "titulo": "Pedágio da Ponte Rio-Niterói sobe para R$ 6,90 a partir de 1º de dezembro",
      "link": "https://g1.globo.com/rj/rio-de-janeiro/noticia/2026/11/30/pedagio-da-ponte-rio-niteroi-sobe-para-r-690-a-partir-de-1o-de-dezembro.ghtml",
@@ -566,7 +572,55 @@
    "faixa": "alto",
    "metodo": "Triagem automática por palavras-chave; não substitui a análise da matriz da seção 8.",
    "primeira_vez_em": "2026-12-02T14:25:46+00:00",
-   "visto_em": "2026-12-02T14:29:10+00:00"
+   "visto_em": "2026-12-02T14:49:09+00:00"
+  },
+  {
+   "id": "e24697aca394",
+   "titulo": "O professor André Aires, espancado no Centro do Rio de Janeiro após tentar defender uma mulher vítima de agressão, teve seu quadro de saúde atualizado. De acordo com o @potalg1, a informação foi divulgada por amigos da vítima nesta terça-feira (1º): “",
+   "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE12ZUFlQXBIaFNXUkh4UkNSVmV4WkZ2R0lzSmpmcTlET2R3YzZ6OWh3cXRzeV9fN1VMRThQdnBQUkx1X2YzN0Z5TmJ5R0xiLXNGM0E?oc=5",
+   "veiculo": "Instagram",
+   "resumo": "",
+   "publicado_em": "2026-12-01T21:13:37+00:00",
+   "veiculos": [
+    "Instagram"
+   ],
+   "n_veiculos": 1,
+   "outras_materias": [],
+   "em_alta": [
+    {
+     "termo": "Harry Styles",
+     "trafego": null,
+     "origem": "X (Twitter) · Rio"
+    }
+   ],
+   "rj": true,
+   "referencias_rj": [
+    "Rio de Janeiro",
+    "do Rio",
+    "Centro do Rio"
+   ],
+   "area": "Saúde",
+   "outras_areas": [
+    "Educação"
+   ],
+   "palavras_da_area": [
+    "saúde"
+   ],
+   "sinais_de_problema": [
+    "vítima",
+    "agressão"
+   ],
+   "competencia_provavel": {
+    "tipo": "Concorrente e comum",
+    "fundamento": "CF art. 24, XII (defesa da saúde) e art. 23, II",
+    "alerta": "Criar atribuição ou estrutura na Secretaria de Saúde esbarra na iniciativa do Governador (CF art. 61, § 1º, II, por simetria); o Tema 917 do STF admite lei parlamentar que gere despesa sem mexer na estrutura dos órgãos."
+   },
+   "alerj_semelhantes": [],
+   "potencial": 7.0,
+   "faixa": "alto",
+   "metodo": "Triagem automática por palavras-chave; não substitui a análise da matriz da seção 8.",
+   "primeira_vez_em": "2026-12-02T14:49:09+00:00",
+   "visto_em": "2026-12-02T14:49:09+00:00"
   },
   {
    "id": "4f0ce08ee796",
@@ -581,6 +635,11 @@
    ],
    "n_veiculos": 2,
    "outras_materias": [
+    {
+     "titulo": "MP denuncia lutador de jiu-jítsu por tentativa de feminicídio",
+     "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPbEVfSGdHZ1JrcENNanU1ZjRxbGkwWlpJdXZzdDloTkRGNjJnTzNTc2tGSGVwdGxtM0pXTzRBTEstaFlNamFfdGZDa052R2hRYkhVNF9NYy1SaFdzVnJZclAxWldJWjVBYTRtaXVRV1NpZlNOVE8yT28tXzM0bEpyNURuay1uYXRqcnZhakNnbXlYb0VCN1RVQ3hEQWN6eWhxR1JoRkdqd1NuTlQ4WXlLWEZtdC00Rnc?oc=5",
+     "veiculo": "Agência Brasil"
+    },
     {
      "titulo": "MP denuncia lutador de jiu-jítsu por tentativa de feminicídio",
      "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPVVpuZGo3VUdUaWtsSGRZMllXLUZaTlo2NUlxOV9Ub0o4SWxEQXFUeFFOWGgxWUY4NlJBLUkyTjdEZEVMaS1NVVBrWTBGdWF6YjhQSXNvR2FlT2Jpa1V1SnVvOFJUcWRKSW1ZdGxyakRMNFYwMDBHMEgtQUxPZkp2MjgwYzViYlVZZlhwX21HSlVJMnZpT3lEV09KXzZVZURRZU5JTHN1ak9aYThza2RCZDZBSXpsY1R3VjlYSVFR?oc=5",
@@ -618,7 +677,7 @@
    "faixa": "médio",
    "metodo": "Triagem automática por palavras-chave; não substitui a análise da matriz da seção 8.",
    "primeira_vez_em": "2026-12-02T14:25:46+00:00",
-   "visto_em": "2026-12-02T14:29:10+00:00"
+   "visto_em": "2026-12-02T14:49:09+00:00"
   },
   {
    "id": "3b1fcb80979c",
@@ -672,7 +731,7 @@
    "faixa": "médio",
    "metodo": "Triagem automática por palavras-chave; não substitui a análise da matriz da seção 8.",
    "primeira_vez_em": "2026-12-02T14:25:46+00:00",
-   "visto_em": "2026-12-02T14:29:10+00:00"
+   "visto_em": "2026-12-02T14:49:09+00:00"
   },
   {
    "id": "77f93fc84277",
@@ -714,14 +773,14 @@
    "faixa": "médio",
    "metodo": "Triagem automática por palavras-chave; não substitui a análise da matriz da seção 8.",
    "primeira_vez_em": "2026-12-02T14:25:46+00:00",
-   "visto_em": "2026-12-02T14:29:10+00:00"
+   "visto_em": "2026-12-02T14:49:09+00:00"
   },
   {
    "id": "f398f512a11d",
    "titulo": "MPRJ mira milícia em Nova Iguaçu, prende vereador e denuncia 25 por organização criminosa ultraviolenta",
    "link": "https://g1.globo.com/rj/rio-de-janeiro/noticia/2026/12/02/mprj-deflagra-a-operacao-reinado-unificado.ghtml",
    "veiculo": "G1 Rio",
-   "resumo": "MPRJ mira milícia ligada a vereador e policiais O Ministério Público do Rio de Janeiro (MPRJ) iniciou, na manhã desta quarta-feira (2), a Operação Reinado Unificado, contra uma milícia que atua em Nova Iguaçu, na Baixada Fluminense. Até a última atualização desta reportagem, 11 pessoas haviam sido presas, entre elas o vereador Vagner Mateus dos Santos, o Vaguinho Neguinho (PRD), apontado como braç",
+   "resumo": "Vereador de Nova Iguaçu (RJ) é preso em ação contra a milícia O Ministério Público do Rio de Janeiro (MPRJ) iniciou, na manhã desta quarta-feira (2), a Operação Reinado Unificado, contra uma milícia que atua em Nova Iguaçu, na Baixada Fluminense. Até a última atualização desta reportagem, 11 pessoas haviam sido presas, entre elas o vereador Vagner Mateus dos Santos, o Vaguinho Neguinho (PRD), apon",
    "publicado_em": "2026-12-02T13:33:18+00:00",
    "veiculos": [
     "G1",
@@ -754,7 +813,7 @@
     "Baixada Fluminense",
     "fluminense",
     "do Rio",
-    "MPRJ"
+    "RJ"
    ],
    "area": "Segurança pública",
    "outras_areas": [
@@ -777,7 +836,7 @@
    "faixa": "médio",
    "metodo": "Triagem automática por palavras-chave; não substitui a análise da matriz da seção 8.",
    "primeira_vez_em": "2026-12-02T14:25:46+00:00",
-   "visto_em": "2026-12-02T14:29:10+00:00"
+   "visto_em": "2026-12-02T14:49:09+00:00"
   },
   {
    "id": "568c87f4d4ad",
@@ -821,7 +880,7 @@
    "faixa": "médio",
    "metodo": "Triagem automática por palavras-chave; não substitui a análise da matriz da seção 8.",
    "primeira_vez_em": "2026-12-02T14:25:46+00:00",
-   "visto_em": "2026-12-02T14:29:10+00:00"
+   "visto_em": "2026-12-02T14:49:09+00:00"
   },
   {
    "id": "caf389b21cd6",
@@ -871,7 +930,7 @@
    "faixa": "médio",
    "metodo": "Triagem automática por palavras-chave; não substitui a análise da matriz da seção 8.",
    "primeira_vez_em": "2026-12-02T14:25:46+00:00",
-   "visto_em": "2026-12-02T14:29:10+00:00"
+   "visto_em": "2026-12-02T14:49:09+00:00"
   },
   {
    "id": "b7f7c0100f02",
@@ -916,6 +975,63 @@
    "visto_em": "2026-12-02T14:29:10+00:00"
   },
   {
+   "id": "59d836b1bd52",
+   "titulo": "Rio recebe sistema antidrone para combater crime organizado",
+   "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOblJKT3VHZUtiYXpjai1ZY0RYZHVGcDVmbWM5U1lSTXlUSmtVbU5Wdy1McnNDallBZ1hwVVJRRW1fZ0hTTEd1U2dnakpBcGNvbXFtMzRjUEhDQVJXX01fNGQ3TU9jVnFjdklfQXNzOGtHZmd5NGo0QVJVU1RjM3VpSEpUZFlvZ2RqZENZT3paZnY0TnJXczR4OVcySlVJdkNhcWtiMXJLV3RyMlNESkpHRUdtckxLdkRRbExyYU0wOXo1WHFw?oc=5",
+   "veiculo": "Gazeta Brazilian News",
+   "resumo": "A Secretaria Nacional de Segurança Pública (Senasp) entregou à Polícia Militar do Rio de Janeiro (PMRJ), o sistema antidrone EnforceAir2 para combater o crime organizado. Com investimento de R$ 3,6 milhões, a solução tecnológica tem funcionalidade estacionária e móvel para detectar, identificar, acompanhar e neutralizar drones não autorizados. Notícias relacionadas: PM do Rio vai comprar drones pa",
+   "publicado_em": "2026-12-02T13:07:00+00:00",
+   "veiculos": [
+    "Agência Brasil",
+    "Gazeta Brazilian News",
+    "Metrô News Jornal"
+   ],
+   "n_veiculos": 3,
+   "outras_materias": [
+    {
+     "titulo": "Rio recebe sistema antidrone para combater crime organizado",
+     "link": "https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/rio-recebe-sistema-antidrone-para-combater-crime-organizado",
+     "veiculo": "Agência Brasil"
+    },
+    {
+     "titulo": "Rio recebe sistema antidrone para combater crime organizado",
+     "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNYlktZFQ5ejJkR2xxM3ZhZDZGbmxYamRja001UkFQRWdMbDZKVDcwaWtvVjgzb2hDYXVFMzBQRG1Ic3BmbndITEUwMi1zbGhyTFpoRHRSYVJub1NuYVJWRk1nVkJqTkNDZUxKdThHbFV2LXg4a0JHREFycVQwdGE4VmZqZXY2TTlvOVRZRHlMVXZVckhIUUNUR1lLSWpuSUN4cURZeXZ5dktrcGxkN0J1OHgwN2lCbkE?oc=5",
+     "veiculo": "Agência Brasil"
+    },
+    {
+     "titulo": "Rio de Janeiro recebe novo sistema antidrone para combater crime organizado",
+     "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPREMySG9VSDdvSW1fSXVDTU82R1RLNTBhOHBEMTdaMUVrUDRFUmRVN0RZWHB5UFBITXBzSktiR0hRUXRENTkyVHdrdTAxbmRLT1l1VWtFSF83NERfdFBMYk1uYnZXN2tISzBmVHkySFFEVEQ5UDQzMGFuMy1ETjBtZklqbGFpWWFIQmZSUERMUXhJNUlTZWNjQkdSdDFkSGV3aGhB?oc=5",
+     "veiculo": "Metrô News Jornal"
+    }
+   ],
+   "em_alta": [],
+   "rj": true,
+   "referencias_rj": [
+    "Rio de Janeiro",
+    "do Rio"
+   ],
+   "area": "Segurança pública",
+   "outras_areas": [],
+   "palavras_da_area": [
+    "polícia",
+    "PM",
+    "crime",
+    "segurança pública"
+   ],
+   "sinais_de_problema": [],
+   "competencia_provavel": {
+    "tipo": "Estadual (atuação) com limites",
+    "fundamento": "CF art. 144, §§ 5º e 6º (polícias subordinadas ao Governador) e art. 24, XVI",
+    "alerta": "Crimes e penas são da União (CF art. 22, I). Organização das polícias e da Seap é de iniciativa do Governador."
+   },
+   "alerj_semelhantes": [],
+   "potencial": 6.2,
+   "faixa": "médio",
+   "metodo": "Triagem automática por palavras-chave; não substitui a análise da matriz da seção 8.",
+   "primeira_vez_em": "2026-12-02T14:25:46+00:00",
+   "visto_em": "2026-12-02T14:49:09+00:00"
+  },
+  {
    "id": "cbea48484c90",
    "titulo": "Professora denuncia que conta do Google Fotos foi invadida e imagens íntimas expostas entre alunos de instituto federal no RJ",
    "link": "https://g1.globo.com/rj/norte-fluminense/noticia/2026/11/30/professora-denuncia-invasao-de-conta-e-exposicao-de-fotos-intimas-entre-alunos-de-instituto-federal-em-quissama.ghtml",
@@ -955,7 +1071,7 @@
    "faixa": "médio",
    "metodo": "Triagem automática por palavras-chave; não substitui a análise da matriz da seção 8.",
    "primeira_vez_em": "2026-12-02T14:25:46+00:00",
-   "visto_em": "2026-12-02T14:29:10+00:00"
+   "visto_em": "2026-12-02T14:49:09+00:00"
   },
   {
    "id": "731984ca6c57",
@@ -1000,7 +1116,7 @@
    "faixa": "médio",
    "metodo": "Triagem automática por palavras-chave; não substitui a análise da matriz da seção 8.",
    "primeira_vez_em": "2026-12-02T14:25:46+00:00",
-   "visto_em": "2026-12-02T14:29:10+00:00"
+   "visto_em": "2026-12-02T14:49:09+00:00"
   },
   {
    "id": "15f2836a1315",
@@ -1043,7 +1159,7 @@
    "faixa": "médio",
    "metodo": "Triagem automática por palavras-chave; não substitui a análise da matriz da seção 8.",
    "primeira_vez_em": "2026-12-02T14:25:46+00:00",
-   "visto_em": "2026-12-02T14:29:10+00:00"
+   "visto_em": "2026-12-02T14:49:09+00:00"
   },
   {
    "id": "3563e0d0d5e4",
@@ -1093,7 +1209,7 @@
    "faixa": "médio",
    "metodo": "Triagem automática por palavras-chave; não substitui a análise da matriz da seção 8.",
    "primeira_vez_em": "2026-12-02T14:25:46+00:00",
-   "visto_em": "2026-12-02T14:29:10+00:00"
+   "visto_em": "2026-12-02T14:49:09+00:00"
   },
   {
    "id": "3d228ca64d8c",
@@ -1145,7 +1261,7 @@
    "faixa": "médio",
    "metodo": "Triagem automática por palavras-chave; não substitui a análise da matriz da seção 8.",
    "primeira_vez_em": "2026-12-02T14:25:46+00:00",
-   "visto_em": "2026-12-02T14:29:10+00:00"
+   "visto_em": "2026-12-02T14:49:09+00:00"
   },
   {
    "id": "43ce43834333",
@@ -1201,7 +1317,7 @@
    "faixa": "médio",
    "metodo": "Triagem automática por palavras-chave; não substitui a análise da matriz da seção 8.",
    "primeira_vez_em": "2026-12-02T14:25:46+00:00",
-   "visto_em": "2026-12-02T14:29:10+00:00"
+   "visto_em": "2026-12-02T14:49:09+00:00"
   },
   {
    "id": "2d4da1d75c88",
@@ -1250,7 +1366,7 @@
    "faixa": "médio",
    "metodo": "Triagem automática por palavras-chave; não substitui a análise da matriz da seção 8.",
    "primeira_vez_em": "2026-12-02T14:25:46+00:00",
-   "visto_em": "2026-12-02T14:29:10+00:00"
+   "visto_em": "2026-12-02T14:49:09+00:00"
   },
   {
    "id": "070af93291e7",
@@ -1265,11 +1381,6 @@
    ],
    "n_veiculos": 2,
    "outras_materias": [
-    {
-     "titulo": "Mulher espera há mais de 20 dias por transferência para fazer angioplastia antes de amputação de dedo no RJ",
-     "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPaW9uSmUxWFAzQmFfUWtvakg1R0Y0anBqNFotaGVpLW9HUi13QXNTZlBUTDRTamRtQ3lFQ21ra0NlUldlS2R5ZHRLUTE0SUowZk5yMHJIOVZCSHNMX2JOZkJSNkpXSGNuUUhJLTJUNmgyVGxIeFNvTU5BOF9xcGxjSVpoaUNZeThCM0loaV9KeXV6VS1sLVhzYWVUYklTaUFGT1ZJOEo2RzdfeFnSAboBQVVfeXFMTlNyajdWdjQtXzV5UkZqUFR4UU9xOTNXUkRPZjA0ZVVuTm5TbnNSTDYwaEtub1A1SWdhYWczMUhkQWZRUDRGaktkUWdRMjVkRUpHNkRWa3RUQWM2QVpUVlEtckRicGFxVTFINkVfSVlQRUdfRnZ2aTVrQm9SaTZGNUpSWjBCRFBFN2ZUNWdrcEpBbTk0UGZZS3dPXzVEUVlqSUEwa1gxVS14Z3d1VDdxbzNpOGFTYkxFLXRn?oc=5",
-     "veiculo": "G1"
-    },
     {
      "titulo": "Mulher espera há mais de 20 dias por transferência para fazer angioplastia antes de amputação de dedo no RJ",
      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPaW9uSmUxWFAzQmFfUWtvakg1R0Y0anBqNFotaGVpLW9HUi13QXNTZlBUTDRTamRtQ3lFQ21ra0NlUldlS2R5ZHRLUTE0SUowZk5yMHJIOVZCSHNMX2JOZkJSNkpXSGNuUUhJLTJUNmgyVGxIeFNvTU5BOF9xcGxjSVpoaUNZeThCM0loaV9KeXV6VS1sLVhzYWVUYklTaUFGT1ZJOEo2RzdfeFnSAboBQVVfeXFMTlNyajdWdjQtXzV5UkZqUFR4UU9xOTNXUkRPZjA0ZVVuTm5TbnNSTDYwaEtub1A1SWdhYWczMUhkQWZRUDRGaktkUWdRMjVkRUpHNkRWa3RUQWM2QVpUVlEtckRicGFxVTFINkVfSVlQRUdfRnZ2aTVrQm9SaTZGNUpSWjBCRFBFN2ZUNWdrcEpBbTk0UGZZS3dPXzVEUVlqSUEwa1gxVS14Z3d1VDdxbzNpOGFTYkxFLXRn?oc=5",
@@ -1300,7 +1411,7 @@
    "faixa": "médio",
    "metodo": "Triagem automática por palavras-chave; não substitui a análise da matriz da seção 8.",
    "primeira_vez_em": "2026-12-02T14:25:46+00:00",
-   "visto_em": "2026-12-02T14:29:10+00:00"
+   "visto_em": "2026-12-02T14:49:09+00:00"
   },
   {
    "id": "93a28853c6ef",
@@ -1346,58 +1457,46 @@
    "faixa": "médio",
    "metodo": "Triagem automática por palavras-chave; não substitui a análise da matriz da seção 8.",
    "primeira_vez_em": "2026-12-02T14:25:46+00:00",
-   "visto_em": "2026-12-02T14:29:10+00:00"
+   "visto_em": "2026-12-02T14:49:09+00:00"
   },
   {
-   "id": "59d836b1bd52",
-   "titulo": "Rio recebe sistema antidrone para combater crime organizado",
-   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNYlktZFQ5ejJkR2xxM3ZhZDZGbmxYamRja001UkFQRWdMbDZKVDcwaWtvVjgzb2hDYXVFMzBQRG1Ic3BmbndITEUwMi1zbGhyTFpoRHRSYVJub1NuYVJWRk1nVkJqTkNDZUxKdThHbFV2LXg4a0JHREFycVQwdGE4VmZqZXY2TTlvOVRZRHlMVXZVckhIUUNUR1lLSWpuSUN4cURZeXZ5dktrcGxkN0J1OHgwN2lCbkE?oc=5",
-   "veiculo": "Agência Brasil",
-   "resumo": "A Secretaria Nacional de Segurança Pública (Senasp) entregou à Polícia Militar do Rio de Janeiro (PMRJ), o sistema antidrone EnforceAir2 para combater o crime organizado. Com investimento de R$ 3,6 milhões, a solução tecnológica tem funcionalidade estacionária e móvel para detectar, identificar, acompanhar e neutralizar drones não autorizados. Notícias relacionadas: PM do Rio vai comprar drones pa",
-   "publicado_em": "2026-12-02T13:07:00+00:00",
+   "id": "a24feae0b3d1",
+   "titulo": "MPRJ denuncia vereador e policiais por ligação com milícia de ‘Juninho Varão’ no RJ",
+   "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPaHFsaU0zbDdveW9DNDdpUG9McjlvSzZ6cE1FbzIzeU1nY2Z3SkVOOGNHZnRSU1BoQmMyZldiZS1SdkJWbG1ldUd5OUJsemtWbTFwQlNnRkdIZzREalU4NlJvWS11YkRNRW9NSy1UQWpDOEZtNU8ydE5zcVBaRkxQSmY0eVE3X2xuM2RYbWVHalVXY1FCeF9MYzkzT19GWmZnR0RsVGFWenJLNmQ4amZ4RjBGVDgyd2EwNkNYUXdKWGhHN1k?oc=5",
+   "veiculo": "R7",
+   "resumo": "",
+   "publicado_em": "2026-12-02T14:18:19+00:00",
    "veiculos": [
-    "Agência Brasil",
-    "Metrô News Jornal"
+    "R7"
    ],
-   "n_veiculos": 2,
-   "outras_materias": [
-    {
-     "titulo": "Rio recebe sistema antidrone para combater crime organizado",
-     "link": "https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/rio-recebe-sistema-antidrone-para-combater-crime-organizado",
-     "veiculo": "Agência Brasil"
-    },
-    {
-     "titulo": "Rio de Janeiro recebe novo sistema antidrone para combater crime organizado",
-     "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPREMySG9VSDdvSW1fSXVDTU82R1RLNTBhOHBEMTdaMUVrUDRFUmRVN0RZWHB5UFBITXBzSktiR0hRUXRENTkyVHdrdTAxbmRLT1l1VWtFSF83NERfdFBMYk1uYnZXN2tISzBmVHkySFFEVEQ5UDQzMGFuMy1ETjBtZklqbGFpWWFIQmZSUERMUXhJNUlTZWNjQkdSdDFkSGV3aGhB?oc=5",
-     "veiculo": "Metrô News Jornal"
-    }
-   ],
+   "n_veiculos": 1,
+   "outras_materias": [],
    "em_alta": [],
    "rj": true,
    "referencias_rj": [
-    "Rio de Janeiro",
-    "do Rio"
+    "RJ",
+    "MPRJ"
    ],
    "area": "Segurança pública",
    "outras_areas": [],
    "palavras_da_area": [
-    "polícia",
-    "PM",
-    "crime",
-    "segurança pública"
+    "milícia"
    ],
-   "sinais_de_problema": [],
+   "sinais_de_problema": [
+    "denúncia",
+    "denuncia"
+   ],
    "competencia_provavel": {
     "tipo": "Estadual (atuação) com limites",
     "fundamento": "CF art. 144, §§ 5º e 6º (polícias subordinadas ao Governador) e art. 24, XVI",
     "alerta": "Crimes e penas são da União (CF art. 22, I). Organização das polícias e da Seap é de iniciativa do Governador."
    },
    "alerj_semelhantes": [],
-   "potencial": 5.6,
+   "potencial": 5.5,
    "faixa": "médio",
    "metodo": "Triagem automática por palavras-chave; não substitui a análise da matriz da seção 8.",
-   "primeira_vez_em": "2026-12-02T14:25:46+00:00",
-   "visto_em": "2026-12-02T14:29:10+00:00"
+   "primeira_vez_em": "2026-12-02T14:49:09+00:00",
+   "visto_em": "2026-12-02T14:49:09+00:00"
   },
   {
    "id": "b5cd4e555aa1",
@@ -1437,7 +1536,7 @@
    "faixa": "médio",
    "metodo": "Triagem automática por palavras-chave; não substitui a análise da matriz da seção 8.",
    "primeira_vez_em": "2026-12-02T14:25:46+00:00",
-   "visto_em": "2026-12-02T14:29:10+00:00"
+   "visto_em": "2026-12-02T14:49:09+00:00"
   },
   {
    "id": "c382cd627740",
@@ -1475,7 +1574,7 @@
    "faixa": "médio",
    "metodo": "Triagem automática por palavras-chave; não substitui a análise da matriz da seção 8.",
    "primeira_vez_em": "2026-12-02T14:25:46+00:00",
-   "visto_em": "2026-12-02T14:29:10+00:00"
+   "visto_em": "2026-12-02T14:49:09+00:00"
   },
   {
    "id": "736a0076209d",
@@ -1513,7 +1612,7 @@
    "faixa": "médio",
    "metodo": "Triagem automática por palavras-chave; não substitui a análise da matriz da seção 8.",
    "primeira_vez_em": "2026-12-02T14:25:46+00:00",
-   "visto_em": "2026-12-02T14:29:10+00:00"
+   "visto_em": "2026-12-02T14:49:09+00:00"
   },
   {
    "id": "e3399c96737c",
@@ -1551,7 +1650,7 @@
    "faixa": "médio",
    "metodo": "Triagem automática por palavras-chave; não substitui a análise da matriz da seção 8.",
    "primeira_vez_em": "2026-12-02T14:25:46+00:00",
-   "visto_em": "2026-12-02T14:29:10+00:00"
+   "visto_em": "2026-12-02T14:49:09+00:00"
   },
   {
    "id": "93ac983d01ca",
@@ -1589,7 +1688,7 @@
    "faixa": "médio",
    "metodo": "Triagem automática por palavras-chave; não substitui a análise da matriz da seção 8.",
    "primeira_vez_em": "2026-12-02T14:29:10+00:00",
-   "visto_em": "2026-12-02T14:29:10+00:00"
+   "visto_em": "2026-12-02T14:49:09+00:00"
   },
   {
    "id": "57cc25fd3fe1",
@@ -1630,7 +1729,7 @@
    "faixa": "médio",
    "metodo": "Triagem automática por palavras-chave; não substitui a análise da matriz da seção 8.",
    "primeira_vez_em": "2026-12-02T14:25:46+00:00",
-   "visto_em": "2026-12-02T14:29:10+00:00"
+   "visto_em": "2026-12-02T14:49:09+00:00"
   },
   {
    "id": "8f05d7427383",
@@ -1668,7 +1767,7 @@
    "faixa": "médio",
    "metodo": "Triagem automática por palavras-chave; não substitui a análise da matriz da seção 8.",
    "primeira_vez_em": "2026-12-02T14:25:46+00:00",
-   "visto_em": "2026-12-02T14:29:10+00:00"
+   "visto_em": "2026-12-02T14:49:09+00:00"
   },
   {
    "id": "064daa023818",
@@ -1714,7 +1813,7 @@
    "faixa": "médio",
    "metodo": "Triagem automática por palavras-chave; não substitui a análise da matriz da seção 8.",
    "primeira_vez_em": "2026-12-02T14:25:46+00:00",
-   "visto_em": "2026-12-02T14:29:10+00:00"
+   "visto_em": "2026-12-02T14:49:09+00:00"
   },
   {
    "id": "dd68bb177e0a",
@@ -1724,42 +1823,26 @@
    "resumo": "",
    "publicado_em": "2026-12-02T09:08:28+00:00",
    "veiculos": [
-    "GOV.BR",
     "R7"
    ],
    "n_veiculos": 2,
-   "outras_materias": [
-    {
-     "titulo": "PF prende homem em flagrante por receber peças de fuzil no Rio de Janeiro — Polícia Federal",
-     "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQZUNqYnJ3SVh2eDlIVE0weDZqYk11ZE5hZDZXWF9XMlFTTVdTRVhicmxyUm9nRk9XcWhSZENWeWpVa09nd3N0QkhSUkphLWJIdjdRc3ZjbWU0RjdXcjl4Ri13S0sxdUhtQTJKLW5sb016MnFDSkhsM2kzS2xSRlJyM3JlZWFuTGVGaENuS24xLVU1dWs4ZHR4dFNadTV4QkVZSGlyOFJRQ1FlQVUzNXB4Yy0zOENWdTUzQnVVb0twb0tLR2RSYXc?oc=5",
-     "veiculo": "GOV.BR"
-    }
-   ],
+   "outras_materias": [],
    "em_alta": [],
    "rj": true,
    "referencias_rj": [
-    "Rio de Janeiro",
     "no Rio"
    ],
-   "area": "Segurança pública",
+   "area": null,
    "outras_areas": [],
-   "palavras_da_area": [
-    "polícia"
-   ],
-   "sinais_de_problema": [
-    "flagrante"
-   ],
-   "competencia_provavel": {
-    "tipo": "Estadual (atuação) com limites",
-    "fundamento": "CF art. 144, §§ 5º e 6º (polícias subordinadas ao Governador) e art. 24, XVI",
-    "alerta": "Crimes e penas são da União (CF art. 22, I). Organização das polícias e da Seap é de iniciativa do Governador."
-   },
+   "palavras_da_area": [],
+   "sinais_de_problema": [],
+   "competencia_provavel": null,
    "alerj_semelhantes": [],
    "potencial": 5.3,
    "faixa": "médio",
    "metodo": "Triagem automática por palavras-chave; não substitui a análise da matriz da seção 8.",
    "primeira_vez_em": "2026-12-02T14:29:10+00:00",
-   "visto_em": "2026-12-02T14:29:10+00:00"
+   "visto_em": "2026-12-02T14:49:09+00:00"
   },
   {
    "id": "d3053575756e",
@@ -1803,7 +1886,7 @@
    "faixa": "médio",
    "metodo": "Triagem automática por palavras-chave; não substitui a análise da matriz da seção 8.",
    "primeira_vez_em": "2026-12-02T14:25:46+00:00",
-   "visto_em": "2026-12-02T14:29:10+00:00"
+   "visto_em": "2026-12-02T14:49:09+00:00"
   },
   {
    "id": "f6c52677cc04",
@@ -1849,7 +1932,56 @@
    "faixa": "médio",
    "metodo": "Triagem automática por palavras-chave; não substitui a análise da matriz da seção 8.",
    "primeira_vez_em": "2026-12-02T14:25:46+00:00",
-   "visto_em": "2026-12-02T14:29:10+00:00"
+   "visto_em": "2026-12-02T14:49:09+00:00"
+  },
+  {
+   "id": "c2b72d06a378",
+   "titulo": "Homem é preso por estupro de vulnerável contra menina de 10 anos no RJ; vítima chegou a engravidar do abusador",
+   "link": "https://g1.globo.com/rj/rio-de-janeiro/noticia/2026/12/01/homem-e-preso-no-rj.ghtml",
+   "veiculo": "G1 Rio",
+   "resumo": "Homem é preso por estupro de vulnerável contra menina de 10 anos no RJ Reprodução Um homem foi preso por estupro de vulnerável contra uma criança de 10 anos, nesta terça-feira (1º), por agentes da 53ª DP (Mesquita), na Baixada Fluminense. Os policiais cumpriram um mandado de prisão preventiva contra Clélio Silva da Conceição, conhecido como Tio Clélio, que era esposo da tia da mãe da criança. Segu",
+   "publicado_em": "2026-12-01T18:43:12+00:00",
+   "veiculos": [
+    "G1",
+    "G1 Rio"
+   ],
+   "n_veiculos": 2,
+   "outras_materias": [
+    {
+     "titulo": "Homem é preso por estupro de vulnerável contra menina de 10 anos no RJ; vítima chegou a engravidar do abusador",
+     "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOZWhQWFZnRXVvVGxpeFQ1ZndNOTlJWkE3ODV2THNFNS1fLS1oNm5INk5nVjRVaWJXemxmdkdENENDaG51d3hxQnQ1TXp4b3JnZElzaU9GWWU0M2FELVVURUtWeXRwQnF1eVZsZ3ZRblV4ck5zVjA2VWc5Q0podEpwY2JTOXd6dWhnYzV30gGaAUFVX3lxTE1pTE5kQ0R0XzhhQXpZNHREMEhEamktbkp0bHdUVHhNQTk4SGRSVWRHdXBPWlpLcWNmUWlXaDFYb01JbWJ4TVdsR2dMeXF6SklwbXlRYVgzczh2c01TSm1qb2JtVnR2TnFORHlzOWhMdl9SVHk0WVNBZkNQZV85Q0lNY2lkaW9qdW9XZGVvNWdXQmJTcy1iMGxraGc?oc=5",
+     "veiculo": "G1"
+    }
+   ],
+   "em_alta": [],
+   "rj": true,
+   "referencias_rj": [
+    "Mesquita",
+    "Baixada Fluminense",
+    "fluminense",
+    "RJ"
+   ],
+   "area": "Mulheres",
+   "outras_areas": [
+    "Criança e adolescente"
+   ],
+   "palavras_da_area": [
+    "estupro"
+   ],
+   "sinais_de_problema": [
+    "vítima"
+   ],
+   "competencia_provavel": {
+    "tipo": "Concorrente e comum",
+    "fundamento": "CF art. 226, § 8º, art. 23 e art. 24, XII e XV",
+    "alerta": "Tipos penais e processo são da União (CF art. 22, I). Cabem políticas de prevenção, acolhimento e informação."
+   },
+   "alerj_semelhantes": [],
+   "potencial": 5.3,
+   "faixa": "médio",
+   "metodo": "Triagem automática por palavras-chave; não substitui a análise da matriz da seção 8.",
+   "primeira_vez_em": "2026-12-02T14:25:46+00:00",
+   "visto_em": "2026-12-02T14:49:09+00:00"
   },
   {
    "id": "807c46ac1245",
@@ -1894,7 +2026,7 @@
    "faixa": "médio",
    "metodo": "Triagem automática por palavras-chave; não substitui a análise da matriz da seção 8.",
    "primeira_vez_em": "2026-12-02T14:25:46+00:00",
-   "visto_em": "2026-12-02T14:29:10+00:00"
+   "visto_em": "2026-12-02T14:49:09+00:00"
   },
   {
    "id": "40481414f7ff",
@@ -1933,7 +2065,7 @@
    "faixa": "médio",
    "metodo": "Triagem automática por palavras-chave; não substitui a análise da matriz da seção 8.",
    "primeira_vez_em": "2026-12-02T14:25:46+00:00",
-   "visto_em": "2026-12-02T14:29:10+00:00"
+   "visto_em": "2026-12-02T14:49:09+00:00"
   },
   {
    "id": "005ed47f64a3",
@@ -1941,7 +2073,7 @@
    "link": "https://g1.globo.com/rj/rio-de-janeiro/bom-dia-rio/noticia/2026/12/02/operacao-da-pm-na-zona-oeste-do-rio.ghtml",
    "veiculo": "G1 Rio",
    "resumo": "Operações da PM na Zona Oeste do Rio têm barricadas em chamas Quatro suspeitos foram presos durante uma operação da Polícia Militar na Vila Aliança e no Complexo de Senador Camará, na Zona Oeste do Rio, na manhã desta quarta-feira (2). Dois deles ficaram feridos. Durante a madrugada, barricadas foram vistas em chamas na região. A ação também provocou o fechamento de nove escolas municipais, altera",
-   "publicado_em": "2026-12-02T10:08:41+00:00",
+   "publicado_em": "2026-12-02T10:09:16+00:00",
    "veiculos": [
     "G1",
     "G1 Rio"
@@ -1956,6 +2088,11 @@
     {
      "titulo": "Operação da PM na Zona Oeste do Rio tem quatro presos, barricadas em chamas e escolas afetadas",
      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNSm9xODVMTm5FempFQ3VkQ0h3Umx5aDIwMTF0ZFNacUZlMkM4eVdvZ2dXX0dIVV9qejB2VXFxWjVYT3BNY3A3N25CbS0zeWhZLUVoRHEyMF9rV2tvU2tmX2p0c3BPT25adkExV2NsMmlVeEk5RVZ4QWZvTFpPSVB4TEttekZNRk9BeVZFZjBqU1BXbENMU2J4QXk1d0c3VU5IZHJNbHF6ZU0wcXlJbkotRdIBvwFBVV95cUxQTjRlZENXWTBtMk9RZzZXQ1psQXVUWGpobDZyQW5YTU93aEFFTjk2d29hSm1ia2tCbTBGeXJiU0R2VDNxWDlNQ0M0dG10ck5MNDAybXRvbVZSLUJ3eENJWWRWQWp4QmloQnVoSUp6bk9jal80V2RlVW1fdllvbklOR2FBamFDVmR1WnhNUFhIWkhWaDA0UUEzcU0tcG4yOXpVM2Npd3VkRWZBaXRSNGR0MHUwZ0k3S0lBdlJKTnZ3WQ?oc=5",
+     "veiculo": "G1"
+    },
+    {
+     "titulo": "Operações da PM na Zona Oeste do Rio têm barricadas em chamas",
+     "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNWkdaVU1uTWt3VXRkbUJ6MHdxSFFBODktWXRSem55UUdISk1EZS1tU3lOYWh3TVc5SzVxTXlnS1NDelhZVFZQdzRReXJBOTlyc2E2cGY3X1JYdmVEdWIzRzIxRHBmdkRRT0VIaUd3bWJjMHF0aGx5MVVOUkVTSHFiUWhDVEJXT1Y3RGRUUHBGV2g0eG4zcEVDb1pmWU4zNEpzenF2dWtnZWl0VnNETVRHU0wyaHQwZExERW1ZNDZyYy01bXZkRzlpeVFNUm5rd9IB3AFBVV95cUxPaWptRGx5UVJydUlPYlNJeTVUNkMteHYtdnNNX3RaN09DSWtaeUV0ZnpSVTdnZUNOMFAwYm55UEtNLU9BcEVnUXlCbEN5dExOdWtnZ1RnN0o2aTFrVHE3a0ZHaDFYQXcza2tlS2FRdXhnS29FSVRFR29ZNU4xX1pIX29uU19KeFV5NkZtR0NLbll0UF9XQVZ5UVNBTFlfMEpjb0xjS2c3YXB2TUF2clRRRmZ0c0cwZjN2YjJ2bFZDOURtRzB1eG5LNFI2eFRFcnR2UEdkcEJKM1dWN0hL?oc=5",
      "veiculo": "G1"
     }
    ],
@@ -1984,7 +2121,7 @@
    "faixa": "médio",
    "metodo": "Triagem automática por palavras-chave; não substitui a análise da matriz da seção 8.",
    "primeira_vez_em": "2026-12-02T14:25:46+00:00",
-   "visto_em": "2026-12-02T14:29:10+00:00"
+   "visto_em": "2026-12-02T14:49:09+00:00"
   },
   {
    "id": "3d3f43c8cae7",
@@ -2027,7 +2164,100 @@
    "faixa": "médio",
    "metodo": "Triagem automática por palavras-chave; não substitui a análise da matriz da seção 8.",
    "primeira_vez_em": "2026-12-02T14:25:46+00:00",
-   "visto_em": "2026-12-02T14:29:10+00:00"
+   "visto_em": "2026-12-02T14:49:09+00:00"
+  },
+  {
+   "id": "4d2069c61c33",
+   "titulo": "Polícia prende três condenados por roubo e furto no Rio e em Saquarema",
+   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxOaXRzWUJCRW1IZ0JXbEhNV2V0MFNQSWNOaWVZeWZZVWNWRE9XTmFtblNMR09pMXhWRHVKaVlXYVJnaGtkeXRfWGlLQTEzNE9wNWZIdnVTTDVOVEQzaVNhOGpIVS0xbDNMRnNmc3gtWHN3UEhHYzMwdllnakZvSzFpckVvVm5zSHpiTTNFMmdaMGgzMXpnNVAtN05hUi1vQQ?oc=5",
+   "veiculo": "tmc.com.br",
+   "resumo": "",
+   "publicado_em": "2026-12-02T14:38:05+00:00",
+   "veiculos": [
+    "tmc.com.br"
+   ],
+   "n_veiculos": 1,
+   "outras_materias": [],
+   "em_alta": [],
+   "rj": true,
+   "referencias_rj": [
+    "Saquarema",
+    "no Rio"
+   ],
+   "area": "Segurança pública",
+   "outras_areas": [],
+   "palavras_da_area": [
+    "polícia",
+    "roubo",
+    "furto"
+   ],
+   "sinais_de_problema": [],
+   "competencia_provavel": {
+    "tipo": "Estadual (atuação) com limites",
+    "fundamento": "CF art. 144, §§ 5º e 6º (polícias subordinadas ao Governador) e art. 24, XVI",
+    "alerta": "Crimes e penas são da União (CF art. 22, I). Organização das polícias e da Seap é de iniciativa do Governador."
+   },
+   "alerj_semelhantes": [],
+   "potencial": 5.0,
+   "faixa": "médio",
+   "metodo": "Triagem automática por palavras-chave; não substitui a análise da matriz da seção 8.",
+   "primeira_vez_em": "2026-12-02T14:49:09+00:00",
+   "visto_em": "2026-12-02T14:49:09+00:00"
+  },
+  {
+   "id": "eeeb13937317",
+   "titulo": "Mulher trans morre ao cair de janela durante incêndio em Duque de Caxias",
+   "link": "https://g1.globo.com/rj/rio-de-janeiro/noticia/2026/12/01/mulher-morre-ao-cair-de-janela-durante-incendio-em-duque-de-caxias.ghtml",
+   "veiculo": "G1 Rio",
+   "resumo": "Uma mulher trans de 48 anos morreu ao cair da janela durante um incêndio em Duque de Caxias, na Baixada Fluminense, nesta terça-feira (1º). O caso ocorreu na Rua Nunes Alves, 75, no Centro. às 18h20. A vítima foi identificada como Léa Parrini. Uma outra mulher também teve ferimentos leves no incêndio. Agora no g1",
+   "publicado_em": "2026-12-02T08:36:48+00:00",
+   "veiculos": [
+    "G1",
+    "G1 Rio",
+    "O Dia",
+    "R7"
+   ],
+   "n_veiculos": 4,
+   "outras_materias": [
+    {
+     "titulo": "Vídeo: mulher morre ao cair do 12º andar durante incêndio em Duque de Caxias",
+     "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNU2dIak5LTHI4TERxaXVwYmV5a3BxYjJxYzQ3bTdWU1k0eWxKQXA3SjNQc1JQM0xiaEpTU1ZaWEJTV050Q2kwNDdFckdHYXpSR2U2V2ZWNUN3SFZ1OWVSX29VdnQwMU1QODRTVE4wRTV1b0VsVXRjTWtEbEs5a3V0VGZ3YmFmdUhsZ3g4OFV1U2dlcDZiT0VnUlBrWURQWHBqdy10cWdXTkRra3hnVkFNR0dxT0RsSHlSeUZxYkQ2MlNKWE1qWHfSAcsBQVVfeXFMTVh6RFlNaFFBREE2V21jdzJudEktWG5KOC04Q3hYWC1FaHd0NC16ZmR1a2xtQlJsTTJuZ0kwbjBzNkRUMDlhZDBoNFBMUFVCcDlVWG4zRUl1NzJjNTI5Y2NrR3FYZm1VOUg0ZG90WHpZZmJlMWtSd0s2aEZRSExxM2l1amhaZC1BTC1qOGs1Vk9vMHl4LWh5YlNiN3pZWjF1Yi1WeHVpS2MyRk9zV1RvU2Jwel9DNFMxYlNGQjVHbFhGemQ4TjVtaFhLU1k?oc=5",
+     "veiculo": "O Dia"
+    },
+    {
+     "titulo": "Mulher trans morre ao cair de janela durante incêndio em Duque de Caxias",
+     "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQT25kNEszcjJoNF92NVVxZEZOdnFsbmNIQ3RwZ1hLa1E5blFBTklaY1lTQTdwU0k0SjdBeF81c01wb1RxeHRTZHA3d1RwVzROUldhUDVvcF9EUG5oTzVZTWlBVVB0MUI4VWFoR2pFTDQyZlRZbGFCUmI0QWlrUkZFQ3RPNjhxS2hhQm1EQ2ZvNlo4R1pteTlnQzVtUnJsSDNIaS0ySFdUVXRkRlJxbjVBY3BkRlF2Z1oxeHoyZFpSVnZKTmVRcUItNzdR0gHYAUFVX3lxTFB0cUxDb3dtSmttdUxESDltQnVXTnhsSmdRMk5KT2FTWUJsdjl0dGtEZUppUmlQdXltMGZSWGR3TGRlMDFlS2ppR2w2RFQwVm50TW1sRERtZk85dHl5UnB6NXQ0ck43eW1JQTNLWFV3cE1jdzlucU4yTDd1WURmcnR1eHJzOXdCOTlDbzFUZzVjZHRuc1psOFUtOW1NNFB4WFFTOXhLY21uR0FtZC1RM3Z6MlpMWVAxcUFLZGp1UnhaUDNhY3M5YzlJSjNyaXJBUU1EaXNlY001Nw?oc=5",
+     "veiculo": "G1"
+    },
+    {
+     "titulo": "Mulher morre após cair do 12º andar de prédio durante incêndio em Duque de Caxias (RJ)",
+     "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNMlVsTGtVbURMQm1zc211R3ZsMnc2WEg4T0ZUcXVtMzNUQTBvbkZ3VDVzamZVUEN4blFWQkMzT1JLRmRtQzVlZDNfNDZQOHVTTTVuV0xRWjlVbDBTY3liVVR2UmlMNnQydWQ5TUtWcWl3azcwQmtGLTJudEN2UUlLSVYyemtLMTlBcXJhQndyUWtHZTRZMU81NmdqY1pXOEhfT1V0dEU0WkE4MGFsRDBTcGFUMXNGR09RTVdxVk9JMlJ1RmFqZ0ViOV9Bd0QyclRuUlFraw?oc=5",
+     "veiculo": "R7"
+    }
+   ],
+   "em_alta": [],
+   "rj": true,
+   "referencias_rj": [
+    "Duque de Caxias",
+    "Baixada Fluminense",
+    "fluminense",
+    "RJ"
+   ],
+   "area": null,
+   "outras_areas": [],
+   "palavras_da_area": [],
+   "sinais_de_problema": [
+    "vítima",
+    "morre",
+    "morreu"
+   ],
+   "competencia_provavel": null,
+   "alerj_semelhantes": [],
+   "potencial": 5.0,
+   "faixa": "médio",
+   "metodo": "Triagem automática por palavras-chave; não substitui a análise da matriz da seção 8.",
+   "primeira_vez_em": "2026-12-02T14:25:46+00:00",
+   "visto_em": "2026-12-02T14:49:09+00:00"
   },
   {
    "id": "5b47609b7eee",
@@ -2062,7 +2292,7 @@
    "faixa": "médio",
    "metodo": "Triagem automática por palavras-chave; não substitui a análise da matriz da seção 8.",
    "primeira_vez_em": "2026-12-02T14:29:10+00:00",
-   "visto_em": "2026-12-02T14:29:10+00:00"
+   "visto_em": "2026-12-02T14:49:09+00:00"
   },
   {
    "id": "0210b80de827",
@@ -2101,7 +2331,7 @@
    "faixa": "médio",
    "metodo": "Triagem automática por palavras-chave; não substitui a análise da matriz da seção 8.",
    "primeira_vez_em": "2026-12-02T14:25:46+00:00",
-   "visto_em": "2026-12-02T14:29:10+00:00"
+   "visto_em": "2026-12-02T14:49:09+00:00"
   },
   {
    "id": "c2d19b49ba3b",
@@ -2139,7 +2369,7 @@
    "faixa": "médio",
    "metodo": "Triagem automática por palavras-chave; não substitui a análise da matriz da seção 8.",
    "primeira_vez_em": "2026-12-02T14:25:46+00:00",
-   "visto_em": "2026-12-02T14:29:10+00:00"
+   "visto_em": "2026-12-02T14:49:09+00:00"
   },
   {
    "id": "789c1f982c7a",
@@ -2179,7 +2409,7 @@
    "faixa": "médio",
    "metodo": "Triagem automática por palavras-chave; não substitui a análise da matriz da seção 8.",
    "primeira_vez_em": "2026-12-02T14:25:46+00:00",
-   "visto_em": "2026-12-02T14:29:10+00:00"
+   "visto_em": "2026-12-02T14:49:09+00:00"
   }
  ]
 }
