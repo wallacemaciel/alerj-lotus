@@ -408,7 +408,8 @@ def avaliar(grupo, trends, alerj):
     for t in trends:
         tt = tokens(t["termo"])
         nt = set().union(*(tokens(n["titulo"]) for n in t["noticias"])) if t["noticias"] else set()
-        if (tt and tt <= grupo["tk"]) or (nt and len(nt & grupo["tk"]) >= 4):
+        # termo de uma palavra só ("beijo", "tribunal") casa com muita coisa: exige as notícias do termo
+        if (len(tt) >= 2 and tt <= grupo["tk"]) or (nt and len(nt & grupo["tk"]) >= 4):
             em_alta.append({"termo": t["termo"], "trafego": t["trafego"]})
 
     nota = 0.0
