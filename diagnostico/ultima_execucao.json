@@ -1,78 +1,13 @@
 {
- "executado_em": "2026-12-02T22:34:45+00:00",
+ "executado_em": "2026-12-03T11:20:06+00:00",
  "na_lista": 15,
- "novos": 13,
+ "novos": 0,
  "total_acumulado": 39,
  "requisicoes": [
   {
    "url": "https://www3.alerj.rj.gov.br/lotus_notes/default.asp?id=161",
    "status": 200,
    "bytes": 125191
-  },
-  {
-   "url": "https://www3.alerj.rj.gov.br/lotus_notes/default.asp?id=161&url=L3NjcHJvMjMyNy5uc2YvMThjMWRkNjhmOTZiZTNlNzgzMjU2NmVjMDAxOGQ4MzMvYjIzMWRjNDgyMzJmMDcxOTAzMjU4ZWJiMDA2ZTgzNTg/T3BlbkRvY3VtZW50",
-   "status": 200,
-   "bytes": 120535
-  },
-  {
-   "url": "https://www3.alerj.rj.gov.br/lotus_notes/default.asp?id=161&url=L3NjcHJvMjMyNy5uc2YvMThjMWRkNjhmOTZiZTNlNzgzMjU2NmVjMDAxOGQ4MzMvMzljM2YxZDk5YWY4YWFjYjAzMjU4ZWI0MDA1YzIzYTk/T3BlbkRvY3VtZW50",
-   "status": 200,
-   "bytes": 128970
-  },
-  {
-   "url": "https://www3.alerj.rj.gov.br/lotus_notes/default.asp?id=161&url=L3NjcHJvMjMyNy5uc2YvMThjMWRkNjhmOTZiZTNlNzgzMjU2NmVjMDAxOGQ4MzMvNmVhOTI2NzdlMDRmMTU2YzAzMjU4ZWI0MDA1MGE3Nzc/T3BlbkRvY3VtZW50",
-   "status": 200,
-   "bytes": 126777
-  },
-  {
-   "url": "https://www3.alerj.rj.gov.br/lotus_notes/default.asp?id=161&url=L3NjcHJvMjMyNy5uc2YvMThjMWRkNjhmOTZiZTNlNzgzMjU2NmVjMDAxOGQ4MzMvMmFhMzg5MjFkMTFmZTJkODAzMjU4ZWMwMDA3MzEzY2Y/T3BlbkRvY3VtZW50",
-   "status": 200,
-   "bytes": 168344
-  },
-  {
-   "url": "https://www3.alerj.rj.gov.br/lotus_notes/default.asp?id=161&url=L3NjcHJvMjMyNy5uc2YvMThjMWRkNjhmOTZiZTNlNzgzMjU2NmVjMDAxOGQ4MzMvNDM2NDZjY2IzMmM4ZTk5MzAzMjU4ZWMxMDA0OWVlMjI/T3BlbkRvY3VtZW50",
-   "status": 200,
-   "bytes": 123962
-  },
-  {
-   "url": "https://www3.alerj.rj.gov.br/lotus_notes/default.asp?id=161&url=L3NjcHJvMjMyNy5uc2YvMThjMWRkNjhmOTZiZTNlNzgzMjU2NmVjMDAxOGQ4MzMvNmRmNzAzODFhZWEwYzdmNjAzMjU4ZWMxMDA2MDEwOGM/T3BlbkRvY3VtZW50",
-   "status": 200,
-   "bytes": 121609
-  },
-  {
-   "url": "https://www3.alerj.rj.gov.br/lotus_notes/default.asp?id=161&url=L3NjcHJvMjMyNy5uc2YvMThjMWRkNjhmOTZiZTNlNzgzMjU2NmVjMDAxOGQ4MzMvY2E2ZGVhMjBmZDQ2ZWUxNjAzMjU4ZWMxMDA1ZWQ1OTM/T3BlbkRvY3VtZW50",
-   "status": 200,
-   "bytes": 140190
-  },
-  {
-   "url": "https://www3.alerj.rj.gov.br/lotus_notes/default.asp?id=161&url=L3NjcHJvMjMyNy5uc2YvMThjMWRkNjhmOTZiZTNlNzgzMjU2NmVjMDAxOGQ4MzMvMTZjYzJmMGI5Y2FjZjc3YzAzMjU4ZWMxMDA1Zjg0YmQ/T3BlbkRvY3VtZW50",
-   "status": 200,
-   "bytes": 129030
-  },
-  {
-   "url": "https://www3.alerj.rj.gov.br/lotus_notes/default.asp?id=161&url=L3NjcHJvMjMyNy5uc2YvMThjMWRkNjhmOTZiZTNlNzgzMjU2NmVjMDAxOGQ4MzMvNmFjYmI0Nzg0ZTM5MzY1ZTAzMjU4ZWMxMDA1NmNiMmQ/T3BlbkRvY3VtZW50",
-   "status": 200,
-   "bytes": 127467
-  },
-  {
-   "url": "https://www3.alerj.rj.gov.br/lotus_notes/default.asp?id=161&url=L3NjcHJvMjMyNy5uc2YvMThjMWRkNjhmOTZiZTNlNzgzMjU2NmVjMDAxOGQ4MzMvMTdkNGVlN2NmNmEwNGViZDAzMjU4ZWMxMDA1NjQ2ZjQ/T3BlbkRvY3VtZW50",
-   "status": 200,
-   "bytes": 141321
-  },
-  {
-   "url": "https://www3.alerj.rj.gov.br/lotus_notes/default.asp?id=161&url=L3NjcHJvMjMyNy5uc2YvMThjMWRkNjhmOTZiZTNlNzgzMjU2NmVjMDAxOGQ4MzMvNDdiYTc5ZWM2YmNlOGM4NTAzMjU4ZWMwMDA2NTUwYjY/T3BlbkRvY3VtZW50",
-   "status": 200,
-   "bytes": 128675
-  },
-  {
-   "url": "https://www3.alerj.rj.gov.br/lotus_notes/default.asp?id=161&url=L3NjcHJvMjMyNy5uc2YvMThjMWRkNjhmOTZiZTNlNzgzMjU2NmVjMDAxOGQ4MzMvOGNjZjcxZTEzOWM0ODNlYTAzMjU4ZWMwMDA2OGNhMmI/T3BlbkRvY3VtZW50",
-   "status": 200,
-   "bytes": 134650
-  },
-  {
-   "url": "https://www3.alerj.rj.gov.br/lotus_notes/default.asp?id=161&url=L3NjcHJvMjMyNy5uc2YvMThjMWRkNjhmOTZiZTNlNzgzMjU2NmVjMDAxOGQ4MzMvMzMyNzJjNWI4MDQwOThhYTAzMjU4ZWMwMDA2NWFmZGI/T3BlbkRvY3VtZW50",
-   "status": 200,
-   "bytes": 124411
   }
  ]
 }
