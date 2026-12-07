@@ -1,11 +1,11 @@
 {
- "atualizado_em": "2026-12-02T14:52:47+00:00",
+ "atualizado_em": "2026-12-07T11:22:45+00:00",
  "janela_dias": 7,
  "fontes": [
   {
    "nome": "Google Notícias · Rio de Janeiro",
    "url": "https://news.google.com/rss/search?q=%22Rio%20de%20Janeiro%22%20when%3A1d&hl=pt-BR&gl=BR&ceid=BR:pt-419",
-   "itens_lidos": 100
+   "itens_lidos": 0
   },
   {
    "nome": "Google Notícias · Estado do Rio",
@@ -15,12 +15,12 @@
   {
    "nome": "Google Notícias · problemas no RJ",
    "url": "https://news.google.com/rss/search?q=%22Rio%20de%20Janeiro%22%20%28den%C3%BAncia%20OR%20golpe%20OR%20v%C3%ADtimas%20OR%20%22falta%20de%22%20OR%20abuso%20OR%20irregular%20OR%20fiscaliza%C3%A7%C3%A3o%20OR%20protesto%29%20when%3A2d&hl=pt-BR&gl=BR&ceid=BR:pt-419",
-   "itens_lidos": 94
+   "itens_lidos": 52
   },
   {
    "nome": "Google Notícias · Alerj e leis",
    "url": "https://news.google.com/rss/search?q=%28Alerj%20OR%20%22lei%20estadual%22%20OR%20%22projeto%20de%20lei%22%29%20Rio%20when%3A3d&hl=pt-BR&gl=BR&ceid=BR:pt-419",
-   "itens_lidos": 43
+   "itens_lidos": 51
   },
   {
    "nome": "Google Notícias · Rio (seção)",
@@ -59,8 +59,216 @@
   }
  ],
  "aviso": "Triagem automática. Competência e semelhança na ALERJ são indicações preliminares; confirme antes de protocolar.",
- "total": 50,
+ "total": 93,
  "noticias": [
+  {
+   "id": "1595cc0ad4c2",
+   "titulo": "Polícia investiga caso de ‘Boa noite, Cinderela’ com turista americano que marcou encontro na Feira da Glória",
+   "link": "https://g1.globo.com/rj/rio-de-janeiro/noticia/2026/12/05/policia-investiga-caso-de-boa-noite-cinderela-com-turista-americano-que-marcou-encontro-na-feira-da-gloria.ghtml",
+   "veiculo": "G1 Rio",
+   "resumo": "Sede da Deat, no Leblon Divulgação Um turista norte-americano relatou à polícia ter sido vítima do golpe conhecido como ‘Boa Noite, Cinderela” após marcar um encontro com um homem na Zona Sul do Rio de Janeiro. O caso é investigado pela Delegacia de Atendimento ao Turista (Deat). O episódio foi no domingo passado (29). A vítima contou que, após conversar com o golpista pelo WhatsApp, marcou um enc",
+   "publicado_em": "2026-12-05T17:47:00+00:00",
+   "veiculos": [
+    "Extra online",
+    "G1 Rio",
+    "O Dia",
+    "Repórter Maceió",
+    "Tribuna do Sertão"
+   ],
+   "n_veiculos": 5,
+   "outras_materias": [
+    {
+     "titulo": "Polícia investiga denúncia de 'Boa noite, Cinderela' dado a turista estrangeiro no Rio",
+     "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxOVUJiNmcyb0EyTllzdXR1RHNwZG8tdmlGZDhudVdwVmZXbDdtWE96Q2lFOWtlSGx1a1J5MVd5eVQwQjkyNVE0XzVTOXpCUXk4dzIxR2lVZklQWDBQWEpzMkNuZ0xMU1ZXUFJHaHhaekd6ZXM5Z08wMWk5TnRreFpQaXRoZDBOblNjRmZoQmgxU2ptZ0lhTmRvZnFSNVpxMFYxbDBLc3hTUE9MaGxid0NDX055Z1VXSmRKWXZWN3dsUEEyNlBSNEFGU1JnOFZkN2FjcUtiMWowa0stdHdxY1hnclZnTVfSAfMBQVVfeXFMT0lkaUt1TUZxeDliOU9QOE83Y3FRejNFXy1pdDYtTkxHbUlsRjdsd3V2TXBGQ0JlN18wdmF1MW9ENnZ0TExranBQWjVRREtnMnNtMHk0QVg2ZWIxUFlhTHUwZTBvSGxBWnltSEVFbHMxMjF0N21MRkR6SFloRnRZQ0ltV19lb0hHOVJvWUczWU5VS2dfSmJwbkMxZ1lVbGRCMl9VLWYyNzZMY1A1X25NVWRjSmxFb1l5VTJuamQ4WXRtTkhlRzVuRzdpcmI4OGR5ZFpWWENiUHdVN3VlWUZpRWdybW1hYXB3aVRPN01LNmwycmxj?oc=5",
+     "veiculo": "Extra online"
+    },
+    {
+     "titulo": "Polícia investiga denúncia de 'Boa noite, Cinderela' dado a turista estrangeiro no Rio",
+     "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxOVUJiNmcyb0EyTllzdXR1RHNwZG8tdmlGZDhudVdwVmZXbDdtWE96Q2lFOWtlSGx1a1J5MVd5eVQwQjkyNVE0XzVTOXpCUXk4dzIxR2lVZklQWDBQWEpzMkNuZ0xMU1ZXUFJHaHhaekd6ZXM5Z08wMWk5TnRreFpQaXRoZDBOblNjRmZoQmgxU2ptZ0lhTmRvZnFSNVpxMFYxbDBLc3hTUE9MaGxid0NDX055Z1VXSmRKWXZWN3dsUEEyNlBSNEFGU1JnOFZkN2FjcUtiMWowa0stdHdxY1hnclZnTVfSAfMBQVVfeXFMT0lkaUt1TUZxeDliOU9QOE83Y3FRejNFXy1pdDYtTkxHbUlsRjdsd3V2TXBGQ0JlN18wdmF1MW9ENnZ0TExranBQWjVRREtnMnNtMHk0QVg2ZWIxUFlhTHUwZTBvSGxBWnltSEVFbHMxMjF0N21MRkR6SFloRnRZQ0ltV19lb0hHOVJvWUczWU5VS2dfSmJwbkMxZ1lVbGRCMl9VLWYyNzZMY1A1X25NVWRjSmxFb1l5VTJuamQ4WXRtTkhlRzVuRzdpcmI4OGR5ZFpWWENiUHdVN3VlWUZpRWdybW1hYXB3aVRPN01LNmwycmxj?oc=5",
+     "veiculo": "Extra online"
+    },
+    {
+     "titulo": "Polícia apura suspeita de golpe 'Boa noite, Cinderela' contra turista",
+     "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNLTZGbXRwdHNlWGlZUndjb3JBLWN0TUtuakRPempzQWVYUXhhUm40ZUdrMWNZMGtkSVlwUVlPbUdMZmlpc1RQY1E1UUZzRGpMUmVRRDIzYjJJTW5PLUxLTDFjVDN0LXkyT3AyYTJlN2RLSXdiTnlYUDVNNUY5ZS0wTkpfNE5oY3VmX0xVa20yYlRzQWE5NUZwc0FIcFc4TENodHV5bG5OUlhXaU9nblRMLXRLWW1tYnJtZjlNaWd4OENXR2_SAcgBQVVfeXFMTnF5VTB5d1gzX2d0R2dhSlBBeWJTSFlaU3dDcWFHd2JMbDZTUlJYWURoNk9QMkw1OHJfb1dSX1RlMzhtMVl3TUl2YXFnTExyZ3NrM053b1RZQUNmaEM5cWpubnV1aUtvbnlNT2lsM3R3NHFod3FFNVZsNWIxajc3N3UzOElhNzhfcUU4OUlfNnJJYVZESWFaZ1BLZU9UeXBobEJTMWZhdTFkSTk4Z29yQ2k4UkV4LVRIRUppSjM4MnVSX2o1Y1d6c3M?oc=5",
+     "veiculo": "O Dia"
+    },
+    {
+     "titulo": "Estrangeiro denuncia ter sido vítima de 'Boa noite, Cinderela' durante encontro no Rio",
+     "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPNkxIWDJmOFZNMDZ4SUVkUS05OXNYblhLWE9qRFlnN2lGTUFmTTlGc2tPM2hUU1NHQ2F4VEtnUS15N3dCTl9BVEloU0k1SXRVd1lpSjl1MG1tY0RFdklabXdSbnROQkEzemttZFA4N0lpbS1oMUp1TlZLUHZyZk83LVRNRmI3WHFHUUI0RlNKaC04SDkzbTEtVDFGYmRWMXJYclFvSGdMTzJLMl9sek8xaWtfLWwxNm1GRU01VG50M0hyZWVaM1dMeWtPSnlGUU1lNFdoQW1xc3NHQmt2SEp4cWJn?oc=5",
+     "veiculo": "Tribuna do Sertão"
+    },
+    {
+     "titulo": "Turista americano denuncia golpe ‘Boa Noite, Cinderela’ após encontro na Feira da Glória e perde objetos de valor na Zona Sul do Rio.",
+     "link": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxOWHo3Snc1SFlsdGtqSmpUMDVkV0JIdzI3Z2tTOXIwaGZGMDlvN09sWVJpWVAtXzBWNF9uYVhKUGFWWDlwYjZCaTVTYl9nRXNqeU13aEkyWjRLYThuRVNnRXNtakQ4UDRqNGYzME53RllldTZvU2dZd3U1NFJmek80aVhrOEJtS2I5aU16QXQ4ZXhKNXhOZWYyOXNqakE1WmNTYlljQ1FGR0xHa1A5RDhWZGx3MHNhZXBldGs3dVNkbXhlbjJMM0pHdHhJTDMybzd5c01VbzdyZFlxUUlZSnYxWmJxUGdzcDF6MlR2ZDBHZlQtZw?oc=5",
+     "veiculo": "Repórter Maceió"
+    }
+   ],
+   "em_alta": [],
+   "rj": true,
+   "referencias_rj": [
+    "Rio de Janeiro",
+    "Zona Sul",
+    "no Rio",
+    "do Rio",
+    "Leblon"
+   ],
+   "area": "Consumidor",
+   "outras_areas": [
+    "Segurança pública"
+   ],
+   "palavras_da_area": [
+    "golpe",
+    "atendimento"
+   ],
+   "sinais_de_problema": [
+    "denúncia",
+    "denuncia",
+    "golpe",
+    "vítima"
+   ],
+   "competencia_provavel": {
+    "tipo": "Concorrente",
+    "fundamento": "CF art. 24, V e VIII (consumo e responsabilidade por dano ao consumidor)",
+    "alerta": "Regras de contrato, crédito, seguros e telecomunicações são da União (CF art. 22, I, IV e VII). Mire em informação, atendimento e fiscalização pelo PROCON-RJ."
+   },
+   "alerj_semelhantes": [],
+   "potencial": 9.9,
+   "faixa": "alto",
+   "metodo": "Triagem automática por palavras-chave; não substitui a análise da matriz da seção 8.",
+   "primeira_vez_em": "2026-12-07T11:22:45+00:00",
+   "visto_em": "2026-12-07T11:22:45+00:00"
+  },
+  {
+   "id": "6db4987e6849",
+   "titulo": "Golpe da falsa entrega de exames médicos causa prejuízo de quase R$ 300 mil no Rio; suspeito é preso em hotel",
+   "link": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxPdXRia05saGFkRkRqR19DNURRdkxGaVVuVFBJTTI5YWNaWTItdHM5VDN0Z0tiNXdaYlh4aV9uNk0telJGN2pmTVJ4ajJiTVl0alJLcTRWN1ZDZ1k1LWdmXzRROXJ1R3djdk1LTy1KeFpaRGg0UkMwLW41WWN0SGFnaS1tTFVZd2pOc1YyZ2Z2NDduZnVPbFBNU0RvSlNFa0c3OWpOWGd5YVR2UUt2aGtJX0F0VExoRS1DUXRCZnVINDJydVowcHhKZncxOVAxZ1RxWHBIMjI4WFZaSkc5Tm8tV2xHbWxNZUM0RlF5LTYxZFRpbmfSAYICQVVfeXFMTzl4UmlqYnQ0X18yY3UtcWp0OWcwSXZDYVVDU3VIVW5RUmdfcXloUFE5bWZfUWFaSGx4Rm9abkt3S1JvNkgwc1llMlpqWENVVm5DNlQ3ZlhnVUtmeS0ya1N4VGtiMm8xZVNYa1lXejM4aE95dlBLX2h2NVdZU3kxcHNzcHpNQVhNSEJpai1TLTRHNDkxZkE1bDU4NUJtUkVHU3hVVHFGLUVqcUZteGhBS2tVZVBJclNvY0s1MDZsMFhnUVBUdGNRdGprZDdUTE0xMHNSaTV1MjJZbC1uSEthMkhuOF9JU2lFbVRvUmZ6TmxsMXhsVUtjcDBRWE4teTR2MDJn?oc=5",
+   "veiculo": "O GLOBO",
+   "resumo": "",
+   "publicado_em": "2026-12-06T16:47:00+00:00",
+   "veiculos": [
+    "Diário do Rio",
+    "O GLOBO",
+    "Repórter Maceió",
+    "Tribuna do Sertão",
+    "Ururau Notícias"
+   ],
+   "n_veiculos": 5,
+   "outras_materias": [
+    {
+     "titulo": "Golpe da falsa entrega de exames médicos provoca prejuízo de mais de R$ 300 mil no Rio",
+     "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPZ1NKMjdPazFld3hPWTBadUZMYXlXaEQtOWtCVFNCX1lPamZfZDBpZW82SnNFWk5zbU10aFAzTWVyVV9FNlc0bUFhbGJEYUlDUEtzaTVBNXZGVjBOdkFsTzlPeE52TzVMVFQ4MzJCUWs3dTk5T2duSC04blFpTnpNMVQ1VjF5NVBnZHFEWUNITHplZDl1eEJlU0ZWMzZsVi1BNUhUc1FENmZMbXFNdDY4ODJ3Zm95V1Jld1pNRkRIZWJHR05zcDNxcjdkSEE2NlFKNEE?oc=5",
+     "veiculo": "Diário do Rio"
+    },
+    {
+     "titulo": "Golpe da falsa entrega de exames médicos causa prejuízo de quase R$ 300 mil no Rio; suspeito é preso em hotel",
+     "link": "https://news.google.com/rss/articles/CBMiggJBVV95cUxPaWNRcHdFUXBZNmtCM0FVSkM3ZkNncTRidHpBYURjQlVhZmJkZUJKZjVvZ0J2NXp1Rjk1RVpSbkZMa3NpZGhseUxxbjlRU1QzOGVoTFlMaVJrbmVvQzdWaXpFZDV1QUd4Qno1cnFiQXFzRFZXZlRCUkhYN0FKdnpjdmJjanVZU1hNdExhRnlKeFVPNVJwcEI2d2QwZ1FVOTZiY1JSTmxlSnNvVjg2RVRTc2xsMkM2aFNBUi1JQThlT3g4T1RPYkZBMUJod0JyU1NhM3dZbWl5VExfVEV5djJnWno4QnV0dEhlLWJNTC14QW1FUnRoZTdlNzZkM0NfSVV0Y1E?oc=5",
+     "veiculo": "Tribuna do Sertão"
+    },
+    {
+     "titulo": "Suspeito de Golpe da Falsa Entrega de Exames Médicos é Preso em Hotel no Rio Após Prejuízo de R$ 299 Mil a Vítima no Leblon",
+     "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxOeWhXVVZpclI4RUVSV3AxczVmM3FxWTdwY1hvWWlYR1J1WjgtZmdEYkt3QkxVRFJKbDV1QXhWOXNEVHV2NHJubURGQlVLX2daLUlQX0p6RU5HdUpqU3N5NEctRk4yT3l1ZVNOMThZb3JMUGlCRTV4R0Ftb0VDVVBFMjUxOW16VTNabGtEMmVSYmhqWmItQzRkM1JlTTQtYkNHb21IUDRqNHlRbVhQUVBmSUNrWXIwb09nS21rR0c0YjZLUFNnQkhwaGJNUzlpM1RWMFJ0OXJHNmpNbEtWN3oxbkx4X2s1dHBG?oc=5",
+     "veiculo": "Repórter Maceió"
+    },
+    {
+     "titulo": "Taxa de R$ 8 vira prejuízo de R$ 20 mil no golpe da falsa entrega de exames no Rio",
+     "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNMzVDZC1sNVJ3R3p2YjNHaHZIY0d1NzNtSGVOZ0JCRm0yTjFYdWExTllhYU14Y2ljOFVQTlJnTDRfTUZ0cmhNVmV1UGxUOFdwVDltRWt5dHBLTklKYXJHMVgwSUdNZ09FNDVvdUFWc2xmMV9JUzJoY1JMZWRmT1NudnQzZjZucFBNazRvdExNRUM4V1ZOQUFjWkhiTXAwaXp4Q3YwNWxJUURXTmRlZzNCdVViQnVtY3Y0emFscEY5RGFtZ1l1X1ZGdURn?oc=5",
+     "veiculo": "Ururau Notícias"
+    }
+   ],
+   "em_alta": [],
+   "rj": true,
+   "referencias_rj": [
+    "no Rio",
+    "Leblon"
+   ],
+   "area": "Consumidor",
+   "outras_areas": [
+    "Saúde"
+   ],
+   "palavras_da_area": [
+    "golpe"
+   ],
+   "sinais_de_problema": [
+    "golpe",
+    "vítima",
+    "prejuízo"
+   ],
+   "competencia_provavel": {
+    "tipo": "Concorrente",
+    "fundamento": "CF art. 24, V e VIII (consumo e responsabilidade por dano ao consumidor)",
+    "alerta": "Regras de contrato, crédito, seguros e telecomunicações são da União (CF art. 22, I, IV e VII). Mire em informação, atendimento e fiscalização pelo PROCON-RJ."
+   },
+   "alerj_semelhantes": [],
+   "potencial": 8.7,
+   "faixa": "alto",
+   "metodo": "Triagem automática por palavras-chave; não substitui a análise da matriz da seção 8.",
+   "primeira_vez_em": "2026-12-07T11:22:45+00:00",
+   "visto_em": "2026-12-07T11:22:45+00:00"
+  },
+  {
+   "id": "2b9e68709a3e",
+   "titulo": "Polícia investiga morte de criança de 2 anos em São Gonçalo",
+   "link": "https://g1.globo.com/rj/rio-de-janeiro/noticia/2026/12/05/policia-investiga-morte-de-crianca-em-sao-goncalo.ghtml",
+   "veiculo": "G1 Rio",
+   "resumo": "Unidade Municipal de Pronto Atendimento (UMPA) do Pacheco Divulgação Uma criança de 2 anos morreu na madrugada deste sábado (5) em São Gonçalo, na Região Metropolitana do Rio. O menino chegou sem vida à Unidade Municipal de Pronto Atendimento (UMPA) do Pacheco, após apresentar um mal-estar. A Polícia Civil do RJ investiga uma suspeita de envenenamento. De acordo com a Polícia Militar, agentes do 7",
+   "publicado_em": "2026-12-05T19:20:41+00:00",
+   "veiculos": [
+    "G1",
+    "G1 Rio",
+    "O GLOBO"
+   ],
+   "n_veiculos": 3,
+   "outras_materias": [
+    {
+     "titulo": "Polícia investiga morte de criança de 2 anos em São Gonçalo",
+     "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQbFp3OEpuejhyd0tOQUdjX3dFeEY4bmFCRHNXM0hoOHVVRGZiRDBKY05uYVZLT0k1ODMwUmJ3QkFBamxxS0hBUUczUnlKd1N3aTY0NEpZME90M1RLdllSTWU1Z0FhdjRnYzEtRWxrWjIybDVzS0pmZkZ5TElIQUVnUXp4SHBqdlNsZW1Kc2ZVTEhKVVRhUFBQLTVKdnJ3cVdmWkdZUUFiSFJNVmFaM1plb29pTdIBwgFBVV95cUxPa09OX2ZpZnVhQ2NlYW1CMjJXT1U0c1Vpbkg0YWFJZEdUYVpVQVhkLU5iQmxGdXA5T2FDQmliZ1hBeU1XeHBYeGhPSzIxS080b3loN1NxTDJqanE4QkNTRWdkb1FxLWxIM3ZvZWJVdUgtUGlJel9HTlVNMndxeC1wcWZrdjRMYkwzYS1PNFZud3R6WEtvMDhDcERrb3RRbUlDM1Rmb095SGRKNWNfbjgxMWZEWjJfSU81XzdmWlJVc3Nadw?oc=5",
+     "veiculo": "G1"
+    },
+    {
+     "titulo": "Polícia investiga suspeita de overdose de medicamento na morte de criança de 2 anos em São Gonçalo",
+     "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxPN2lpVHRMZy1mZElacjZKdVRlSGhheVp0ZElxbnVlaWppWVg2ZzVxbTJOTjVWQlJiWHpwU3lTN2pEa0J1OTVZYVNGVHNxVGl2cWNCdV9MTVc5NlJsX0toLUt4RG1fOVpHcTctMnNFby1jMlBWQkpCU2lSQ3JnSVVBeGFZVTJ4cVdXQ0RXMUQzRmF1MGJqdlBVMHI4TWtqUllSa2VZemdRN2FRaV9wc0JrWEh3ZzNIcFp1empqcjRkTE1ERm1Ed3J3MjN5RzE2T2poUGl1aUpQTTRadnpaemlnWlpnN3ZQZVE5WnBN0gH6AUFVX3lxTE5uRWZ4TFN0d2l6dXQ5dW1zUUdUcGNtQ3JvM2kwT0hrVXYyX0YzYVhlck1wem9XVHhMcEJCUEdpeDFNNXhoRVNWc0NsOXJ1VlI1TGJJcXBUV2EyRzZlV0E3Nzh3SzJnVW1JX01EYm9ZOGlFS2s0MWpOMVRkdWZvQUplb2NNaERLdnBuMmVSNF8wOVd1UjNRXzJqbURoaTZjVWpHcklkRU96WkpzbEMtd1RxOWVvQW1tZjRsN2tmR2xsT0pIRzMxcFQwOWk4aVFrRXUtRmxVU3NYcnlVckhwS2tybTVvaUd5aDFVd3RqblVpUnVUbDVYNUdOZ3c?oc=5",
+     "veiculo": "O GLOBO"
+    },
+    {
+     "titulo": "Polícia investiga morte de criança de 2 anos em São Gonçalo; denúncia aponta suspeita de envenenamento",
+     "link": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxObkVmeExTdHdpenV0OXVtc1FHVHBjbUNybzNpME9Ia1V2Ml9GM2FYZXJNcHpvV1R4THBCQlBHaXgxTTV4aEVTVnNDbDlydVZSNUxiSXFwVFdhMkc2ZVdBNzc4d0syZ1VtSV9NRGJvWThpRUtrNDFqTjFUZHVmb0FKZW9jTWhES3ZwbjJlUjRfMDlXdVIzUV8yam1EaGk2Y1VqR3JJZEVPelpKc2xDLXdUcTllb0FtbWY0bDdrZkdsbE9KSEczMXBUMDlpOGlRa0V1LUZsVVNzWHJ5VXJIcEtrcm01b2lHeWgxVXd0am5VaVJ1VGw1WDVHTmd30gH6AUFVX3lxTE5uRWZ4TFN0d2l6dXQ5dW1zUUdUcGNtQ3JvM2kwT0hrVXYyX0YzYVhlck1wem9XVHhMcEJCUEdpeDFNNXhoRVNWc0NsOXJ1VlI1TGJJcXBUV2EyRzZlV0E3Nzh3SzJnVW1JX01EYm9ZOGlFS2s0MWpOMVRkdWZvQUplb2NNaERLdnBuMmVSNF8wOVd1UjNRXzJqbURoaTZjVWpHcklkRU96WkpzbEMtd1RxOWVvQW1tZjRsN2tmR2xsT0pIRzMxcFQwOWk4aVFrRXUtRmxVU3NYcnlVckhwS2tybTVvaUd5aDFVd3RqblVpUnVUbDVYNUdOZ3c?oc=5",
+     "veiculo": "O GLOBO"
+    }
+   ],
+   "em_alta": [],
+   "rj": true,
+   "referencias_rj": [
+    "São Gonçalo",
+    "do Rio",
+    "RJ"
+   ],
+   "area": "Segurança pública",
+   "outras_areas": [
+    "Consumidor",
+    "Saúde"
+   ],
+   "palavras_da_area": [
+    "polícia",
+    "Polícia Civil"
+   ],
+   "sinais_de_problema": [
+    "denúncia",
+    "denuncia",
+    "morte",
+    "morreu"
+   ],
+   "competencia_provavel": {
+    "tipo": "Estadual (atuação) com limites",
+    "fundamento": "CF art. 144, §§ 5º e 6º (polícias subordinadas ao Governador) e art. 24, XVI",
+    "alerta": "Crimes e penas são da União (CF art. 22, I). Organização das polícias e da Seap é de iniciativa do Governador."
+   },
+   "alerj_semelhantes": [],
+   "potencial": 8.7,
+   "faixa": "alto",
+   "metodo": "Triagem automática por palavras-chave; não substitui a análise da matriz da seção 8.",
+   "primeira_vez_em": "2026-12-07T11:22:45+00:00",
+   "visto_em": "2026-12-07T11:22:45+00:00"
+  },
   {
    "id": "70dcbd438118",
    "titulo": "Lutador que espancou vizinhas em prédio na Tijuca é denunciado por 2 tentativas de feminicídio",
@@ -611,6 +819,156 @@
    "visto_em": "2026-12-02T14:52:47+00:00"
   },
   {
+   "id": "e7c4f01ebe53",
+   "titulo": "Estudante da UFRJ relata agressões durante assalto no Fundão e diz ter medo de voltar à universidade",
+   "link": "https://g1.globo.com/rj/rio-de-janeiro/rj1/noticia/2026/12/05/estudante-da-ufrj-relata-agressoes-durante-assalto-no-fundao.ghtml",
+   "veiculo": "G1 Rio",
+   "resumo": "Estudante da UFRJ relata agressões durante assalto no Fundão Uma estudante de Farmácia da Universidade Federal do Rio de Janeiro (UFRJ) relatou ter sido agredida durante um assalto dentro do campus da Cidade Universitária, na Ilha do Fundão, na Zona Norte do Rio. Davilla Camelo, de 20 anos, contou que foi rendida por 5 homens armados quando esperava um ônibus em frente ao Hospital Universitário, p",
+   "publicado_em": "2026-12-05T17:33:09+00:00",
+   "veiculos": [
+    "G1 Rio",
+    "ncnews.com.br"
+   ],
+   "n_veiculos": 2,
+   "outras_materias": [
+    {
+     "titulo": "Estudante da UFRJ é agredida durante assalto no Fundão e denuncia falta de segurança",
+     "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1oS2JDNm53WTFhUTc1YWtoMTRYdDVHekRDZEhfNzB3NnVfa1ZRZkxET1loQnNjVTYxNFhpQW5wSUhsQjNfSll6NWtoRXRqYVdHQUdqc20wU0c4Z1hzSGRRT0Q5aTVmaTMtci1Wd0ktN3MwcW9LWFUzVnduMXQ3Zw?oc=5",
+     "veiculo": "ncnews.com.br"
+    }
+   ],
+   "em_alta": [],
+   "rj": true,
+   "referencias_rj": [
+    "Rio de Janeiro",
+    "Zona Norte",
+    "do Rio"
+   ],
+   "area": "Saúde",
+   "outras_areas": [
+    "Educação",
+    "Segurança pública"
+   ],
+   "palavras_da_area": [
+    "hospital"
+   ],
+   "sinais_de_problema": [
+    "denúncia",
+    "denuncia",
+    "falta de"
+   ],
+   "competencia_provavel": {
+    "tipo": "Concorrente e comum",
+    "fundamento": "CF art. 24, XII (defesa da saúde) e art. 23, II",
+    "alerta": "Criar atribuição ou estrutura na Secretaria de Saúde esbarra na iniciativa do Governador (CF art. 61, § 1º, II, por simetria); o Tema 917 do STF admite lei parlamentar que gere despesa sem mexer na estrutura dos órgãos."
+   },
+   "alerj_semelhantes": [],
+   "potencial": 6.8,
+   "faixa": "médio",
+   "metodo": "Triagem automática por palavras-chave; não substitui a análise da matriz da seção 8.",
+   "primeira_vez_em": "2026-12-07T11:22:45+00:00",
+   "visto_em": "2026-12-07T11:22:45+00:00"
+  },
+  {
+   "id": "a60424b39ee2",
+   "titulo": "Motociclista morre em acidente no Elevado Paulo de Frontin, no Rio",
+   "link": "https://g1.globo.com/rj/rio-de-janeiro/noticia/2026/12/05/acidente-no-elevado-paulo-de-frontin.ghtml",
+   "veiculo": "G1 Rio",
+   "resumo": "Um motociclista de 37 anos morreu em um acidente na madrugada deste sábado (5), no Elevado Paulo de Frontin, na altura da Rua Haddock Lobo, no Estácio, na região central do Rio de Janeiro. Segundo o Corpo de Bombeiros, o quartel do Humaitá foi acionado às 2h27 para uma colisão entre um carro e uma moto no sentido Lagoa da via. A vítima morreu no local, e o corpo foi encaminhado ao Instituto Médico",
+   "publicado_em": "2026-12-05T11:06:32+00:00",
+   "veiculos": [
+    "G1",
+    "G1 Rio"
+   ],
+   "n_veiculos": 2,
+   "outras_materias": [
+    {
+     "titulo": "Motociclista morre em acidente no Elevado Paulo de Frontin, no Rio",
+     "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQb2FKaU1VbE1aTDBFa0djSTNnRjByLVRDb2NIZDNkZW1DNVpDUjc5LWJtd1dnSGRlREF5YXFOVnc5VjdabEdYanU5TGVxNm9KQWdIU29NVl83cjZXQzl6YVBkZ3ZNY1lPcTZfX2NuYzA2SzUtRmhmdEdHZ2Vjd081cEFXcjNOVXF1SW56akxVQW0xVm5lX3VMcG9oWEJtZmNmN3fSAbABQVVfeXFMT1NTSWk4ODkybUFkRnlYbkhfem9KMVRndENmeVRTSDJDdjh2NklMWmR5b0FVUWQycXpBUGgwUFhjSmlSa25Qc3pSc2o2bzA0UWJmLUtPUENBazN5WEE1cmtwMkZfR1diTF9ZOF9vdGZPYnFtUFJJcUdiRTNmazF2Q2tKRmtvQjd2a3dDX3ZIR0UyclhOUkFjaXVRaG9mQW84R2IzUEVCVENUM1lSdnNYcWc?oc=5",
+     "veiculo": "G1"
+    }
+   ],
+   "em_alta": [],
+   "rj": true,
+   "referencias_rj": [
+    "Rio de Janeiro",
+    "no Rio",
+    "do Rio"
+   ],
+   "area": "Saúde",
+   "outras_areas": [
+    "Meio ambiente e animais",
+    "Trânsito"
+   ],
+   "palavras_da_area": [
+    "médico"
+   ],
+   "sinais_de_problema": [
+    "vítima",
+    "morre",
+    "morreu"
+   ],
+   "competencia_provavel": {
+    "tipo": "Concorrente e comum",
+    "fundamento": "CF art. 24, XII (defesa da saúde) e art. 23, II",
+    "alerta": "Criar atribuição ou estrutura na Secretaria de Saúde esbarra na iniciativa do Governador (CF art. 61, § 1º, II, por simetria); o Tema 917 do STF admite lei parlamentar que gere despesa sem mexer na estrutura dos órgãos."
+   },
+   "alerj_semelhantes": [],
+   "potencial": 6.8,
+   "faixa": "médio",
+   "metodo": "Triagem automática por palavras-chave; não substitui a análise da matriz da seção 8.",
+   "primeira_vez_em": "2026-12-07T11:22:45+00:00",
+   "visto_em": "2026-12-07T11:22:45+00:00"
+  },
+  {
+   "id": "1b1e0761644d",
+   "titulo": "Câmara do Rio adia votação de projeto que cria taxa de R$ 15 por dia para turistas",
+   "link": "https://g1.globo.com/rj/rio-de-janeiro/noticia/2026/12/03/camara-do-rio-adia-votacao-de-projeto-que-cria-taxa-de-r-15-por-dia-para-turistas.ghtml",
+   "veiculo": "G1 Rio",
+   "resumo": "Vereadores do Rio discutem projetos que autorizam empréstimo e taxa para turistas A votação do projeto de lei que prevê a cobrança de uma taxa de R$ 15 por dia de turistas hospedados no Rio de Janeiro foi adiada nesta quinta-feira (3), após a sessão extraordinária da Câmara Municipal ser suspensa por falta de quórum. Uma nova data para a análise da proposta ainda não foi oficializada, mas a expect",
+   "publicado_em": "2026-12-04T12:45:00+00:00",
+   "veiculos": [
+    "G1 Rio",
+    "RedeTV!"
+   ],
+   "n_veiculos": 2,
+   "outras_materias": [
+    {
+     "titulo": "Câmara do Rio adia votação de taxa de R$ 15 por diária para turistas após pressão do setor",
+     "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPRG84Rk5yVDA2YjBSVnpLbVNXZkRicWFJWG4xc3JmZEtkWlZPUlE1R3gweG9RYXhha0tHV1ZJUERwMzljTlRNSHVJVUszRktuYmpRTGdSLTZBc3c1SzNOSDdJUmhQQndNYmdqb2YxQ3NOcnFwczZncWV3SElPYzZFWHpxUXY2VzZuQW1KVHhXS3JjZ1VnNy1ZN0hFMW9BUG41NGxudmVQOU5icWNxYmFLT3ZYOFlac3hSUF9GZHFaak8zcGtlOGcwNUhLUmFrdi1EcDdyUmxuWdIB1wFBVV95cUxPRG84Rk5yVDA2YjBSVnpLbVNXZkRicWFJWG4xc3JmZEtkWlZPUlE1R3gweG9RYXhha0tHV1ZJUERwMzljTlRNSHVJVUszRktuYmpRTGdSLTZBc3c1SzNOSDdJUmhQQndNYmdqb2YxQ3NOcnFwczZncWV3SElPYzZFWHpxUXY2VzZuQW1KVHhXS3JjZ1VnNy1ZN0hFMW9BUG41NGxudmVQOU5icWNxYmFLT3ZYOFlac3hSUF9GZHFaak8zcGtlOGcwNUhLUmFrdi1EcDdyUmxuWQ?oc=5",
+     "veiculo": "RedeTV!"
+    }
+   ],
+   "em_alta": [],
+   "rj": true,
+   "referencias_rj": [
+    "Rio de Janeiro",
+    "no Rio",
+    "do Rio"
+   ],
+   "area": "Cultura, esporte e turismo",
+   "outras_areas": [],
+   "palavras_da_area": [
+    "turistas"
+   ],
+   "sinais_de_problema": [
+    "falta de",
+    "lei",
+    "projeto de lei"
+   ],
+   "competencia_provavel": {
+    "tipo": "Concorrente",
+    "fundamento": "CF art. 24, VII e IX e art. 215 a 217",
+    "alerta": "Datas comemorativas e títulos têm baixo impacto; prefira medidas de acesso, segurança e fomento."
+   },
+   "alerj_semelhantes": [],
+   "potencial": 6.8,
+   "faixa": "médio",
+   "metodo": "Triagem automática por palavras-chave; não substitui a análise da matriz da seção 8.",
+   "primeira_vez_em": "2026-12-07T11:22:45+00:00",
+   "visto_em": "2026-12-07T11:22:45+00:00"
+  },
+  {
    "id": "4f0ce08ee796",
    "titulo": "MP denuncia lutador de jiu-jítsu por tentativa de feminicídio",
    "link": "https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/mp-denuncia-lutador-de-jiu-jitsu-por-tentativa-de-feminicidio",
@@ -815,6 +1173,169 @@
    "visto_em": "2026-12-02T14:52:47+00:00"
   },
   {
+   "id": "20acc185594b",
+   "titulo": "Polícia investiga morte de personal trainer em Niterói",
+   "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOeldBSTFDZklSaW95Zi12MHRRQldaNU9NN2hOWTJZMEpCN0dDcHA1OWcyOEhJYm05RDJaNUlGRHlFYS16cDBBQ0RhQVNaci1TMXowN3U5anlLZnctMjEzal9Mb1E2MnN1YnREbzZ3ek1TV2hEbTY3cjR3cGNhMm9RN05jdTg0VFp0bzZtc3JBUmFfQnlUMG8tU1hzM3Boa0ZLWlFzOEFVdzJIWUJqZ05PaU9xUTdsU0pzNUNSdGNON2traXE00gHTAUFVX3lxTE92dVhNS2JYbl9ldVJTU3VyelAwaWpFNDVzd1otTGNHRWxTd0FyaFR6ZjJNRFlwZksyc0xPUFh5OGRjRi1VOG5QYndaMXBlSG5mNmNFeGcyUlBHbWctVEtVSDJKNzJBT1FOZUdESDBRMTJoZVRid3VEdDVXV2RPZENKblVBU0Nvd3BhSDZmUmhrUkNRUUlzQUxuRnNQZ2VyZWpsUVdJSVJnTzZOMkIwekpBRUM1cGtfMkVYX05pdzZVOEJVbF9NazJXSlFSclc1ZDAyWXc?oc=5",
+   "veiculo": "G1",
+   "resumo": "",
+   "publicado_em": "2026-12-07T09:53:01+00:00",
+   "veiculos": [
+    "CNN Brasil",
+    "G1",
+    "O Dia",
+    "R7"
+   ],
+   "n_veiculos": 4,
+   "outras_materias": [
+    {
+     "titulo": "Polícia investiga morte a tiros de personal lutador de jiu-jítsu no Rio",
+     "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPVHNDSlZGWjNDYXQ5dS1CRXVEY0Z0LXZ3djRPcmRfTUZqdkZiVzBnbkxnTlFOWC1VZXVyQ1pYengtTE5BV2ZEYmlMMWtVTU1QNFRBS1pxTlRZb3RPYldxOHNKMEYtU3gzOHRrT2d6TGQ3YU9sU09Td1JzZlhKZlhBZ3oxRnEtZldGeFloNzd3QkZMWXZ1N1cxei04S2tOcWkyUmJ0VHZkWG5MM0dQU2ZVLUtuZXdqeDFfVEx1VlF3?oc=5",
+     "veiculo": "CNN Brasil"
+    },
+    {
+     "titulo": "Delegacia de Homicídios investiga morte de personal trainer em Niterói",
+     "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQWnNzaVFWVjVJaVhQMFlwNHAwcmVnVjJXXzEya3NnNHhUMG0tOHFVM1BQbVpHUlh4RXFQTUc3QzBNbDctVWk2cUFYWHlsc01LTzlKR0ZmZTh0ZmpHTGQtSEd0RDYyOTAtXzlxdFFSU0diSzJRdTQwM0F0YzlKbjV0SjNRLW1MZFptUThleDhSdkRlcmlxSG5JWDl3aUViUmpyLU5nbmtTcmwxRWdEeU1Ua0YybXk2by04LWNjUnM1akRyaXFRcjJlY9IBzgFBVV95cUxQVVdDMXhZWG1aS29xV1haamNXOS0tbkl3UzhyNXBub2h6VlQxZVk2eFFHNlFiZ0VnZ2hYbWJmbmpvVjBrWUg0U1pwbU1vemF3VXMyS3JldjlrQXBVZnNoUVEySEZXTkR6dGZtOURJQU5BZEQ3TVAyMnhmM0RqbkYwa3JTUWxSbkZSaHljNjQ2dmd1Zl9QYko1VnBRZ0Eybkp5TU1qSVA4cjdXSk56bDBPZHVUbkdoN29jQmRpdDllTVY2U1drUmM2NjdjVG5xdw?oc=5",
+     "veiculo": "O Dia"
+    },
+    {
+     "titulo": "Polícia investiga morte de personal trainer baleado em Niterói (RJ)",
+     "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPQVY2U1JIRnZsVnNpMm02SUM0Zllla3dkQW5QVTVyblc2ZUNiSGI3M1RQVVZKb3dremZMWGM1cmYzeVR1ZTJPbE9jR21Kdm1YUzVnekt4emREaTJ2ZDF2cTJIdjgxX3BCQTVlMXRlUFlzV1ZKZE04MTQwcmRwWEVUUmNRcGx5eHp4dlZabEpOZFZKcm50cThRcHd1MzhEVWZJZWpCaXNieFBJYnJDS0E?oc=5",
+     "veiculo": "R7"
+    }
+   ],
+   "em_alta": [],
+   "rj": true,
+   "referencias_rj": [
+    "Niterói",
+    "no Rio",
+    "RJ"
+   ],
+   "area": "Segurança pública",
+   "outras_areas": [],
+   "palavras_da_area": [
+    "polícia"
+   ],
+   "sinais_de_problema": [
+    "morte"
+   ],
+   "competencia_provavel": {
+    "tipo": "Estadual (atuação) com limites",
+    "fundamento": "CF art. 144, §§ 5º e 6º (polícias subordinadas ao Governador) e art. 24, XVI",
+    "alerta": "Crimes e penas são da União (CF art. 22, I). Organização das polícias e da Seap é de iniciativa do Governador."
+   },
+   "alerj_semelhantes": [],
+   "potencial": 6.5,
+   "faixa": "médio",
+   "metodo": "Triagem automática por palavras-chave; não substitui a análise da matriz da seção 8.",
+   "primeira_vez_em": "2026-12-07T11:22:45+00:00",
+   "visto_em": "2026-12-07T11:22:45+00:00"
+  },
+  {
+   "id": "000802ff5ffd",
+   "titulo": "Personal trainer e lutador de jiu-jitsu é morto a tiros em Niterói",
+   "link": "https://g1.globo.com/rj/rio-de-janeiro/noticia/2026/12/06/personal-trainer-e-lutador-de-jiu-jitsu-e-morto-a-tiros-em-niteroi.ghtml",
+   "veiculo": "G1 Rio",
+   "resumo": "Polícia investiga morte de personal trainer em Niterói O personal trainer e lutador de jiu-jitsu Diego Henrique Fontes de Souza Silva foi morto a tiros neste sábado (5), na Avenida do Canal, no Engenho do Mato, na Região Oceânica de Niterói, na Região Metropolitana do Rio. Segundo a Polícia Militar, agentes do 12º BPM (Niterói) foram acionados para verificar uma ocorrência de disparos de arma de f",
+   "publicado_em": "2026-12-06T17:05:32+00:00",
+   "veiculos": [
+    "A Tribuna RJ",
+    "G1",
+    "G1 Rio",
+    "O GLOBO"
+   ],
+   "n_veiculos": 4,
+   "outras_materias": [
+    {
+     "titulo": "Personal trainer e lutador de jiu-jitsu é morto a tiros em Niterói",
+     "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxONFFwODRqTExONzYxU0VBaXhhQzdGMjg1anhYT04zakUwSy1LYm5LNTJOTVhfTDVsdnREYnY5WEN6RDRzbDhWakRZa1VtMkJDWXFEemJuSzBwSDVtTEdhODVFWU5feXBRcHVCdm9JSFhaY3lsVHZmUHplVHY5aHBmaTB1NXh5Um9BLXRiWnJNZWxMV2t2M181X3pZZzRseEgzaGpNRk9KQUMxdHdkLWJjNWlSZkZoTjR4OU1qenphT2hUSnhDaEUxRWN30gHYAUFVX3lxTE9McnpnS1BtcU5pRXozRFJsZDJVNktZcjNEbXhJNmpSTEVrOUd2eExHbUdTQTBPeFF3Tkk5aTV2b2J3dnZ5T1FOeW56cDAxTHhJUXhmUFJIVGdSMnFINGxFU2FhQ3BiREZsZ0pWTlRzRGVFMVVfajNtWXdrOTk5c3EyVWNOYmxtdG55VXZvRVRWNWoyT2doZEEteVFfRjRDV25wNkQwMnFLV2I3ZWo0MDBkRE0zU0h4VHdaQTd1SnJ6WEl0Qk0zREJPTjA2aG92bVlGd19LSGw2WA?oc=5",
+     "veiculo": "G1"
+    },
+    {
+     "titulo": "Personal trainer e lutador de jiu-jitsu é morto a tiros em Niterói",
+     "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxONFFwODRqTExONzYxU0VBaXhhQzdGMjg1anhYT04zakUwSy1LYm5LNTJOTVhfTDVsdnREYnY5WEN6RDRzbDhWakRZa1VtMkJDWXFEemJuSzBwSDVtTEdhODVFWU5feXBRcHVCdm9JSFhaY3lsVHZmUHplVHY5aHBmaTB1NXh5Um9BLXRiWnJNZWxMV2t2M181X3pZZzRseEgzaGpNRk9KQUMxdHdkLWJjNWlSZkZoTjR4OU1qenphT2hUSnhDaEUxRWN30gHYAUFVX3lxTE9McnpnS1BtcU5pRXozRFJsZDJVNktZcjNEbXhJNmpSTEVrOUd2eExHbUdTQTBPeFF3Tkk5aTV2b2J3dnZ5T1FOeW56cDAxTHhJUXhmUFJIVGdSMnFINGxFU2FhQ3BiREZsZ0pWTlRzRGVFMVVfajNtWXdrOTk5c3EyVWNOYmxtdG55VXZvRVRWNWoyT2doZEEteVFfRjRDV25wNkQwMnFLV2I3ZWo0MDBkRE0zU0h4VHdaQTd1SnJ6WEl0Qk0zREJPTjA2aG92bVlGd19LSGw2WA?oc=5",
+     "veiculo": "G1"
+    },
+    {
+     "titulo": "Personal trainer e lutador de jiu-jítsu é morto a tiros em Niterói; academia e amigos fazem homenagens",
+     "link": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxOcm1jUlRRTFZGMkFLTXh5S3c2LUs1ZEpjdDBIY085RTVRWXA5Wk85V3plYXpuRW5yM3hMTGs3a00zOXFWUnhhOTIweXdMVWxWTjdLY093LWQ2Z2tJVjhhQTFHdE1raTNDVEZGMlJPWHgwNWEtMlJXd2pCRVBzX29iS3laVHNEMm52ZFc2V0c2dVJSdGNab25BMXF0MTFBRDZjRnBlOWNqcnJLUndEWnJSUHRpNmdkU0dLUDRpOHB0VXZyUzR5eEtZd2taMjRBaDd3SXBvcTZmbmpmeFBYenRqZF9kS0RkX1JaQmJBY0V3MTlSNDJHb3lfdXZn0gH6AUFVX3lxTE5ybWNSVFFMVkYyQUtNeHlLdzYtSzVkSmN0MEhjTzlFNVFZcDlaTzlXemVhem5FbnIzeExMazdrTTM5cVZSeGE5MjB5d0xVbFZON0tjT3ctZDZna0lWOGFBMUd0TWtpM0NURkYyUk9YeDA1YS0yUld3akJFUHNfb2JLeVpUc0QybnZkVzZXRzZ1UlJ0Y1pvbkExcXQxMUFENmNGcGU5Y2pycktSd0RaclJQdGk2Z2RTR0tQNGk4cHRVdnJTNHl4S1l3a1oyNEFoN3dJcG9xNmZuamZ4UFh6dGpkX2RLRGRfUlpCYkFjRXcxOVI0MkdveV91dmc?oc=5",
+     "veiculo": "O GLOBO"
+    },
+    {
+     "titulo": "Personal trainer é morto a tiros no Engenho do Mato, em Niterói",
+     "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQNnQ2SjAtRHRKYmNSeDBFMGFWX3haR3h6NmFDVjFRWFRCTFlvWDJBaG1xdVZEa2NGenNFMkR2R0w5ZmZ4UHZhSjBTOFZSbkhZVUxoakxldHNGRVJxd2lLQ3JTNGxhcHB5NU5YM29sR24xdnBrQXV2bjdZOE1LdktZckxrSHVlRUNONUNGWDNsZjdadjN2cEdDMWZUT0hFTW9GOXYw?oc=5",
+     "veiculo": "A Tribuna RJ"
+    }
+   ],
+   "em_alta": [],
+   "rj": true,
+   "referencias_rj": [
+    "Niterói",
+    "do Rio"
+   ],
+   "area": "Segurança pública",
+   "outras_areas": [],
+   "palavras_da_area": [
+    "polícia"
+   ],
+   "sinais_de_problema": [
+    "morte"
+   ],
+   "competencia_provavel": {
+    "tipo": "Estadual (atuação) com limites",
+    "fundamento": "CF art. 144, §§ 5º e 6º (polícias subordinadas ao Governador) e art. 24, XVI",
+    "alerta": "Crimes e penas são da União (CF art. 22, I). Organização das polícias e da Seap é de iniciativa do Governador."
+   },
+   "alerj_semelhantes": [],
+   "potencial": 6.5,
+   "faixa": "médio",
+   "metodo": "Triagem automática por palavras-chave; não substitui a análise da matriz da seção 8.",
+   "primeira_vez_em": "2026-12-07T11:22:45+00:00",
+   "visto_em": "2026-12-07T11:22:45+00:00"
+  },
+  {
+   "id": "0d9900310112",
+   "titulo": "Mulher é presa em motel por morte de jovem após sequestro e pedido de resgate",
+   "link": "https://g1.globo.com/rj/rio-de-janeiro/noticia/2026/12/04/mulher-e-presa-em-motel-por-morte-de-jovem-apos-sequestro-e-pedido-de-resgate.ghtml",
+   "veiculo": "G1 Rio",
+   "resumo": "Jenifer Estefane Belo da Silva Divulgação A Polícia Civil do RJ prendeu, na noite desta quinta-feira (3), Jenifer Estefane Belo da Silva, de 22 anos, por suspeita de envolvimento na morte de Ítalo de Jesus Bento, de 23, na Baixada Fluminense. Ela foi localizada em um motel na Avenida Brasil e tinha um mandado de prisão por homicídio. Segundo a investigação, Ítalo desapareceu na noite de 14 de jane",
+   "publicado_em": "2026-12-04T16:32:08+00:00",
+   "veiculos": [
+    "G1 Rio"
+   ],
+   "n_veiculos": 1,
+   "outras_materias": [],
+   "em_alta": [],
+   "rj": true,
+   "referencias_rj": [
+    "Baixada Fluminense",
+    "fluminense",
+    "RJ"
+   ],
+   "area": "Segurança pública",
+   "outras_areas": [],
+   "palavras_da_area": [
+    "polícia",
+    "Polícia Civil",
+    "homicídio",
+    "sequestro"
+   ],
+   "sinais_de_problema": [
+    "morte",
+    "investigação"
+   ],
+   "competencia_provavel": {
+    "tipo": "Estadual (atuação) com limites",
+    "fundamento": "CF art. 144, §§ 5º e 6º (polícias subordinadas ao Governador) e art. 24, XVI",
+    "alerta": "Crimes e penas são da União (CF art. 22, I). Organização das polícias e da Seap é de iniciativa do Governador."
+   },
+   "alerj_semelhantes": [],
+   "potencial": 6.5,
+   "faixa": "médio",
+   "metodo": "Triagem automática por palavras-chave; não substitui a análise da matriz da seção 8.",
+   "primeira_vez_em": "2026-12-07T11:22:45+00:00",
+   "visto_em": "2026-12-07T11:22:45+00:00"
+  },
+  {
    "id": "568c87f4d4ad",
    "titulo": "'Achavam que aqui teria mais facilidade e impunidade': polícia explica escolha do Brasil por grupo investigado por tráfico de pessoas",
    "link": "https://g1.globo.com/fantastico/noticia/2026/12/01/achavam-que-aqui-teria-mais-facilidade-e-impunidade-policia-explica-escolha-do-brasil-por-grupo-investigado-por-trafico-de-pessoas.ghtml",
@@ -857,6 +1378,71 @@
    "metodo": "Triagem automática por palavras-chave; não substitui a análise da matriz da seção 8.",
    "primeira_vez_em": "2026-12-02T14:25:46+00:00",
    "visto_em": "2026-12-02T14:52:47+00:00"
+  },
+  {
+   "id": "56566aa37d1e",
+   "titulo": "Polícia prende integrante da ‘Gangue do Ouro’ em São Gonçalo",
+   "link": "https://g1.globo.com/rj/rio-de-janeiro/noticia/2026/12/05/policia-prende-integrante-da-gangue-do-ouro-em-sao-goncalo.ghtml",
+   "veiculo": "G1 Rio",
+   "resumo": "Policiais civis da 74ª DP (Alcântara) prenderam, nesta sexta-feira (4), um homem apontado como integrante da “Gangue do Ouro”, grupo especializado em roubos de joias e objetos de alto valor em Niterói e São Gonçalo, na Região Metropolitana do Rio. Ele foi localizado na comunidade do Miriambi, em São Gonçalo, onde, segundo as investigações, estava escondido. Durante a ação, os agentes apreenderam u",
+   "publicado_em": "2026-12-07T09:38:35+00:00",
+   "veiculos": [
+    "G1",
+    "G1 Rio",
+    "O GLOBO",
+    "R7"
+   ],
+   "n_veiculos": 4,
+   "outras_materias": [
+    {
+     "titulo": "Polícia prende integrante de quadrilha de roubos de joias em Niterói e São Gonçalo (RJ)",
+     "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPbjM3d3lmOTdOQ2NVNmRMM2N5WHd1QWtSYWNyZ192RXlTLWNFVW1zcG1xa1d0QlR2c09jNUNhSDRFQXFaOU1ILWFSeTNoeC1IQ0ROY05MbTUyOTV3R2hTV2ZLR2VYcGwyQWgtSXZuNGV2UHh0blRpTVpPRVFvWFF0X2JzVVdiV3RjRUlYU0RiaFp6T09RRGVzNGVQOVp6ck5aTjRCR0MtYzBUOEhsWDdyOXZRb0FKMGtPRDlyTE1NZ1drMjN2amhuQWVaN0J2LW8?oc=5",
+     "veiculo": "R7"
+    },
+    {
+     "titulo": "Polícia prende integrante de quadrilha de roubos de joias em Niterói e São Gonçalo (RJ)",
+     "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPbjM3d3lmOTdOQ2NVNmRMM2N5WHd1QWtSYWNyZ192RXlTLWNFVW1zcG1xa1d0QlR2c09jNUNhSDRFQXFaOU1ILWFSeTNoeC1IQ0ROY05MbTUyOTV3R2hTV2ZLR2VYcGwyQWgtSXZuNGV2UHh0blRpTVpPRVFvWFF0X2JzVVdiV3RjRUlYU0RiaFp6T09RRGVzNGVQOVp6ck5aTjRCR0MtYzBUOEhsWDdyOXZRb0FKMGtPRDlyTE1NZ1drMjN2amhuQWVaN0J2LW8?oc=5",
+     "veiculo": "R7"
+    },
+    {
+     "titulo": "Polícia prende integrante da ‘Gangue do Ouro’ em São Gonçalo",
+     "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOZzBIVjZnUC1vb2dMbGV1b3htblpRZWJpb1NVSGhHbFg4LTloLU5yLTg5bEUzbXpxc1pUM2VDY1I3ZjNNSWhlbXktaEVha2NVR3ZROGJYaEJxMFZBTUZYVXFBVFpuVnVmemxFNHA4cWYwa3h6TlRSVVRUeDVvS05PYnVwRW5fTGp5cFBQTXNFdWhmbUpkb0I3OUpZejJ6R0hRRmNQUnItNEhVSWE0cElzQnpGYUcwTGgzS0ZWN3BlQdIBzgFBVV95cUxQWVhNODNPVE16TUZTU3U0TGFUZWg4X3Myc2ZOX2QyS2twYWV3SUg1S0dVTWpKblo1d01sb3JlX2Ryd2FPSzhOVG80VDZBalpnZllKS0tadDNhVTRRZTlIaThhQXFrN2hic1RKZXRaNTdwOG5xVm9Bd2w2ajF1bEJQLVF0WllvTTRHRFR5UHBBWEU5ZklwUjdvQ2pFdmlhWnQxT1c1VHhBNU5rRlVBVHVaVTdFbDlOaWV6dDhXYl9va2xoLU5JUW0wT2NtTnN3dw?oc=5",
+     "veiculo": "G1"
+    },
+    {
+     "titulo": "Polícia Civil prende integrante da 'Gangue do Ouro' em São Gonçalo",
+     "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQcWlCbWJMUFNieFpobFRuRlprYmVJcGJ2cV9ubDhRWkpPWjlSdGEzeFJmbXVneUNsaUZiM2FMR0JGLS1CWXVvMzRGMGpLbHpXd0VRdDJyU2ZsdC02YXZpYnp1WlhuWFVyWVpiQnhjOU1OSUR2VzVLVHBTanZ1akdXTml1YXg0NWNBN21DTDZHT2tCSnVBWWFoQVpDRklTalpMdmdfbm5KX1NzMi1OeWZEY0NtbjloOWdfcHfSAcgBQVVfeXFMUFBhQmVkb0J0YkctQ2tkM3ViMTZwUDQ1T1VNaV9XSmJCX0ZRYUpOc2owUnBWWEM5aGlnR1BVZWpEdlRTelNiUjJZbk9nU1ZGcFRWdjRzWFBZNTVYQzQweGxzR0ZQSVFHb2tkdWpCZ01HWWNTOXJ3Y2RGQUtOUkpIYW8weFJOSXktc3VSRFYxTWUyLTRpdkZCek0yWWhmMHplMWRPbVNhZGJqSHRRT01QNk1oRGJ1UzU4eFA1bzR4NnphdGl2SU9ITzE?oc=5",
+     "veiculo": "O GLOBO"
+    }
+   ],
+   "em_alta": [],
+   "rj": true,
+   "referencias_rj": [
+    "Niterói",
+    "São Gonçalo",
+    "do Rio",
+    "RJ"
+   ],
+   "area": "Segurança pública",
+   "outras_areas": [
+    "Habitação e urbanismo"
+   ],
+   "palavras_da_area": [
+    "polícia",
+    "Polícia Civil"
+   ],
+   "sinais_de_problema": [],
+   "competencia_provavel": {
+    "tipo": "Estadual (atuação) com limites",
+    "fundamento": "CF art. 144, §§ 5º e 6º (polícias subordinadas ao Governador) e art. 24, XVI",
+    "alerta": "Crimes e penas são da União (CF art. 22, I). Organização das polícias e da Seap é de iniciativa do Governador."
+   },
+   "alerj_semelhantes": [],
+   "potencial": 6.3,
+   "faixa": "médio",
+   "metodo": "Triagem automática por palavras-chave; não substitui a análise da matriz da seção 8.",
+   "primeira_vez_em": "2026-12-07T11:22:45+00:00",
+   "visto_em": "2026-12-07T11:22:45+00:00"
   },
   {
    "id": "caf389b21cd6",
@@ -1044,6 +1630,100 @@
    "visto_em": "2026-12-02T14:52:47+00:00"
   },
   {
+   "id": "2352e5e546b8",
+   "titulo": "Atendimento gratuito a mulheres vítimas de violência volta a ser oferecido em shopping da Barra",
+   "link": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxPbnB3c2hGYnUwWlJ6bTBJV2JzdzN6VHpySnRBV0plTkU0YUtrdzlUYzU2MW1WNnVZSnNSY2N1LWJFZFZudGEtdGw2ZHBFSnZHRnBnLTZlTXNubGM0ZElEbVZfbW9QVUhMNl9hYWF2SlJ4M3YxMnE4Q0tFWmNfWkxVYUhyY2R3M0dYU3UxSTFST0JYQmhPYkp3ZVlrTmd5ZnNFY1FVZmlJS3FScjl1ak5ZZG9RNWN2UHUwOG91UGZSNzVHMWVGTno5UVdiMkgyZUZlb3I4M1VweGNOd0ZJc1NjeDNEaW8xT1VmZFB6enpyQ29DQXBoWVHSAYQCQVVfeXFMUE14T3dNNEV6VUFtOVMwRDV5TzJocG9EZWkyUnFJc0ZFQ1NvQi1JdU1XOEVfQVBVZ3VSRHQyRVNGLTB0b0hSS1NrU3JidlNGajV6dnpwdi1pZGI5S2Y3MFBnOF9OanBkMkppaTlZS1VQak01dFphNlp2bE1xX2xoRkt0bmJ4b3RhLXctQ0Q5dWd5TXhiVEZvR1pXaUNQWVJncHIyMkVOWnhLZm94RnRuOWpoY3VMUFBnMnVQOVduY29tWjF3bVFKYzV0SXRYdlppRUF2ZElBNEJYc1RheEpJMU5KT3cwdFMtbExNQ0lXa2pHZ3ZyeG1zbTc0QzdwYmh4TlEtMG0?oc=5",
+   "veiculo": "O GLOBO",
+   "resumo": "",
+   "publicado_em": "2026-12-07T10:00:01+00:00",
+   "veiculos": [
+    "Folha de Curitiba",
+    "O GLOBO"
+   ],
+   "n_veiculos": 2,
+   "outras_materias": [
+    {
+     "titulo": "Espaço Mulher reabre na Barra da Tijuca com atendimento gratuito a vítimas de violência",
+     "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQblUwcHU0dHJ2LVVwUkt1bTRxUDFnZHh1Ymp4aFdWUHVGTEVFMTFtTXV5SG5xdGlPeklQSV9xdzRxaTlwZmVUblI2cUtNdVVIa3huMjdHQ3J6RzhXckxzSmFobDhGQUFGcGl2R2EyeHVEQzBIOEx0d21YWlVTY21wd09Va01naFFiS0xtajVtLUJoYTZVUEdxcW1QYmN6aHlnM2xnN3czYV9RcE9IWXl2SlZ1TFhHSENyYmtZ?oc=5",
+     "veiculo": "Folha de Curitiba"
+    }
+   ],
+   "em_alta": [],
+   "rj": true,
+   "referencias_rj": [
+    "Tijuca",
+    "Barra da Tijuca"
+   ],
+   "area": "Consumidor",
+   "outras_areas": [],
+   "palavras_da_area": [
+    "atendimento"
+   ],
+   "sinais_de_problema": [
+    "vítimas",
+    "violência"
+   ],
+   "competencia_provavel": {
+    "tipo": "Concorrente",
+    "fundamento": "CF art. 24, V e VIII (consumo e responsabilidade por dano ao consumidor)",
+    "alerta": "Regras de contrato, crédito, seguros e telecomunicações são da União (CF art. 22, I, IV e VII). Mire em informação, atendimento e fiscalização pelo PROCON-RJ."
+   },
+   "alerj_semelhantes": [],
+   "potencial": 6.1,
+   "faixa": "médio",
+   "metodo": "Triagem automática por palavras-chave; não substitui a análise da matriz da seção 8.",
+   "primeira_vez_em": "2026-12-07T11:22:45+00:00",
+   "visto_em": "2026-12-07T11:22:45+00:00"
+  },
+  {
+   "id": "5efacd659aa2",
+   "titulo": "Rio de Janeiro registra segunda morte por Mpox; estado soma mais de 600 casos em 2026",
+   "link": "https://g1.globo.com/rj/rio-de-janeiro/noticia/2026/12/03/rio-de-janeiro-registra-segunda-morte-por-mpox-estado-soma-634-casos-em-2026.ghtml",
+   "veiculo": "G1 Rio",
+   "resumo": "Mpox causa lesões na pele, que podem ser muitas vezes discretas Getty Images/BBC O estado do Rio de Janeiro registrou a segunda morte por Mpox. Até o momento, a Secretaria de Estado de Saúde não divulgou detalhes sobre a segunda vítima. De acordo com a pasta, foram confirmados 604 casos da doença desde o início de 2026. Em todo o ano de 2025, o estado registrou 118 casos. Entre os principais sinto",
+   "publicado_em": "2026-12-06T14:18:26+00:00",
+   "veiculos": [
+    "A Tribuna RJ",
+    "G1 Rio"
+   ],
+   "n_veiculos": 2,
+   "outras_materias": [
+    {
+     "titulo": "Rio confirma segunda morte por mpox; Niterói e SG somam 60 casos",
+     "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPVHpzVjRoWXl6LXF1amFnQUpoS0ZFQ0xOLTBYN3J2bERfX2VCaFM0LVpmSEVGYks1QlA1WFN3aDU4R0pIZmdPaXlyUlVxTmpJWWM4S0hYLTlia0w2bEJSdGtyU1dqbE9HcHptc0JlSDI1QjFCaFA1bGtEUW5zTTVkVGJfa0lzU3locmdtWWI3LVJURUw2ZUtNOFBwMFIxdw?oc=5",
+     "veiculo": "A Tribuna RJ"
+    }
+   ],
+   "em_alta": [],
+   "rj": true,
+   "referencias_rj": [
+    "Rio de Janeiro",
+    "Niterói",
+    "estado do Rio",
+    "do Rio"
+   ],
+   "area": "Saúde",
+   "outras_areas": [],
+   "palavras_da_area": [
+    "saúde"
+   ],
+   "sinais_de_problema": [
+    "vítima",
+    "morte"
+   ],
+   "competencia_provavel": {
+    "tipo": "Concorrente e comum",
+    "fundamento": "CF art. 24, XII (defesa da saúde) e art. 23, II",
+    "alerta": "Criar atribuição ou estrutura na Secretaria de Saúde esbarra na iniciativa do Governador (CF art. 61, § 1º, II, por simetria); o Tema 917 do STF admite lei parlamentar que gere despesa sem mexer na estrutura dos órgãos."
+   },
+   "alerj_semelhantes": [],
+   "potencial": 6.1,
+   "faixa": "médio",
+   "metodo": "Triagem automática por palavras-chave; não substitui a análise da matriz da seção 8.",
+   "primeira_vez_em": "2026-12-07T11:22:45+00:00",
+   "visto_em": "2026-12-07T11:22:45+00:00"
+  },
+  {
    "id": "731984ca6c57",
    "titulo": "Denúncia anônima entrega esconderijo de foragido por estupro de vulnerável em Cabo Frio",
    "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPSVNoVDVNZ3QzMFFnOWRUZS1TQ0JuNHRpOFdCS2JFSXBHNEdpTXdSckV4dUtyOUJNclRpMDFRZ3hnTlRaNWxhdUQySUF4NUYySlZBRENWZTg5OVBSazdfdXcwWndKa0M3ZmtyeTdvMDRQUEU4d2lWNC1taU91NXNxSnBBQXM2LU84blIta3o3SVdvTU93cGk3U2w3V3lJZW9vRmkwZXhRX1RMeHQ0VXo2Y0hEc2NVUnpZbFdPbTJ3elfSAcYBQVVfeXFMTlZqSE90VDNDNzQ3dkoyMlE1S3h3ZFJZT1hoQ2pxcm5zQ3JvcWZHaDdndVU3eHdiTnhqcTZxU0tJcDZ4Umg2X3VfdEF1MHQxTzVhTnlSSkxCQVEtRGE5YkNESHc3TktrbEdURVNRZkkzVzZfYjJZV2taMUFOem1mMFBzbmJrLXhVbUZuSTlTNVF6bEFSV01WVTRoelRZWU1OdjhubWE0c0RXc3BPQ0tSTW5EaHUwOXIyVHpwVkszMWZXLV9vWjZn?oc=5",
@@ -1089,6 +1769,165 @@
    "visto_em": "2026-12-02T14:52:47+00:00"
   },
   {
+   "id": "ac4ad1b6ced1",
+   "titulo": "Ditadura: Caminhos da Reportagem mostra esforços para manter arquivos",
+   "link": "https://agenciabrasil.ebc.com.br/direitos-humanos/noticia/2026-12/ditadura-caminhos-da-reportagem-mostra-esforcos-para-manter-arquivos",
+   "veiculo": "Agência Brasil",
+   "resumo": "O programa Caminhos da Reportagem , da TV Brasil, vai mostrar nesta segunda-feira (7) os esforços de vítimas da ditadura e parentes de mortos e desaparecidos políticos para preservar documentos da Polícia Civil do Rio de Janeiro que podem esclarecer crimes praticados pelo regime militar, de 1964 a 1985. A atração jornalística vai ao ar às 23h na emissora pública da Empresa Brasil de Comunicação (E",
+   "publicado_em": "2026-12-07T10:30:00+00:00",
+   "veiculos": [
+    "Agência Brasil"
+   ],
+   "n_veiculos": 1,
+   "outras_materias": [],
+   "em_alta": [],
+   "rj": true,
+   "referencias_rj": [
+    "Rio de Janeiro",
+    "do Rio"
+   ],
+   "area": "Segurança pública",
+   "outras_areas": [],
+   "palavras_da_area": [
+    "polícia",
+    "Polícia Civil"
+   ],
+   "sinais_de_problema": [
+    "vítimas",
+    "mortos"
+   ],
+   "competencia_provavel": {
+    "tipo": "Estadual (atuação) com limites",
+    "fundamento": "CF art. 144, §§ 5º e 6º (polícias subordinadas ao Governador) e art. 24, XVI",
+    "alerta": "Crimes e penas são da União (CF art. 22, I). Organização das polícias e da Seap é de iniciativa do Governador."
+   },
+   "alerj_semelhantes": [],
+   "potencial": 6.0,
+   "faixa": "médio",
+   "metodo": "Triagem automática por palavras-chave; não substitui a análise da matriz da seção 8.",
+   "primeira_vez_em": "2026-12-07T11:22:45+00:00",
+   "visto_em": "2026-12-07T11:22:45+00:00"
+  },
+  {
+   "id": "0ed9695f777c",
+   "titulo": "Shih-tzu morre atacada por 2 cães em condomínio na Gávea; polícia investiga",
+   "link": "https://g1.globo.com/rj/rio-de-janeiro/rj1/noticia/2026/12/05/investigacao-de-morte-de-shih-tzu-em-condominio-no-rio.ghtml",
+   "veiculo": "G1 Rio",
+   "resumo": "Shih-tzu morre atacada por 2 cães em condomínio na Gávea; polícia investiga Uma cadelinha da raça shih-tzu, de 14 anos, morreu após ser atacada por 2 cães da raça cane corso dentro da garagem de um condomínio na Gávea, na Zona Sul do Rio. O caso aconteceu na quinta-feira (5) e é investigado pela Polícia Civil do RJ. A tutora do animal, a aposentada Sheila Padilha, afirma que não recebeu nenhum ped",
+   "publicado_em": "2026-12-05T15:39:59+00:00",
+   "veiculos": [
+    "G1 Rio"
+   ],
+   "n_veiculos": 1,
+   "outras_materias": [],
+   "em_alta": [],
+   "rj": true,
+   "referencias_rj": [
+    "Zona Sul",
+    "do Rio",
+    "RJ"
+   ],
+   "area": "Segurança pública",
+   "outras_areas": [],
+   "palavras_da_area": [
+    "polícia",
+    "Polícia Civil"
+   ],
+   "sinais_de_problema": [
+    "morre",
+    "morreu"
+   ],
+   "competencia_provavel": {
+    "tipo": "Estadual (atuação) com limites",
+    "fundamento": "CF art. 144, §§ 5º e 6º (polícias subordinadas ao Governador) e art. 24, XVI",
+    "alerta": "Crimes e penas são da União (CF art. 22, I). Organização das polícias e da Seap é de iniciativa do Governador."
+   },
+   "alerj_semelhantes": [],
+   "potencial": 6.0,
+   "faixa": "médio",
+   "metodo": "Triagem automática por palavras-chave; não substitui a análise da matriz da seção 8.",
+   "primeira_vez_em": "2026-12-07T11:22:45+00:00",
+   "visto_em": "2026-12-07T11:22:45+00:00"
+  },
+  {
+   "id": "cfb8bf3ebbf0",
+   "titulo": "Após virar caso de polícia, denúncia de possível crime ambiental em Campos chega à Alerj",
+   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPMWo1X2UzaER5ZXhOV2NuRkd0TVQzUGRIeFVudlJlYzJUUklYcEZ3OWh1YXlGU0Rsb21IcUUtMDZLMmdwa0RoQmpJMmlHUzVwc3V1ZndlNzBxelQzbEtVTVFQanYyMkZmOUVOeG5YM3UxU0VtMFlMSENnRXZVQWFxNUJUaUlEWC1HdExQWkNZZnRDNHZSRWtUMG5CWXJBeWd5am04VUF3OG00RUg1Q0tmWV84eEhVRm5M?oc=5",
+   "veiculo": "Agenda do Poder",
+   "resumo": "",
+   "publicado_em": "2026-12-04T20:42:00+00:00",
+   "veiculos": [
+    "Agenda do Poder"
+   ],
+   "n_veiculos": 1,
+   "outras_materias": [],
+   "em_alta": [],
+   "rj": true,
+   "referencias_rj": [
+    "Alerj"
+   ],
+   "area": "Segurança pública",
+   "outras_areas": [],
+   "palavras_da_area": [
+    "polícia",
+    "crime"
+   ],
+   "sinais_de_problema": [
+    "denúncia",
+    "denuncia"
+   ],
+   "competencia_provavel": {
+    "tipo": "Estadual (atuação) com limites",
+    "fundamento": "CF art. 144, §§ 5º e 6º (polícias subordinadas ao Governador) e art. 24, XVI",
+    "alerta": "Crimes e penas são da União (CF art. 22, I). Organização das polícias e da Seap é de iniciativa do Governador."
+   },
+   "alerj_semelhantes": [],
+   "potencial": 6.0,
+   "faixa": "médio",
+   "metodo": "Triagem automática por palavras-chave; não substitui a análise da matriz da seção 8.",
+   "primeira_vez_em": "2026-12-07T11:22:45+00:00",
+   "visto_em": "2026-12-07T11:22:45+00:00"
+  },
+  {
+   "id": "831fdabd535d",
+   "titulo": "Polícia prende 3 suspeitos de aplicar golpe do falso advogado em operação em três estados",
+   "link": "https://g1.globo.com/rj/rio-de-janeiro/noticia/2026/12/03/policia-prende-suspeitos-de-aplicar-golpe-do-falso-advogado-em-operacao-em-tres-estados.ghtml",
+   "veiculo": "G1 Rio",
+   "resumo": "Três pessoas foram presas nesta quinta-feira (3) durante uma operação da Polícia Civil contra um grupo suspeito de aplicar o golpe do falso advogado. A investigação apura uma fraude contra uma moradora de Florianópolis, em Santa Catarina, que perdeu quase R$ 180 mil após ser convencida a fazer transferências bancárias para receber o dinheiro de uma ação judicial que, na verdade, não havia sido lib",
+   "publicado_em": "2026-12-03T17:35:48+00:00",
+   "veiculos": [
+    "G1 Rio"
+   ],
+   "n_veiculos": 1,
+   "outras_materias": [],
+   "em_alta": [],
+   "rj": true,
+   "referencias_rj": [],
+   "area": "Consumidor",
+   "outras_areas": [
+    "Segurança pública"
+   ],
+   "palavras_da_area": [
+    "golpe",
+    "fraude"
+   ],
+   "sinais_de_problema": [
+    "golpe",
+    "investigação"
+   ],
+   "competencia_provavel": {
+    "tipo": "Concorrente",
+    "fundamento": "CF art. 24, V e VIII (consumo e responsabilidade por dano ao consumidor)",
+    "alerta": "Regras de contrato, crédito, seguros e telecomunicações são da União (CF art. 22, I, IV e VII). Mire em informação, atendimento e fiscalização pelo PROCON-RJ."
+   },
+   "alerj_semelhantes": [],
+   "potencial": 6.0,
+   "faixa": "médio",
+   "metodo": "Triagem automática por palavras-chave; não substitui a análise da matriz da seção 8.",
+   "primeira_vez_em": "2026-12-07T11:22:45+00:00",
+   "visto_em": "2026-12-07T11:22:45+00:00"
+  },
+  {
    "id": "15f2836a1315",
    "titulo": "TCE-RJ analisa denúncia contra licitação da Cedae para contratar quatro escritórios de advocacia",
    "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxPYVpDWU13NkN2S3dsRlREWURfdzBRNTNVN2JRWnpEUkhLYng5TE9Wby1McDBzZ1FpaEh6QTFkX1JMNHYzb21NVVl2WWY3WHU5RlY4Q2dib29Zb0V1YXo5Z3N6RFdUUjFQU2NQRktTc1BiMVFfbjdScFl1STM2MGtlRVVfOUduMEpSb3Y1QkxSOFA4LWhmZVZUaXBsYWRYck1lNXZpMVN5NVFjOURKemkyQkxtRlhQWVNHWjVMcGI0eTZucW1kYmQ3aEs5QmxXQ3FjSHF5Mi1yUk9pZ2RfRUVDX3cwQlFTVlJW?oc=5",
@@ -1130,6 +1969,54 @@
    "metodo": "Triagem automática por palavras-chave; não substitui a análise da matriz da seção 8.",
    "primeira_vez_em": "2026-12-02T14:25:46+00:00",
    "visto_em": "2026-12-02T14:52:47+00:00"
+  },
+  {
+   "id": "0803c269aedc",
+   "titulo": "Três suspeitos são encontrados mortos em rua de Nova Iguaçu",
+   "link": "https://g1.globo.com/rj/rio-de-janeiro/noticia/2026/12/05/homens-sao-encontrados-mortos-em-rua-de-nova-iguacu.ghtml",
+   "veiculo": "G1 Rio",
+   "resumo": "Tiroteio assusta moradores de Nova Iguaçu, na Baixada Fluminense Três suspeitos foram encontrados mortos neste sábado (5) na Rua Zaida, no bairro Miguel Couto, em Nova Iguaçu, na Baixada Fluminense. Segundo o Corpo de Bombeiros, a corporação foi acionada para recolher os corpos. De acordo com a Polícia Militar, policiais do 20º BPM (Mesquita) foram chamados para a ocorrência e encontraram os três ",
+   "publicado_em": "2026-12-05T20:49:32+00:00",
+   "veiculos": [
+    "G1",
+    "G1 Rio"
+   ],
+   "n_veiculos": 2,
+   "outras_materias": [
+    {
+     "titulo": "Mortos em Nova Iguaçu: três suspeitos são achados em Miguel Couto",
+     "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOUkplWUN1ZnRXZGF6c1dOcmlzYXJhV3NwNUxaakM1LTlsWkR0U3k5YVFsWGRFcU8xRlV3dUQ0WkJ6ZVNPM1JZQUJpSEFaTG1PSnhRbmdYQk5GTDRKME1Sdm1URDRwbzNXalQ0MDQySWNXY191V1B0alpzTFd5TGJYS0dOWVh0NTh4YWdJVExVTjZMeEtRV21zN1NMT0sxVzNjU2RvNDZfY2ZIQzd4UFY0Yy1CMXZjZw?oc=5",
+     "veiculo": "G1"
+    }
+   ],
+   "em_alta": [],
+   "rj": true,
+   "referencias_rj": [
+    "Nova Iguaçu",
+    "Mesquita",
+    "Baixada Fluminense",
+    "fluminense"
+   ],
+   "area": "Segurança pública",
+   "outras_areas": [],
+   "palavras_da_area": [
+    "tiroteio",
+    "polícia"
+   ],
+   "sinais_de_problema": [
+    "mortos"
+   ],
+   "competencia_provavel": {
+    "tipo": "Estadual (atuação) com limites",
+    "fundamento": "CF art. 144, §§ 5º e 6º (polícias subordinadas ao Governador) e art. 24, XVI",
+    "alerta": "Crimes e penas são da União (CF art. 22, I). Organização das polícias e da Seap é de iniciativa do Governador."
+   },
+   "alerj_semelhantes": [],
+   "potencial": 5.8,
+   "faixa": "médio",
+   "metodo": "Triagem automática por palavras-chave; não substitui a análise da matriz da seção 8.",
+   "primeira_vez_em": "2026-12-07T11:22:45+00:00",
+   "visto_em": "2026-12-07T11:22:45+00:00"
   },
   {
    "id": "3563e0d0d5e4",
@@ -1474,6 +2361,420 @@
    "metodo": "Triagem automática por palavras-chave; não substitui a análise da matriz da seção 8.",
    "primeira_vez_em": "2026-12-02T14:25:46+00:00",
    "visto_em": "2026-12-02T14:52:47+00:00"
+  },
+  {
+   "id": "8ef6d9647a88",
+   "titulo": "Polícia Civil faz operação contra núcleo do Comando Vermelho na comunidade César Maia; 11 são presos",
+   "link": "https://g1.globo.com/rj/rio-de-janeiro/noticia/2026/12/07/policia-faz-operacao-contra-comando-vermelho-na-comunidade-cesar-maia.ghtml",
+   "veiculo": "G1 Rio",
+   "resumo": "Polícia Civil faz ação contra tráfico de drogas na comunidade César Maia Policiais civis da Delegacia de Repressão a Entorpecentes (DRE) iniciaram, nesta segunda-feira (7), uma operação para desarticular um núcleo do Comando Vermelho (CV) responsável pelo tráfico de drogas e pelo domínio territorial da comunidade César Maia, em Vargem Pequena, na Zona Sudoeste do Rio. Até a última atualização dest",
+   "publicado_em": "2026-12-07T10:13:05+00:00",
+   "veiculos": [
+    "G1",
+    "G1 Rio"
+   ],
+   "n_veiculos": 2,
+   "outras_materias": [
+    {
+     "titulo": "Polícia Civil faz ação contra tráfico de drogas na comunidade César Maia",
+     "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxNRC1rZDVjSmNGWUVpOEMyRkNYX0lFVzBZbTVPUXdkR0hLNlNBV2Y3ZW5TZE1ZNjdaeTAtOFBnTHBqdl9WSFpjSTZFTGpveWxwLXBKN1oycHhWNFdmOExkbVl2LVlkS3NSVzBXa3pNM2hEVy1oTHhsa1hVbVZtSlp4T05PTWFnWHpTejRGTEwxUVBWbkw0bWp0Qzk2cGVqZjN5SFpCZVZlYUZEU2R3Tnl3dXBUTU9JbTBzY1hQVHQxYXRLSUxNZDdwbm5VX25WMVFPVEdGQl9FQ0VpNVgyTFFaWWk4dnJGOVBjMHlJ0gHrAUFVX3lxTE1ELWtkNWNKY0ZZRWk4QzJGQ1hfSUVXMFltNU9Rd2RHSEs2U0FXZjdlblNkTVk2N1p5MC04UGdMcGp2X1ZIWmNJNkVMam95bHAtcEo3WjJweFY0V2Y4TGRtWXYtWWRLc1JXMFdrek0zaERXLWhMeGxrWFVtVm1KWnhPTk9NYWdYelN6NEZMTDFRUFZuTDRtanRDOTZwZWpmM3lIWkJlVmVhRkRTZHdOeXd1cFRNT0ltMHNjWFBUdDFhdEtJTE1kN3BublVfblYxUU9UR0ZCX0VDRWk1WDJMUVpZaTh2ckY5UGMweUk?oc=5",
+     "veiculo": "G1"
+    }
+   ],
+   "em_alta": [],
+   "rj": true,
+   "referencias_rj": [
+    "do Rio"
+   ],
+   "area": "Segurança pública",
+   "outras_areas": [
+    "Habitação e urbanismo"
+   ],
+   "palavras_da_area": [
+    "polícia",
+    "Polícia Civil",
+    "tráfico"
+   ],
+   "sinais_de_problema": [],
+   "competencia_provavel": {
+    "tipo": "Estadual (atuação) com limites",
+    "fundamento": "CF art. 144, §§ 5º e 6º (polícias subordinadas ao Governador) e art. 24, XVI",
+    "alerta": "Crimes e penas são da União (CF art. 22, I). Organização das polícias e da Seap é de iniciativa do Governador."
+   },
+   "alerj_semelhantes": [],
+   "potencial": 5.6,
+   "faixa": "médio",
+   "metodo": "Triagem automática por palavras-chave; não substitui a análise da matriz da seção 8.",
+   "primeira_vez_em": "2026-12-07T11:22:45+00:00",
+   "visto_em": "2026-12-07T11:22:45+00:00"
+  },
+  {
+   "id": "5162e482e53f",
+   "titulo": "Médicos de UPAs do RJ mantêm paralisação e denunciam falta de estrutura e perseguição a profissionais",
+   "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOMi14UVZpeHVpclRBNHNHUU0zaC1YVVFoWlN0WkZQbWM1cDVOckRFbWZ6MHh5YWRQckFWMWhOd3djQjZGRzMyZTdVeVhrSWdnLXZXa24tRm1CV2M1dDF5T05DU1pWMC1CRVE2VG1WWjJoamFZYW04VTBJelZGXzFmYmp0aWdCbjVHMFQ1TkhYN2lySG9TeDg4VXE0NExoeFlSM0NJWFNUb25WOGdfQTU0bnExQWpod1VOSWNLRHN3ZVJNVTJna0N6MVV3NA?oc=5",
+   "veiculo": "Tribuna NF",
+   "resumo": "",
+   "publicado_em": "2026-12-07T11:06:05+00:00",
+   "veiculos": [
+    "Tribuna NF"
+   ],
+   "n_veiculos": 1,
+   "outras_materias": [],
+   "em_alta": [],
+   "rj": true,
+   "referencias_rj": [
+    "RJ"
+   ],
+   "area": "Saúde",
+   "outras_areas": [],
+   "palavras_da_area": [
+    "médicos"
+   ],
+   "sinais_de_problema": [
+    "denunciam",
+    "falta de"
+   ],
+   "competencia_provavel": {
+    "tipo": "Concorrente e comum",
+    "fundamento": "CF art. 24, XII (defesa da saúde) e art. 23, II",
+    "alerta": "Criar atribuição ou estrutura na Secretaria de Saúde esbarra na iniciativa do Governador (CF art. 61, § 1º, II, por simetria); o Tema 917 do STF admite lei parlamentar que gere despesa sem mexer na estrutura dos órgãos."
+   },
+   "alerj_semelhantes": [],
+   "potencial": 5.5,
+   "faixa": "médio",
+   "metodo": "Triagem automática por palavras-chave; não substitui a análise da matriz da seção 8.",
+   "primeira_vez_em": "2026-12-07T11:22:45+00:00",
+   "visto_em": "2026-12-07T11:22:45+00:00"
+  },
+  {
+   "id": "c69c7615803d",
+   "titulo": "Quatro PMs são presos em batalhão na Maré; drogas, munições e rádios são apreendidos durante buscas",
+   "link": "https://g1.globo.com/rj/rio-de-janeiro/noticia/2026/12/07/pms-sao-presos-em-batalhao.ghtml",
+   "veiculo": "G1 Rio",
+   "resumo": "O Batalhão da Maré fica dentro do Complexo da Maré Divulgação Quatro policiais militares do 22º BPM (Maré), na Zona Norte do Rio, foram presos no sábado (5), durante uma operação para cumprir mandados de prisão e de busca e apreensão expedidos pela Justiça Militar no âmbito de uma investigação sobre roubo, agressão e extorsão. Os presos são um sargento e 3 cabos. Durante as buscas no batalhão, que",
+   "publicado_em": "2026-12-07T09:02:45+00:00",
+   "veiculos": [
+    "G1 Rio"
+   ],
+   "n_veiculos": 1,
+   "outras_materias": [],
+   "em_alta": [],
+   "rj": true,
+   "referencias_rj": [
+    "Zona Norte",
+    "do Rio",
+    "Maré"
+   ],
+   "area": "Segurança pública",
+   "outras_areas": [],
+   "palavras_da_area": [
+    "roubo"
+   ],
+   "sinais_de_problema": [
+    "agressão",
+    "investigação"
+   ],
+   "competencia_provavel": {
+    "tipo": "Estadual (atuação) com limites",
+    "fundamento": "CF art. 144, §§ 5º e 6º (polícias subordinadas ao Governador) e art. 24, XVI",
+    "alerta": "Crimes e penas são da União (CF art. 22, I). Organização das polícias e da Seap é de iniciativa do Governador."
+   },
+   "alerj_semelhantes": [],
+   "potencial": 5.5,
+   "faixa": "médio",
+   "metodo": "Triagem automática por palavras-chave; não substitui a análise da matriz da seção 8.",
+   "primeira_vez_em": "2026-12-07T11:22:45+00:00",
+   "visto_em": "2026-12-07T11:22:45+00:00"
+  },
+  {
+   "id": "2048fa28c34a",
+   "titulo": "Novo Espaço Mulher no Rio oferece apoio a vítimas de violência doméstica",
+   "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5kX2pkLUNvMXZMOHFhUE1QQ05lcERrUlpmN3VoWjJMd25sU1puenhMVnZQTXY0QVlTa0dSVjBfNDFvcDRPcGphbzlmSEd6Z2d1SjNQVUNseUNsUWQyWlMxRkJHUFZMUVFoamU3YmVuWFZ5MkRFZ3BEVlBia0xzdw?oc=5",
+   "veiculo": "boca.com.br",
+   "resumo": "",
+   "publicado_em": "2026-12-07T06:41:39+00:00",
+   "veiculos": [
+    "boca.com.br"
+   ],
+   "n_veiculos": 1,
+   "outras_materias": [],
+   "em_alta": [],
+   "rj": true,
+   "referencias_rj": [
+    "no Rio"
+   ],
+   "area": "Mulheres",
+   "outras_areas": [],
+   "palavras_da_area": [
+    "violência doméstica"
+   ],
+   "sinais_de_problema": [
+    "vítimas",
+    "violência"
+   ],
+   "competencia_provavel": {
+    "tipo": "Concorrente e comum",
+    "fundamento": "CF art. 226, § 8º, art. 23 e art. 24, XII e XV",
+    "alerta": "Tipos penais e processo são da União (CF art. 22, I). Cabem políticas de prevenção, acolhimento e informação."
+   },
+   "alerj_semelhantes": [
+    {
+     "numero": "8557/2026",
+     "ementa": "INSTITUI O PROGRAMA ESTADUAL DE PROTEÇÃO IMEDIATA À MULHER VÍTIMA DE VIOLÊNCIA DOMÉSTICA, COM A DISPONIBILIZAÇÃO DE CANAL DIRETO DE COMUNICAÇÃO COM OS ÓRGÃOS DE SEGURANÇA PÚBLICA E A ENTREGA DE KIT DE PROTEÇÃO INDIVIDUAL, NO ÂMBITO DO ESTADO DO RIO DE JANEIRO.",
+     "autores": "ROSENVERG REIS",
+     "link": "https://www3.alerj.rj.gov.br/lotus_notes/default.asp?id=161&url=L3NjcHJvMjMyNy5uc2YvMThjMWRkNjhmOTZiZTNlNzgzMjU2NmVjMDAxOGQ4MzMvYjVmNzRhNmZmYzU4NGY3NTAzMjU4ZWJhMDA1OWZmZGI/T3BlbkRvY3VtZW50",
+     "palavras_em_comum": [
+      "domestica",
+      "mulher",
+      "violencia"
+     ],
+     "similaridade": "Temática (triagem automática; confirmar)"
+    }
+   ],
+   "potencial": 5.5,
+   "faixa": "médio",
+   "metodo": "Triagem automática por palavras-chave; não substitui a análise da matriz da seção 8.",
+   "primeira_vez_em": "2026-12-07T11:22:45+00:00",
+   "visto_em": "2026-12-07T11:22:45+00:00"
+  },
+  {
+   "id": "f9b388a99281",
+   "titulo": "Fila da saúde no Rio passa de um milhão de pedidos e tempo médio de espera cresce 62,6%",
+   "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQSnk3SllDcnpiYTFvcHVnWHl6a0tzUTltQTlWQzltTURFZ19CMnI2VVVway1uam9hZGtJd3dFVUhnd1RBdTEzQjItc2JLall6ZEllcGFLZ0pfcHR4YXNhWXhMMlNmTmxfV0pCaExjMTRSSVJaNVlnNTFkcUZMelRtYkg3cm5EYllyd2QwcUtIUnpfcTVzM2dYQUlsS0xaQS12TGNBX05EbnNEYzFhWmFRb0xRRHZPVzNLcUlDT3BMTmNFNW9HcVQ1cjhoUDk3dnl3WU9vVnZUSW1GZ9IB6AFBVV95cUxOakRMMDFjancwWGdaendfWnBBOVdCMHRUQkxjdHpLWEtTQ1pnOElDbHgwQ0twUDdYSUNua1ZVVzVvejlBaS1uVnFsdGtISmR6ZnotWml5REc2QnFMU0FjV0o1V0RoVU12VDlvUXZIb0IyR2Npa1RaQjdlZ00yem1lV0VGbk5XeWRHSUVkQkhjWWJJX1NnZXdUSURBQ1IxN1l0OC1rcjV5Ul9WMTl0V0dQdHFFVERISndnS09ISFFTTWNDN0FvSUg2SzJRYXZZb1hXdHgxSVNrRmFqbThWT0I2UTQ1SzRwdnpp?oc=5",
+   "veiculo": "Extra online",
+   "resumo": "",
+   "publicado_em": "2026-12-06T09:00:00+00:00",
+   "veiculos": [
+    "Extra online"
+   ],
+   "n_veiculos": 1,
+   "outras_materias": [],
+   "em_alta": [],
+   "rj": true,
+   "referencias_rj": [
+    "no Rio"
+   ],
+   "area": "Saúde",
+   "outras_areas": [],
+   "palavras_da_area": [
+    "saúde"
+   ],
+   "sinais_de_problema": [
+    "fila",
+    "espera"
+   ],
+   "competencia_provavel": {
+    "tipo": "Concorrente e comum",
+    "fundamento": "CF art. 24, XII (defesa da saúde) e art. 23, II",
+    "alerta": "Criar atribuição ou estrutura na Secretaria de Saúde esbarra na iniciativa do Governador (CF art. 61, § 1º, II, por simetria); o Tema 917 do STF admite lei parlamentar que gere despesa sem mexer na estrutura dos órgãos."
+   },
+   "alerj_semelhantes": [],
+   "potencial": 5.5,
+   "faixa": "médio",
+   "metodo": "Triagem automática por palavras-chave; não substitui a análise da matriz da seção 8.",
+   "primeira_vez_em": "2026-12-07T11:22:45+00:00",
+   "visto_em": "2026-12-07T11:22:45+00:00"
+  },
+  {
+   "id": "7b5955e18ea8",
+   "titulo": "Moradores relatam série de assaltos na Avenida Ayrton Senna, na Barra da Tijuca, e medo muda a rotina de quem passa pela via",
+   "link": "https://g1.globo.com/rj/rio-de-janeiro/bom-dia-rio/noticia/2026/12/04/moradores-denunciam-onda-de-assaltos-na-barra-da-tijuca.ghtml",
+   "veiculo": "G1 Rio",
+   "resumo": "Moradores denunciam onda de assaltos e medo muda rotina na Avenida Ayrton Senna, na Barra Moradores e pessoas que trabalham ou circulam pela Avenida Ayrton Senna, na Barra da Tijuca, na Zona Sudoeste do Rio, reclamam da frequência de assaltos na região. O medo de roubos, principalmente de celulares, tem mudado a rotina de quem passa pelo local. Em um ponto de ônibus próximo à Vila do Pan, um aviso",
+   "publicado_em": "2026-12-04T12:10:10+00:00",
+   "veiculos": [
+    "G1 Rio"
+   ],
+   "n_veiculos": 1,
+   "outras_materias": [],
+   "em_alta": [],
+   "rj": true,
+   "referencias_rj": [
+    "do Rio",
+    "Tijuca",
+    "Barra da Tijuca"
+   ],
+   "area": "Tecnologia e dados",
+   "outras_areas": [],
+   "palavras_da_area": [
+    "celulares"
+   ],
+   "sinais_de_problema": [
+    "denunciam",
+    "reclamam"
+   ],
+   "competencia_provavel": {
+    "tipo": "Misto",
+    "fundamento": "Proteção de dados e telecomunicações são da União (CF art. 22, IV e XXX)",
+    "alerta": "Cabe ao Estado usar tecnologia nos próprios serviços, informar e proteger o consumidor; regular plataformas e apostas é da União."
+   },
+   "alerj_semelhantes": [],
+   "potencial": 5.5,
+   "faixa": "médio",
+   "metodo": "Triagem automática por palavras-chave; não substitui a análise da matriz da seção 8.",
+   "primeira_vez_em": "2026-12-07T11:22:45+00:00",
+   "visto_em": "2026-12-07T11:22:45+00:00"
+  },
+  {
+   "id": "1b3fc814205a",
+   "titulo": "Taxa de turistas no Rio: entenda o projeto que prevê cobrança por diária e divide vereadores e setor turístico",
+   "link": "https://g1.globo.com/rj/rio-de-janeiro/noticia/2026/12/04/taxa-de-turistas-no-rio-entenda-o-projeto-que-preve-cobranca-por-diaria-e-divide-vereadores-e-setor-turistico.ghtml",
+   "veiculo": "G1 Rio",
+   "resumo": "Vereadores do Rio discutem projetos que autorizam empréstimo e taxa para turistas A criação de uma taxa para turistas que visitam o Rio de Janeiro abriu uma disputa na Câmara Municipal e provocou reação de entidades do setor turístico. O projeto de lei que prevê a cobrança de R$ 15 por pessoa e por diária de hospedagem teve a votação adiada, após debate entre vereadores e a manifestação de represe",
+   "publicado_em": "2026-12-04T03:00:01+00:00",
+   "veiculos": [
+    "G1 Rio"
+   ],
+   "n_veiculos": 1,
+   "outras_materias": [],
+   "em_alta": [],
+   "rj": true,
+   "referencias_rj": [
+    "Rio de Janeiro",
+    "no Rio",
+    "do Rio"
+   ],
+   "area": "Cultura, esporte e turismo",
+   "outras_areas": [],
+   "palavras_da_area": [
+    "turistas"
+   ],
+   "sinais_de_problema": [
+    "lei",
+    "projeto de lei"
+   ],
+   "competencia_provavel": {
+    "tipo": "Concorrente",
+    "fundamento": "CF art. 24, VII e IX e art. 215 a 217",
+    "alerta": "Datas comemorativas e títulos têm baixo impacto; prefira medidas de acesso, segurança e fomento."
+   },
+   "alerj_semelhantes": [],
+   "potencial": 5.5,
+   "faixa": "médio",
+   "metodo": "Triagem automática por palavras-chave; não substitui a análise da matriz da seção 8.",
+   "primeira_vez_em": "2026-12-07T11:22:45+00:00",
+   "visto_em": "2026-12-07T11:22:45+00:00"
+  },
+  {
+   "id": "6b1ca763eb05",
+   "titulo": "Denúncia aponta pressão de aliados de Washington Reis sobre técnicos do Inea para liberar obra na Ilha do Governador",
+   "link": "https://g1.globo.com/rj/rio-de-janeiro/noticia/2026/12/03/denuncia-aponta-pressao-de-aliados-de-washington-reis-sobre-tecnicos-do-inea.ghtml",
+   "veiculo": "G1 Rio",
+   "resumo": "Denúncia aponta pressão de aliados de Washington Reis sobre técnicos do Inea Funcionários do Instituto Estadual do Ambiente (Inea) afirmaram que técnicos do órgão sofreram pressão de pessoas ligadas ao ex-prefeito de Duque de Caxias Washington Reis (MDB) para acelerar a liberação de uma licença ambiental para um empreendimento na Ilha do Governador, na Zona Norte do Rio. Segundo a denúncia, a infl",
+   "publicado_em": "2026-12-03T23:05:57+00:00",
+   "veiculos": [
+    "G1 Rio"
+   ],
+   "n_veiculos": 1,
+   "outras_materias": [],
+   "em_alta": [],
+   "rj": true,
+   "referencias_rj": [
+    "Duque de Caxias",
+    "Zona Norte",
+    "do Rio"
+   ],
+   "area": "Meio ambiente e animais",
+   "outras_areas": [],
+   "palavras_da_area": [
+    "Inea"
+   ],
+   "sinais_de_problema": [
+    "denúncia",
+    "denuncia"
+   ],
+   "competencia_provavel": {
+    "tipo": "Concorrente",
+    "fundamento": "CF art. 24, VI e VIII e art. 225",
+    "alerta": "Licenciamento e fiscalização pelo Inea dependem do Executivo; normas gerais são federais."
+   },
+   "alerj_semelhantes": [],
+   "potencial": 5.5,
+   "faixa": "médio",
+   "metodo": "Triagem automática por palavras-chave; não substitui a análise da matriz da seção 8.",
+   "primeira_vez_em": "2026-12-07T11:22:45+00:00",
+   "visto_em": "2026-12-07T11:22:45+00:00"
+  },
+  {
+   "id": "a85f1dba3051",
+   "titulo": "Professor espancado no Centro do Rio tem alta da UTI, dizem amigos: 'Boas notícias'",
+   "link": "https://g1.globo.com/rj/rio-de-janeiro/noticia/2026/12/03/professor-espancado-no-centro-do-rio-estado-saude.ghtml",
+   "veiculo": "G1 Rio",
+   "resumo": "Professor espancado após defender mulher foi perseguido 11 segundos depois da PM deixar o Amigos do professor André Aires, que foi espancado no Centro depois de defender uma mulher vítima de violência, afirmam que ele teve alta da Unidade Intensiva de Tratamento do Hospital Miguel Couto nesta quinta-feira (3). André foi transferido para a enfermaria do mesmo hospital, onde começou a se comunicar a",
+   "publicado_em": "2026-12-03T20:24:43+00:00",
+   "veiculos": [
+    "G1 Rio"
+   ],
+   "n_veiculos": 1,
+   "outras_materias": [],
+   "em_alta": [],
+   "rj": true,
+   "referencias_rj": [
+    "do Rio",
+    "Centro do Rio"
+   ],
+   "area": "Saúde",
+   "outras_areas": [
+    "Educação",
+    "Segurança pública"
+   ],
+   "palavras_da_area": [
+    "hospital"
+   ],
+   "sinais_de_problema": [
+    "vítima",
+    "violência"
+   ],
+   "competencia_provavel": {
+    "tipo": "Concorrente e comum",
+    "fundamento": "CF art. 24, XII (defesa da saúde) e art. 23, II",
+    "alerta": "Criar atribuição ou estrutura na Secretaria de Saúde esbarra na iniciativa do Governador (CF art. 61, § 1º, II, por simetria); o Tema 917 do STF admite lei parlamentar que gere despesa sem mexer na estrutura dos órgãos."
+   },
+   "alerj_semelhantes": [],
+   "potencial": 5.5,
+   "faixa": "médio",
+   "metodo": "Triagem automática por palavras-chave; não substitui a análise da matriz da seção 8.",
+   "primeira_vez_em": "2026-12-07T11:22:45+00:00",
+   "visto_em": "2026-12-07T11:22:45+00:00"
+  },
+  {
+   "id": "3c5b7d5f1b74",
+   "titulo": "Mulher é agredida após postar foto com ex-marido nas redes sociais; caso é investigado pela polícia",
+   "link": "https://g1.globo.com/rj/rio-de-janeiro/noticia/2026/12/03/mulher-e-agredida-apos-postar-foto-com-ex-marido-nas-redes-sociais-caso-e-investigado-pela-policia.ghtml",
+   "veiculo": "G1 Rio",
+   "resumo": "Natalia Mendes entrou com pedido de medida protetiva na Justiça Reprodução Uma postagem nas redes sociais terminou em agressão e virou alvo de investigação da Delegacia de Atendimento à Mulher (Deam). Natalia Mendes Dias publicou uma foto com o ex-marido, de quem está separada há 12 anos e com quem tem um filho, e afirma que foi xingada e agredida pela atual mulher dele, Rhayana Lyra de Castro dos",
+   "publicado_em": "2026-12-03T15:47:16+00:00",
+   "veiculos": [
+    "G1 Rio"
+   ],
+   "n_veiculos": 1,
+   "outras_materias": [],
+   "em_alta": [],
+   "rj": true,
+   "referencias_rj": [],
+   "area": "Consumidor",
+   "outras_areas": [
+    "Segurança pública",
+    "Mulheres"
+   ],
+   "palavras_da_area": [
+    "atendimento"
+   ],
+   "sinais_de_problema": [
+    "agressão",
+    "investigação"
+   ],
+   "competencia_provavel": {
+    "tipo": "Concorrente",
+    "fundamento": "CF art. 24, V e VIII (consumo e responsabilidade por dano ao consumidor)",
+    "alerta": "Regras de contrato, crédito, seguros e telecomunicações são da União (CF art. 22, I, IV e VII). Mire em informação, atendimento e fiscalização pelo PROCON-RJ."
+   },
+   "alerj_semelhantes": [],
+   "potencial": 5.5,
+   "faixa": "médio",
+   "metodo": "Triagem automática por palavras-chave; não substitui a análise da matriz da seção 8.",
+   "primeira_vez_em": "2026-12-07T11:22:45+00:00",
+   "visto_em": "2026-12-07T11:22:45+00:00"
   },
   {
    "id": "a24feae0b3d1",
@@ -1832,6 +3133,108 @@
    "visto_em": "2026-12-02T14:52:47+00:00"
   },
   {
+   "id": "6699abe8fe33",
+   "titulo": "'Família em conserva': MPRJ pede R$ 2,15 milhões à Acadêmicos de Niterói por discriminação religiosa",
+   "link": "https://g1.globo.com/rj/rio-de-janeiro/noticia/2026/12/03/mprj-pede-r-215-milhoes-a-academicos-de-niteroi-por-discriminacao-religiosa.ghtml",
+   "veiculo": "G1 Rio",
+   "resumo": "'Família em conserva': MPRJ pede R$ 2,15 milhões à Acadêmicos de Niterói por discriminação religiosa Raoni Alves / g1 Rio O Ministério Público do Estado do Rio de Janeiro (MPRJ) ajuizou uma ação civil pública contra a escola de samba Acadêmicos de Niterói por discriminação religiosa contra evangélicos em uma das alas do desfile de Carnaval deste ano. A Promotoria pede que a agremiação seja condena",
+   "publicado_em": "2026-12-05T13:18:00+00:00",
+   "veiculos": [
+    "G1 Rio",
+    "Gazeta do Povo"
+   ],
+   "n_veiculos": 2,
+   "outras_materias": [
+    {
+     "titulo": "Família em conserva: Acadêmicos de Niterói enfrenta ação de R$ 2,15 milhões por ala do Carnaval",
+     "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPVHNwMnN6MHdNcF9tLWRXOHQ4bl9KaWtwQkc4WWg3STBkcnlSTG5RVEcydkZpLURwQUNyaTh5OWxZZ3BJUmRHT1c2QmZJM0czUlZwUWE2cHhjeF9UOHFEREtrQ3VWMkx1dWFwa2dseVA3dnZyd3BvLWZMN0tzMTJhSkUwTkg5UDBHd2VVNFM3aFU4RXJ1X1QybVNwMDJWdEtkSlhqY1dnYzc2WWlfdGwtZUVTaFBiNVlNZ3dkLTdYM2J2WjBKTzFxZjFKZWxsNjFn?oc=5",
+     "veiculo": "Gazeta do Povo"
+    }
+   ],
+   "em_alta": [],
+   "rj": true,
+   "referencias_rj": [
+    "Rio de Janeiro",
+    "Niterói",
+    "estado do Rio",
+    "do Rio",
+    "MPRJ"
+   ],
+   "area": "Educação",
+   "outras_areas": [
+    "Gestão pública e transparência",
+    "Cultura, esporte e turismo"
+   ],
+   "palavras_da_area": [
+    "escola"
+   ],
+   "sinais_de_problema": [
+    "discriminação"
+   ],
+   "competencia_provavel": {
+    "tipo": "Concorrente",
+    "fundamento": "CF art. 24, IX (educação e ensino)",
+    "alerta": "Diretrizes e bases da educação são da União (CF art. 22, XXIV). Currículo e rotina das escolas da rede estadual dependem do Executivo."
+   },
+   "alerj_semelhantes": [],
+   "potencial": 5.3,
+   "faixa": "médio",
+   "metodo": "Triagem automática por palavras-chave; não substitui a análise da matriz da seção 8.",
+   "primeira_vez_em": "2026-12-07T11:22:45+00:00",
+   "visto_em": "2026-12-07T11:22:45+00:00"
+  },
+  {
+   "id": "c039ed78b756",
+   "titulo": "MP aponta falhas em desapropriação da Prefeitura do Rio em imóvel na Zona Sul onde funcionava supermercado",
+   "link": "https://g1.globo.com/rj/rio-de-janeiro/noticia/2026/12/05/mp-aponta-falhas-em-desapropriacao-da-prefeitura-do-rio.ghtml",
+   "veiculo": "G1 Rio",
+   "resumo": "Desapropriação da Prefeitura do Rio em imóvel de Botafogo gera revolta de moradores Reprodução Google Maps O Ministério Público do Estado do Rio de Janeiro (MPRJ) apontou irregularidades no processo de desapropriação de um imóvel na Rua Barão de Itambi, em Botafogo, na Zona Sul do Rio, e pediu que a Justiça declare nulo o decreto da Prefeitura que prevê a realização de um leilão do terreno. O préd",
+   "publicado_em": "2026-12-05T09:00:00+00:00",
+   "veiculos": [
+    "G1",
+    "G1 Rio"
+   ],
+   "n_veiculos": 2,
+   "outras_materias": [
+    {
+     "titulo": "MP aponta falhas em desapropriação da Prefeitura do Rio em imóvel na Zona Sul onde funcionava supermercado",
+     "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQcjFmLUVqOUYyNk9YZmZlUFlPRERvR1JEbDBqTzVJUXdYeXd2SGEwRWwxM1FtMlVLTWRaY1dSSFg5aFBHS3Nic0daS0k0WlNPU3U4WkUtQUxxZmZYUGtGNGR2ai1oYUNfOUdzZkwtRm1ZNTZET1p5STFHekNZeGoySy1YUGZaZVJIZjdTY2oyNklaVFNaNGpzMlhtd0p2X0JVTVg4dG1GQXpaTFYtOTRBLUx1OFZMczkwUC1V0gHKAUFVX3lxTFBNYS1WTDdWWFJJQ2RoQkF0Snc1MHZsaGRLSTVCMTVUWXl1bWVWLWdTQVExSC1ZbkRWQ1ZLeS16cDhheFlLeVFSclk1RDBBQVJTOWRyMWItWFdZUlB1dWJWVFJuR3Y0SFpMSFdSNG9KM0FpbnVhRzZxQzhkbXVjUkNVTF9uc3RTaGFKZ0pxQV9kVVNKWk5qcE5GSjFLeGVDMWlEbWNQOE54aXh4eUJEbE8yYXNleEVMaTlPcEZGNXhvZDBaRWVzdUZ5eHc?oc=5",
+     "veiculo": "G1"
+    }
+   ],
+   "em_alta": [],
+   "rj": true,
+   "referencias_rj": [
+    "Rio de Janeiro",
+    "Zona Sul",
+    "estado do Rio",
+    "do Rio",
+    "MPRJ"
+   ],
+   "area": "Consumidor",
+   "outras_areas": [
+    "Habitação e urbanismo",
+    "Gestão pública e transparência"
+   ],
+   "palavras_da_area": [
+    "supermercado"
+   ],
+   "sinais_de_problema": [
+    "revolta"
+   ],
+   "competencia_provavel": {
+    "tipo": "Concorrente",
+    "fundamento": "CF art. 24, V e VIII (consumo e responsabilidade por dano ao consumidor)",
+    "alerta": "Regras de contrato, crédito, seguros e telecomunicações são da União (CF art. 22, I, IV e VII). Mire em informação, atendimento e fiscalização pelo PROCON-RJ."
+   },
+   "alerj_semelhantes": [],
+   "potencial": 5.3,
+   "faixa": "médio",
+   "metodo": "Triagem automática por palavras-chave; não substitui a análise da matriz da seção 8.",
+   "primeira_vez_em": "2026-12-07T11:22:45+00:00",
+   "visto_em": "2026-12-07T11:22:45+00:00"
+  },
+  {
    "id": "dd68bb177e0a",
    "titulo": "PF prende homem com peças para montagem de fuzil em agência dos Correios no Rio",
    "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQZ2xNLTUzbzdCS0hpcnZJbnJtcUxNVFUtY0RVU0xYdnIyaFZwMlBfdjNUSzJLcEVWZmFIOU42Z0ZINUlpMndLWDJ5WUVFdWN3N1B2NEd0V29LV0cweG9vMDVKR3VrYWJSMzFYQkFCemFnTUNxejViMnpyMWhjSlJsa3RDWTRkT0p4OUhabFNGd3hVUnI4Sm9nOUxvVVlOcEhfSUtvV1ZtZFZYc1VEYzh1X29LNzY0a2hIX2M0WHRocDAyS0Z1VGRz?oc=5",
@@ -2045,6 +3448,137 @@
    "visto_em": "2026-12-02T14:52:47+00:00"
   },
   {
+   "id": "e6cfaa17668b",
+   "titulo": "Niterói entrega campo de futebol na comunidade Souza Soares",
+   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxONDY0azJaekRxV2NIanJUcU1CZlNkNnZ3b21xZDhKbkVuMGh2eWdjTFhOcTJSLWpGWk9qTXVnaFFhRGFnRUtlTG00SU5nbHN2NlEyZXFqczE5Sl9CWmZadGhzVEhwb29IeFVEa3B4dEJzb0RRQUwxMEU1azU3ZlNMSEpyQ0kyaXBSaDgyM0Z5U0N4eHIzWDRLYVFWMEtJXzg0YlFrV1RFN3dYbHAyT2o5c9IBtgFBVV95cUxNa1RPMG1SUHk0OHZ5RmFZYkdrZGdHQzJoZUR1aHF3S2N1ZjU1ODFjakZ1cFo2eDd2LTN4cllfNkZtNmdrcmlKbjgyak94R1FiUUlmdUNkenNWNWd2c1hfU2Ixb19UX1cxRTVKT01VWVA1X0NYd2w1NTFiYzFGV1FOWlpzMUVtbm1FTmkyRWxQZ2d5WnB5UU51R3FucE1QZkxUNE4yOWNDbThFMnU0bl90dkd0eUt3QQ?oc=5",
+   "veiculo": "O Dia",
+   "resumo": "",
+   "publicado_em": "2026-12-07T10:50:00+00:00",
+   "veiculos": [
+    "A Tribuna RJ",
+    "O Dia",
+    "Ultima Hora Online"
+   ],
+   "n_veiculos": 3,
+   "outras_materias": [
+    {
+     "titulo": "Campo de futebol é inaugurado na comunidade de Souza Soares, em Santa Rosa",
+     "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPNzRrdXZEYnk3ZkE0MWE5T29TdkNlT2FJakNEaHktcklwLUVMOHdrUFNxWVFTai1GRGFoTG9aMkRmMWNsUk81WXUzSkxUTjB1LTVLVThkeFdnRWI3SkpmQXRyeEJrY1lMMnYtRU9Kd0s2Vm00R1ZlN2oyRF9jWEtOWl85Z1BRUVdsU0ZvcVVEVktSYlI0X3VscGxKUmlDTEdmaGR3blVMZlFsOEl0YzN3TQ?oc=5",
+     "veiculo": "A Tribuna RJ"
+    },
+    {
+     "titulo": "Prefeito de Niterói inaugura campo de futebol na comunidade Souza Soares",
+     "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQV2dub2ZJS2ZLdWtJQkhRdnYtUW9nVmM5bFhmMmFkWVRKZ3VXb25CUGpNU3VudkFiaEQ0MUJjUXkwMFNVY0tJQkFzMEZUaG1XbUo2c1ZYMkdwVHZVZ3ZiZ3R4MVJJWGtSX2dSVDgtSmZIZ0pWaEQ0UTgzX2tneVc4UmJQRmxJczBidTVna2l3NUVQaDJRLUROR2l6WVpIamN6ZjE0VGljc3BCX3lMckR2WVJ2S2JXb2c?oc=5",
+     "veiculo": "Ultima Hora Online"
+    }
+   ],
+   "em_alta": [],
+   "rj": true,
+   "referencias_rj": [
+    "Niterói"
+   ],
+   "area": "Habitação e urbanismo",
+   "outras_areas": [],
+   "palavras_da_area": [
+    "comunidade"
+   ],
+   "sinais_de_problema": [],
+   "competencia_provavel": {
+    "tipo": "Comum e concorrente",
+    "fundamento": "CF art. 23, IX e art. 24, I",
+    "alerta": "Uso do solo urbano é municipal (CF art. 30, VIII); direito civil e locação são da União (CF art. 22, I)."
+   },
+   "alerj_semelhantes": [],
+   "potencial": 5.2,
+   "faixa": "médio",
+   "metodo": "Triagem automática por palavras-chave; não substitui a análise da matriz da seção 8.",
+   "primeira_vez_em": "2026-12-07T11:22:45+00:00",
+   "visto_em": "2026-12-07T11:22:45+00:00"
+  },
+  {
+   "id": "b6657c5bf524",
+   "titulo": "MPRJ pede que bicheiro Marcelo Cupim seja levado a júri pela morte do filho de Piruinha",
+   "link": "https://g1.globo.com/rj/rio-de-janeiro/noticia/2026/12/04/mprj-bicheiro-cupim-juri-morte-filho-piruinha.ghtml",
+   "veiculo": "G1 Rio",
+   "resumo": "O Ministério Público pediu que o bicheiro Marcelo Mesqueu, conhecido como \"Cupim\", seja levado a júri pelo homicídio do bicheiro Haylton Escafura, filho do bicheiro Piruinha, em 2017, em um hotel na Zona Sudoeste do Rio. Marcelo Mesqueu foi preso em 2025, acusado de ser o mandante do crime. Nas alegações finais do MP no processo que corre na 4ª Vara Criminal, as investigações apontam que Cupim man",
+   "publicado_em": "2026-12-04T21:05:03+00:00",
+   "veiculos": [
+    "G1 Rio"
+   ],
+   "n_veiculos": 1,
+   "outras_materias": [],
+   "em_alta": [],
+   "rj": true,
+   "referencias_rj": [
+    "do Rio",
+    "MPRJ"
+   ],
+   "area": "Segurança pública",
+   "outras_areas": [
+    "Gestão pública e transparência"
+   ],
+   "palavras_da_area": [
+    "homicídio",
+    "crime"
+   ],
+   "sinais_de_problema": [
+    "morte"
+   ],
+   "competencia_provavel": {
+    "tipo": "Estadual (atuação) com limites",
+    "fundamento": "CF art. 144, §§ 5º e 6º (polícias subordinadas ao Governador) e art. 24, XVI",
+    "alerta": "Crimes e penas são da União (CF art. 22, I). Organização das polícias e da Seap é de iniciativa do Governador."
+   },
+   "alerj_semelhantes": [],
+   "potencial": 5.2,
+   "faixa": "médio",
+   "metodo": "Triagem automática por palavras-chave; não substitui a análise da matriz da seção 8.",
+   "primeira_vez_em": "2026-12-07T11:22:45+00:00",
+   "visto_em": "2026-12-07T11:22:45+00:00"
+  },
+  {
+   "id": "9234357eaff2",
+   "titulo": "Moradores fazem protestos em Duque de Caxias e usam ônibus como barricadas para bloquear vias",
+   "link": "https://g1.globo.com/rj/rio-de-janeiro/rj1/noticia/2026/12/04/protesto-em-duque-de-caxias-rj.ghtml",
+   "veiculo": "G1 Rio",
+   "resumo": "Moradores fazem protestos em Duque de Caxias após morte em ação da PM e usam ônibus como barricadas Moradores fizeram manifestações na manhã desta sexta-feira (4) em diferentes pontos de Duque de Caxias, na Baixada Fluminense. Os protestos teriam sido motivados pela morte de Guilherme Magalhães Barros durante uma ação da Polícia Militar na comunidade do Corte Oito, na noite de quinta-feira (3). Ôn",
+   "publicado_em": "2026-12-04T14:10:16+00:00",
+   "veiculos": [
+    "G1 Rio"
+   ],
+   "n_veiculos": 1,
+   "outras_materias": [],
+   "em_alta": [],
+   "rj": true,
+   "referencias_rj": [
+    "Duque de Caxias",
+    "Baixada Fluminense",
+    "fluminense"
+   ],
+   "area": "Segurança pública",
+   "outras_areas": [
+    "Habitação e urbanismo"
+   ],
+   "palavras_da_area": [
+    "polícia",
+    "PM"
+   ],
+   "sinais_de_problema": [
+    "morte"
+   ],
+   "competencia_provavel": {
+    "tipo": "Estadual (atuação) com limites",
+    "fundamento": "CF art. 144, §§ 5º e 6º (polícias subordinadas ao Governador) e art. 24, XVI",
+    "alerta": "Crimes e penas são da União (CF art. 22, I). Organização das polícias e da Seap é de iniciativa do Governador."
+   },
+   "alerj_semelhantes": [],
+   "potencial": 5.2,
+   "faixa": "médio",
+   "metodo": "Triagem automática por palavras-chave; não substitui a análise da matriz da seção 8.",
+   "primeira_vez_em": "2026-12-07T11:22:45+00:00",
+   "visto_em": "2026-12-07T11:22:45+00:00"
+  },
+  {
    "id": "40481414f7ff",
    "titulo": "Polícia investiga se David Corrêa, o DVD do Vasco, pagou R$ 30 mil a motorista de aplicativo para levar vítima a emboscada",
    "link": "https://g1.globo.com/rj/rio-de-janeiro/rj1/noticia/2026/12/01/policia-investigacao-david-correa-o-dvd-do-vasco.ghtml",
@@ -2082,6 +3616,190 @@
    "metodo": "Triagem automática por palavras-chave; não substitui a análise da matriz da seção 8.",
    "primeira_vez_em": "2026-12-02T14:25:46+00:00",
    "visto_em": "2026-12-02T14:52:47+00:00"
+  },
+  {
+   "id": "37ab1289e936",
+   "titulo": "Jornalista e mãe de 77 anos são agredidos durante tentativa de assalto após festival na Marina da Glória",
+   "link": "https://g1.globo.com/rj/rio-de-janeiro/bom-dia-rio/noticia/2026/12/07/agredidos-durante-tentativa-de-assalto-aterro.ghtml",
+   "veiculo": "G1 Rio",
+   "resumo": "Jornalista e mãe de 77 anos são agredidos durante tentativa de assalto após festival na Marina da Glória Uma tentativa de assalto terminou com duas pessoas agredidas na noite deste domingo (6), após o festival Clássicos do Brasil, na Marina da Glória, na Zona Sul do Rio. Um homem tentou roubar o celular do jornalista, que aguardava um carro por aplicativo com a mãe. Ao impedir que o suspeito levas",
+   "publicado_em": "2026-12-07T10:24:56+00:00",
+   "veiculos": [
+    "G1",
+    "G1 Rio"
+   ],
+   "n_veiculos": 2,
+   "outras_materias": [
+    {
+     "titulo": "Jornalista e mãe de 77 anos são agredidos durante tentativa de assalto após festival na Marina da Glória",
+     "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQS05uQTJvVjR4V2JTOWRhN0dOWFhlNlB6bFJHUU1JX1JQcVM4bXFwNWladkVYYXpVcThsendDRXE1d1N4SFNaajVnb1RpOXNvRXFacEVvX2VBeHZJR2tWeXd6aUc0dTlnc3ppaE9QV0x0dlFqdGlCVHRDenRDUF9sQ0E3ZExJMlVJNFVGR1V4MzBXZF9OQTlmZkF6VDgtNmJ4RzdONkNXSnpkdjM4VFd5NTZGRWc4dk05ZkRoMEtB0gHMAUFVX3lxTE5ySy0tVy1qb1d5Rkc0NlNaOTlvRnRSc3RmMTFQQ21SOXlrWmVMNEVlUWlXckRoYUlwX3VRUmpQWGNYMUotbzN1YnU4Sk8xTWhwTlFVczFCbDNsYTRxbTdoMU9Qa3lRMWVNYndDZGpEYjJ0M1pqd1pkWlFtSU5NUmVyRXVMbzl0SEVBa0dMZFVEOEk2c29DZWlSVGtZVnhkNWgzaFNDeHFuSU9sbmxLWVEycDlUdUoyYXhZY2RYeVhBVVVtUmc0MlRJeFBGYw?oc=5",
+     "veiculo": "G1"
+    }
+   ],
+   "em_alta": [],
+   "rj": true,
+   "referencias_rj": [
+    "Zona Sul",
+    "do Rio"
+   ],
+   "area": "Tecnologia e dados",
+   "outras_areas": [
+    "Segurança pública"
+   ],
+   "palavras_da_area": [
+    "aplicativo",
+    "celular"
+   ],
+   "sinais_de_problema": [],
+   "competencia_provavel": {
+    "tipo": "Misto",
+    "fundamento": "Proteção de dados e telecomunicações são da União (CF art. 22, IV e XXX)",
+    "alerta": "Cabe ao Estado usar tecnologia nos próprios serviços, informar e proteger o consumidor; regular plataformas e apostas é da União."
+   },
+   "alerj_semelhantes": [],
+   "potencial": 5.1,
+   "faixa": "médio",
+   "metodo": "Triagem automática por palavras-chave; não substitui a análise da matriz da seção 8.",
+   "primeira_vez_em": "2026-12-07T11:22:45+00:00",
+   "visto_em": "2026-12-07T11:22:45+00:00"
+  },
+  {
+   "id": "bde30e9988f3",
+   "titulo": "Casarão onde morou Cândido Portinari desaba parcialmente no Cosme Velho, na Zona Sul do Rio",
+   "link": "https://g1.globo.com/rj/rio-de-janeiro/noticia/2026/12/06/casarao-onde-morou-candido-portinari-desaba-parcialmente-no-cosme-velho-na-zona-sul-do-rio.ghtml",
+   "veiculo": "G1 Rio",
+   "resumo": "Casarão onde morou Cândido Portinari desaba parcialmente na Zona Sul do Rio O casarão histórico onde morou o pintor brasileiro Cândido Portinari desabou parcialmente na madrugada deste domingo (6), na Rua Cosme Velho, no Cosme Velho, Zona Sul do Rio. Técnicos da Defesa Civil Municipal estiveram no local e constataram o desabamento de paredes centrais para o interior do terreno, além da queda de pa",
+   "publicado_em": "2026-12-06T21:38:44+00:00",
+   "veiculos": [
+    "G1",
+    "G1 Rio"
+   ],
+   "n_veiculos": 2,
+   "outras_materias": [
+    {
+     "titulo": "Casarão onde morou Cândido Portinari desaba parcialmente no Cosme Velho, na Zona Sul do Rio",
+     "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxQdzdRMDRKR0VHNlF2d05uNGNOcE9EM2NDQUtFQzIwaGQ1cmdTaUc0ZFFkd0VBLTlTaUVFcVZpanJ0TUgwdUUxSDllU1hYWlM1eDhuSFZYeUJOMUZUam9NbXkzelJJSWRHWmlhd3J6bUJqdTNya0hLTFFtaUdDWmZIRGFMTEVpREh6dEd3MnNENVAzZUFKQk8tSVVvWlg3eVF2emF2amFDQlZiNGNlVmR5VHhibHZOd0J5b0FoaGxlcjVJNmFhdXBLLTNYUDFyb0xVcHVNb0ZoRkE0QXZvQ1p2d09Yc19xOGtFNEHSAfgBQVVfeXFMUDh3YTFDM2JlZGhXZndDT2lfbXRNMmc0YmFCbHJfcDk1dkhvQVdZQXl4SU1ZOExZeEpkZHBYTDFFaGVBaUpKUXNMaDY0OU1BbVBuVlJEVnlxSGNMVlROS0VydC1EVEdDcTdfM3YtSGF2VG1aVlBxRXBJZDltVnVXaFJsc3hnZmltaTR2d0FhajZqRTN1Y2RwNDB1NUdYWDdUU0tPQzBZNk51LVhwN0tIWF9CVnJ2M1VyaWRRcmVjWmdqV21YdHBGekcwd2FvRU1zc1Q3S0t2WXJOa2NEWUJOZjVOaVlWVTBucUNVM1RpZy05b3h0MkllVzc?oc=5",
+     "veiculo": "G1"
+    }
+   ],
+   "em_alta": [],
+   "rj": true,
+   "referencias_rj": [
+    "Zona Sul",
+    "do Rio"
+   ],
+   "area": "Defesa civil e chuvas",
+   "outras_areas": [],
+   "palavras_da_area": [
+    "desabamento",
+    "Defesa Civil"
+   ],
+   "sinais_de_problema": [],
+   "competencia_provavel": {
+    "tipo": "Comum",
+    "fundamento": "CF art. 23, IX e XI e art. 144, § 5º (Corpo de Bombeiros)",
+    "alerta": "Normas gerais de defesa civil são da União (CF art. 22, XXVIII); planos e obras dependem do Executivo."
+   },
+   "alerj_semelhantes": [],
+   "potencial": 5.1,
+   "faixa": "médio",
+   "metodo": "Triagem automática por palavras-chave; não substitui a análise da matriz da seção 8.",
+   "primeira_vez_em": "2026-12-07T11:22:45+00:00",
+   "visto_em": "2026-12-07T11:22:45+00:00"
+  },
+  {
+   "id": "125e7433dddc",
+   "titulo": "Moradora da Rocinha vê obra de contenção ser concluída após perder quase tudo em temporal",
+   "link": "https://g1.globo.com/rj/rio-de-janeiro/noticia/2026/12/06/moradora-da-rocinha-ve-obra-de-contencao-ser-concluida-apos-perder-quase-tudo-em-temporal.ghtml",
+   "veiculo": "G1 Rio",
+   "resumo": "Prefeitura entrega obras de contenção de encostas na Rocinha Tarso Ghelli e Beto Soares/Prefeitura do Rio Uma moradora da localidade da Roupa Suja, na Rocinha, Zona Sul do Rio, perdeu praticamente tudo dentro de casa depois que a água da chuva invadiu o imóvel em fevereiro deste ano. A força da enxurrada destruiu uma parede da cozinha e atingiu os cômodos da residência de Jacione Marinho. Meses de",
+   "publicado_em": "2026-12-06T20:00:00+00:00",
+   "veiculos": [
+    "G1",
+    "G1 Rio"
+   ],
+   "n_veiculos": 2,
+   "outras_materias": [
+    {
+     "titulo": "Moradora da Rocinha vê obra de contenção ser concluída após perder quase tudo em temporal",
+     "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxONERiUDJuN1NlQVQ1RVJYak1FTzYwWU5nYkJYRWhaLVdNMXRZZU9PTUZUYURQb2N6Y3JzSlJmbERzT1JXV2E2R2d4Y3I4ZW96ckV2QUNWQ0ZoWEpVYVM1aGRUQW9Bcmtqc0F5ZTNCTTl1OVVkcVY5VlFwWTBEVjNwam5mc0xPY3NiZndiUDR3YTh4Y29mZVY4dy1hbWs3OFQwX3k5NzBhMTRYSVdzamlSVGdkd2JsLU5PdHJTR0RvVDdzTGtvT0RNRXY1QU9FcTcwQTN3VndwTDlscU9LU2ItbXlWMmFZSmEw0gH3AUFVX3lxTE1UcDVBdkpSTVJ0MjBKS1phb3pnczc0MkM4TnJKT3otdFhjMW95Z19mOFU2blAwT2QzOVZoZ0RKWjdTY3ZSMUNPT0t4dUJTZzBfOXFnTkJ4Qjg2cUFhUVZmdmRBcVhDdVZNT0JLTVUwc0hoWnk0R1U5VEJWZm1PQjZ6UTBVQ1FZMkwxcTNPSVZ3SkhUZUV3X01OZGZieXZkTTBDUXJGQWJtWGxyUkR3VGx0Z0pQNjBldFN1Yi0xdzlhZ1FXU3ZmTXhrbTEwVTFRb195NTBDUFZTMjAwRVVEekZTejF3SGlTZE1hdlNUY2tJbVdNeFFqRUU?oc=5",
+     "veiculo": "G1"
+    }
+   ],
+   "em_alta": [],
+   "rj": true,
+   "referencias_rj": [
+    "Zona Sul",
+    "do Rio",
+    "Rocinha"
+   ],
+   "area": "Defesa civil e chuvas",
+   "outras_areas": [
+    "Habitação e urbanismo"
+   ],
+   "palavras_da_area": [
+    "chuva",
+    "temporal"
+   ],
+   "sinais_de_problema": [],
+   "competencia_provavel": {
+    "tipo": "Comum",
+    "fundamento": "CF art. 23, IX e XI e art. 144, § 5º (Corpo de Bombeiros)",
+    "alerta": "Normas gerais de defesa civil são da União (CF art. 22, XXVIII); planos e obras dependem do Executivo."
+   },
+   "alerj_semelhantes": [],
+   "potencial": 5.1,
+   "faixa": "médio",
+   "metodo": "Triagem automática por palavras-chave; não substitui a análise da matriz da seção 8.",
+   "primeira_vez_em": "2026-12-07T11:22:45+00:00",
+   "visto_em": "2026-12-07T11:22:45+00:00"
+  },
+  {
+   "id": "673b1ecbe6d4",
+   "titulo": "Governo do RJ compra mil novos fuzis para a Polícia Militar",
+   "link": "https://g1.globo.com/rj/rio-de-janeiro/noticia/2026/12/04/governo-do-rj-compra-fuzis-para-a-policia-militar.ghtml",
+   "veiculo": "G1 Rio",
+   "resumo": "O Governo do Estado do Rio de Janeiro, por meio da Secretaria de Estado de Polícia Militar (SEPM), publicou no Diário Oficial desta sexta-feira (4) a compra de mil novos fuzis calibre 7,62, pelo valor de R$ 10,1 milhões. Os armamentos são fabricados pela empresa israelense Israel Weapon Industries (IWI) e têm entrega prevista para o primeiro semestre de 2027. A autorização para a negociação já hav",
+   "publicado_em": "2026-12-04T21:54:29+00:00",
+   "veiculos": [
+    "G1 Rio",
+    "R7"
+   ],
+   "n_veiculos": 2,
+   "outras_materias": [
+    {
+     "titulo": "Governo do RJ compra mil fuzis israelenses para PM",
+     "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNemZWMkRpRDF0d3dUMnV0UUFHb1lfUjRyZ2FQVk42N3d4WGlWSkJGNUJSdTRMeUNwQ1BBU0lXSDAyN3YyYlAzUGtHUkhEaU5HOHpDNUNMVjBNbGVadVB4TVRPQW81M2RLWWtMLUo5Y1dWSXYyOGV3VHVwdlhvZW1rOUdDMzlNcnBlSlhpdlhWeVI0SnlqN1Z6ZFpkbGJGUjE2?oc=5",
+     "veiculo": "R7"
+    }
+   ],
+   "em_alta": [],
+   "rj": true,
+   "referencias_rj": [
+    "Rio de Janeiro",
+    "estado do Rio",
+    "Governo do Estado",
+    "do Rio",
+    "RJ"
+   ],
+   "area": "Segurança pública",
+   "outras_areas": [],
+   "palavras_da_area": [
+    "polícia",
+    "PM"
+   ],
+   "sinais_de_problema": [],
+   "competencia_provavel": {
+    "tipo": "Estadual (atuação) com limites",
+    "fundamento": "CF art. 144, §§ 5º e 6º (polícias subordinadas ao Governador) e art. 24, XVI",
+    "alerta": "Crimes e penas são da União (CF art. 22, I). Organização das polícias e da Seap é de iniciativa do Governador."
+   },
+   "alerj_semelhantes": [],
+   "potencial": 5.1,
+   "faixa": "médio",
+   "metodo": "Triagem automática por palavras-chave; não substitui a análise da matriz da seção 8.",
+   "primeira_vez_em": "2026-12-07T11:22:45+00:00",
+   "visto_em": "2026-12-07T11:22:45+00:00"
   },
   {
    "id": "005ed47f64a3",
@@ -2181,6 +3899,303 @@
    "metodo": "Triagem automática por palavras-chave; não substitui a análise da matriz da seção 8.",
    "primeira_vez_em": "2026-12-02T14:25:46+00:00",
    "visto_em": "2026-12-02T14:52:47+00:00"
+  },
+  {
+   "id": "7402d351a0ae",
+   "titulo": "Filho de narcotraficante colombiano é preso acusado de tentar matar estudante na saída de bar na Lagoa",
+   "link": "https://g1.globo.com/rj/rio-de-janeiro/bom-dia-rio/noticia/2026/12/07/preso-por-tentar-matar-estudante-lagoa.ghtml",
+   "veiculo": "G1 Rio",
+   "resumo": "Filho de narcotraficante colombiano é preso acusado de tentar matar estudante na saída de bar na Lagoa A Polícia Civil do Rio prendeu neste domingo (6) o colombiano Jacobo Pareja Rodriguez, de 27 anos, acusado de tentativa de homicídio qualificado contra um estudante de direito da Universidade do Estado do Rio de Janeiro (Uerj). O jovem foi espancado em 23 de maio de 2025, na saída de um bar na La",
+   "publicado_em": "2026-12-07T10:19:37+00:00",
+   "veiculos": [
+    "G1 Rio"
+   ],
+   "n_veiculos": 1,
+   "outras_materias": [],
+   "em_alta": [],
+   "rj": true,
+   "referencias_rj": [
+    "Rio de Janeiro",
+    "estado do Rio",
+    "do Rio"
+   ],
+   "area": "Segurança pública",
+   "outras_areas": [
+    "Educação",
+    "Meio ambiente e animais"
+   ],
+   "palavras_da_area": [
+    "polícia",
+    "Polícia Civil",
+    "homicídio"
+   ],
+   "sinais_de_problema": [],
+   "competencia_provavel": {
+    "tipo": "Estadual (atuação) com limites",
+    "fundamento": "CF art. 144, §§ 5º e 6º (polícias subordinadas ao Governador) e art. 24, XVI",
+    "alerta": "Crimes e penas são da União (CF art. 22, I). Organização das polícias e da Seap é de iniciativa do Governador."
+   },
+   "alerj_semelhantes": [],
+   "potencial": 5.0,
+   "faixa": "médio",
+   "metodo": "Triagem automática por palavras-chave; não substitui a análise da matriz da seção 8.",
+   "primeira_vez_em": "2026-12-07T11:22:45+00:00",
+   "visto_em": "2026-12-07T11:22:45+00:00"
+  },
+  {
+   "id": "f3b2fd452feb",
+   "titulo": "Câmeras mostram tiroteio de 15 minutos entre Bope e PM que matou policial no Rio",
+   "link": "https://g1.globo.com/fantastico/noticia/2026/12/06/cameras-mostram-tiroteio-de-15-minutos-entre-bope-e-pm-que-matou-policial-no-rio.ghtml",
+   "veiculo": "G1 Rio",
+   "resumo": "Imagens inéditas mostram PMs atirando contra PMs por 15 minutos no escuro Um tiroteio entre policiais do Batalhão de Operações Especiais (Bope) e do 18º Batalhão da Polícia Militar (BPM) terminou com um agente morto e outros cinco feridos em Jacarepaguá, na Zona Sudoeste do Rio de Janeiro. O confronto aconteceu na madrugada de 11 de outubro e durou cerca de 15 minutos. Imagens de câmeras corporais",
+   "publicado_em": "2026-12-07T01:57:17+00:00",
+   "veiculos": [
+    "G1 Rio"
+   ],
+   "n_veiculos": 1,
+   "outras_materias": [],
+   "em_alta": [],
+   "rj": true,
+   "referencias_rj": [
+    "Rio de Janeiro",
+    "no Rio",
+    "do Rio"
+   ],
+   "area": "Segurança pública",
+   "outras_areas": [],
+   "palavras_da_area": [
+    "tiroteio",
+    "polícia",
+    "policial",
+    "PM",
+    "câmeras corporais"
+   ],
+   "sinais_de_problema": [],
+   "competencia_provavel": {
+    "tipo": "Estadual (atuação) com limites",
+    "fundamento": "CF art. 144, §§ 5º e 6º (polícias subordinadas ao Governador) e art. 24, XVI",
+    "alerta": "Crimes e penas são da União (CF art. 22, I). Organização das polícias e da Seap é de iniciativa do Governador."
+   },
+   "alerj_semelhantes": [],
+   "potencial": 5.0,
+   "faixa": "médio",
+   "metodo": "Triagem automática por palavras-chave; não substitui a análise da matriz da seção 8.",
+   "primeira_vez_em": "2026-12-07T11:22:45+00:00",
+   "visto_em": "2026-12-07T11:22:45+00:00"
+  },
+  {
+   "id": "0f347a54a8ac",
+   "titulo": "Família de motociclista baleado durante abordagem policial no Rio cobra responsabilização de agentes",
+   "link": "https://g1.globo.com/rj/rio-de-janeiro/noticia/2026/12/05/familia-de-motociclista-baleado-durante-abordagem-policial-no-rio-cobra-responsabilizacao-de-agentes.ghtml",
+   "veiculo": "G1 Rio",
+   "resumo": "Família de motociclista baleado durante abordagem policial no Rio cobra responsabilização de agentes A família de um motociclista de 24 anos baleado durante uma abordagem de policiais civis, na Zona Norte do Rio, cobra que os agentes sejam responsabilizados pelo disparo. Jean Matheus dos Santos de Oliveira foi atingido na perna na tarde de sexta-feira (4), quando passava de moto pela Rua Jorge Mar",
+   "publicado_em": "2026-12-05T22:23:52+00:00",
+   "veiculos": [
+    "G1 Rio"
+   ],
+   "n_veiculos": 1,
+   "outras_materias": [
+    {
+     "titulo": "Motociclista de 24 anos é baleado durante abordagem policial no Alemão; família acusa agentes, que fugiram do local",
+     "link": "https://g1.globo.com/rj/rio-de-janeiro/rj1/noticia/2026/12/05/homem-e-baleado-no-alemao.ghtml",
+     "veiculo": "G1 Rio"
+    }
+   ],
+   "em_alta": [],
+   "rj": true,
+   "referencias_rj": [
+    "Zona Norte",
+    "no Rio",
+    "do Rio",
+    "RJ",
+    "Complexo do Alemão"
+   ],
+   "area": "Segurança pública",
+   "outras_areas": [
+    "Trânsito"
+   ],
+   "palavras_da_area": [
+    "polícia",
+    "policial",
+    "Polícia Civil"
+   ],
+   "sinais_de_problema": [],
+   "competencia_provavel": {
+    "tipo": "Estadual (atuação) com limites",
+    "fundamento": "CF art. 144, §§ 5º e 6º (polícias subordinadas ao Governador) e art. 24, XVI",
+    "alerta": "Crimes e penas são da União (CF art. 22, I). Organização das polícias e da Seap é de iniciativa do Governador."
+   },
+   "alerj_semelhantes": [],
+   "potencial": 5.0,
+   "faixa": "médio",
+   "metodo": "Triagem automática por palavras-chave; não substitui a análise da matriz da seção 8.",
+   "primeira_vez_em": "2026-12-07T11:22:45+00:00",
+   "visto_em": "2026-12-07T11:22:45+00:00"
+  },
+  {
+   "id": "0e350a9d935c",
+   "titulo": "Trem do Samba terá shows, rodas de samba nos vagões e interdições de trânsito; veja a programação",
+   "link": "https://g1.globo.com/guia/guia-rj/noticia/2026/12/05/trem-do-samba-tera-shows-rodas-de-samba-nos-vagoes-e-interdicoes-de-transito-veja-a-programacao.ghtml",
+   "veiculo": "G1 Rio",
+   "resumo": "O Trem do Samba Reprodução O Trem do Samba 2026 será realizado neste sábado (5), com shows de artistas como Leci Brandão, Neguinho da Beija-Flor, Sombrinha e Marquinhos de Oswaldo Cruz, além de rodas de samba dentro dos trens no trajeto entre a Central do Brasil e Oswaldo Cruz, na Zona Norte do Rio. O evento também terá mudanças no trânsito da região, com interdições de ruas a partir das 15h. 📱Bai",
+   "publicado_em": "2026-12-05T09:00:00+00:00",
+   "veiculos": [
+    "G1 Rio"
+   ],
+   "n_veiculos": 1,
+   "outras_materias": [
+    {
+     "titulo": "Trem do Samba 2026: veja a programação das rodas de samba nos vagões para o evento",
+     "link": "https://g1.globo.com/guia/guia-rj/noticia/2026/12/03/trem-do-samba-2026-veja-a-programacao-das-rodas-de-samba-nos-vagoes-para-o-evento.ghtml",
+     "veiculo": "G1 Rio"
+    }
+   ],
+   "em_alta": [],
+   "rj": true,
+   "referencias_rj": [
+    "Zona Norte",
+    "do Rio",
+    "SuperVia"
+   ],
+   "area": "Transporte intermunicipal",
+   "outras_areas": [
+    "Trânsito",
+    "Cultura, esporte e turismo"
+   ],
+   "palavras_da_area": [
+    "SuperVia",
+    "trem",
+    "trens"
+   ],
+   "sinais_de_problema": [],
+   "competencia_provavel": {
+    "tipo": "Estadual (intermunicipal)",
+    "fundamento": "CF art. 25, § 1º (competência remanescente) e Constituição do RJ",
+    "alerta": "Transporte dentro de um só município é municipal (CF art. 30, V); regras de trânsito são da União (CF art. 22, XI). Concessões já contratadas exigem cuidado com o equilíbrio do contrato."
+   },
+   "alerj_semelhantes": [],
+   "potencial": 5.0,
+   "faixa": "médio",
+   "metodo": "Triagem automática por palavras-chave; não substitui a análise da matriz da seção 8.",
+   "primeira_vez_em": "2026-12-07T11:22:45+00:00",
+   "visto_em": "2026-12-07T11:22:45+00:00"
+  },
+  {
+   "id": "3ae757e67b9a",
+   "titulo": "Homem é preso por exercer ilegalmente a odontologia na Ilha",
+   "link": "https://g1.globo.com/rj/rio-de-janeiro/noticia/2026/12/04/homem-e-preso-por-exercer-ilegalmente-a-odontologia-na-ilha.ghtml",
+   "veiculo": "G1 Rio",
+   "resumo": "Homem é preso por exercer ilegalmente a odontologia na Ilha Reprodução Um homem foi preso por atuar ilegalmente como cirurgião-dentista nesta sexta-feira (4), no bairro do Tauá, na Ilha do Governador, Zona Norte do Rio. Segundo a Polícia Civil, além de realizar procedimentos odontológicos sem registro profissional, ele fez gestos em referência à facção criminosa Terceiro Comando enquanto era condu",
+   "publicado_em": "2026-12-05T00:34:22+00:00",
+   "veiculos": [
+    "G1 Rio"
+   ],
+   "n_veiculos": 1,
+   "outras_materias": [],
+   "em_alta": [],
+   "rj": true,
+   "referencias_rj": [
+    "Zona Norte",
+    "do Rio"
+   ],
+   "area": "Segurança pública",
+   "outras_areas": [],
+   "palavras_da_area": [
+    "polícia",
+    "Polícia Civil",
+    "facção"
+   ],
+   "sinais_de_problema": [],
+   "competencia_provavel": {
+    "tipo": "Estadual (atuação) com limites",
+    "fundamento": "CF art. 144, §§ 5º e 6º (polícias subordinadas ao Governador) e art. 24, XVI",
+    "alerta": "Crimes e penas são da União (CF art. 22, I). Organização das polícias e da Seap é de iniciativa do Governador."
+   },
+   "alerj_semelhantes": [],
+   "potencial": 5.0,
+   "faixa": "médio",
+   "metodo": "Triagem automática por palavras-chave; não substitui a análise da matriz da seção 8.",
+   "primeira_vez_em": "2026-12-07T11:22:45+00:00",
+   "visto_em": "2026-12-07T11:22:45+00:00"
+  },
+  {
+   "id": "ebe9df79faa4",
+   "titulo": "Ex-PM condenado por tráfico de drogas tenta destruir celular ao ser preso em São Gonçalo",
+   "link": "https://g1.globo.com/rj/rio-de-janeiro/noticia/2026/12/04/ex-pm-condenado-por-trafico-de-drogas-preso-sao-goncalo.ghtml",
+   "veiculo": "G1 Rio",
+   "resumo": "Ex-PM condenado por tráfico de drogas tenta destruir celular ao ser preso em São Gonçalo Reprodução Um ex-policial militar condenado por tráfico de drogas foi preso na tarde desta sexta-feira (4), no bairro Colubandê, em São Gonçalo, na Região Metropolitana do Rio. Dominique Alves Oliveira foi localizado por agentes da Delegacia de Homicídios de Niterói e São Gonçalo (DHNSG), com o apoio de polici",
+   "publicado_em": "2026-12-04T20:30:00+00:00",
+   "veiculos": [
+    "G1 Rio"
+   ],
+   "n_veiculos": 1,
+   "outras_materias": [],
+   "em_alta": [],
+   "rj": true,
+   "referencias_rj": [
+    "Niterói",
+    "São Gonçalo",
+    "do Rio"
+   ],
+   "area": "Segurança pública",
+   "outras_areas": [
+    "Tecnologia e dados"
+   ],
+   "palavras_da_area": [
+    "policial",
+    "PM",
+    "tráfico"
+   ],
+   "sinais_de_problema": [],
+   "competencia_provavel": {
+    "tipo": "Estadual (atuação) com limites",
+    "fundamento": "CF art. 144, §§ 5º e 6º (polícias subordinadas ao Governador) e art. 24, XVI",
+    "alerta": "Crimes e penas são da União (CF art. 22, I). Organização das polícias e da Seap é de iniciativa do Governador."
+   },
+   "alerj_semelhantes": [],
+   "potencial": 5.0,
+   "faixa": "médio",
+   "metodo": "Triagem automática por palavras-chave; não substitui a análise da matriz da seção 8.",
+   "primeira_vez_em": "2026-12-07T11:22:45+00:00",
+   "visto_em": "2026-12-07T11:22:45+00:00"
+  },
+  {
+   "id": "d9e76671c532",
+   "titulo": "Polícia faz operação contra lavagem de dinheiro ligada ao CV; dono de joalheria e mulher de ex-deputado são alvos",
+   "link": "https://g1.globo.com/rj/rio-de-janeiro/noticia/2026/12/04/policia-faz-operacao-contra-lavagem-de-dinheiro-ligada-faccao-criminosa.ghtml",
+   "veiculo": "G1 Rio",
+   "resumo": "Polícia faz operação contra lavagem de dinheiro ligada ao CV A Polícia Civil do Rio deflagrou nesta sexta-feira (4) a Operação Véu de Ouro contra um grupo investigado por lavar dinheiro do tráfico de drogas do Comando Vermelho nos complexos do Alemão e da Penha, na Zona Norte do Rio. Segundo a polícia, o grupo movimentou R$ 50 milhões entre 2019 e 2024. O principal alvo da operação é Demerson do C",
+   "publicado_em": "2026-12-04T09:25:25+00:00",
+   "veiculos": [
+    "G1 Rio"
+   ],
+   "n_veiculos": 1,
+   "outras_materias": [],
+   "em_alta": [],
+   "rj": true,
+   "referencias_rj": [
+    "Zona Norte",
+    "do Rio"
+   ],
+   "area": "Segurança pública",
+   "outras_areas": [],
+   "palavras_da_area": [
+    "polícia",
+    "Polícia Civil",
+    "tráfico"
+   ],
+   "sinais_de_problema": [],
+   "competencia_provavel": {
+    "tipo": "Estadual (atuação) com limites",
+    "fundamento": "CF art. 144, §§ 5º e 6º (polícias subordinadas ao Governador) e art. 24, XVI",
+    "alerta": "Crimes e penas são da União (CF art. 22, I). Organização das polícias e da Seap é de iniciativa do Governador."
+   },
+   "alerj_semelhantes": [],
+   "potencial": 5.0,
+   "faixa": "médio",
+   "metodo": "Triagem automática por palavras-chave; não substitui a análise da matriz da seção 8.",
+   "primeira_vez_em": "2026-12-07T11:22:45+00:00",
+   "visto_em": "2026-12-07T11:22:45+00:00"
   },
   {
    "id": "4d2069c61c33",
