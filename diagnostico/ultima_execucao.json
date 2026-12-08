@@ -1,13 +1,13 @@
 {
- "executado_em": "2026-12-07T22:42:12+00:00",
- "na_lista": 15,
+ "executado_em": "2026-12-08T21:16:27+00:00",
+ "na_lista": 0,
  "novos": 0,
  "total_acumulado": 48,
  "requisicoes": [
   {
    "url": "https://www3.alerj.rj.gov.br/lotus_notes/default.asp?id=161",
-   "status": 200,
-   "bytes": 123961
+   "status": null,
+   "erro": "URLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1011)'))"
   }
  ]
 }
