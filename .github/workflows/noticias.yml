@@ -1,0 +1,45 @@
+name: Coletar notícias com potencial de virar lei (RJ)
+
+on:
+  schedule:
+    - cron: "20 9 * * *"   # 06:20 em Brasília
+    - cron: "20 15 * * *"  # 12:20 em Brasília
+    - cron: "20 21 * * *"  # 18:20 em Brasília
+  workflow_dispatch:
+  push:
+    paths: ["scripts/coletar_noticias.py", ".github/workflows/noticias.yml"]
+
+permissions:
+  contents: write
+
+concurrency:
+  group: coleta
+  cancel-in-progress: false
+
+jobs:
+  noticias:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Coletar notícias e assuntos em alta
+        id: coleta
+        continue-on-error: true
+        run: python scripts/coletar_noticias.py
+      - name: Publicar dados no repositório
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add dados diagnostico
+          if git diff --cached --quiet; then
+            echo "Sem mudanças."
+          else
+            git commit -m "Notícias $(date -u +%Y-%m-%dT%H:%MZ)"
+            for i in 1 2 3; do git pull --rebase && git push && break; sleep 5; done
+          fi
+      - name: Falhar se a coleta falhou
+        if: steps.coleta.outcome == 'failure'
+        run: exit 1

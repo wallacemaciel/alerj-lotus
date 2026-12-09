@@ -1,0 +1,123 @@
+{
+ "executado_em": "2026-12-08T11:22:15+00:00",
+ "itens_lidos": 606,
+ "grupos_novos": 425,
+ "acumulado_7_dias": 1242,
+ "potencial_alto_ou_medio": 124,
+ "em_alta": 40,
+ "em_alta_x_rio": 30,
+ "por_fonte": {
+  "Google Notícias · Rio de Janeiro": 100,
+  "Google Notícias · Estado do Rio": 100,
+  "Google Notícias · problemas no RJ": 72,
+  "Google Notícias · Alerj e leis": 49,
+  "Google Notícias · Rio (seção)": 70,
+  "Google Notícias · Brasil (destaques)": 34,
+  "G1 Rio": 100,
+  "Agência Brasil": 10,
+  "Google Trends · em alta no Brasil": 10,
+  "X (Twitter) · em alta no Rio": 30
+ },
+ "requisicoes": [
+  {
+   "url": "https://news.google.com/rss/search?q=%22Rio%20de%20Janeiro%22%20when%3A1d&hl=pt-BR&gl=BR&ceid=BR:pt-419",
+   "status": 200,
+   "bytes": 183336
+  },
+  {
+   "url": "https://news.google.com/rss/search?q=%28%22estado%20do%20Rio%22%20OR%20%22governo%20do%20Rio%22%20OR%20Alerj%20OR%20%22Baixada%20Fluminense%22%20OR%20Niter%C3%B3i%20OR%20%22S%C3%A3o%20Gon%C3%A7alo%22%20OR%20%22Duque%20de%20Caxias%22%20OR%20%22Nova%20Igua%C3%A7u%22%29%20when%3A2d&hl=pt-BR&gl=BR&ceid=BR:pt-419",
+   "status": 200,
+   "bytes": 165159
+  },
+  {
+   "url": "https://news.google.com/rss/search?q=%22Rio%20de%20Janeiro%22%20%28den%C3%BAncia%20OR%20golpe%20OR%20v%C3%ADtimas%20OR%20%22falta%20de%22%20OR%20abuso%20OR%20irregular%20OR%20fiscaliza%C3%A7%C3%A3o%20OR%20protesto%29%20when%3A2d&hl=pt-BR&gl=BR&ceid=BR:pt-419",
+   "status": 200,
+   "bytes": 126454
+  },
+  {
+   "url": "https://news.google.com/rss/search?q=%28Alerj%20OR%20%22lei%20estadual%22%20OR%20%22projeto%20de%20lei%22%29%20Rio%20when%3A3d&hl=pt-BR&gl=BR&ceid=BR:pt-419",
+   "status": 200,
+   "bytes": 71303
+  },
+  {
+   "url": "https://news.google.com/rss/headlines/section/geo/Rio%20de%20Janeiro?hl=pt-BR&gl=BR&ceid=BR:pt-419",
+   "status": 200,
+   "bytes": 137321
+  },
+  {
+   "url": "https://news.google.com/rss?hl=pt-BR&gl=BR&ceid=BR:pt-419",
+   "status": 200,
+   "bytes": 141392
+  },
+  {
+   "url": "https://g1.globo.com/dynamo/rj/rio-de-janeiro/rss2.xml",
+   "status": 200,
+   "bytes": 435616
+  },
+  {
+   "url": "https://agenciabrasil.ebc.com.br/rss/ultimasnoticias/feed.xml",
+   "status": 200,
+   "bytes": 57818
+  },
+  {
+   "url": "https://trends.google.com/trending/rss?geo=BR",
+   "status": 200,
+   "bytes": 21408
+  },
+  {
+   "url": "https://trends24.in/brazil/rio-de-janeiro/",
+   "status": 200,
+   "bytes": 266197
+  },
+  {
+   "url": "https://news.google.com/rss/search?q=%22Army%20Selca%20Day%22%20when%3A1d&hl=pt-BR&gl=BR&ceid=BR:pt-419",
+   "status": 200,
+   "bytes": 1166
+  },
+  {
+   "url": "https://news.google.com/rss/search?q=%22ARSD%22%20when%3A1d&hl=pt-BR&gl=BR&ceid=BR:pt-419",
+   "status": 200,
+   "bytes": 1146
+  },
+  {
+   "url": "https://news.google.com/rss/search?q=%22Nikolas%22%20when%3A1d&hl=pt-BR&gl=BR&ceid=BR:pt-419",
+   "status": 200,
+   "bytes": 154022
+  },
+  {
+   "url": "https://news.google.com/rss/search?q=%22Brasil%20Contra%20As%20Bets%22%20when%3A1d&hl=pt-BR&gl=BR&ceid=BR:pt-419",
+   "status": 200,
+   "bytes": 11769
+  },
+  {
+   "url": "https://news.google.com/rss/search?q=%22Aponta%20Pe%C3%A3o%22%20when%3A1d&hl=pt-BR&gl=BR&ceid=BR:pt-419",
+   "status": 200,
+   "bytes": 15712
+  },
+  {
+   "url": "https://news.google.com/rss/search?q=%22Lula%20Confiamos%20Em%20Voce%22%20when%3A1d&hl=pt-BR&gl=BR&ceid=BR:pt-419",
+   "status": 200,
+   "bytes": 1182
+  },
+  {
+   "url": "https://news.google.com/rss/search?q=%22YOKO%20CELEBRATES%20TIMBERLAND%22%20when%3A1d&hl=pt-BR&gl=BR&ceid=BR:pt-419",
+   "status": 200,
+   "bytes": 1190
+  },
+  {
+   "url": "https://news.google.com/rss/search?q=%22Jun%20Maeda%22%20when%3A1d&hl=pt-BR&gl=BR&ceid=BR:pt-419",
+   "status": 200,
+   "bytes": 3590
+  },
+  {
+   "url": "https://news.google.com/rss/search?q=%22Eduardo%22%20when%3A1d&hl=pt-BR&gl=BR&ceid=BR:pt-419",
+   "status": 200,
+   "bytes": 161630
+  },
+  {
+   "url": "https://news.google.com/rss/search?q=%22Jair%22%20when%3A1d&hl=pt-BR&gl=BR&ceid=BR:pt-419",
+   "status": 200,
+   "bytes": 155527
+  }
+ ]
+}
