@@ -1,28 +1,13 @@
 {
- "executado_em": "2026-12-09T23:58:51+00:00",
+ "executado_em": "2026-12-10T09:07:03+00:00",
  "na_lista": 15,
- "novos": 3,
+ "novos": 0,
  "total_acumulado": 62,
  "requisicoes": [
   {
    "url": "https://www3.alerj.rj.gov.br/lotus_notes/default.asp?id=161",
    "status": 200,
    "bytes": 124253
-  },
-  {
-   "url": "https://www3.alerj.rj.gov.br/lotus_notes/default.asp?id=161&url=L3NjcHJvMjMyNy5uc2YvMThjMWRkNjhmOTZiZTNlNzgzMjU2NmVjMDAxOGQ4MzMvZGQ4MjdjMjIzODQ4MTk2ODAzMjU4ZWM4MDA3NjMwODM/T3BlbkRvY3VtZW50",
-   "status": 200,
-   "bytes": 119876
-  },
-  {
-   "url": "https://www3.alerj.rj.gov.br/lotus_notes/default.asp?id=161&url=L3NjcHJvMjMyNy5uc2YvMThjMWRkNjhmOTZiZTNlNzgzMjU2NmVjMDAxOGQ4MzMvN2NmZGU1MWFiMjY3YmIyOTAzMjU4ZWM4MDA0YzJhNmU/T3BlbkRvY3VtZW50",
-   "status": 200,
-   "bytes": 125339
-  },
-  {
-   "url": "https://www3.alerj.rj.gov.br/lotus_notes/default.asp?id=161&url=L3NjcHJvMjMyNy5uc2YvMThjMWRkNjhmOTZiZTNlNzgzMjU2NmVjMDAxOGQ4MzMvMzdlYzFhMjM0NTAxZmY2ZTAzMjU4ZWMxMDA0NzYyN2U/T3BlbkRvY3VtZW50",
-   "status": 200,
-   "bytes": 129013
   }
  ]
 }
