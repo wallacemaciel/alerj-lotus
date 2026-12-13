@@ -1,5 +1,5 @@
 {
- "atualizado_em": "2026-12-13T05:59:22+00:00",
+ "atualizado_em": "2026-12-13T09:09:06+00:00",
  "janela_dias": 7,
  "fontes": [
   {
@@ -15,12 +15,12 @@
   {
    "nome": "Google Notícias · problemas no RJ",
    "url": "https://news.google.com/rss/search?q=%22Rio%20de%20Janeiro%22%20%28den%C3%BAncia%20OR%20golpe%20OR%20v%C3%ADtimas%20OR%20%22falta%20de%22%20OR%20abuso%20OR%20irregular%20OR%20fiscaliza%C3%A7%C3%A3o%20OR%20protesto%29%20when%3A2d&hl=pt-BR&gl=BR&ceid=BR:pt-419",
-   "itens_lidos": 69
+   "itens_lidos": 65
   },
   {
    "nome": "Google Notícias · Alerj e leis",
    "url": "https://news.google.com/rss/search?q=%28Alerj%20OR%20%22lei%20estadual%22%20OR%20%22projeto%20de%20lei%22%29%20Rio%20when%3A3d&hl=pt-BR&gl=BR&ceid=BR:pt-419",
-   "itens_lidos": 80
+   "itens_lidos": 78
   },
   {
    "nome": "Google Notícias · Rio (seção)",
@@ -59,7 +59,7 @@
   }
  ],
  "aviso": "Triagem automática. Competência e semelhança na ALERJ são indicações preliminares; confirme antes de protocolar.",
- "total": 229,
+ "total": 232,
  "noticias": [
   {
    "id": "1595cc0ad4c2",
@@ -113,11 +113,17 @@
    "resumo": "Helicóptero cai na Praia da Barra Reprodução/TV Globo A Câmara Municipal do Rio aprovou nesta quinta-feira (10) um projeto de lei complementar que endurece as regras de fiscalização de helicópteros na cidade após uma sequência de acidentes que deixaram 13 mortos em 2026. A proposta obriga helipontos públicos e privados a manter controle e arquivamento de documentos que comprovem a regularidade ope",
    "publicado_em": "2026-12-11T11:18:49+00:00",
    "veiculos": [
+    "G1",
     "G1 Rio",
     "Rádio 93 FM"
    ],
    "n_veiculos": 6,
    "outras_materias": [
+    {
+     "titulo": "Após 13 mortes em acidentes, Câmara do Rio aprova regras mais rígidas para fiscalização de helicópteros",
+     "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQOFlXUzZHZ2xZZVVSVzNMMnd3ZnFicEVDMkoxeDRyZVY2OUxBRXRxbVFxMEVKdHB5UWdlTHl0NGg2a1VSSGZ1aFZ3eDFONzNMSnQ3akw3SjMwYWE0QUNONWlQdWpPV21ONUtCMlpKMGc4emQtQmhwRHhuN1lZQUF0LXY0WTNRazE4SkdIMnhycDZRa2U2TUwwclJCdnl4YjFuQ1NrMHUyNUpoOHFmRmZMeWc3eVZXTzZDVHFsSDJFd0llQkN0VXlqT0RSeklXaFBibE9tYtIB4wFBVV95cUxPOEl4Ylotemg0dzFFNU1NYzdDUnhobDVOaGl4Ul8xZ0dPYldmbXZXU3RBZ0dNTEdsRUdwMlFucWFKaUNxVlZRMHZkbTJMQ0IyNUU0X3FQVEJDcTVyLVhzUEpURnU5NDFGb2JYNVBCSldKdkJaR0RBclVqT1BGMzhNWVFybElqMlBqaEhwRndGOWMtMFFkMU40YXFxdjliZzhadlFTaWczOVRZSDdaRFByUEM4ODdzRUNGUFNFeThxakJsaTZqUXc4d194OXpITzQ0N0UxcERHckY4WGdYT2hvdjlGTQ?oc=5",
+     "veiculo": "G1"
+    },
     {
      "titulo": "Câmara do Rio aprova projeto que amplia fiscalização de helicópteros",
      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNX2RLZzhMZk9WR2lYeFFZeGFGeUpXUlkyMjZuM25OZmlLU1pyTGpGZ1c0VGl1STVKWFpTRmMzRks2SGlDV2k2M21NT0xFY2ctTFFEWWthcGViR181M0ZHUUdLTG1JVkhNZVk1dGhFemNSX1N0aUZBYzQ5Tm9STWswcHBtdTJiVG5xcGltYjJrMklKVGtzZnZyN0JJU1A4cXJZQjR3Y0RFZw?oc=5",
@@ -152,7 +158,7 @@
    "faixa": "alto",
    "metodo": "Triagem automática por palavras-chave; não substitui a análise da matriz da seção 8.",
    "primeira_vez_em": "2026-12-11T02:45:20+00:00",
-   "visto_em": "2026-12-13T05:59:22+00:00"
+   "visto_em": "2026-12-13T09:09:06+00:00"
   },
   {
    "id": "9c64a7f4dab5",
@@ -211,11 +217,6 @@
    "n_veiculos": 3,
    "outras_materias": [
     {
-     "titulo": "Caso Jeff Machado: começa júri de produtor acusado de matar ator para esconder golpe de R$ 23 mil no Rio",
-     "link": "https://g1.globo.com/rj/rio-de-janeiro/noticia/2026/12/10/caso-jeff-machado-produtor-acusado-juri.ghtml",
-     "veiculo": "G1 Rio"
-    },
-    {
      "titulo": "Justiça condena produtor a 44 anos de prisão por matar ator Jeff Machado",
      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNZF9oOXM3eHlJZ0FfcEJfaHpfUUk2TTFVMWFZeER0R2M4bFhBRWlwVkRMU3V4aVFMcDlLWVotMFFHUTVoS2tnRjI5Q3NSUnJoTWxRaHFid1hEQ1kyeE1GcE5yVmt1Qzg1NFRHcDNKSkVvSXN0QVM3a21xeWVmbkJUMWNjQnBqcDllSkxNQk1fNUZYYVNLaHh4YWVmakw4Szc2LWZjNEhObzdFRXNRb3hHMVZhRkY?oc=5",
      "veiculo": "SBT News"
@@ -223,22 +224,14 @@
    ],
    "em_alta": [],
    "rj": true,
-   "referencias_rj": [
-    "no Rio"
-   ],
+   "referencias_rj": [],
    "area": "Segurança pública",
-   "outras_areas": [
-    "Consumidor",
-    "Gestão pública e transparência"
-   ],
+   "outras_areas": [],
    "palavras_da_area": [
     "homicídio",
     "crime"
    ],
    "sinais_de_problema": [
-    "denúncia",
-    "denuncia",
-    "golpe",
     "morte",
     "fechado"
    ],
@@ -252,7 +245,7 @@
    "faixa": "alto",
    "metodo": "Triagem automática por palavras-chave; não substitui a análise da matriz da seção 8.",
    "primeira_vez_em": "2026-12-12T02:37:35+00:00",
-   "visto_em": "2026-12-13T05:59:22+00:00"
+   "visto_em": "2026-12-13T09:09:06+00:00"
   },
   {
    "id": "7f7f3976ab68",
@@ -265,7 +258,7 @@
     "G1",
     "G1 Rio",
     "O Cafezinho",
-    "O São Gonçalo"
+    "www.correiodamanha.com.br"
    ],
    "n_veiculos": 6,
    "outras_materias": [
@@ -275,21 +268,25 @@
      "veiculo": "G1"
     },
     {
+     "titulo": "Projeto que aumenta salário de governador recebe 17 emendas na Alerj",
+     "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNdFEzbl9IZkFVU0llcEQ0TWlESkIyU3VZZk1xNVBsWWtyU2F0RGtwcHQ5RnctNDNFWDFGTmZaXzdqcm12TTFkeUJSeVN2c1NZdHF3RHNFaXhNd0pUM3hFRWRqTjYwejMwUWcwaDdSXzJVUjlzNUNmUHdhYXpBcnU2d2tCSmh4T05INjM0cURBMTdVWV9aY1FfRG9IQi1yR29mcVBNdDBQVkhUMlJNdmhWbUlJbG1USS11OS1rZ3RVRWw1dE5Ccmh5NnV0NF_SAdsBQVVfeXFMT0JNYTR1MUtDY2dNSVI0NlR5UmRJUEw5YTVPNTlZOGhJQWk3VzVDNG5zamF0WUx2UnlRU1FOamVDQTdiSXNOb3JEQ2RMRkQ0SFpKS0VPZ3BsMXI4djN5bUlVbWhONllOd21hYVlDRkd5QTRxc2R0YzJrcFZKOVZuSjNqcHpBM0JueWQ1U1E1ZkRkYzFnbktNREJNMjhsQ2QzZ1BONEtrWDd0VEZKcXh3R1ZPNVpLSEJ2ZlBLVV9FU2lDWmUzbHVBc0pWcGg4Uk05dUNzOHRZU1ctM0pv?oc=5",
+     "veiculo": "G1"
+    },
+    {
+     "titulo": "Alerj adia votação de reajuste de 65% no salário do governador do Rio",
+     "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQcWdjTEx1UjAybVd0aHRwazhtZDE3SENid3VxYWlRRks1QXQ5eEh1MVFBQjRFU2ZpSGpzYlpNN2JtNkZzQWJYd3NjYnBKRGZLTGdBVTBXcjl6MlNzN1dROE9mODItQW10THp6QUF3RTU5MExKTWNoSnZkOXg2RnFKa29GQjlqOXhobEZVdlkyTTNPZGNRa3NTaEtOeHFEellYLWNhWl9mV3FuLTVMcmtIZFFXMVJHbDQ2YzE2TFdPR2xrYklCeFE2WHZKQmlNRUt6YUE?oc=5",
+     "veiculo": "www.correiodamanha.com.br"
+    },
+    {
      "titulo": "Alerj adia votação do reajuste de salários do governador do RJ",
      "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOcmpjMHRNb283UndBQ2dUbFJmZG9pVDVLM292SHZUdzdCQ3VWVTJMU3BDTVQ0MzgwNDAzd2dOQk0zR1BVMFU3eUhHUGV6bmhlYVAyUUswQ1MydEFmOV84SGQ0Q05wTTdKdEc3dGltaGUzS0FtTzNLbjhaNHVwX0xFN2ZadUxqSmg4VDRvbDRoUzQ3alpRVkNUd2RwSHFQSFdKV1Nz?oc=5",
      "veiculo": "O Cafezinho"
-    },
-    {
-     "titulo": "Votação para reajuste salarial de governador do Rio de Janeiro é adiada; saiba mais - O São Gonçalo",
-     "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPX19vMUx5bDd5aVBrYTNRU0xteVVfa0JjLVNMQTEyazRWNHYxOXRuT01CUDFQSWFCQk9uNWtqMG5NTll4OVhZVTZwNF92b2QtWG5hakJkVi1lTlBjTTN1ckgtdEQ0WldGZGNmY3lpaXdrRGswamxrckZWeTZWMkhxOVV1X25ieThzZ0tFeFN0QnllNXB5WkNpTXBoLWpmYTBWeFpobl9wa1I5UGhiTTg0aVBvVlVjT3FZc2pQS1BtbFhqaGczdU44M2RQdjhXdnZ30gHQAUFVX3lxTE9fX28xTHlsN3lpUGthM1FTTG15VV9rQmMtU0xBMTJrNFY0djE5dG5PTUJQMVBJYUJCT241a2owbk1OWXg5WFlVNnA0X3ZvZC1YbmFqQmRWLWVOUGNNM3VySC10RDRaV0ZkY2ZjeWlpd2tEazBqbGtyRlZ5NlYySHE5VXVfbmJ5OHNnS0V4U3RCeWU1cHlaQ2lNcGgtamZhMFZ4WmhuX3BrUjlQaGJNODRpUG9WVWNPcVlzalBLUG1sWGpoZzN1TjgzZFB2OFd2dnc?oc=5",
-     "veiculo": "O São Gonçalo"
     }
    ],
    "em_alta": [],
    "rj": true,
    "referencias_rj": [
     "Rio de Janeiro",
-    "São Gonçalo",
     "Alerj",
     "do Rio",
     "RJ"
@@ -314,7 +311,7 @@
    "faixa": "alto",
    "metodo": "Triagem automática por palavras-chave; não substitui a análise da matriz da seção 8.",
    "primeira_vez_em": "2026-12-11T02:45:20+00:00",
-   "visto_em": "2026-12-13T05:59:22+00:00"
+   "visto_em": "2026-12-13T09:09:06+00:00"
   },
   {
    "id": "6db4987e6849",
@@ -577,7 +574,7 @@
    "faixa": "alto",
    "metodo": "Triagem automática por palavras-chave; não substitui a análise da matriz da seção 8.",
    "primeira_vez_em": "2026-12-11T02:45:20+00:00",
-   "visto_em": "2026-12-13T05:59:22+00:00"
+   "visto_em": "2026-12-13T09:09:06+00:00"
   },
   {
    "id": "b857aa70bcd8",
@@ -849,7 +846,7 @@
    "faixa": "alto",
    "metodo": "Triagem automática por palavras-chave; não substitui a análise da matriz da seção 8.",
    "primeira_vez_em": "2026-12-11T02:45:20+00:00",
-   "visto_em": "2026-12-13T05:59:22+00:00"
+   "visto_em": "2026-12-13T09:09:06+00:00"
   },
   {
    "id": "1f8b7cbfaca2",
@@ -950,7 +947,7 @@
    "faixa": "alto",
    "metodo": "Triagem automática por palavras-chave; não substitui a análise da matriz da seção 8.",
    "primeira_vez_em": "2026-12-10T09:46:06+00:00",
-   "visto_em": "2026-12-13T05:59:22+00:00"
+   "visto_em": "2026-12-13T09:09:06+00:00"
   },
   {
    "id": "4a0810df14e4",
@@ -1209,65 +1206,6 @@
    "visto_em": "2026-12-12T07:44:23+00:00"
   },
   {
-   "id": "5bc67e05716d",
-   "titulo": "Alerj inicia votação de projeto que reajusta salário do governador em mais de 60%; Douglas Ruas diz que pretende 'abrir mão' do salário",
-   "link": "https://g1.globo.com/rj/rio-de-janeiro/noticia/2026/12/10/alerj-votacao-projeto-salario-governador-secretarios.ghtml",
-   "veiculo": "G1 Rio",
-   "resumo": "Salário do governador do RJ pode subir de R$ 21,8 mil para R$ 36 mil A Assembleia Legislativa do Rio de Janeiro (Alerj) tem previsão de votar nesta quinta-feira (10) um projeto que prevê um aumento de mais de 60% no salário do governador do estado. A proposta também contempla reajustes para o vice-governador, secretários e subsecretários estaduais. Pelo texto, a remuneração do governador passaria ",
-   "publicado_em": "2026-12-10T18:41:05+00:00",
-   "veiculos": [
-    "CNN Brasil",
-    "G1",
-    "G1 Rio",
-    "O Dia"
-   ],
-   "n_veiculos": 5,
-   "outras_materias": [
-    {
-     "titulo": "Alerj inicia votação de projeto que reajusta salário do governador em mais de 60%; Douglas Ruas diz que pretende 'abrir mão' do salário",
-     "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQWXRSa21mUjl2aDZiZjdUY2FtMzdScVRJQzEtZnB0N2RiUExzRHlXdHhsRUhGNUhsZHBza2trblZ4c3gwTElkTWl2R1VReDVlbnVsRmFzVDMxQlN6bEhQT183RlN1MjgxMG1tQkY3b21xUUpmdHpTNzNydjFNQmxUTzJFdGQ3bzNiNDdvRmdVMGdxaHg2ZTNJUmg2N0RPN0NZejdhWjBhd0d6OWg5TVpoY216elhPMkXSAcYBQVVfeXFMUGU1Y1BNVERiOC11WTNuZ0lYNkdsLUJBcTg2QXEzbk9aRy1SRFBId2FqN19ReDZoLUJ6clJ4U0RST0hhXzdOdmNycUJudlBVR1dkOWJLYnl4VzdHLTYzTWEzQUNSRE1yUF9yY1YtM3E1Y1cwMFpPeDFSTHVYWjdsc0dlY0ZBQzBrR0xBQy1WcGpfMDhjZEZNNm5WZDZPc0l4TERCZWhETFRsaXUtbVhvUDVUUUNzZ25MN05IZm9TelFtal9CbTJR?oc=5",
-     "veiculo": "G1"
-    },
-    {
-     "titulo": "Alerj adia votação de projeto que reajusta salário do governador",
-     "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQOG9OT0U0Y3hSeGZGNmZZVVdHLVJWZ1lsR19ZM0E2RGRWZUVXcE40RDhSX2wxblByN0N5NFkxYl9pWTdodi1fanZCeEYxZjU2YjZVZFFmVHdfSWtVLXEtdHhWR0NsNF9KZ2Q0SGxWdzRucjVGbXloVmZBMEpaQThSN0EyWjRzNHJtd2dJbDY3WUFmNHp3QzRCbXAtU2w1aC1uOWdVV2l3?oc=5",
-     "veiculo": "CNN Brasil"
-    },
-    {
-     "titulo": "Alerj adia votação para aumentar salário do governador do RJ",
-     "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPb1FoQ1RwUkd2amgwcW91bGtYUDZSU3loWV8yWnN1RkVtSzA0QnE3Rm9YekFIQ1ZDRTRoTEZEOFloczl5MXlQRkdyUVN6OTh2LVJGWXNWV0dxbmktdHZvVVNpOWhBTE5wMFRLblg2OTQ1d2hrQl9QbS1ydmNJdzVOMDAzbmxfeGEwTG5abUtEV3FNXy1RLUFsbG9oZFkyRE11aUQzWkZ1dW0xUHFINWkzeUNKeHo3SmdXY1Zj0gHAAUFVX3lxTE9qRlRibFU4V2I4RVlrYUhQNUstVk85Nmc3Q1BlNG9RRVJqUUxCRTRkSndndHNJZlhCaUZTaUhDOVUtX0ZGVXV2RTFMRnF6STROeTV0NHJyZEVncGtydUZRTlJpelF4X0duSGpTZGw0clBGNDRUMGtIa0RUNDU2TGJTd2d0SmxPMm5IYVFhOGtDYnVQNE9Kdl9lQy1waXhRLXNMNDlQY0E4Q19ObE9NSVlFczN0QVZDbVFvcGRKVFZtTA?oc=5",
-     "veiculo": "O Dia"
-    }
-   ],
-   "em_alta": [],
-   "rj": true,
-   "referencias_rj": [
-    "Rio de Janeiro",
-    "Alerj",
-    "do Rio",
-    "RJ"
-   ],
-   "area": "Emprego e renda",
-   "outras_areas": [],
-   "palavras_da_area": [
-    "salário"
-   ],
-   "sinais_de_problema": [
-    "aumento"
-   ],
-   "competencia_provavel": {
-    "tipo": "Misto",
-    "fundamento": "Direito do trabalho é da União (CF art. 22, I); o piso regional estadual é autorizado pela LC federal 103/2000",
-    "alerta": "Relação de emprego não pode ser regulada por lei estadual; cabem fomento, qualificação e crédito."
-   },
-   "alerj_semelhantes": [],
-   "potencial": 7.2,
-   "faixa": "alto",
-   "metodo": "Triagem automática por palavras-chave; não substitui a análise da matriz da seção 8.",
-   "primeira_vez_em": "2026-12-11T02:45:20+00:00",
-   "visto_em": "2026-12-13T05:59:22+00:00"
-  },
-  {
    "id": "005abb9479b5",
    "titulo": "Quadrilha que movimentou R$ 100 milhões com golpe do falso sequestro é alvo de operação no RJ",
    "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQWXNwemRtUENBejlrSGNhSzVZZ1dkQ0NLc2RjNUNqNlB5STFjV3hSNXFhdHIzWktENU1Lb205OHp6TjU5d2ROanJ3THJUVjRRdjNmRXRWdjZJRkhsSFpJWktiYTFMOXR3MXAxMFptSjNIOEcxNjBlOWJaVWFPcFhjY05hUm5oaDF6MjFUd1JRYS1OWlhobHo1UExwUWptYk1vOVN0LS00bGw3aV8taWJsRzBRUWNESmFLcURYb2JSc215bU9sR0xLX24xVG5yOTA5Z0p0THhUcklEUUljeUcyTA?oc=5",
@@ -1337,6 +1275,53 @@
    "metodo": "Triagem automática por palavras-chave; não substitui a análise da matriz da seção 8.",
    "primeira_vez_em": "2026-12-11T02:45:20+00:00",
    "visto_em": "2026-12-11T02:45:20+00:00"
+  },
+  {
+   "id": "5bc67e05716d",
+   "titulo": "Alerj inicia votação de projeto que reajusta salário do governador em mais de 60%; Douglas Ruas diz que pretende 'abrir mão' do salário",
+   "link": "https://g1.globo.com/rj/rio-de-janeiro/noticia/2026/12/10/alerj-votacao-projeto-salario-governador-secretarios.ghtml",
+   "veiculo": "G1 Rio",
+   "resumo": "Salário do governador do RJ pode subir de R$ 21,8 mil para R$ 36 mil A Assembleia Legislativa do Rio de Janeiro (Alerj) tem previsão de votar nesta quinta-feira (10) um projeto que prevê um aumento de mais de 60% no salário do governador do estado. A proposta também contempla reajustes para o vice-governador, secretários e subsecretários estaduais. Pelo texto, a remuneração do governador passaria ",
+   "publicado_em": "2026-12-10T11:49:17+00:00",
+   "veiculos": [
+    "G1",
+    "G1 Rio"
+   ],
+   "n_veiculos": 5,
+   "outras_materias": [
+    {
+     "titulo": "Alerj inicia votação de projeto que reajusta salário do governador em mais de 60%; Douglas Ruas diz que pretende 'abrir mão' do salário",
+     "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQWXRSa21mUjl2aDZiZjdUY2FtMzdScVRJQzEtZnB0N2RiUExzRHlXdHhsRUhGNUhsZHBza2trblZ4c3gwTElkTWl2R1VReDVlbnVsRmFzVDMxQlN6bEhQT183RlN1MjgxMG1tQkY3b21xUUpmdHpTNzNydjFNQmxUTzJFdGQ3bzNiNDdvRmdVMGdxaHg2ZTNJUmg2N0RPN0NZejdhWjBhd0d6OWg5TVpoY216elhPMkXSAcYBQVVfeXFMUGU1Y1BNVERiOC11WTNuZ0lYNkdsLUJBcTg2QXEzbk9aRy1SRFBId2FqN19ReDZoLUJ6clJ4U0RST0hhXzdOdmNycUJudlBVR1dkOWJLYnl4VzdHLTYzTWEzQUNSRE1yUF9yY1YtM3E1Y1cwMFpPeDFSTHVYWjdsc0dlY0ZBQzBrR0xBQy1WcGpfMDhjZEZNNm5WZDZPc0l4TERCZWhETFRsaXUtbVhvUDVUUUNzZ25MN05IZm9TelFtal9CbTJR?oc=5",
+     "veiculo": "G1"
+    }
+   ],
+   "em_alta": [],
+   "rj": true,
+   "referencias_rj": [
+    "Rio de Janeiro",
+    "Alerj",
+    "do Rio",
+    "RJ"
+   ],
+   "area": "Emprego e renda",
+   "outras_areas": [],
+   "palavras_da_area": [
+    "salário"
+   ],
+   "sinais_de_problema": [
+    "aumento"
+   ],
+   "competencia_provavel": {
+    "tipo": "Misto",
+    "fundamento": "Direito do trabalho é da União (CF art. 22, I); o piso regional estadual é autorizado pela LC federal 103/2000",
+    "alerta": "Relação de emprego não pode ser regulada por lei estadual; cabem fomento, qualificação e crédito."
+   },
+   "alerj_semelhantes": [],
+   "potencial": 7.2,
+   "faixa": "alto",
+   "metodo": "Triagem automática por palavras-chave; não substitui a análise da matriz da seção 8.",
+   "primeira_vez_em": "2026-12-11T02:45:20+00:00",
+   "visto_em": "2026-12-13T09:09:06+00:00"
   },
   {
    "id": "0191f53453ef",
@@ -1584,7 +1569,7 @@
    "faixa": "alto",
    "metodo": "Triagem automática por palavras-chave; não substitui a análise da matriz da seção 8.",
    "primeira_vez_em": "2026-12-11T02:45:20+00:00",
-   "visto_em": "2026-12-13T05:59:22+00:00"
+   "visto_em": "2026-12-13T09:09:06+00:00"
   },
   {
    "id": "21c9bc6bc890",
@@ -1652,14 +1637,23 @@
    "resumo": "",
    "publicado_em": "2026-12-10T16:58:18+00:00",
    "veiculos": [
-    "Diário do Rio"
+    "Diário do Rio",
+    "Fato Paulista"
    ],
    "n_veiculos": 4,
-   "outras_materias": [],
+   "outras_materias": [
+    {
+     "titulo": "Alerj aprova projeto para combater Roubo de cabos e fios metálicos no Rio de Janeiro",
+     "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQUDNKaGNLRElCZkJucWhFNWJTLXFPemhaZUV5b19JVXloZzN4TEhOZzk1WjdlODA5MDdMNGhmYnFld2hnRU1wcGRjT2J0WGUyN3lwQzNHNEhOLUh3Skc4ejlKRmp4UjdiMEdpME04ay1Pdnp6eEc3Q2ZpZ25KSGhaWFVsMA?oc=5",
+     "veiculo": "Fato Paulista"
+    }
+   ],
    "em_alta": [],
    "rj": true,
    "referencias_rj": [
+    "Rio de Janeiro",
     "Alerj",
+    "no Rio",
     "RJ"
    ],
    "area": "Segurança pública",
@@ -1680,7 +1674,7 @@
    "faixa": "alto",
    "metodo": "Triagem automática por palavras-chave; não substitui a análise da matriz da seção 8.",
    "primeira_vez_em": "2026-12-11T07:39:27+00:00",
-   "visto_em": "2026-12-13T01:20:04+00:00"
+   "visto_em": "2026-12-13T09:09:06+00:00"
   },
   {
    "id": "c883e0acdb28",
@@ -1971,7 +1965,7 @@
    "faixa": "médio",
    "metodo": "Triagem automática por palavras-chave; não substitui a análise da matriz da seção 8.",
    "primeira_vez_em": "2026-12-10T09:46:06+00:00",
-   "visto_em": "2026-12-13T05:59:22+00:00"
+   "visto_em": "2026-12-13T09:09:06+00:00"
   },
   {
    "id": "c1a266c9f52b",
@@ -2023,7 +2017,7 @@
    "faixa": "médio",
    "metodo": "Triagem automática por palavras-chave; não substitui a análise da matriz da seção 8.",
    "primeira_vez_em": "2026-12-11T10:56:15+00:00",
-   "visto_em": "2026-12-13T05:59:22+00:00"
+   "visto_em": "2026-12-13T09:09:06+00:00"
   },
   {
    "id": "f607ac48b589",
@@ -2069,7 +2063,7 @@
    "faixa": "médio",
    "metodo": "Triagem automática por palavras-chave; não substitui a análise da matriz da seção 8.",
    "primeira_vez_em": "2026-12-11T10:56:15+00:00",
-   "visto_em": "2026-12-13T05:59:22+00:00"
+   "visto_em": "2026-12-13T09:09:06+00:00"
   },
   {
    "id": "bc7cd782ca82",
@@ -2121,16 +2115,10 @@
    "publicado_em": "2026-12-10T15:07:05+00:00",
    "veiculos": [
     "Monitor Mercantil",
-    "Nova Iguassu Online",
     "Ururau Notícias"
    ],
    "n_veiculos": 4,
    "outras_materias": [
-    {
-     "titulo": "Alerj vota hoje isenção de IPVA para moto com até 180 cilindradas a partir de 2027",
-     "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNZG9HMVlJMi02X2pHcTl5dk5VUnd5cHF0NHhCbU1ibG9wV2Y5ZlctSF96TUpublFoNTNfbTNyeFNMcUpNX19lTnNiZG9Td3U2ZzBmVFpUbldhTHFpMThqUDNwdGEyZTB4THJtZGkydG5kQ3l0bEVrMVNELThlZkVGa0VsdFdXNUJoS0tjYXQwUmI4M3dackc5REx6WnRuOXRJSXNsUVBfY3hxOVpMR2VHdTBCZnVyZEHSAbwBQVVfeXFMUFFlcjZJNDY1em85Q3Vsc19TVVFDSkFRczhkVnN5MXBJNFpKd0xvaUxuZTVzS2lnc3E2WUlQRmU4djhpS1hqN2hpNU1tbkM5V2hYYmc1NmtoSVlEMDBGY0lNZEJoSzNMWFlkRllxSktjU3J2WXNpNy1SUERuQkRlN0tlekpMSGFiXzk0UzNsRVUtRkg2bkQ3Rk1IeVhRYlI2czNlQ0xOZkxFd1prSzhZM01QN1hkdWVJUTk0OVg?oc=5",
-     "veiculo": "Nova Iguassu Online"
-    },
     {
      "titulo": "Alerj vota nesta quinta IPVA zero em 2027 para motos de até 180 cilindradas",
      "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPaXJCSk1wTjBMWXhLa2tLRmU1azJtajdHamZyLVVpX3JHTDlJNmM1TEZBd0R1Y05DZ2ZSN3NVMF84YVJsZWtzSXFoNnU5UGhISHVDQ01fS3MwSnBOVzB6aUVXLVJvdkoxU3B4WGlCOXhnSVFmTWdLQ2hDeU1sRXR2SzNQSmFYZ3hGd2RURHVnQzU2a1oyWUZXQWpOSkFqVUpxZjRYT3UtNlZvM05ueGlzRzZTcS1hMnJ1N2RwT3htOTBadmoz?oc=5",
@@ -2159,7 +2147,7 @@
    "faixa": "médio",
    "metodo": "Triagem automática por palavras-chave; não substitui a análise da matriz da seção 8.",
    "primeira_vez_em": "2026-12-11T02:45:20+00:00",
-   "visto_em": "2026-12-13T05:59:22+00:00"
+   "visto_em": "2026-12-13T09:09:06+00:00"
   },
   {
    "id": "5cbbd53c7710",
@@ -2347,8 +2335,7 @@
    "publicado_em": "2026-12-12T22:54:41+00:00",
    "veiculos": [
     "G1",
-    "G1 Rio",
-    "O Dia"
+    "G1 Rio"
    ],
    "n_veiculos": 3,
    "outras_materias": [
@@ -2356,11 +2343,6 @@
      "titulo": "Luarlindo Ernesto, um dos jornalistas investigativos mais antigos em atividade, morre aos 82 anos no Rio",
      "link": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxNZmpVM2dyS2IzWmM3T3RsdXB1RHhVQzhMal9pNHdBM0dCYjBvSW5Cb00zajJHNWNNYUt3SzBCVUFlUm1ad2RJVDNjQVZEd1c3UVh4WW5CVG1Cc1o0YnhKV1ZnV2EzbS1PRWdadnVUaXBHM0hWbXlBamkxUFBjNGhFYzFsSWlpRWFPdVFGenZHcUJocm1GdW9fUjRNd0RUUVZnZms1SmRFSVZINFB1RmpRLXNTRE9ZREtaRFdPMlRRT2JueDFzWlJUdm1UNldNTGgxZy1RYkxJNGFDODB0ZWNYTF9CRXFrcnpUMWRqZ3BaaVN1SkFMM1A2ektR0gGIAkFVX3lxTE1mYkJaWGVyWk9jZk0wdWcxSEJOSUFtOEQwS3B2Ukx4eEdST0dlODlTelgwYk1qMThvYTRlanRrZ3Q1OUhBYUl3WXdhZ2YxZDVwd0pSbWRoWk9iMnJ1TkJQTE9aQWViaE01d0o1ZkNMN2RZUElRS0I3R2RjZ3dPN0dfMFJqcEV6bE11TlpzNDZ5MjVHdVFsQWZWS3ZReWQyUDY1Y1hlVnJ2NUg1LXd4LWU4X0lqVVU3azJLU2NsSWF1dEY5Zl8zRk5uS3psUFNxS2k2RGMwcFdPZExjYkN6Nnl4a2g4Zml2YzJsSFJhUUFWZkxnZnZfMWdNelFuREtGdGpCVHE4bUhpUg?oc=5",
      "veiculo": "G1"
-    },
-    {
-     "titulo": "Morre Luarlindo Ernesto, um dos repórteres investigativos mais antigos em atividade",
-     "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQMEJ0SVItVlZBUFpWTDlaenlZUEw2RktUZDFRR2JRZnNyaXlua3o3a21ER1MxX0M3THo3a2U2WXdxMHVvSkxsRldjWm02c0dWenkwcG5Lbk9Ma053NGZkWUV1alNpNWJJUDg4bUFCSGRyVmxycDZEcnFJX1pLRHVuUkpOMVBIRXFCU0w4alRsR1VuaS10WGFqTjljaGZ0NnU3dGp5X3NhazdsZk9RcmtucWdLTDlvSWRaWlVOTHRScWJmUVcxWHBCaWxKMWoxdFZ2dVRnUXBILWrSAd4BQVVfeXFMTXlWRUpPT3hoUk54VTIwWXlwUW1KX1c3Z3g0VnBsY1hWVm10MEJNblNoSGpTMWxSWnhaYnFEa0RWaWgzNHl2dWtFQ2dGbGJfODVCWFNUdV8tdklkZDFZN2lKYk9rdFJ5d0VsVGw1YjZQakhtNlVVWFNCRW9lSUhoTVZlZjFBV0tRaU82c2tWM3gxemRhcm9VZl9iaDRlbnBjRmYwM210UVFCVEo0N1ItbndST28yNF95REo5eWVmTVpadUkzMm9zMVdJRVhJQ3FGc0ljMEMwQlAzbDJ3WGR3?oc=5",
-     "veiculo": "O Dia"
     }
    ],
    "em_alta": [],
@@ -2390,7 +2372,7 @@
    "faixa": "médio",
    "metodo": "Triagem automática por palavras-chave; não substitui a análise da matriz da seção 8.",
    "primeira_vez_em": "2026-12-13T01:20:04+00:00",
-   "visto_em": "2026-12-13T05:59:22+00:00"
+   "visto_em": "2026-12-13T09:09:06+00:00"
   },
   {
    "id": "c275380dfcc4",
@@ -2429,7 +2411,7 @@
    "faixa": "médio",
    "metodo": "Triagem automática por palavras-chave; não substitui a análise da matriz da seção 8.",
    "primeira_vez_em": "2026-12-11T02:45:20+00:00",
-   "visto_em": "2026-12-13T05:59:22+00:00"
+   "visto_em": "2026-12-13T09:09:06+00:00"
   },
   {
    "id": "7b12d403ef9a",
@@ -2466,7 +2448,7 @@
    "faixa": "médio",
    "metodo": "Triagem automática por palavras-chave; não substitui a análise da matriz da seção 8.",
    "primeira_vez_em": "2026-12-11T07:39:27+00:00",
-   "visto_em": "2026-12-13T05:59:22+00:00"
+   "visto_em": "2026-12-13T09:09:06+00:00"
   },
   {
    "id": "692dac75722f",
@@ -2507,7 +2489,7 @@
    "faixa": "médio",
    "metodo": "Triagem automática por palavras-chave; não substitui a análise da matriz da seção 8.",
    "primeira_vez_em": "2026-12-10T09:46:06+00:00",
-   "visto_em": "2026-12-13T05:59:22+00:00"
+   "visto_em": "2026-12-13T09:09:06+00:00"
   },
   {
    "id": "b22d0c9aa947",
@@ -2528,11 +2510,6 @@
      "titulo": "Leci Brandão cancela show no Rio de Janeiro por problema de saúde",
      "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQWlhIa2hDLXNNTUd0djdTeDlacU9CTkVXUW1TeHdSTXhVdnBLZWJSVE1WRk5ZZkpvbjRIZzRoUUUzbnUxbHdEUERSa21qQTFWdi05SHVCTDFUYVhISm52MDYzRURnaVE0bjgxU01fb0xXTFEwZWtxVUVSbG1mUF9SUXZRT2lCNnRpQWlCa3pIRy04NmpwY193Zkk2LXhqeWlJSGh0aTdTZXFhQ0F3Q2tqTlZCRldHSXVtUmx3?oc=5",
      "veiculo": "Folha de S.Paulo"
-    },
-    {
-     "titulo": "Leci Brandão sofre tontura e falta de ar e cancela show na Mangueira",
-     "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNSTZNVnJWNU1vUnJpZlhabzVaQTJLZHE2VmcyMHVaOUtkUzFBbVNFdm51Y0d0Y2dkOWNKWENtdUVPRkNNT2RReG90d3haZDRmMGpyc2hfM2pJUG1MTDhwYVBjUGV1YUtuRUpaSlk1ME1JWllZR0E2dzNraW05QzJ0RmdGbTNYdk9NcWxaT3JPaDIwLWs0UktRRi1MZWRLVVFjaXR3S1pRemsyMWhBQWs3VXU4Nnd4VURUNzZoQW5aZ1RfOVRZbW5vQmt3YWzSAdsBQVVfeXFMUFppaEJLQ3BRaWJIM3ozVmdwYm02aGozd20wQkVXUGU0c01lRlRqdFhvYk9TSkUydzYtQTY5c3pORURNaW1fR21FeGQ4RklhR1dCZXBIMEpNZm83dFdzNjRLQXNHVzFlQk91MFg5SlBlWTNHT3NMaVJIZDBmY08wejJwa3hWRWZEVDZNTnk2eWJjaDktdmlVUXhybVhzM3VQX0FHWW1nOGRLTlRSaVc0eDI2X0IwOGU1bUMtMzhjbml3Rk9lb3R1MXcwYWxUMUFWSVRLbVd5ZDNEN3Rr?oc=5",
-     "veiculo": "G1"
     },
     {
      "titulo": "Leci Brandão cancela show no Rio após sentir tontura e falta de ar",
@@ -2571,7 +2548,7 @@
    "faixa": "médio",
    "metodo": "Triagem automática por palavras-chave; não substitui a análise da matriz da seção 8.",
    "primeira_vez_em": "2026-12-13T01:20:04+00:00",
-   "visto_em": "2026-12-13T05:59:22+00:00"
+   "visto_em": "2026-12-13T09:09:06+00:00"
   },
   {
    "id": "ae0cf5406d2b",
@@ -2579,10 +2556,12 @@
    "link": "https://g1.globo.com/rj/rio-de-janeiro/noticia/2026/12/12/camera-flagra-momento-em-que-socorrista-cai-de-prancha-e-desaparece-no-mar-de-copacabana.ghtml",
    "veiculo": "G1 Rio",
    "resumo": "Câmera flagra momento em que socorrista cai de prancha e desaparece no mar de Copacabana Imagens de uma câmera instalada na Avenida Atlântica mostram o momento em que o socorrista Bruno Ribeiro, de 38 anos, cai de uma prancha de surfe e desaparece no mar de Copacabana, na Zona Sul do Rio, durante a competição Rei e Rainha do Mar, neste sábado (12). O profissional trabalhava na segurança dos nadado",
-   "publicado_em": "2026-12-12T22:20:24+00:00",
+   "publicado_em": "2026-12-12T23:17:54+00:00",
    "veiculos": [
     "G1",
-    "G1 Rio"
+    "G1 Rio",
+    "TV Sim Brasil",
+    "ge"
    ],
    "n_veiculos": 4,
    "outras_materias": [
@@ -2597,9 +2576,19 @@
      "veiculo": "G1"
     },
     {
+     "titulo": "Socorrista desaparece no mar de Copacabana durante o Rei e Rainha do Mar",
+     "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPMjVCQ05NTVFZNFpXek9mTTE3dExQY05WUmlfWm0xWEkydEY3WS1uMm5lS2xKX3k1WDNsN0ZvZlZ0ZkNSUU5Oa01ydl9ta1Zzek10UF94XzBzRGVQV3dFRHBDakdsWTl6d3lsc0MxcklySS1aZzE0YWZ2UmZPUno3US1rQlJJWWNHRnlVMkFmUHY2LUlGRW4yc0ZNWFpsTFpIQ2h4U0taNTJ5VUFDazc5ZTB3TDhqVTVmdjhWNlNLbnh2Zw?oc=5",
+     "veiculo": "TV Sim Brasil"
+    },
+    {
      "titulo": "Câmera flagra momento em que socorrista cai de prancha e desaparece no mar de Copacabana",
      "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQQ3h4WFI4QU5hMXd4Ul9OZGUwTE5EM0JhVWVDRXlBM3ZWeEc5b05LQndLUzd1MUItaHVBMkpFUHZ1V1FVMURpejRZRFZFbm5BQzQ5akwwZDJ5aW1HT25aMDNNQy1mOFhjNDVZSzlKQnZLemhTS3NfQXVRYmo1enp5OVpNT0hCU0dfSHdKa0k1ZWo4VGlDUThtNnpEY0lTcU5zOFZBNW1USy1wUkw2ZHlfT3JsbUE1UThDcG45ZkJxZ2RuWHFuYTdqUkVmMTZVSFNSSHVfdlpzMVA3cVJuNjFlajFR0gHwAUFVX3lxTE9fZmlxMHFOcjlFSkN6ZXY2MmFha2UtdFI2SnpJV0ZsN3JXWl9VTmd3TDY4QUhmYk1KdDJuajZkM3E4UFFnay0yQ2UzOXkwSVRuaHhZSGZ6NnBReUV6blJEZWlYUEJFR3pFQ2NhLVVycXNuWUhrbWtxVHVENE9UUlRJZ0YyVkZOaDFXaHB2aE5NTEYzMk5JXzVFdnVZR2hDTFdVN29NMTRqQ1Brczh1RGV6R2RURWM2RDR3Zlh1Q0tnRFlfcVFhN04xNXo3eENTdUU2RXo5NGpBV2NKOUJ2SUctSTgxVHJMWnV3NVl4TGVxWg?oc=5",
      "veiculo": "G1"
+    },
+    {
+     "titulo": "Imagens mostram momento em que socorrista desaparece no Rei e Rainha do Mar; evento é cancelado",
+     "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNa2NndmpuRm1aSWg4UEZ5QjBCTksxT1BZNWFNYmZqZGFJSDZxNDNvcHM0ZERJM3NWaDN3eEdBM191OTMtRS1JRENmdDZiQjdxdUJLNS1UbGJtWlQ2MnFubVhwMl81b20zUXh1X0g2RkJBb29NUV94LXp5REoyVVJfc2QtQzlDX1dfeW1VbWNrclZhRTZrbXV4TTc3QmRNRWxQejRQX3ViTWdZWEFKOWVVdTNwTExaWWRsUG10RFloek5uOFNyaUhKNmVuUGg2a29zTDRvaWNqc1BFQmxVS0400gHuAUFVX3lxTFBwdEk1MTF1a3FBNVMxejRpNnV0dmJicVdOWlk0c1pFT3RfRXZZZV9PNk5XeTlMVjU3aHFjQVpjY1BmYzJpcEN4NE1nT0dFRk1VTlhPOWRQVkpSb2JtRTdKekxQc004V3d2YjY3aU5mSW9CSXBvQldpNmszNGctMF95MkU0ZFhVYXFOcEoxV2VQMnQ4dGwyQU11U2czcVpHVWl1bFFqSjhEQW0zclU1algtR0ZRdzdtT0RYSGRqdnpzV0pPTFhHQ3hOa0hQODVHRG9qYWpEeFA1cjRmdFJrZE9yeUFZaUJ0Tk16MkQtYkE?oc=5",
+     "veiculo": "ge"
     }
    ],
    "em_alta": [],
@@ -2609,19 +2598,77 @@
     "do Rio",
     "Copacabana"
    ],
-   "area": null,
+   "area": "Cultura, esporte e turismo",
    "outras_areas": [],
-   "palavras_da_area": [],
+   "palavras_da_area": [
+    "evento"
+   ],
    "sinais_de_problema": [
     "flagra"
    ],
-   "competencia_provavel": null,
+   "competencia_provavel": {
+    "tipo": "Concorrente",
+    "fundamento": "CF art. 24, VII e IX e art. 215 a 217",
+    "alerta": "Datas comemorativas e títulos têm baixo impacto; prefira medidas de acesso, segurança e fomento."
+   },
    "alerj_semelhantes": [],
    "potencial": 6.5,
    "faixa": "médio",
    "metodo": "Triagem automática por palavras-chave; não substitui a análise da matriz da seção 8.",
    "primeira_vez_em": "2026-12-13T01:20:04+00:00",
-   "visto_em": "2026-12-13T05:59:22+00:00"
+   "visto_em": "2026-12-13T09:09:06+00:00"
+  },
+  {
+   "id": "7da70dd82bca",
+   "titulo": "Rio terá revistas nos acessos às praias durante operação de verão",
+   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOSTlZUmlmMXVKRVZVNHNOOUdndER0NXVvNEpKMDdvd1o4MXJzV190eVo0YUZjWm9tQ0pEMHdWeGduWXpBbUZ3LWxNN2NTUlo1SmZEa3VzRkNiTFk3azU5dWlvb05IS3JuemJUQkpBbktKMEZzY1pUelZNOV9MS3Z1djJ5TVZZZkRyZVktZw?oc=5",
+   "veiculo": "SBT News",
+   "resumo": "",
+   "publicado_em": "2026-12-12T14:30:22+00:00",
+   "veiculos": [
+    "NCNews",
+    "O GLOBO",
+    "SBT News"
+   ],
+   "n_veiculos": 3,
+   "outras_materias": [
+    {
+     "titulo": "Revistas nos acessos às praias do Rio começam neste domingo em operação que vai durar 60 dias",
+     "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxOcVNOYlFwdnNxQ1htNEl5VzI4dHVnREpBR29HQS1PZU1fVjRYY2hEM3JvV0JGeXRGQ0ZfdFJscjRaR3dLLXR1a3Vqcnd6M0g3UDF6RnJZbzVaLTlqWnpURlUxdWMwUW0yYlJRSFlTSTJHdFp1UzE5bWRJczFsSk5uTEo1dm9idWxKdWc0SzlTQm1vVmhiOEZVeXQ0TzhJRDRjbHg2aVlTUUlyU05FUXcwLWNFMjQ2NG5tejRTdVZoV1RjaElidUQ4WThpeDlpVWlxanVtMHI4TzdEajN3SjZwRNIB7wFBVV95cUxOWTFlVXQ5MlJUN3kxS01fZDgwQlF5alR2TkpKNGU1bU9nVGt5bEx0T1cxYW1aZG5LMlZUM2FJNkdvQjhYUVYxaUllLVFNWVJkZDMwWjVPOFp0QVR2V3luOFJiTzVxdk1TWnVwN0VRbExMQ1pkMmwzZ3ZvbEJmUjRraUFvUEVtNUF3S1RYNk9DaklRazlVdWtiM0hYSDVUTkUxaHJWNlRSYWtUUktjNDVaRFNlcEF1NUlZTGxVeTlfM0x5cDdCR0RBeUlhVXlDeno0eFhxZ09MR2tpZnI2Uml6MWRnNXY2Y0g4VWk3TlVEYw?oc=5",
+     "veiculo": "O GLOBO"
+    },
+    {
+     "titulo": "Vai à praia no Rio? Revistas começam neste domingo e fiscalização vai durar 60 dias",
+     "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE4xbzN2MThjQnVQamU4OGVQS2U1NmFhT2Jqb1JRbzhjb1ZlZEZPT3BOYVpVVG5ockFRWk15c3BhcGdPV01XM1BUT0xVLVR3dXV0Y1QtVFg4cGlRMzNpU3liY25B?oc=5",
+     "veiculo": "NCNews"
+    }
+   ],
+   "em_alta": [],
+   "rj": true,
+   "referencias_rj": [
+    "no Rio",
+    "do Rio"
+   ],
+   "area": "Meio ambiente e animais",
+   "outras_areas": [],
+   "palavras_da_area": [
+    "praia",
+    "praias"
+   ],
+   "sinais_de_problema": [
+    "fiscalização"
+   ],
+   "competencia_provavel": {
+    "tipo": "Concorrente",
+    "fundamento": "CF art. 24, VI e VIII e art. 225",
+    "alerta": "Licenciamento e fiscalização pelo Inea dependem do Executivo; normas gerais são federais."
+   },
+   "alerj_semelhantes": [],
+   "potencial": 6.5,
+   "faixa": "médio",
+   "metodo": "Triagem automática por palavras-chave; não substitui a análise da matriz da seção 8.",
+   "primeira_vez_em": "2026-12-13T09:09:06+00:00",
+   "visto_em": "2026-12-13T09:09:06+00:00"
   },
   {
    "id": "bad7f90ad96b",
@@ -2668,7 +2715,7 @@
    "faixa": "médio",
    "metodo": "Triagem automática por palavras-chave; não substitui a análise da matriz da seção 8.",
    "primeira_vez_em": "2026-12-12T11:13:15+00:00",
-   "visto_em": "2026-12-13T05:59:22+00:00"
+   "visto_em": "2026-12-13T09:09:06+00:00"
   },
   {
    "id": "8f62ca98d746",
@@ -2707,7 +2754,7 @@
    "faixa": "médio",
    "metodo": "Triagem automática por palavras-chave; não substitui a análise da matriz da seção 8.",
    "primeira_vez_em": "2026-12-12T02:37:35+00:00",
-   "visto_em": "2026-12-13T05:59:22+00:00"
+   "visto_em": "2026-12-13T09:09:06+00:00"
   },
   {
    "id": "bc1d8d31f261",
@@ -2755,7 +2802,7 @@
    "faixa": "médio",
    "metodo": "Triagem automática por palavras-chave; não substitui a análise da matriz da seção 8.",
    "primeira_vez_em": "2026-12-12T02:37:35+00:00",
-   "visto_em": "2026-12-13T05:59:22+00:00"
+   "visto_em": "2026-12-13T09:09:06+00:00"
   },
   {
    "id": "63cc58a89781",
@@ -2763,17 +2810,25 @@
    "link": "https://g1.globo.com/rj/rio-de-janeiro/noticia/2026/12/11/homem-e-morto-a-tiros-em-copacabana.ghtml",
    "veiculo": "G1 Rio",
    "resumo": "Homem é morto a tiros dentro de padaria em Copacabana Um homem de 45 anos foi morto a tiros dentro de uma padaria em Copacabana, na Zona Sul do Rio, na madrugada desta sexta-feira (11). A vítima foi identificada como Júlio Carlos de Souza Campos. O crime aconteceu em um estabelecimento localizado na esquina das ruas Belford Roxo e Ministro Viveiros de Castro. ✅Clique aqui para seguir o canal do g1",
-   "publicado_em": "2026-12-11T09:24:22+00:00",
+   "publicado_em": "2026-12-11T12:42:32+00:00",
    "veiculos": [
-    "G1 Rio"
+    "G1 Rio",
+    "UOL Notícias"
    ],
    "n_veiculos": 3,
-   "outras_materias": [],
+   "outras_materias": [
+    {
+     "titulo": "Homem é morto a tiros dentro de padaria em Copacabana, no Rio",
+     "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOYWpWZGlaQ3RFdXVqa1ptck9YYXRtcndwMWtzOW9ZVzFzWnJBOXNoMlE2TGR0Z1BwT2haMm9jcGN3NkZIbEd5RGY0UzcyZlU2QUVETVZaQnN1dURuQWVtdUZtbmJtUmU0YjV5b2FXV09rSTRjSXRSMHVJdFJobnBRdXY4WUI0Y1Z1dXcya3V4SDFtT3JVR0FISHdNUzhvS1U2?oc=5",
+     "veiculo": "UOL Notícias"
+    }
+   ],
    "em_alta": [],
    "rj": true,
    "referencias_rj": [
     "Belford Roxo",
     "Zona Sul",
+    "no Rio",
     "do Rio",
     "Copacabana"
    ],
@@ -2796,7 +2851,7 @@
    "faixa": "médio",
    "metodo": "Triagem automática por palavras-chave; não substitui a análise da matriz da seção 8.",
    "primeira_vez_em": "2026-12-11T10:56:15+00:00",
-   "visto_em": "2026-12-13T05:59:22+00:00"
+   "visto_em": "2026-12-13T09:09:06+00:00"
   },
   {
    "id": "467f9a588b81",
@@ -3073,14 +3128,14 @@
      "veiculo": "UOL Notícias"
     },
     {
-     "titulo": "Rio terá revista nos acesso às praias por 60 dias a partir deste domingo",
-     "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOS1BxNUhadUpSMVpNek5LSjI3THpxQlJvOUZaN3JrLVlKdVBlQThLS0lMZEJxc1ZnRVhTVk82dE00eDFFRlhTSnBnVTFyZDVQVGJFZ1Z3dmpRVkNod0NHV3hZU1JFT2xqRFMxTHdWcEpuTzZ1UndEUzM5MTBwdVVQVlFXaGJTREJVTnVmNTRSUjJJaGdvTXc4RjVId2ZlTjNaZzlTRE1zZ2Ywdw?oc=5",
-     "veiculo": "Metrópoles"
-    },
-    {
      "titulo": "Operação Tolerância Zero: praias do Rio terão controle de acesso e revistas a partir deste domingo (13)",
      "link": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxObi04VEJPcmp6Ykp1dlFqQlZoNmJxQ0lwd1VkbktrbUM3UUQ5SkhtX3FqY2ZfaXhHUFZoVjNzbHFSV1lsbjhuaWV1OFBXVDB1eXhITkpSWGo5RlBRYkhrdjEzOTY2VTlQU2RxS2U4UkYyaVdHU0VXS1R5NGlPeWhBcGNZdEo4aEJIbWRjUHJzTHlra2QzUHZKVkc4SkhyXzd2djUzVDMwRWZsT0Z4VFhjdmpzUEs3NUF5Nll4V3oyWGJ4MV83T0VQeGJmLTdJcjFhR3dlRm42V19NLVhlaWdPLWlTVzZaOTEzMmtGUHROeEVVSEwx0gGDAkFVX3lxTE9IQ3drLWVyWi13UXhscVNlWHpERV8yNTNNY3d0S3BRcEZESzFiNEh6bDFoU2RsUnA3cnBkdmN5QmRNTVdDVUFLdHU3eGhQQnBTRmdVWUs4ZXYzcmNmcVNuN25QQ0tiV1VsVHZQa3V4RUM3WlVNNkhUWi1FZ3JzaDFqZzB4S0dqSnpTRFQyQ0djUE1uWm1CNTZkSURxZjhManF3cGFWM1VaMnZsbjBDSHFic2syaEd2Zk1qdGhxV1N1YWs0VVo4VVNBNHpiYUJNTG16STQ5bDFlcXluQ19VTGVuTWVqbTZqVDBWdXJmWkRCaGtIb1ZESnBxMUJIVFNHdl9jUmM?oc=5",
      "veiculo": "CBN"
+    },
+    {
+     "titulo": "Rio terá revista nos acesso às praias por 60 dias a partir deste domingo",
+     "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOS1BxNUhadUpSMVpNek5LSjI3THpxQlJvOUZaN3JrLVlKdVBlQThLS0lMZEJxc1ZnRVhTVk82dE00eDFFRlhTSnBnVTFyZDVQVGJFZ1Z3dmpRVkNod0NHV3hZU1JFT2xqRFMxTHdWcEpuTzZ1UndEUzM5MTBwdVVQVlFXaGJTREJVTnVmNTRSUjJJaGdvTXc4RjVId2ZlTjNaZzlTRE1zZ2Ywdw?oc=5",
+     "veiculo": "Metrópoles"
     },
     {
      "titulo": "Praias do Rio terão revistas e controle de acesso a partir deste domingo (13)",
@@ -3109,7 +3164,7 @@
    "faixa": "médio",
    "metodo": "Triagem automática por palavras-chave; não substitui a análise da matriz da seção 8.",
    "primeira_vez_em": "2026-12-13T05:59:22+00:00",
-   "visto_em": "2026-12-13T05:59:22+00:00"
+   "visto_em": "2026-12-13T09:09:06+00:00"
   },
   {
    "id": "3ec88acd6c12",
@@ -3180,17 +3235,16 @@
   {
    "id": "b895afef7a82",
    "titulo": "REPASSE DOS R$ 250 MILHÕES DA ALERJ À SAÚDE DOS MUNICÍPIOS SERÁ REALIZADO ATÉ 16 DE DEZEMBRO",
-   "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNTTBEcEVUSWZ4d3EzU3owQUtxZlRTajZOMFhJWmlSaVI4NHROU1h3RmZpcjZ4bGpMQWsxNG1Tc2VxT3QxWWVrTUpnM2xYV0x1NXFjU3psWkNoRFo3TXRES3lselZTeXJjZHl1SVZ3ZWlZOVVHRkJWZTM4V0xSQVJBd2NxdTh6dHdLTXZuOHhma0RCSUZBSm9PM3ktZlFjYU43emZ5dFRHcmdmSWJBWXIxQWs1Mk5tVE1oWTNZdXNtZXJ3M0E?oc=5",
-   "veiculo": "O Gonçalense",
+   "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5keU5yd0FTNnlTVm9xU203dFhyX1MtdEdHd1Z6X3Npc1VYb2U0TlJkTm1YeGRGYnFyaU84azZBUGtJcUVwREtRVkY5MlhzVzBDWHBnUlk3RnIteTdvb0hkOVF3?oc=5",
+   "veiculo": "Alerj",
    "resumo": "",
-   "publicado_em": "2026-12-11T14:04:43+00:00",
+   "publicado_em": "2026-12-11T14:01:31+00:00",
    "veiculos": [
     "Agenda do Poder",
     "Alerj",
     "Entre-Rios Jornal",
-    "Folha do Leste",
     "Jornal A Voz da Serra",
-    "O Gonçalense"
+    "RioPress"
    ],
    "n_veiculos": 6,
    "outras_materias": [
@@ -3200,9 +3254,9 @@
      "veiculo": "Jornal A Voz da Serra"
     },
     {
-     "titulo": "REPASSE DOS R$ 250 MILHÕES DA ALERJ À SAÚDE DOS MUNICÍPIOS SERÁ REALIZADO ATÉ 16 DE DEZEMBRO",
-     "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5keU5yd0FTNnlTVm9xU203dFhyX1MtdEdHd1Z6X3Npc1VYb2U0TlJkTm1YeGRGYnFyaU84azZBUGtJcUVwREtRVkY5MlhzVzBDWHBnUlk3RnIteTdvb0hkOVF3?oc=5",
-     "veiculo": "Alerj"
+     "titulo": "Municípios do Rio receberão R$ 250 milhões da Alerj para a saúde até dia 16",
+     "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQU0pkQ1puUFkwTGp3VmE3QkF4ckYyNEpULVhsOTNvcTFHeGdUSV9kcEtlTjJhVnFEMVNSWHJDTkVFUGRqMDlqS3FQQXZCMUZkRzQ3T1NjSlpuVG5xR0U1SHFKVHExd0FZSGU3UEVsYnFKbll4dGcxQjVVZXNXVnNuNU1LNVYyLWhLak5YWERzU3BSWUUzX3U4T0Zob2h6eHZQNHF6aVRqRQ?oc=5",
+     "veiculo": "Agenda do Poder"
     },
     {
      "titulo": "Alerj repassará R$ 250 milhões para a saúde dos municípios até 16 de dezembro",
@@ -3210,22 +3264,17 @@
      "veiculo": "Entre-Rios Jornal"
     },
     {
-     "titulo": "Municípios do Rio receberão R$ 250 milhões da Alerj para a saúde até dia 16",
-     "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQU0pkQ1puUFkwTGp3VmE3QkF4ckYyNEpULVhsOTNvcTFHeGdUSV9kcEtlTjJhVnFEMVNSWHJDTkVFUGRqMDlqS3FQQXZCMUZkRzQ3T1NjSlpuVG5xR0U1SHFKVHExd0FZSGU3UEVsYnFKbll4dGcxQjVVZXNXVnNuNU1LNVYyLWhLak5YWERzU3BSWUUzX3U4T0Zob2h6eHZQNHF6aVRqRQ?oc=5",
-     "veiculo": "Agenda do Poder"
-    },
-    {
-     "titulo": "Alerj destina R$ 250 milhões à Saúde dos municípios do RJ",
-     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1lb1pzWUFWcjdtSkUtY2ZkOXNyaFJGWnJqU0M5ZnlIajJJamxKYWhLTDJ6SjJvblZ6WXlRQ3Vfa24xbmVwNzVTbnpHSkdwWmNCQ1pOR0oxT2RqaWFNNm13RnNPdHpoajdlUk1vT2FmVVRvN0xsaktIcERMUHc2ajQ?oc=5",
-     "veiculo": "Folha do Leste"
+     "titulo": "Alerj repassa R$ 250 milhões para a saúde de municípios, incluindo Maricá, até o dia 16",
+     "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOWEl1NjNxLThhZElVRENMUlVRQU9KUUJESnNiVHE0YzhZbUNJc0RXbm5ISVREQUpQQ201UDF1enlwT0VrMGVDMDFGaWlhYm0xN0pSUG8zTnBfeTY5eW1xMTY4d3dRN0lWUTdFS2oxemdmY3J4SVFCTFRjMmZpT3VZSnRheUU3ZGhrVlpwcUVaWVloTzR3ak5ZeXVvd1ZxMGxVVDNzUkl0VnNJemxodHc?oc=5",
+     "veiculo": "RioPress"
     }
    ],
    "em_alta": [],
    "rj": true,
    "referencias_rj": [
+    "Maricá",
     "Alerj",
-    "do Rio",
-    "RJ"
+    "do Rio"
    ],
    "area": "Saúde",
    "outras_areas": [],
@@ -3243,7 +3292,7 @@
    "faixa": "médio",
    "metodo": "Triagem automática por palavras-chave; não substitui a análise da matriz da seção 8.",
    "primeira_vez_em": "2026-12-11T02:45:20+00:00",
-   "visto_em": "2026-12-13T05:59:22+00:00"
+   "visto_em": "2026-12-13T09:09:06+00:00"
   },
   {
    "id": "96c271dc2783",
@@ -3287,7 +3336,7 @@
    "faixa": "médio",
    "metodo": "Triagem automática por palavras-chave; não substitui a análise da matriz da seção 8.",
    "primeira_vez_em": "2026-12-12T02:37:35+00:00",
-   "visto_em": "2026-12-13T05:59:22+00:00"
+   "visto_em": "2026-12-13T09:09:06+00:00"
   },
   {
    "id": "077ae6ddba06",
@@ -3471,7 +3520,7 @@
    "faixa": "médio",
    "metodo": "Triagem automática por palavras-chave; não substitui a análise da matriz da seção 8.",
    "primeira_vez_em": "2026-12-11T02:45:20+00:00",
-   "visto_em": "2026-12-13T05:59:22+00:00"
+   "visto_em": "2026-12-13T09:09:06+00:00"
   },
   {
    "id": "acf22e8bcc71",
@@ -3615,7 +3664,6 @@
    "publicado_em": "2026-12-12T17:55:46+00:00",
    "veiculos": [
     "CNN Brasil",
-    "G1",
     "G1 Rio"
    ],
    "n_veiculos": 3,
@@ -3624,11 +3672,6 @@
      "titulo": "RJ: Motorista é resgatado após ser feito refém por \"Gangue do Mounjaro\"",
      "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNUEYyWmxwbXRMWG92MURpVmJvTm1oMGhCRmtmMmhnMjJYV0dSSGdlRVNKajhpcVEwcGhYV3RaZkVKelpwZ0cxcmFhODhwVkRzaS1wTHFxMzBFT2RLNEJzdHhNczNjMUZXbkRmb2tXZ1BfVlZYNlJnQzRIWXp3b0xTNUROZVUtYkxra01DMkoyQ2x5Rmk3RVpnaXVvMkctazFTd3FQZWowdmVQY3ltbG1wY0p4RzNXUTQwZEE?oc=5",
      "veiculo": "CNN Brasil"
-    },
-    {
-     "titulo": "Polícia liberta motorista de aplicativo feito refém por suspeitos da 'Gangue do Mounjaro' após roubo a farmácia no Rio",
-     "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNY2lvSHlubnRvQzZoVTZrNkZHUDB5d2lLNkh4OWs2bXJFdUhYWmJFcXRpclRLWmpTX3F0NmduZ09ndE11cHNZMzMtX3lQSjdSSjJDUEJ3M1NkZlAzRFdOYUhDcVNsN0hZZ083MzJ1X3ZUTEdlQWJkM3Nlb1dSWFlzYWZsNHY1cVk4bGZCc2dIVDR3QzJGRXhCMjNMMDAzYno5N0JiRHhzMkxYeDQ5WU92dmpNbnRrYmg0MlFoMVpEZjZYdVFXLVA1b0xDdXgzZVJzdnY4aUhPb2cwSFdV0gHrAUFVX3lxTE4ySnNNWDh3UnhSTEZmRjFCYTlUeTVQaGROOUJvckwzaC1YOGk4V3hTRXdXQXFkNmhsZFpYYXpXWFhHMG5WclhPZldYVnpIVXhmNlQ1ekNsbm44b1VUdlluVTNZbFpxajZnLU5COHZXS3B1RVIyXzJLWVJKSnFjRHR1dGVDdms5RDJQSTdLOVRIYjRLTkc1RWI0M2ZDN0ppSmw0UzYyeWs1eERfUnpZejFRUEc2LTk1S0tiQzBxSDlmNlU0WWk2Wm9XR3RTczlWX0hWbnlQY0drci1mb093Wms0LVFybWlpY1E4V0E?oc=5",
-     "veiculo": "G1"
     }
    ],
    "em_alta": [],
@@ -3662,7 +3705,7 @@
    "faixa": "médio",
    "metodo": "Triagem automática por palavras-chave; não substitui a análise da matriz da seção 8.",
    "primeira_vez_em": "2026-12-13T01:20:04+00:00",
-   "visto_em": "2026-12-13T05:59:22+00:00"
+   "visto_em": "2026-12-13T09:09:06+00:00"
   },
   {
    "id": "d589c6fcb7e7",
@@ -3701,7 +3744,7 @@
    "faixa": "médio",
    "metodo": "Triagem automática por palavras-chave; não substitui a análise da matriz da seção 8.",
    "primeira_vez_em": "2026-12-13T01:20:04+00:00",
-   "visto_em": "2026-12-13T05:59:22+00:00"
+   "visto_em": "2026-12-13T09:09:06+00:00"
   },
   {
    "id": "075b109ae921",
@@ -3709,17 +3752,25 @@
    "link": "https://g1.globo.com/rj/rio-de-janeiro/noticia/2026/12/10/dois-suspeitos-de-integrar-a-gangue-do-ouro-sao-presos-em-sao-goncalo.ghtml",
    "veiculo": "G1 Rio",
    "resumo": "Polícia prende dois suspeitos da \"Gangue do Ouro\", especializada em roubo de joias Divulgação Dois suspeitos de integrar a \"Gangue do Ouro\" foram presos pela Polícia Civil nesta quinta-feira (10) em São Gonçalo, na Região Metropolitana do Rio. O grupo é especializado em roubo de joias e responsável por uma tentativa de latrocínio contra um idoso e por diversos outros roubos. Euclides Augusto Santa",
-   "publicado_em": "2026-12-10T18:52:54+00:00",
+   "publicado_em": "2026-12-11T12:27:30+00:00",
    "veiculos": [
-    "G1 Rio"
+    "G1 Rio",
+    "R7"
    ],
    "n_veiculos": 3,
-   "outras_materias": [],
+   "outras_materias": [
+    {
+     "titulo": "Dois suspeitos de integrar 'gangue do ouro' são presos em São Gonçalo (RJ)",
+     "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOVWhiX1pOTm5kcm43LWRyNDd3QUs1X0lXcTRCSVlDRkFtZ2x1aGtuRnQwcjF0YXlvaks3S0ZEcnFwbUpIaEFaellwU1FleWdzeXMyTXpHSXUzZEoxREd2Tm8zd2dlRU5tT1ZZWEJVOF9wWDJvbk5zeUE5SENBckRPZm5WNmRJOVhTbHJLSnlZX0IzYUg2T2FMdnRWRUxwQmYxWkVEOGtyQndZVjJSdGpSMXlkRzJoYkliRnVaMWlvcWRYdWtYM1JBNVpZLXpjams?oc=5",
+     "veiculo": "R7"
+    }
+   ],
    "em_alta": [],
    "rj": true,
    "referencias_rj": [
     "São Gonçalo",
-    "do Rio"
+    "do Rio",
+    "RJ"
    ],
    "area": "Segurança pública",
    "outras_areas": [
@@ -3742,7 +3793,7 @@
    "faixa": "médio",
    "metodo": "Triagem automática por palavras-chave; não substitui a análise da matriz da seção 8.",
    "primeira_vez_em": "2026-12-11T02:45:20+00:00",
-   "visto_em": "2026-12-13T05:59:22+00:00"
+   "visto_em": "2026-12-13T09:09:06+00:00"
   },
   {
    "id": "004cfb3feeb6",
@@ -3856,11 +3907,6 @@
      "titulo": "Câmara do Rio aprova projeto que prevê circuito para preservar a memória do povo tupinambá",
      "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxQV0xvaFdfWGVENDhZNTczNmpzWWV5N3ZoWUdBYWhBUDlGOHMtQjFfOUkyX1YtbmowVkxZOWhkZ0cwQ29aZ0hRVk1Eci0yX0EwOGN3ZXgwTDU3U0lFWk9na2FrZ2JIU2ZWcTBzMzIxX1BmMXlrT05ZcVFoXzZjTW1fNGtycmQzYlg1NndTZHlUd0JzY2VDeU9DRlI3UDNWM2ltUFhGZEJpbmVWY2NoWDBnOVRWcWZBMmJud2RlQW40aHY0VGk2VV8xX2RWN0hJenBqOVViZTJHdlc4ZE8ycVFXOWlNTnhuRnhoMlHSAfgBQVVfeXFMT1VkS3NsZVpTcVd4bFlpWTRzbHRBZy1XdjRvS2h5eDYtNGJiSWhfQVNjd2VOQy1wcHQ0QXlLZ3ppc3RheVM3cDZ3dVpyUlhvMUhNenVpanZrQVhlejB5eTYtQXRha2tyenVKUWlueVVReE9HQ3ZnUFM3M3dvLVBkNTY5OUFSYnE2N29QeF9qbEl3cVVoeTFLclVrdXd6UnlRMk95cUlDd2lFajJiWEt2UEVoRDhCR0pMXzBiQTJHLTF5VUNCcDVwUDdqaFRnSmZVeUs2anFHXzVhWElaR0tvd3NkdTVEVk5BbkxvdWRUTWphNjJsZHIyNHQ?oc=5",
      "veiculo": "G1"
-    },
-    {
-     "titulo": "Câmara do Rio aprova projeto que prevê circuito para preservar a memória do povo tupinambá",
-     "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxQV0xvaFdfWGVENDhZNTczNmpzWWV5N3ZoWUdBYWhBUDlGOHMtQjFfOUkyX1YtbmowVkxZOWhkZ0cwQ29aZ0hRVk1Eci0yX0EwOGN3ZXgwTDU3U0lFWk9na2FrZ2JIU2ZWcTBzMzIxX1BmMXlrT05ZcVFoXzZjTW1fNGtycmQzYlg1NndTZHlUd0JzY2VDeU9DRlI3UDNWM2ltUFhGZEJpbmVWY2NoWDBnOVRWcWZBMmJud2RlQW40aHY0VGk2VV8xX2RWN0hJenBqOVViZTJHdlc4ZE8ycVFXOWlNTnhuRnhoMlHSAfgBQVVfeXFMT1VkS3NsZVpTcVd4bFlpWTRzbHRBZy1XdjRvS2h5eDYtNGJiSWhfQVNjd2VOQy1wcHQ0QXlLZ3ppc3RheVM3cDZ3dVpyUlhvMUhNenVpanZrQVhlejB5eTYtQXRha2tyenVKUWlueVVReE9HQ3ZnUFM3M3dvLVBkNTY5OUFSYnE2N29QeF9qbEl3cVVoeTFLclVrdXd6UnlRMk95cUlDd2lFajJiWEt2UEVoRDhCR0pMXzBiQTJHLTF5VUNCcDVwUDdqaFRnSmZVeUs2anFHXzVhWElaR0tvd3NkdTVEVk5BbkxvdWRUTWphNjJsZHIyNHQ?oc=5",
-     "veiculo": "G1"
     }
    ],
    "em_alta": [],
@@ -3888,7 +3934,7 @@
    "faixa": "médio",
    "metodo": "Triagem automática por palavras-chave; não substitui a análise da matriz da seção 8.",
    "primeira_vez_em": "2026-12-12T11:13:15+00:00",
-   "visto_em": "2026-12-13T05:59:22+00:00"
+   "visto_em": "2026-12-13T09:09:06+00:00"
   },
   {
    "id": "ec90ae66e0e3",
@@ -3906,6 +3952,11 @@
     {
      "titulo": "Homem é esfaqueado por segurança em supermercado de São Gonçalo",
      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOZ0pHdUE3Nk1FWUdNNll1UUl5QjRIeklabjZpY1AxejFTeVAta3VFWHdZT1d4LXBnQnN4Y1FuTXVXOG9wRDRYSExLTE9VY1FvRy15RDVJeV80T2dsSk5FM3hKSXlockZCWXVZMVVpNkxPY3IwUnduXzlRQlJJVy0wcXcwUW9fNjZPTl93akdWRGp1WUlzWHF1bk1ydXlaZ1phQzB5M0t6Y1E5WFp50gG7AUFVX3lxTFBEaTlpTWFzUFRtRVFrZkd1SXBxZHM4U0NoOWVrYUNOM3ZuaWEyQlhMdDgycGxBUXQwaWNqMktmVkFFRUN4dHNXcHhQUkJRbnBOSjVYWlZBQkhNenNPa1VXZEFzYjlvWWVZcTNRcDNQc3JncG8ydzdoVkg4eDROR1R4MWZub1Q5R2xHc2dleFUxcko4dk1Ja3IybTNmczU4Xzk4QTJ1M3NacXhudHRtakFidUt2TEU5MEw1Vkk?oc=5",
+     "veiculo": "G1"
+    },
+    {
+     "titulo": "Homem é esfaqueado por segurança em supermercado de São Gonçalo",
+     "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPNy1idjhfUXVoWDQtdGI3M3JzaFRtX0FROXVUZkw2UW1tbVc2RndSUUFad2NUeWZjUGxMTVJoNklHakQzZHJhZUNNdmZKWjROZjY1RWdEOVlRYVZZTVdGTXVMS0EzVVZjN1lUOHBsdlZ6S25kR3QtaHZOc0hsTnJvUDNjNGVyMU1xaVFMaThYQXVIMmk2Vi1iM2gySmI3ekVzcTgtOHI2bm00UHNHY0Vkb3MtYjFLRFpOak94VUpIX1lJNnl6bnfSAdQBQVVfeXFMTlJxSW5vYlJBZ09pTFo5SE9BSEpkWGUwQ29tZWhoczV5d05RUlBqZGYzNnE2V3RhOGkzdXFYTlJ1a2pRUjVQTERVT1ZzdWtSZHp1SUhWYnZvWWE2VkFwWTNlOFI4UEZ4dngzWXVJWWVqcnVXRHlDengxeWQ3NTVxM2V0STZ6QWptSjN6MnBVSGZlcDZuZ1NPaGJUOE5xcTZZRlVHeWQ3V2FBeS0tTGJ5cTE4aVJCVWtoQ3JuWWMxQjJOOEpVa2hsUGxjY0VsV2dkdXc0Sko?oc=5",
      "veiculo": "G1"
     }
    ],
@@ -3934,7 +3985,7 @@
    "faixa": "médio",
    "metodo": "Triagem automática por palavras-chave; não substitui a análise da matriz da seção 8.",
    "primeira_vez_em": "2026-12-12T02:37:35+00:00",
-   "visto_em": "2026-12-13T05:59:22+00:00"
+   "visto_em": "2026-12-13T09:09:06+00:00"
   },
   {
    "id": "8d7bb0e925da",
@@ -3974,7 +4025,7 @@
    "faixa": "médio",
    "metodo": "Triagem automática por palavras-chave; não substitui a análise da matriz da seção 8.",
    "primeira_vez_em": "2026-12-11T02:45:20+00:00",
-   "visto_em": "2026-12-13T05:59:22+00:00"
+   "visto_em": "2026-12-13T09:09:06+00:00"
   },
   {
    "id": "6fedc3e6a84e",
@@ -4376,7 +4427,7 @@
    "faixa": "médio",
    "metodo": "Triagem automática por palavras-chave; não substitui a análise da matriz da seção 8.",
    "primeira_vez_em": "2026-12-13T01:20:04+00:00",
-   "visto_em": "2026-12-13T05:59:22+00:00"
+   "visto_em": "2026-12-13T09:09:06+00:00"
   },
   {
    "id": "fab0b979e0d2",
@@ -4431,7 +4482,7 @@
    "faixa": "médio",
    "metodo": "Triagem automática por palavras-chave; não substitui a análise da matriz da seção 8.",
    "primeira_vez_em": "2026-12-13T01:20:04+00:00",
-   "visto_em": "2026-12-13T05:59:22+00:00"
+   "visto_em": "2026-12-13T09:09:06+00:00"
   },
   {
    "id": "3ca41c8d0164",
@@ -4472,7 +4523,7 @@
    "faixa": "médio",
    "metodo": "Triagem automática por palavras-chave; não substitui a análise da matriz da seção 8.",
    "primeira_vez_em": "2026-12-13T01:20:04+00:00",
-   "visto_em": "2026-12-13T05:59:22+00:00"
+   "visto_em": "2026-12-13T09:09:06+00:00"
   },
   {
    "id": "c491d733e97b",
@@ -4590,50 +4641,27 @@
    "resumo": "",
    "publicado_em": "2026-12-10T21:00:48+00:00",
    "veiculos": [
-    "Diário do Rio",
-    "Fato Paulista",
     "Jornal Digital da Região Oeste"
    ],
    "n_veiculos": 3,
-   "outras_materias": [
-    {
-     "titulo": "Alerj aprova projeto para combater Roubo de cabos e fios metálicos no Rio de Janeiro",
-     "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQUDNKaGNLRElCZkJucWhFNWJTLXFPemhaZUV5b19JVXloZzN4TEhOZzk1WjdlODA5MDdMNGhmYnFld2hnRU1wcGRjT2J0WGUyN3lwQzNHNEhOLUh3Skc4ejlKRmp4UjdiMEdpME04ay1Pdnp6eEc3Q2ZpZ25KSGhaWFVsMA?oc=5",
-     "veiculo": "Fato Paulista"
-    },
-    {
-     "titulo": "Alerj aprova fiscalização mais rigorosa de ferros-velhos para combater roubo de cabos no RJ",
-     "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQQmJqa1pZYVNuN2h5TFQ3TUZnZUM0QlZ3TjB3TmZJQzRIa2w5UWpyeVE1SllrLXNCQkJ4R0xxMHNpNFZlTzRMLVZ3MXlfQWJKR2NzWHp1M1dZV21qUnpJQUZVbF9SZXZoYlNuMl9nbjJqSmxTdU4tWElfRmJ3SjkxdFhFa0cybXJ1cnZPV1VmMDRvSUtjQWxlWHQ0RDk4eExEOFJqY2QyWWVESWlTb1JKWVRmbVQyN3NNVDJxQUI1aFAtWXVQbERiWWswTlZqbU5uZWdrajVxZw?oc=5",
-     "veiculo": "Diário do Rio"
-    }
-   ],
+   "outras_materias": [],
    "em_alta": [],
    "rj": true,
    "referencias_rj": [
-    "Rio de Janeiro",
     "Alerj",
-    "no Rio",
-    "RJ"
+    "no Rio"
    ],
-   "area": "Segurança pública",
+   "area": null,
    "outras_areas": [],
-   "palavras_da_area": [
-    "roubo"
-   ],
-   "sinais_de_problema": [
-    "fiscalização"
-   ],
-   "competencia_provavel": {
-    "tipo": "Estadual (atuação) com limites",
-    "fundamento": "CF art. 144, §§ 5º e 6º (polícias subordinadas ao Governador) e art. 24, XVI",
-    "alerta": "Crimes e penas são da União (CF art. 22, I). Organização das polícias e da Seap é de iniciativa do Governador."
-   },
+   "palavras_da_area": [],
+   "sinais_de_problema": [],
+   "competencia_provavel": null,
    "alerj_semelhantes": [],
    "potencial": 6.0,
    "faixa": "médio",
    "metodo": "Triagem automática por palavras-chave; não substitui a análise da matriz da seção 8.",
    "primeira_vez_em": "2026-12-11T07:39:27+00:00",
-   "visto_em": "2026-12-13T05:59:22+00:00"
+   "visto_em": "2026-12-13T09:09:06+00:00"
   },
   {
    "id": "7a32bf762f04",
@@ -4984,12 +5012,11 @@
    "link": "https://g1.globo.com/rj/rio-de-janeiro/noticia/2026/12/12/bombeiros-fazem-buscas-por-homem-que-desapareceu-no-mar-em-copacabana.ghtml",
    "veiculo": "G1 Rio",
    "resumo": "\"Rei e Rainha do Mar\" em Copacabana: Confira tudo sobre o circuito O Corpo de Bombeiros faz buscas, neste sábado (12), por um socorrista que desapareceu no mar enquanto trabalhava na segurança dos atletas da competição Rei e Rainha do Mar, na Praia de Copacabana, na Zona Sul do Rio. As informações são do ge. Por causa do incidente, a última prova do dia, o Super 3, foi adiada para domingo (13). A ",
-   "publicado_em": "2026-12-12T18:12:19+00:00",
+   "publicado_em": "2026-12-12T15:40:36+00:00",
    "veiculos": [
     "G1",
     "G1 Rio",
-    "O GLOBO",
-    "R7"
+    "O GLOBO"
    ],
    "n_veiculos": 4,
    "outras_materias": [
@@ -5002,18 +5029,12 @@
      "titulo": "Bombeiros fazem buscas por socorrista que desapareceu no mar durante competição em Copacabana",
      "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOdFEyQjQ1VHNIMUs2bEREb1QtVGZfYmpHQlpQRVB2cnlLZXhmdVRVYUFfeEZjYmFLbzB0VV81UldpWlMwbExyVGNFQ05mQ2NOSF9MLWhhN21wZWVpbU5KV1RqcE4xOWpUaGxGSGVDWUI4cFJsWndkQndVNzZaem5aMFFjUDRrVTBDZ3RJd0RTVFdVVjVqYnZGYV9YYmF5a3dzaDFmODRvUzF3ZVhQMDRhRmp0WFNOV1FCNk9DR2N1TXVCNXFmZ0lqeXBNdlBVUdIB3AFBVV95cUxOUEJ0TFFDZ0FGamNEdHNkWDFPS3l1ZmsxdzBSNl9mU3hMTkZCalM3ejh5ZE9OZzRpN0tZR09ydHVJWnlCdHBYMl95MW1zcWVmcEMxMzN5ZXlNWkM4Szd1V3FYTjVXVXlpbzFaOXV5cTFXZ3AxcDdRQzlWYzU3cW5uMDJrUWYtU0VWM2dMTldjM1hwdXFZbDl3SnBYc0ZOV3EtR1d0SjlDaXFEck1OR3I2S3oxVmtlLUJZRXc5M01ySEJhUW1mb0pBYVo0S1Jxay02N1F0VWR2Qm9JbTNU?oc=5",
      "veiculo": "G1"
-    },
-    {
-     "titulo": "Socorrista desaparece no mar durante competição na Praia de Copacabana, no Rio",
-     "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOdEhGekUwcE45bGZTcXlsamZkV3RmcEM4YVhLLTQyX1J5dENEMDVJc2hDNkdBUmdseUdOVk9ydGlMbXItaTdORVFza3JfZkhhRUdPU1FDRkJJRjAwOU5WdUhwZFJJQUU1a25iRzRVczJaQmpWY0dfa3VBckM1VjJRdS1FUXhFYTNuYzVoSjFxNnM5dFViUWhYRmJZREZVMF9GcF9uZ1JJcFZ4OE9PLWYwSGlmUFhaeFdNaTgyLVN5V2d6cmFs?oc=5",
-     "veiculo": "R7"
     }
    ],
    "em_alta": [],
    "rj": true,
    "referencias_rj": [
     "Zona Sul",
-    "no Rio",
     "do Rio",
     "Copacabana"
    ],
@@ -5033,7 +5054,7 @@
    "faixa": "médio",
    "metodo": "Triagem automática por palavras-chave; não substitui a análise da matriz da seção 8.",
    "primeira_vez_em": "2026-12-13T01:20:04+00:00",
-   "visto_em": "2026-12-13T05:59:22+00:00"
+   "visto_em": "2026-12-13T09:09:06+00:00"
   },
   {
    "id": "277703c46b33",
@@ -5045,7 +5066,8 @@
    "veiculos": [
     "Correio da Lavoura",
     "Site da Baixada",
-    "TV Prefeito"
+    "TV Prefeito",
+    "ZM Notícias"
    ],
    "n_veiculos": 4,
    "outras_materias": [
@@ -5058,6 +5080,11 @@
      "titulo": "Nova Iguaçu inaugura primeira unidade presencial da Escola do Trabalhador do estado do Rio de Janeiro",
      "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNY1VqVTBQRjRHY3ZqQ2U2TGdnOW5wQnJpdFBYNHZSRmxvTFllbmEzQmtEV2c2akpxeEIyV2dwcFBxOTB3MmhmcXktc1Q1dEZmN1VUaWtUeThxNFhHLTRuZGRBd1AydUNsU2UwWXdmLWNQeS1KalhXam81YXY1T2Y1U0VTcjU5aUJRUk5rTmJYUmNITTgycTBtOG55RkFXb0tBNjVkUGFyM0lFSHdob3RBTk1YT1h6MllvbS02OFVNbDF1aTA?oc=5",
      "veiculo": "TV Prefeito"
+    },
+    {
+     "titulo": "Nova Iguaçu ganha primeira unidade presencial da Escola do Trabalhador 4.0 no Rio de Janeiro",
+     "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNRlBqOXNieTY4bGE2eDhKcU9nSmtSU2dNRUZsR0dFYkJMdERzVm5feXUxUlhsdXhBVVJBS3FGSEUySk9WWUo0Q3pNZ1l0UFh3TkZ3aEpiRFI4WmliQ1lrY3k1enFid2JIWGlZLUFFRXoxOS02QUNpOWJRRFBWN0NsZWxOTm1JMVBtbjJ2YzNnZlVuaU5NQzYxUTZwOWFxUERPSTYyS05pdHYyYVNnQnd4Qk5GekV0VEdsYmUzejdmU3I?oc=5",
+     "veiculo": "ZM Notícias"
     }
    ],
    "em_alta": [],
@@ -5066,6 +5093,7 @@
     "Rio de Janeiro",
     "Nova Iguaçu",
     "estado do Rio",
+    "no Rio",
     "do Rio"
    ],
    "area": "Educação",
@@ -5084,7 +5112,7 @@
    "faixa": "médio",
    "metodo": "Triagem automática por palavras-chave; não substitui a análise da matriz da seção 8.",
    "primeira_vez_em": "2026-12-13T01:20:04+00:00",
-   "visto_em": "2026-12-13T05:59:22+00:00"
+   "visto_em": "2026-12-13T09:09:06+00:00"
   },
   {
    "id": "b2d3f6b0a10a",
@@ -5178,67 +5206,7 @@
    "faixa": "médio",
    "metodo": "Triagem automática por palavras-chave; não substitui a análise da matriz da seção 8.",
    "primeira_vez_em": "2026-12-11T10:56:15+00:00",
-   "visto_em": "2026-12-13T05:59:22+00:00"
-  },
-  {
-   "id": "6f76e7813a13",
-   "titulo": "Alerj vota nesta quinta-feira projeto que aumenta de R$ 21 mil para R$ 36 mil o salário do governador",
-   "link": "https://news.google.com/rss/articles/CBMijwJBVV95cUxNOTR2MlVtcG9hMlFZTUwzU3dleHFjamZyaTdpaTYtRVZ0LUtaeVZCUUY3dlFmYXVuNTdmemxpdHdiaHVWMXlqQW5FZ3NNOUNXVnRRZFE5aVJSSUlJZmdRZGxXWTFoU25HQWlndDJZX0ZNUmhzQUJTczA3Y1Z3U1VsbFNyUWpaNDdFRUZ1MHNIXzZMbVIyZFkwSUc3NmFpcmNCZTA3Z2NyeHNDVTFhUTMwencwUTJZVFo5QWNNdS1SY1BFUWhTSERxY3BHN2dfYjQxQzJnRDVLNlBIN2Q4SnV3c29fc051RUV4NmdQRXJZTkRQY1JaVlpTVVk0STFqWDhrYWFGMDl1aVB3OW5VWGxR0gGeAkFVX3lxTE1QZEU1ZlhPeDA5cEdWb0VoWG5PXzFtT0s1VzBUeEs3UVVJU1dlUDVZNEdFSjNkTFFlbW1ncnBnWDZCS1RncnhIdlZ0LU40eW1DMnozOGNoYXkwaTZ2Ml82WHJoM0xRTGozUjJYTlB2MUV1UDR5Znh2YkdwVkkyX0F0eF9seFc2ckd5em5WMVMzNjhZN2g0VWROVXVFajNad0ZzdkFOQlBXNnFFN0pja19xXy1Xc0Rka1RIck5DOTVQcmZTWHZLbWpmbXNadUEyd1VSQ0VqakVxd2JpY1RpeHI1MVRqclNUSUhwYU5peTNGdTM4SlBzV1VTS1lIcU1JdDNUbDdKaHMxWlMyS2FROU5tWWdOLUFmZUNZNkMxa3c?oc=5",
-   "veiculo": "O GLOBO",
-   "resumo": "",
-   "publicado_em": "2026-12-10T22:40:23+00:00",
-   "veiculos": [
-    "CartaCapital",
-    "G1",
-    "O GLOBO",
-    "www.correiodamanha.com.br"
-   ],
-   "n_veiculos": 4,
-   "outras_materias": [
-    {
-     "titulo": "Projeto que aumenta salário de governador recebe 17 emendas na Alerj",
-     "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPQk1hNHUxS0NjZ01JUjQ2VHlSZElQTDlhNU81OVk4aElBaTdXNUM0bnNqYXRZTHZSeVFTUU5qZUNBN2JJc05vckRDZExGRDRIWkpLRU9ncGwxcjh2M3ltSVVtaE42WU53bWFhWUNGR3lBNHFzZHRjMmtwVko5Vm5KM2pwekEzQm55ZDVTUTVmRGRjMWduS01EQk0yOGxDZDNnUE40S2tYN3RURkpxeHdHVk81WktIQnZmUEtVX0VTaUNaZTNsdUFzSlZwaDhSTTl1Q3M4dFlTVy0zSm_SAdsBQVVfeXFMT0JNYTR1MUtDY2dNSVI0NlR5UmRJUEw5YTVPNTlZOGhJQWk3VzVDNG5zamF0WUx2UnlRU1FOamVDQTdiSXNOb3JEQ2RMRkQ0SFpKS0VPZ3BsMXI4djN5bUlVbWhONllOd21hYVlDRkd5QTRxc2R0YzJrcFZKOVZuSjNqcHpBM0JueWQ1U1E1ZkRkYzFnbktNREJNMjhsQ2QzZ1BONEtrWDd0VEZKcXh3R1ZPNVpLSEJ2ZlBLVV9FU2lDWmUzbHVBc0pWcGg4Uk05dUNzOHRZU1ctM0pv?oc=5",
-     "veiculo": "G1"
-    },
-    {
-     "titulo": "Alerj adia votação de projeto que aumenta em R$ 15 mil o salário do governador",
-     "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNVDNfUUQ5emdxVVpBb2NYS08ySTRjZEpjRGxxcWtTUDY5dWZwbmlabVphYllqOGFWWHk5eTZkT1hEaXJYZ2tBTGZGZ3ZITlJzeDNLdE9mNkZPU21VeDJCTFdOS3ROOXhzc2taSmFpOUhqTkhQSlJQc1lGa3dMUHF3b2ppNDV3NEdPUXhWeHNRU0k4VFpNdFdjWkJyVXZkUnFsY3MzZkdoaEJ6Qm9YekdsZ01nU2NubGZlV1pN?oc=5",
-     "veiculo": "CartaCapital"
-    },
-    {
-     "titulo": "Alerj adia votação de reajuste de 65% no salário do governador do Rio",
-     "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQcWdjTEx1UjAybVd0aHRwazhtZDE3SENid3VxYWlRRks1QXQ5eEh1MVFBQjRFU2ZpSGpzYlpNN2JtNkZzQWJYd3NjYnBKRGZLTGdBVTBXcjl6MlNzN1dROE9mODItQW10THp6QUF3RTU5MExKTWNoSnZkOXg2RnFKa29GQjlqOXhobEZVdlkyTTNPZGNRa3NTaEtOeHFEellYLWNhWl9mV3FuLTVMcmtIZFFXMVJHbDQ2YzE2TFdPR2xrYklCeFE2WHZKQmlNRUt6YUE?oc=5",
-     "veiculo": "www.correiodamanha.com.br"
-    },
-    {
-     "titulo": "Alerj vota nesta quinta-feira projeto que aumenta de R$ 21 mil para R$ 36 mil o salário do governador",
-     "link": "https://news.google.com/rss/articles/CBMingJBVV95cUxNUGRFNWZYT3gwOXBHVm9FaFhuT18xbU9LNVcwVHhLN1FVSVNXZVA1WTRHRUozZExRZW1tZ3JwZ1g2QktUZ3J4SHZWdC1ONHltQzJ6MzhjaGF5MGk2djJfNlhyaDNMUUxqM1IyWE5QdjFFdVA0eWZ4dmJHcFZJMl9BdHhfbHhXNnJHeXpuVjFTMzY4WTdoNFVkTlV1RWozWndGc3ZBTkJQVzZxRTdKY2tfcV8tV3NEZGtUSHJOQzk1UHJmU1h2S21qZm1zWnVBMndVUkNFampFcXdiaWNUaXhyNTFUanJTVElIcGFOaXkzRnUzOEpQc1dVU0tZSHFNSXQzVGw3SmhzMVpTMkthUTlObVlnTi1BZmVDWTZDMWt30gGeAkFVX3lxTE1QZEU1ZlhPeDA5cEdWb0VoWG5PXzFtT0s1VzBUeEs3UVVJU1dlUDVZNEdFSjNkTFFlbW1ncnBnWDZCS1RncnhIdlZ0LU40eW1DMnozOGNoYXkwaTZ2Ml82WHJoM0xRTGozUjJYTlB2MUV1UDR5Znh2YkdwVkkyX0F0eF9seFc2ckd5em5WMVMzNjhZN2g0VWROVXVFajNad0ZzdkFOQlBXNnFFN0pja19xXy1Xc0Rka1RIck5DOTVQcmZTWHZLbWpmbXNadUEyd1VSQ0VqakVxd2JpY1RpeHI1MVRqclNUSUhwYU5peTNGdTM4SlBzV1VTS1lIcU1JdDNUbDdKaHMxWlMyS2FROU5tWWdOLUFmZUNZNkMxa3c?oc=5",
-     "veiculo": "O GLOBO"
-    }
-   ],
-   "em_alta": [],
-   "rj": true,
-   "referencias_rj": [
-    "Alerj",
-    "do Rio"
-   ],
-   "area": "Emprego e renda",
-   "outras_areas": [],
-   "palavras_da_area": [
-    "salário"
-   ],
-   "sinais_de_problema": [],
-   "competencia_provavel": {
-    "tipo": "Misto",
-    "fundamento": "Direito do trabalho é da União (CF art. 22, I); o piso regional estadual é autorizado pela LC federal 103/2000",
-    "alerta": "Relação de emprego não pode ser regulada por lei estadual; cabem fomento, qualificação e crédito."
-   },
-   "alerj_semelhantes": [],
-   "potencial": 5.8,
-   "faixa": "médio",
-   "metodo": "Triagem automática por palavras-chave; não substitui a análise da matriz da seção 8.",
-   "primeira_vez_em": "2026-12-12T02:37:35+00:00",
-   "visto_em": "2026-12-13T05:59:22+00:00"
+   "visto_em": "2026-12-13T09:09:06+00:00"
   },
   {
    "id": "00006c77f474",
@@ -5281,6 +5249,66 @@
    "metodo": "Triagem automática por palavras-chave; não substitui a análise da matriz da seção 8.",
    "primeira_vez_em": "2026-12-11T02:45:20+00:00",
    "visto_em": "2026-12-11T10:56:15+00:00"
+  },
+  {
+   "id": "6f76e7813a13",
+   "titulo": "Alerj vota nesta quinta-feira projeto que aumenta de R$ 21 mil para R$ 36 mil o salário do governador",
+   "link": "https://news.google.com/rss/articles/CBMijwJBVV95cUxNOTR2MlVtcG9hMlFZTUwzU3dleHFjamZyaTdpaTYtRVZ0LUtaeVZCUUY3dlFmYXVuNTdmemxpdHdiaHVWMXlqQW5FZ3NNOUNXVnRRZFE5aVJSSUlJZmdRZGxXWTFoU25HQWlndDJZX0ZNUmhzQUJTczA3Y1Z3U1VsbFNyUWpaNDdFRUZ1MHNIXzZMbVIyZFkwSUc3NmFpcmNCZTA3Z2NyeHNDVTFhUTMwencwUTJZVFo5QWNNdS1SY1BFUWhTSERxY3BHN2dfYjQxQzJnRDVLNlBIN2Q4SnV3c29fc051RUV4NmdQRXJZTkRQY1JaVlpTVVk0STFqWDhrYWFGMDl1aVB3OW5VWGxR0gGeAkFVX3lxTE1QZEU1ZlhPeDA5cEdWb0VoWG5PXzFtT0s1VzBUeEs3UVVJU1dlUDVZNEdFSjNkTFFlbW1ncnBnWDZCS1RncnhIdlZ0LU40eW1DMnozOGNoYXkwaTZ2Ml82WHJoM0xRTGozUjJYTlB2MUV1UDR5Znh2YkdwVkkyX0F0eF9seFc2ckd5em5WMVMzNjhZN2g0VWROVXVFajNad0ZzdkFOQlBXNnFFN0pja19xXy1Xc0Rka1RIck5DOTVQcmZTWHZLbWpmbXNadUEyd1VSQ0VqakVxd2JpY1RpeHI1MVRqclNUSUhwYU5peTNGdTM4SlBzV1VTS1lIcU1JdDNUbDdKaHMxWlMyS2FROU5tWWdOLUFmZUNZNkMxa3c?oc=5",
+   "veiculo": "O GLOBO",
+   "resumo": "",
+   "publicado_em": "2026-12-10T19:18:00+00:00",
+   "veiculos": [
+    "CNN Brasil",
+    "CartaCapital",
+    "O Dia",
+    "O GLOBO"
+   ],
+   "n_veiculos": 4,
+   "outras_materias": [
+    {
+     "titulo": "Alerj adia votação de projeto que aumenta em R$ 15 mil o salário do governador",
+     "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNVDNfUUQ5emdxVVpBb2NYS08ySTRjZEpjRGxxcWtTUDY5dWZwbmlabVphYllqOGFWWHk5eTZkT1hEaXJYZ2tBTGZGZ3ZITlJzeDNLdE9mNkZPU21VeDJCTFdOS3ROOXhzc2taSmFpOUhqTkhQSlJQc1lGa3dMUHF3b2ppNDV3NEdPUXhWeHNRU0k4VFpNdFdjWkJyVXZkUnFsY3MzZkdoaEJ6Qm9YekdsZ01nU2NubGZlV1pN?oc=5",
+     "veiculo": "CartaCapital"
+    },
+    {
+     "titulo": "Alerj adia votação de projeto que reajusta salário do governador",
+     "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQOG9OT0U0Y3hSeGZGNmZZVVdHLVJWZ1lsR19ZM0E2RGRWZUVXcE40RDhSX2wxblByN0N5NFkxYl9pWTdodi1fanZCeEYxZjU2YjZVZFFmVHdfSWtVLXEtdHhWR0NsNF9KZ2Q0SGxWdzRucjVGbXloVmZBMEpaQThSN0EyWjRzNHJtd2dJbDY3WUFmNHp3QzRCbXAtU2w1aC1uOWdVV2l3?oc=5",
+     "veiculo": "CNN Brasil"
+    },
+    {
+     "titulo": "Alerj adia votação para aumentar salário do governador do RJ",
+     "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPb1FoQ1RwUkd2amgwcW91bGtYUDZSU3loWV8yWnN1RkVtSzA0QnE3Rm9YekFIQ1ZDRTRoTEZEOFloczl5MXlQRkdyUVN6OTh2LVJGWXNWV0dxbmktdHZvVVNpOWhBTE5wMFRLblg2OTQ1d2hrQl9QbS1ydmNJdzVOMDAzbmxfeGEwTG5abUtEV3FNXy1RLUFsbG9oZFkyRE11aUQzWkZ1dW0xUHFINWkzeUNKeHo3SmdXY1Zj0gHAAUFVX3lxTE9qRlRibFU4V2I4RVlrYUhQNUstVk85Nmc3Q1BlNG9RRVJqUUxCRTRkSndndHNJZlhCaUZTaUhDOVUtX0ZGVXV2RTFMRnF6STROeTV0NHJyZEVncGtydUZRTlJpelF4X0duSGpTZGw0clBGNDRUMGtIa0RUNDU2TGJTd2d0SmxPMm5IYVFhOGtDYnVQNE9Kdl9lQy1waXhRLXNMNDlQY0E4Q19ObE9NSVlFczN0QVZDbVFvcGRKVFZtTA?oc=5",
+     "veiculo": "O Dia"
+    },
+    {
+     "titulo": "Alerj vota nesta quinta-feira projeto que aumenta de R$ 21 mil para R$ 36 mil o salário do governador",
+     "link": "https://news.google.com/rss/articles/CBMingJBVV95cUxNUGRFNWZYT3gwOXBHVm9FaFhuT18xbU9LNVcwVHhLN1FVSVNXZVA1WTRHRUozZExRZW1tZ3JwZ1g2QktUZ3J4SHZWdC1ONHltQzJ6MzhjaGF5MGk2djJfNlhyaDNMUUxqM1IyWE5QdjFFdVA0eWZ4dmJHcFZJMl9BdHhfbHhXNnJHeXpuVjFTMzY4WTdoNFVkTlV1RWozWndGc3ZBTkJQVzZxRTdKY2tfcV8tV3NEZGtUSHJOQzk1UHJmU1h2S21qZm1zWnVBMndVUkNFampFcXdiaWNUaXhyNTFUanJTVElIcGFOaXkzRnUzOEpQc1dVU0tZSHFNSXQzVGw3SmhzMVpTMkthUTlObVlnTi1BZmVDWTZDMWt30gGeAkFVX3lxTE1QZEU1ZlhPeDA5cEdWb0VoWG5PXzFtT0s1VzBUeEs3UVVJU1dlUDVZNEdFSjNkTFFlbW1ncnBnWDZCS1RncnhIdlZ0LU40eW1DMnozOGNoYXkwaTZ2Ml82WHJoM0xRTGozUjJYTlB2MUV1UDR5Znh2YkdwVkkyX0F0eF9seFc2ckd5em5WMVMzNjhZN2g0VWROVXVFajNad0ZzdkFOQlBXNnFFN0pja19xXy1Xc0Rka1RIck5DOTVQcmZTWHZLbWpmbXNadUEyd1VSQ0VqakVxd2JpY1RpeHI1MVRqclNUSUhwYU5peTNGdTM4SlBzV1VTS1lIcU1JdDNUbDdKaHMxWlMyS2FROU5tWWdOLUFmZUNZNkMxa3c?oc=5",
+     "veiculo": "O GLOBO"
+    }
+   ],
+   "em_alta": [],
+   "rj": true,
+   "referencias_rj": [
+    "Alerj",
+    "RJ"
+   ],
+   "area": "Emprego e renda",
+   "outras_areas": [],
+   "palavras_da_area": [
+    "salário"
+   ],
+   "sinais_de_problema": [],
+   "competencia_provavel": {
+    "tipo": "Misto",
+    "fundamento": "Direito do trabalho é da União (CF art. 22, I); o piso regional estadual é autorizado pela LC federal 103/2000",
+    "alerta": "Relação de emprego não pode ser regulada por lei estadual; cabem fomento, qualificação e crédito."
+   },
+   "alerj_semelhantes": [],
+   "potencial": 5.8,
+   "faixa": "médio",
+   "metodo": "Triagem automática por palavras-chave; não substitui a análise da matriz da seção 8.",
+   "primeira_vez_em": "2026-12-12T02:37:35+00:00",
+   "visto_em": "2026-12-13T09:09:06+00:00"
   },
   {
    "id": "91c05ef426d9",
@@ -5382,7 +5410,7 @@
    "faixa": "médio",
    "metodo": "Triagem automática por palavras-chave; não substitui a análise da matriz da seção 8.",
    "primeira_vez_em": "2026-12-11T02:45:20+00:00",
-   "visto_em": "2026-12-13T05:59:22+00:00"
+   "visto_em": "2026-12-13T09:09:06+00:00"
   },
   {
    "id": "0952c308f3f4",
@@ -5422,7 +5450,7 @@
    "faixa": "médio",
    "metodo": "Triagem automática por palavras-chave; não substitui a análise da matriz da seção 8.",
    "primeira_vez_em": "2026-12-11T02:45:20+00:00",
-   "visto_em": "2026-12-13T05:59:22+00:00"
+   "visto_em": "2026-12-13T09:09:06+00:00"
   },
   {
    "id": "1da85ccc2777",
@@ -5679,7 +5707,7 @@
    "faixa": "médio",
    "metodo": "Triagem automática por palavras-chave; não substitui a análise da matriz da seção 8.",
    "primeira_vez_em": "2026-12-11T10:56:15+00:00",
-   "visto_em": "2026-12-13T05:59:22+00:00"
+   "visto_em": "2026-12-13T09:09:06+00:00"
   },
   {
    "id": "6f8e152b3715",
@@ -5968,7 +5996,7 @@
    "faixa": "médio",
    "metodo": "Triagem automática por palavras-chave; não substitui a análise da matriz da seção 8.",
    "primeira_vez_em": "2026-12-13T01:20:04+00:00",
-   "visto_em": "2026-12-13T05:59:22+00:00"
+   "visto_em": "2026-12-13T09:09:06+00:00"
   },
   {
    "id": "2b7b90287e67",
@@ -6007,7 +6035,7 @@
    "faixa": "médio",
    "metodo": "Triagem automática por palavras-chave; não substitui a análise da matriz da seção 8.",
    "primeira_vez_em": "2026-12-13T01:20:04+00:00",
-   "visto_em": "2026-12-13T05:59:22+00:00"
+   "visto_em": "2026-12-13T09:09:06+00:00"
   },
   {
    "id": "1cd18c6bea9d",
@@ -6024,7 +6052,7 @@
    "em_alta": [
     {
      "termo": "Carol",
-     "trafego": "82609",
+     "trafego": "82693",
      "origem": "X (Twitter) · Rio"
     }
    ],
@@ -6048,7 +6076,7 @@
    "faixa": "médio",
    "metodo": "Triagem automática por palavras-chave; não substitui a análise da matriz da seção 8.",
    "primeira_vez_em": "2026-12-13T05:59:22+00:00",
-   "visto_em": "2026-12-13T05:59:22+00:00"
+   "visto_em": "2026-12-13T09:09:06+00:00"
   },
   {
    "id": "66ab317ddd9e",
@@ -6086,7 +6114,7 @@
    "faixa": "médio",
    "metodo": "Triagem automática por palavras-chave; não substitui a análise da matriz da seção 8.",
    "primeira_vez_em": "2026-12-12T02:37:35+00:00",
-   "visto_em": "2026-12-13T05:59:22+00:00"
+   "visto_em": "2026-12-13T09:09:06+00:00"
   },
   {
    "id": "6a347bc95118",
@@ -6125,7 +6153,7 @@
    "faixa": "médio",
    "metodo": "Triagem automática por palavras-chave; não substitui a análise da matriz da seção 8.",
    "primeira_vez_em": "2026-12-12T02:37:35+00:00",
-   "visto_em": "2026-12-13T05:59:22+00:00"
+   "visto_em": "2026-12-13T09:09:06+00:00"
   },
   {
    "id": "ba731e746f3d",
@@ -6169,7 +6197,7 @@
    "faixa": "médio",
    "metodo": "Triagem automática por palavras-chave; não substitui a análise da matriz da seção 8.",
    "primeira_vez_em": "2026-12-12T02:37:35+00:00",
-   "visto_em": "2026-12-13T05:59:22+00:00"
+   "visto_em": "2026-12-13T09:09:06+00:00"
   },
   {
    "id": "0360d2f67c88",
@@ -7031,6 +7059,11 @@
      "titulo": "Armas, fogos e caixas de som: os itens proibidos nas praias do Rio, que terão revistas a partir deste domingo",
      "link": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxQN0wtUW5mWm5fVXQwR1lMbnFNVmZtR3NGcS1tN25UZUtMZjNqd3dPRHlIYWl6ZmVBMHBndVp5WkNTRUlQb3JUVkVVdzlrUW9qWThCWmdjaDZ3aGFiNDRXZHo3NWhaTjZ1TFpZQzRXR1Y2aGZmTGxTY3p0QTlSbnNKLUdTc095aGs3VUMtSFVNUFJGRXR1NVhyeFJROVVNcHFUZWpuVjNLS1RtaEE1Y2hWN1puLUs3YlZkajNCNDAyMlR0NlVDTUZaTDQ1OFNWODFDWmdLUG9KSXRpeFQxWl9zWnZXN2lHRmM2c0JvWldMQlFWNzhNeWlqYVVDeTBxUHfSAY4CQVVfeXFMTVBieXJ4QjU5aDQ1enFyRGIxMUlxTmFxZVBLWHVqVTNYcU9FZW5qb2dkYzNpRWZHQzUtWjQ4RWhucjh2Znh1U0JJYUpYMXVkeHJCN3FwRzBwUmZCS0pud3ZoY1FpOXFKTVdfaU9oSFNPZk15Yk0wZFFrQlp3cU5QVGlHMkFCTGRRLVZYcTdUMXhUeG1UcVpvUlhiRFhoc1hZckJFYU5pT0IzRXFmYjhmR3l2YldMcU1NRTJnUzZpZzIwajB6dE1vandwcURzdzdONDB3Q3M1R1NJOGk2cUgwV2o3aWNuTjAyeC1zeklEY19iLXY2MU5fMlQ5TXlDeXpkVWFDeTBPN04wWnc4aDhB?oc=5",
      "veiculo": "G1"
+    },
+    {
+     "titulo": "Armas, fogos e caixas de som: os itens proibidos nas praias do Rio, que terão revistas a partir deste domingo",
+     "link": "https://news.google.com/rss/articles/CBMijgJBVV95cUxNUGJ5cnhCNTloNDV6cXJEYjExSXFOYXFlUEtYdWpVM1hxT0VlbmpvZ2RjM2lFZkdDNS1aNDhFaG5yOHZmeHVTQklhSlgxdWR4ckI3cXBHMHBSZkJLSm53dmhjUWk5cUpNV19pT2hIU09mTXliTTBkUWtCWndxTlBUaUcyQUJMZFEtVlhxN1QxeFR4bVRxWm9SWGJEWGhzWFlyQkVhTmlPQjNFcWZiOGZHeXZiV0xxTU1FMmdTNmlnMjBqMHp0TW9qd3BxRHN3N040MHdDczVHU0k4aTZxSDBXajdpY25OMDJ4LXN6SURjX2ItdjYxTl8yVDlNeUN5emRVYUN5ME83TjBadzhoOEHSAY4CQVVfeXFMTVBieXJ4QjU5aDQ1enFyRGIxMUlxTmFxZVBLWHVqVTNYcU9FZW5qb2dkYzNpRWZHQzUtWjQ4RWhucjh2Znh1U0JJYUpYMXVkeHJCN3FwRzBwUmZCS0pud3ZoY1FpOXFKTVdfaU9oSFNPZk15Yk0wZFFrQlp3cU5QVGlHMkFCTGRRLVZYcTdUMXhUeG1UcVpvUlhiRFhoc1hZckJFYU5pT0IzRXFmYjhmR3l2YldMcU1NRTJnUzZpZzIwajB6dE1vandwcURzdzdONDB3Q3M1R1NJOGk2cUgwV2o3aWNuTjAyeC1zeklEY19iLXY2MU5fMlQ5TXlDeXpkVWFDeTBPN04wWnc4aDhB?oc=5",
+     "veiculo": "G1"
     }
    ],
    "em_alta": [],
@@ -7059,7 +7092,7 @@
    "faixa": "médio",
    "metodo": "Triagem automática por palavras-chave; não substitui a análise da matriz da seção 8.",
    "primeira_vez_em": "2026-12-13T05:59:22+00:00",
-   "visto_em": "2026-12-13T05:59:22+00:00"
+   "visto_em": "2026-12-13T09:09:06+00:00"
   },
   {
    "id": "0ded2de5bf76",
@@ -7103,7 +7136,7 @@
    "faixa": "médio",
    "metodo": "Triagem automática por palavras-chave; não substitui a análise da matriz da seção 8.",
    "primeira_vez_em": "2026-12-13T01:20:04+00:00",
-   "visto_em": "2026-12-13T05:59:22+00:00"
+   "visto_em": "2026-12-13T09:09:06+00:00"
   },
   {
    "id": "4bb68e7e95bc",
@@ -7217,7 +7250,7 @@
    "faixa": "médio",
    "metodo": "Triagem automática por palavras-chave; não substitui a análise da matriz da seção 8.",
    "primeira_vez_em": "2026-12-12T02:37:35+00:00",
-   "visto_em": "2026-12-13T05:59:22+00:00"
+   "visto_em": "2026-12-13T09:09:06+00:00"
   },
   {
    "id": "e8e1e0f030e5",
@@ -7264,7 +7297,7 @@
    "faixa": "médio",
    "metodo": "Triagem automática por palavras-chave; não substitui a análise da matriz da seção 8.",
    "primeira_vez_em": "2026-12-12T02:37:35+00:00",
-   "visto_em": "2026-12-13T05:59:22+00:00"
+   "visto_em": "2026-12-13T09:09:06+00:00"
   },
   {
    "id": "85a546d46767",
@@ -7380,7 +7413,7 @@
    "faixa": "médio",
    "metodo": "Triagem automática por palavras-chave; não substitui a análise da matriz da seção 8.",
    "primeira_vez_em": "2026-12-11T02:45:20+00:00",
-   "visto_em": "2026-12-13T05:59:22+00:00"
+   "visto_em": "2026-12-13T09:09:06+00:00"
   },
   {
    "id": "879d759398c6",
@@ -7470,7 +7503,7 @@
    "faixa": "médio",
    "metodo": "Triagem automática por palavras-chave; não substitui a análise da matriz da seção 8.",
    "primeira_vez_em": "2026-12-10T09:46:06+00:00",
-   "visto_em": "2026-12-13T05:59:22+00:00"
+   "visto_em": "2026-12-13T09:09:06+00:00"
   },
   {
    "id": "ada245a89891",
@@ -7958,6 +7991,55 @@
    "visto_em": "2026-12-08T11:22:15+00:00"
   },
   {
+   "id": "e35c58f0774d",
+   "titulo": "Mais tranquilidade para quem vai ao Rio de Janeiro: praias terão controle de acesso e reforço na segurança",
+   "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQSE80dFFhMmNIQVpkVFp1ZDFYZDZJMUxKZkhFTFQtZ19UQkNNOTBPN0d6Um9iMi1nc1pEblc1bUFQODdMTUh6MzZKQjNLX3gwSE43eEp3RHFPUUVGR2VSNjFRekJNbWNpeW9kOEpPdFp2YV80X21kVlN4M2ZYSkJ4SXFfRV9tVWlwRnhidzlYMTBuX04zQWExOHl5LVl6cUtZTHhxa0d2bllJall1cXdNcVd2QmJ2b1h5Mm5lOThHcUNlRTIyc1hxaG9B0gHPAUFVX3lxTFBNc1BZSHd2WXU2WEtvdFNwdVRDd2Zaelg3UlRqOE8yakIwWGkwYUxaX0VqQnVUM0tIeS02T2NRNk9NakpiUnFYVmJqZ1NOS0JnNnc5ajh5N09YLWkyakhPdXN0LWo1NGRkTFoxaGNfdTFoOUpWbm45SlJyUkViY0ppSVlNUHR5aV9mWkRfU2JmenVocjI1dTdLdDkzTHRxcnpIMU5LWDdJRE55Vk5iaVpRYnJua1cyTzRQV2RtVlJLaUI1V1ljMC1uU0I0d3lTbw?oc=5",
+   "veiculo": "Jornal O Sul",
+   "resumo": "",
+   "publicado_em": "2026-12-13T01:15:23+00:00",
+   "veiculos": [
+    "Alô Alô Bahia",
+    "Diário do Rio",
+    "Jornal O Sul"
+   ],
+   "n_veiculos": 3,
+   "outras_materias": [
+    {
+     "titulo": "Praias do Rio de Janeiro terão controle de acesso e revistas aos fins de semana durante o verão",
+     "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQVHBXYllPRXZZSUpSd3JoWEZCTmMtT0hpY0tDYWhsUkFJaFRVbW9Ba1NYTEZfdlMxSmdsS0Z3b3VWV0p0VldhdnRtZWtyeWdNRU5PSHNNN2JJZnpNWnY3MzdUeTBRSm1WbVdneFdWU3c3UWhTblZOY19xdDVQWHI4U1lBNFNNWnFnTlVQYnhYMlZpZ0dOOGcwN1Z3cWRMUUVoMVhwTEtKOGNNMFc2Wno0RGNaTDNCcVVsQnhTc2dzNlZNemNXU2dsUnRCTFlPT3NWQmI3OGNOUQ?oc=5",
+     "veiculo": "Alô Alô Bahia"
+    },
+    {
+     "titulo": "Praias do Rio terão controle de acesso, com revistas e gradis, durante o verão",
+     "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPWF9iOWo1cEd3QTdLdERKR0lSNzlJQzRLcTRXNDdDNDF2Vm5UTjNzRUk2T3dscnRONGtFczBYQVRBZWxwaVhtMDBjejdESk1UNUFkUlpyc3VQVk5lRHV4ZFJxaUJCY1UtSG8zNC1DTDRmcTJELVlqY3Y2VHk4WFhObFVLZzRSN1BOZmxOQkhxaGtYeEs5V1VNcFo2aURXV1FuYmozNFVUVzB0OHpabEt2aURSeWJ3UnJSRUc2Z21kQ0E2V0NiMzd1ZURn?oc=5",
+     "veiculo": "Diário do Rio"
+    }
+   ],
+   "em_alta": [],
+   "rj": true,
+   "referencias_rj": [
+    "Rio de Janeiro",
+    "do Rio"
+   ],
+   "area": "Meio ambiente e animais",
+   "outras_areas": [],
+   "palavras_da_area": [
+    "praias"
+   ],
+   "sinais_de_problema": [],
+   "competencia_provavel": {
+    "tipo": "Concorrente",
+    "fundamento": "CF art. 24, VI e VIII e art. 225",
+    "alerta": "Licenciamento e fiscalização pelo Inea dependem do Executivo; normas gerais são federais."
+   },
+   "alerj_semelhantes": [],
+   "potencial": 5.2,
+   "faixa": "médio",
+   "metodo": "Triagem automática por palavras-chave; não substitui a análise da matriz da seção 8.",
+   "primeira_vez_em": "2026-12-13T05:59:22+00:00",
+   "visto_em": "2026-12-13T09:09:06+00:00"
+  },
+  {
    "id": "70cdffdefe7a",
    "titulo": "Socorrista desaparece no mar em evento aquático em Copacabana, no Rio",
    "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQR25MNUR3ZmNOZHBvZVVxZGJCcWpTSmZJaHdPdTRLX3I1bVhDNDE0NkdXRjZDOHItU3lvMTE1M0NocWYwUUo4Ni16UkRvQ2ZpR2JDdmpnV3Zia0g3b0doNkN1X0Y4WlJxSE1aTjhkWjhsczRtak1VbmQtNEVOdHNFc3RMR0FrOXBnNHN0RGE2T2sxX194M2lFaHMtd0hmRjJhbmkyQjhaR3JsNHNRX2JPNDgzcC0tM2R4eEJ2UklsRWtmLTBBWGFCTHpjbUJNOFFrT0xRT2lCNTd2bm9J?oc=5",
@@ -8026,14 +8108,14 @@
      "veiculo": "O GLOBO"
     },
     {
-     "titulo": "Douglas Ruas anuncia Paulo Vasquez como diretor-geral da Polícia Penal do RJ",
-     "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNU2h2LWxzczNzXzJUeHVZYW9QNjBrMzh3Njh4TDdqbnZLQktlejdVSjhTRzhCZ0FwM3dqZi1UYjhtX1o2UkhWTFk1WnVoTTZoanNwUjJnWjI1dGlDM1dreFIzRy1Fd1QxMHV6MTBLdmZwR3A1aXVOdFRfa2JCeGdoNFR0QWF1em5Yc3hXM0lVQXMwbm5lbjM3UG9tdGw1YVp4TkE3eVR5aUxadTBUd1NPRTRUNnRlSkxGdDdVOERnN1lBYUl4ODFTTmFRNm9ucXRYZ2xYVEUyUdIB5gFBVV95cUxQM1ltODFPaFNxRFQxUjBvb2NXU2tWVE9rNEZuR0h1VGNvSGtPZEplM1VxY1YzRENCUzlmNmR2SjJnYm00OFlUNEo2NjdsYUpfQ2NyVEJRVzlTaFNmOHJSaGNfaWl0MXBOejlscEJKRzh4WnBYNWVrWGZSQ0xVb2I0aUxqMm5LaklkQUM4cGJxeEpyMFoxNkNBb20zUVo4R2kzN1hEX0FrdnlSNjRWXzB4SGlNU05URDNDMlAybWFLcnh2cG1wMkEzUnRrZzhQNTNFckJ1QjlYdlZNTm1FZFRwcVh6N2xhQQ?oc=5",
-     "veiculo": "G1"
-    },
-    {
      "titulo": "Ruas anuncia o nome de Paulo Vazquez para o comando da Polícia Penal do Rio",
      "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQQ0RvT0Q0dzNGclNvTzdPakVLYkFTWjVPOUJDSzQyLXlaSkV3UFlpbi1UdlZocVdrOHFQalR4TU1mUE51dzBVck1DYk5leGEyRG1NOE0yVUtOdmxyWUkzdWpsa2ZRbV8yaDFTQWswUnc1RUQ0b1k1a29SdWFCdnFEVVprV3gyR05mNDlTZHJhNW1Mb2tXNG9VdTNhZ1N1aXA3TjNBcEN4THVJVndBWWE5ckhTczBPQXlpcENMR3lUR3VMY0HSAdIBQVVfeXFMTXltOWM4bFk4RXE1Mm9UY1RVR0E3QmNSR25CNElWWXJ6ZXo2QXRGdF9fRmxwblY0NE1mN0xPZlhNT3daekN1WDBudktrTldoYThtYkxQS0x6VmpzV2xSRWljeHNiTG9fb2RfQjJZSklxVUlFbjFZMWN4cHZYZDVyMGZSOXZOdjZHTlROQVVBNXNnTWdRd3g4dmlGTldzUDZJRlRKVndzNklpM2FTa0VCVWdaSGRGR3h5YUtfdndMSWFSazVvZTJ0dnJSWnZxUHZkVXhB?oc=5",
      "veiculo": "O GLOBO"
+    },
+    {
+     "titulo": "Douglas Ruas anuncia Paulo Vasquez como diretor-geral da Polícia Penal do RJ",
+     "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNU2h2LWxzczNzXzJUeHVZYW9QNjBrMzh3Njh4TDdqbnZLQktlejdVSjhTRzhCZ0FwM3dqZi1UYjhtX1o2UkhWTFk1WnVoTTZoanNwUjJnWjI1dGlDM1dreFIzRy1Fd1QxMHV6MTBLdmZwR3A1aXVOdFRfa2JCeGdoNFR0QWF1em5Yc3hXM0lVQXMwbm5lbjM3UG9tdGw1YVp4TkE3eVR5aUxadTBUd1NPRTRUNnRlSkxGdDdVOERnN1lBYUl4ODFTTmFRNm9ucXRYZ2xYVEUyUdIB5gFBVV95cUxQM1ltODFPaFNxRFQxUjBvb2NXU2tWVE9rNEZuR0h1VGNvSGtPZEplM1VxY1YzRENCUzlmNmR2SjJnYm00OFlUNEo2NjdsYUpfQ2NyVEJRVzlTaFNmOHJSaGNfaWl0MXBOejlscEJKRzh4WnBYNWVrWGZSQ0xVb2I0aUxqMm5LaklkQUM4cGJxeEpyMFoxNkNBb20zUVo4R2kzN1hEX0FrdnlSNjRWXzB4SGlNU05URDNDMlAybWFLcnh2cG1wMkEzUnRrZzhQNTNFckJ1QjlYdlZNTm1FZFRwcVh6N2xhQQ?oc=5",
+     "veiculo": "G1"
     }
    ],
    "em_alta": [],
@@ -8061,7 +8143,7 @@
    "faixa": "médio",
    "metodo": "Triagem automática por palavras-chave; não substitui a análise da matriz da seção 8.",
    "primeira_vez_em": "2026-12-13T01:20:04+00:00",
-   "visto_em": "2026-12-13T05:59:22+00:00"
+   "visto_em": "2026-12-13T09:09:06+00:00"
   },
   {
    "id": "20bc0e2b3c4f",
@@ -8194,7 +8276,7 @@
    "faixa": "médio",
    "metodo": "Triagem automática por palavras-chave; não substitui a análise da matriz da seção 8.",
    "primeira_vez_em": "2026-12-12T02:37:35+00:00",
-   "visto_em": "2026-12-13T05:59:22+00:00"
+   "visto_em": "2026-12-13T09:09:06+00:00"
   },
   {
    "id": "ce1e94a63ab7",
@@ -8229,7 +8311,7 @@
    "faixa": "médio",
    "metodo": "Triagem automática por palavras-chave; não substitui a análise da matriz da seção 8.",
    "primeira_vez_em": "2026-12-12T11:13:15+00:00",
-   "visto_em": "2026-12-13T05:59:22+00:00"
+   "visto_em": "2026-12-13T09:09:06+00:00"
   },
   {
    "id": "4933edf069ab",
@@ -8266,7 +8348,7 @@
    "faixa": "médio",
    "metodo": "Triagem automática por palavras-chave; não substitui a análise da matriz da seção 8.",
    "primeira_vez_em": "2026-12-12T02:37:35+00:00",
-   "visto_em": "2026-12-13T05:59:22+00:00"
+   "visto_em": "2026-12-13T09:09:06+00:00"
   },
   {
    "id": "9bd873295b21",
@@ -8542,7 +8624,7 @@
    "faixa": "médio",
    "metodo": "Triagem automática por palavras-chave; não substitui a análise da matriz da seção 8.",
    "primeira_vez_em": "2026-12-11T02:45:20+00:00",
-   "visto_em": "2026-12-13T05:59:22+00:00"
+   "visto_em": "2026-12-13T09:09:06+00:00"
   },
   {
    "id": "04689c173ae1",
@@ -8584,7 +8666,7 @@
    "faixa": "médio",
    "metodo": "Triagem automática por palavras-chave; não substitui a análise da matriz da seção 8.",
    "primeira_vez_em": "2026-12-11T02:45:20+00:00",
-   "visto_em": "2026-12-13T05:59:22+00:00"
+   "visto_em": "2026-12-13T09:09:06+00:00"
   },
   {
    "id": "050e2fe4d0f3",
@@ -8622,7 +8704,7 @@
    "faixa": "médio",
    "metodo": "Triagem automática por palavras-chave; não substitui a análise da matriz da seção 8.",
    "primeira_vez_em": "2026-12-11T02:45:20+00:00",
-   "visto_em": "2026-12-13T05:59:22+00:00"
+   "visto_em": "2026-12-13T09:09:06+00:00"
   },
   {
    "id": "dac192a664db",
@@ -9334,24 +9416,12 @@
    "link": "https://g1.globo.com/rj/rio-de-janeiro/noticia/2026/12/12/pms-apreendem-fuzis-apos-troca-de-tiros-com-criminosos-no-complexo-da-pedreira.ghtml",
    "veiculo": "G1 Rio",
    "resumo": "PMs apreendem 2 fuzis após troca de tiros com criminosos no Complexo da Pedreira, no Rio Policiais militares do 41º BPM (Irajá) apreenderam dois fuzis após uma troca de tiros com criminosos na comunidade do Bin Laden, em um dos acessos ao Complexo da Pedreira, na Zona Norte do Rio, na manhã deste sábado (12). Um homem foi detido e levado para a delegacia. Segundo a Polícia Militar, agentes do Grup",
-   "publicado_em": "2026-12-12T14:59:12+00:00",
+   "publicado_em": "2026-12-12T11:43:46+00:00",
    "veiculos": [
-    "G1",
     "G1 Rio"
    ],
    "n_veiculos": 2,
-   "outras_materias": [
-    {
-     "titulo": "PMs apreendem 2 fuzis após troca de tiros com criminosos no Complexo da Pedreira, no Rio",
-     "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNRl9rUHdJYkVpT0NZV2NVRGI4OEhON2V1MFNBZ0RxMXRpWFJNX3lUakZFUGJZSHQzeHFhNjJ1eVJfT2ZzeTBZc1podVM1V1NoMmE2QXFvNFFKeGRKemZlRk04a1h1c2d0bjdIVkpZOUxXbkk5bU51Q2s5d1FJZ3dORkxaYi1NakNiVTFxNjd5ZWh0UjhDazdIeFVTS0Z3bWRWakVmbDN5UWpOSDhSSWMza2tBOVlPUXlQc2JETERKZlFGQnc2ZWhqcVdDMlljdW05RGMyX0lsUDhyUdIB6AFBVV95cUxOLWFnUHlpSEZPZ09XUlI2TUlqYTk4Z1VTc1lLckFpdURTdUQta0hjRFZOOF9rdWlYRHZ4RG1lLWFUNjlDRDJUdXRJZzhSU1F3RFZIU0hvdkxUTHlKSk9uY0p3OVF6QlJ6UlZXb0J0MU01cUhlZmdXWTdJTDVUdmI3NjV5RGFmbkRaQkZ4V3dCbmlLeVUtNThubDJzcUYtaFpZblQxZUhRMzd3VWp2c2xuc19QY0lyRHBUZnZJbjBfZUprRnhBR2hKa3ZvUFRiMjFLejM4ZFN1Z3J6WXVxbGRuQVNzT21BcThX?oc=5",
-     "veiculo": "G1"
-    },
-    {
-     "titulo": "PMs apreendem 2 fuzis após troca de tiros com criminosos no Complexo da Pedreira, no Rio",
-     "link": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxPWHlhenFKTEl2UUxvcXMyZzVVSnJLOWphYlBvTGdFeVdDclZnM3lXV00yc2E5Z0syR1o3T25WZ181VlM0d0VFSU00SUFqYTU2X2dOZ09OMHFoaHI2OC1KS0xEZ0ZYRkZLVDlIX191TlhIOHpVWGl4b2VyQTVxSXJjb2pEUlJoZ2RlbTNBTVNhY09GVVRwV1BtTmRYVF9lRXNSSzZhQmx0Z2VpVGR1OGV5YzdsSUJkajJQWkFhNHZlc2dVR0RheWZOb1lhLU9KbG1qeFZKM0FxaXI3V3JUbVhxUHh4MEQyMzFQaFZmQ0ZUZmlkVmtN0gH0AUFVX3lxTE9YeWF6cUpMSXZRTG9xczJnNVVKcks5amFiUG9MZ0V5V0NyVmczeVdXTTJzYTlnSzJHWjdPblZnXzVWUzR3RUVJTTRJQWphNTZfZ05nT04wcWhocjY4LUpLTERnRlhGRktUOUhfX3VOWEg4elVYaXhvZXJBNXFJcmNvakRSUmhnZGVtM0FNU2FjT0ZVVHBXUG1OZFhUX2VFc1JLNmFCbHRnZWlUZHU4ZXljN2xJQmRqMlBaQWE0dmVzZ1VHRGF5Zk5vWWEtT0psbWp4VkozQXFpcjdXclRtWHFQeHgwRDIzMVBoVmZDRlRmaWRWa00?oc=5",
-     "veiculo": "G1"
-    }
-   ],
+   "outras_materias": [],
    "em_alta": [],
    "rj": true,
    "referencias_rj": [
@@ -9378,7 +9448,7 @@
    "faixa": "médio",
    "metodo": "Triagem automática por palavras-chave; não substitui a análise da matriz da seção 8.",
    "primeira_vez_em": "2026-12-13T01:20:04+00:00",
-   "visto_em": "2026-12-13T05:59:22+00:00"
+   "visto_em": "2026-12-13T09:09:06+00:00"
   },
   {
    "id": "0088ba2dcee3",
@@ -9388,17 +9458,10 @@
    "resumo": "Rio anuncia operação de combate a furtos e roubos na orla da cidade As praias mais visitadas por turistas estrangeiros no Rio de Janeiro estão entre as que terão controle de acesso e revistas durante o verão, conforme anunciado pela prefeitura nesta sexta-feira (11). Copacabana, um dos principais destinos turísticos da cidade, também lidera o número de registros de roubos e furtos entre os dez bai",
    "publicado_em": "2026-12-12T08:00:00+00:00",
    "veiculos": [
-    "G1",
     "G1 Rio"
    ],
    "n_veiculos": 2,
-   "outras_materias": [
-    {
-     "titulo": "Praia mais visitada por turistas estrangeiros no Rio, Copacabana lidera registros de roubos e furtos na orla, que terá controle de acesso",
-     "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNZ3RlLVBhTWdYMlBzLVU1dnM4STJTQU5lajJMN1dDQjlub3lPZ2V1RlhJRWlGVWN2ZlpRbUtCTVV6VmhJaG4wRGRTWDJvUGJDN0hwc1F3SjVUT0IwblNFNTVnVkxmOWVoQXFqMVdnTDhYMFhLaTl2RXFGY1FUblFBUjBEd3lROG9IaE8xbmFpZ0xjVC05M2RoX1VKeC1qcGPSAa4BQVVfeXFMTjkyS2h3UWZXcUU2X1ZWSVRQYzBnX1lEb1AwUnJRQmJkTWVkUFdSZkJOOUVrVkk4TDg2VUg4YzBrWktHQUJibW1zTWVLdU5vaW4ya3d2NkM2a3FZM3BSbkhIMjk4UkcwcWZSOFJhSHE1SVBqTndtbWtueDFRZGxBcWxOZ1ZUdFNJSlVMNlFhem50VlIyR3ZyeW5SLWRyYmNTbXJFOElPZVB2TkJ3a3dR?oc=5",
-     "veiculo": "G1"
-    }
-   ],
+   "outras_materias": [],
    "em_alta": [],
    "rj": true,
    "referencias_rj": [
@@ -9425,7 +9488,7 @@
    "faixa": "médio",
    "metodo": "Triagem automática por palavras-chave; não substitui a análise da matriz da seção 8.",
    "primeira_vez_em": "2026-12-12T11:13:15+00:00",
-   "visto_em": "2026-12-13T05:59:22+00:00"
+   "visto_em": "2026-12-13T09:09:06+00:00"
   },
   {
    "id": "e5ebe03619d5",
@@ -9468,7 +9531,7 @@
    "faixa": "médio",
    "metodo": "Triagem automática por palavras-chave; não substitui a análise da matriz da seção 8.",
    "primeira_vez_em": "2026-12-12T02:37:35+00:00",
-   "visto_em": "2026-12-13T05:59:22+00:00"
+   "visto_em": "2026-12-13T09:09:06+00:00"
   },
   {
    "id": "7ab42b782e2c",
@@ -9510,7 +9573,7 @@
    "faixa": "médio",
    "metodo": "Triagem automática por palavras-chave; não substitui a análise da matriz da seção 8.",
    "primeira_vez_em": "2026-12-11T02:45:20+00:00",
-   "visto_em": "2026-12-13T05:59:22+00:00"
+   "visto_em": "2026-12-13T09:09:06+00:00"
   },
   {
    "id": "f7e98487fe40",
@@ -10151,6 +10214,45 @@
    "metodo": "Triagem automática por palavras-chave; não substitui a análise da matriz da seção 8.",
    "primeira_vez_em": "2026-12-07T11:22:45+00:00",
    "visto_em": "2026-12-08T11:22:15+00:00"
+  },
+  {
+   "id": "6a4dc4a3e2d9",
+   "titulo": "Quadrilha especializada em roubo de carros da BYD: suspeito é preso na Zona Norte do Rio",
+   "link": "https://g1.globo.com/rj/rio-de-janeiro/noticia/2026/12/13/suspeito-preso-na-zona-norte-do-rio.ghtml",
+   "veiculo": "G1 Rio",
+   "resumo": "Suspeito de integrar quadrilha especializada em roubo de carros elétricos é preso no Rio Divulgação Um homem investigado por integrar uma associação criminosa especializada em roubo de veículos, principalmente da marca BYD, foi preso por policiais civis da 18ª DP (Praça da Bandeira), na última quarta-feira (9), em São Francisco Xavier, na Zona Norte do Rio. Segundo a Polícia Civil, o grupo tinha c",
+   "publicado_em": "2026-12-13T09:00:00+00:00",
+   "veiculos": [
+    "G1 Rio"
+   ],
+   "n_veiculos": 1,
+   "outras_materias": [],
+   "em_alta": [],
+   "rj": true,
+   "referencias_rj": [
+    "Zona Norte",
+    "no Rio",
+    "do Rio"
+   ],
+   "area": "Segurança pública",
+   "outras_areas": [],
+   "palavras_da_area": [
+    "polícia",
+    "Polícia Civil",
+    "roubo"
+   ],
+   "sinais_de_problema": [],
+   "competencia_provavel": {
+    "tipo": "Estadual (atuação) com limites",
+    "fundamento": "CF art. 144, §§ 5º e 6º (polícias subordinadas ao Governador) e art. 24, XVI",
+    "alerta": "Crimes e penas são da União (CF art. 22, I). Organização das polícias e da Seap é de iniciativa do Governador."
+   },
+   "alerj_semelhantes": [],
+   "potencial": 5.0,
+   "faixa": "médio",
+   "metodo": "Triagem automática por palavras-chave; não substitui a análise da matriz da seção 8.",
+   "primeira_vez_em": "2026-12-13T09:09:06+00:00",
+   "visto_em": "2026-12-13T09:09:06+00:00"
   },
   {
    "id": "ca7b92bb64d5",
