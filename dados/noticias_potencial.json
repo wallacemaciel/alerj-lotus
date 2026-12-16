@@ -1,11 +1,11 @@
 {
- "atualizado_em": "2026-12-16T19:31:08+00:00",
+ "atualizado_em": "2026-12-16T22:39:19+00:00",
  "janela_dias": 7,
  "fontes": [
   {
    "nome": "Google Notícias · Rio de Janeiro",
    "url": "https://news.google.com/rss/search?q=%22Rio%20de%20Janeiro%22%20when%3A1d&hl=pt-BR&gl=BR&ceid=BR:pt-419",
-   "itens_lidos": 0
+   "itens_lidos": 100
   },
   {
    "nome": "Google Notícias · Estado do Rio",
@@ -20,12 +20,12 @@
   {
    "nome": "Google Notícias · Alerj e leis",
    "url": "https://news.google.com/rss/search?q=%28Alerj%20OR%20%22lei%20estadual%22%20OR%20%22projeto%20de%20lei%22%29%20Rio%20when%3A3d&hl=pt-BR&gl=BR&ceid=BR:pt-419",
-   "itens_lidos": 84
+   "itens_lidos": 100
   },
   {
    "nome": "Google Notícias · Rio (seção)",
    "url": "https://news.google.com/rss/headlines/section/geo/Rio%20de%20Janeiro?hl=pt-BR&gl=BR&ceid=BR:pt-419",
-   "itens_lidos": 0
+   "itens_lidos": 70
   },
   {
    "nome": "Google Notícias · Brasil (destaques)",
@@ -59,7 +59,7 @@
   }
  ],
  "aviso": "Triagem automática. Competência e semelhança na ALERJ são indicações preliminares; confirme antes de protocolar.",
- "total": 276,
+ "total": 295,
  "noticias": [
   {
    "id": "a91928ed9d1e",
@@ -147,46 +147,195 @@
    "visto_em": "2026-12-11T02:45:20+00:00"
   },
   {
+   "id": "616f3e534414",
+   "titulo": "Alerj aprova isenção de IPVA para motos de até 180 cilindradas no RJ",
+   "link": "https://g1.globo.com/rj/rio-de-janeiro/noticia/2026/12/16/alerj-aprova-isencao-de-ipva-para-motos-de-ate-180-cilindradas-no-rj.ghtml",
+   "veiculo": "G1 Rio",
+   "resumo": "Rio viu a frota de motos aumentar muito além dos carros Reprodução/TV Globo A Assembleia Legislativa do Rio de Janeiro (Alerj) aprovou, nesta quarta-feira (16), um projeto de lei que prevê isenção do Imposto sobre a Propriedade de Veículos Automotores (IPVA) para motocicletas, motonetas e ciclomotores de até 180 cilindradas no estado. A proposta é de autoria do deputado estadual Douglas Ruas (PL),",
+   "publicado_em": "2026-12-16T22:03:14+00:00",
+   "veiculos": [
+    "Alerj",
+    "ErreJota Notícias",
+    "G1",
+    "G1 Rio",
+    "TV Prefeito",
+    "Tempo Real",
+    "Tribuna NF"
+   ],
+   "n_veiculos": 7,
+   "outras_materias": [
+    {
+     "titulo": "ALERJ APROVA PROJETO QUE PREVÊ ISENÇÃO DE IPVA PARA MOTOS DE ATÉ 180 CILINDRADAS",
+     "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBxM2EzdVZoOTV2NFA3dm8tYlB1NTlYMEhkOWxjRmFzXzBGV3RrbHRoVmt6OHVQQTVvM19fNGNPRkVueUpreFotcE0yOHp3cFpzVDFwVHRJWERTajhFczJLYmdR?oc=5",
+     "veiculo": "Alerj"
+    },
+    {
+     "titulo": "Alerj aprova isenção de IPVA para motos de até 180 cilindradas no RJ",
+     "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQYUk0WnFkZF9lcDlmUHZhQmF4YVR3QksxQkY2Z0JBWUM5ZVloektfdWhoSDNTSnMzNWllSkpIem5KQUlpT3FwNVVGT2VYZGVpX2JRS1Z4VTRFLW1QQ2dsWTNrRUtvdE1QcFA0aWNabC1DbDdwSkxqRTMtd1BHakpNSFI2cFBRLXZ2am9qZVJhUm15a0NYNHpfbzlkaUpVQjFxVDRfUEt4Wi1ldTFVUWJNaGZ2V1RqX3B0dS1HSVRYUEpKS3drN1EyR1NKYkTSAdsBQVVfeXFMTmVoRVRFUzNnYkhfRTR2cXpYZjlQWnczOUhpNV9EdTd0aXBQZDZoZXdXRUV6aW12a2pGNnJ4OVNPTWhzMlJBLVhhRVNLNzc5ZHZ1NGdWMXQ1Y0s4Yk9KSU5BRklSeHIxeC1MZlBuV3BVcVN1SG1BVUh0R3A3ejk4Q0tBcmp3WG5XMllobVJ5bHhGanRZV3hiLVpvQ3FQa2NydGxDbW5YSzJfVUFtOVp3cHYtZ1Iycm5vT1pyc2tYczZZTU1NRFJyNXdndi1YQ3U4eWp5QjZKa3AxX28w?oc=5",
+     "veiculo": "G1"
+    },
+    {
+     "titulo": "Alerj aprova isenção de IPVA para motos de até 180 cilindradas no RJ",
+     "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQYUk0WnFkZF9lcDlmUHZhQmF4YVR3QksxQkY2Z0JBWUM5ZVloektfdWhoSDNTSnMzNWllSkpIem5KQUlpT3FwNVVGT2VYZGVpX2JRS1Z4VTRFLW1QQ2dsWTNrRUtvdE1QcFA0aWNabC1DbDdwSkxqRTMtd1BHakpNSFI2cFBRLXZ2am9qZVJhUm15a0NYNHpfbzlkaUpVQjFxVDRfUEt4Wi1ldTFVUWJNaGZ2V1RqX3B0dS1HSVRYUEpKS3drN1EyR1NKYkTSAdsBQVVfeXFMTmVoRVRFUzNnYkhfRTR2cXpYZjlQWnczOUhpNV9EdTd0aXBQZDZoZXdXRUV6aW12a2pGNnJ4OVNPTWhzMlJBLVhhRVNLNzc5ZHZ1NGdWMXQ1Y0s4Yk9KSU5BRklSeHIxeC1MZlBuV3BVcVN1SG1BVUh0R3A3ejk4Q0tBcmp3WG5XMllobVJ5bHhGanRZV3hiLVpvQ3FQa2NydGxDbW5YSzJfVUFtOVp3cHYtZ1Iycm5vT1pyc2tYczZZTU1NRFJyNXdndi1YQ3U4eWp5QjZKa3AxX28w?oc=5",
+     "veiculo": "G1"
+    },
+    {
+     "titulo": "Alerj aprova promessa de campanha de Ruas pela isenção de IPVA para motos de até 180 cilindradas no estado do Rio",
+     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5PbHFfaE1PNmEwM3pVVGE5V3NacjhncUtHWHFjbl9hQVJtRkRCWDFhQ1M4SW0tRS10ODVVWk9ZY2NIUWJaTnFfX2lOZzhpR2tKOU5yTkNyU2wzQy16WUhIeVRGRC1fMk5tUU9uckRveUh1eG5maGZheVpzNTdiLU0?oc=5",
+     "veiculo": "Tempo Real"
+    },
+    {
+     "titulo": "Alerj aprova isenção de IPVA para motos de até 180 cilindradas a partir de 2027",
+     "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNWHhYMmVVT1htNFhENlVvT0RXMk9uOUdPQlAwcV9RWFBqLXR4Njk2YU5wUzZaVVRoSXJFV0s3RE9VMzVYT0RRMVVURGhYaWl1NGxIb0lRRV9ZaEdIbU1RZWtVcHNqdXl5QmNTR0pNU3dEYmV2Zk9CTmhQSkdvRlRxazdLSTJoNkpDN3hWOWpoS2dPendxVFJqckFZQi1VMmhZd2JJdkhtZkkwaXdzQVdQUjJn?oc=5",
+     "veiculo": "ErreJota Notícias"
+    }
+   ],
+   "em_alta": [],
+   "rj": true,
+   "referencias_rj": [
+    "Rio de Janeiro",
+    "estado do Rio",
+    "Alerj",
+    "do Rio",
+    "RJ"
+   ],
+   "area": "Tributos e finanças",
+   "outras_areas": [],
+   "palavras_da_area": [
+    "IPVA",
+    "imposto",
+    "isenção"
+   ],
+   "sinais_de_problema": [
+    "lei",
+    "projeto de lei"
+   ],
+   "competencia_provavel": {
+    "tipo": "Estadual",
+    "fundamento": "CF art. 155 e art. 24, I",
+    "alerta": "Benefício de ICMS exige convênio no CONFAZ (CF art. 155, § 2º, XII, g); renúncia de receita exige estimativa de impacto (LRF art. 14; ADCT art. 113)."
+   },
+   "alerj_semelhantes": [],
+   "potencial": 8.9,
+   "faixa": "alto",
+   "metodo": "Triagem automática por palavras-chave; não substitui a análise da matriz da seção 8.",
+   "primeira_vez_em": "2026-12-16T22:39:19+00:00",
+   "visto_em": "2026-12-16T22:39:19+00:00"
+  },
+  {
+   "id": "f325e9985a86",
+   "titulo": "Alerj aprova reajuste de 64,6% no salário do governador do RJ, que passará para R$ 36 mil",
+   "link": "https://g1.globo.com/rj/rio-de-janeiro/noticia/2026/12/16/alerj-aprova-reajuste-no-salario-do-governador-do-rj.ghtml",
+   "veiculo": "G1 Rio",
+   "resumo": "Alerj aprova reajuste de 64,6% no salário do governador do RJ, que passará para R$ 36 mil A Assembleia Legislativa do Rio de Janeiro (Alerj) aprovou, nesta quarta-feira (16), o projeto de lei que reajusta em 64,6% o salário do governador do estado, elevando a remuneração dos atuais R$ 21.868,14 para R$ 36 mil. A proposta também prevê aumentos para o vice-governador e secretários estaduais, com per",
+   "publicado_em": "2026-12-16T22:25:00+00:00",
+   "veiculos": [
+    "CNN Brasil",
+    "CartaCapital",
+    "Diário do Rio",
+    "G1",
+    "G1 Rio",
+    "O Dia",
+    "O GLOBO",
+    "Rádio 93 FM"
+   ],
+   "n_veiculos": 8,
+   "outras_materias": [
+    {
+     "titulo": "Alerj aprova reajuste de 64,6% no salário do governador do RJ, que passará para R$ 36 mil",
+     "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQTGNjaDNCWXdGeTRqQTFpMm84bzI1T2o1Q3lGWV81RnJnblF4bXJYU1pTNWFyeHRoRTY3R3VkWVY4c0thMUlwd0RMcE5ZejQxX1RHczNVektPWkpRUElDU2JBZXlJU0hhMjRDS09MOXc4SWNYV1JTeWtCckVRc1hlYzdKREV5bWl2NTEtSkNQRElnclZaanBoSGF6Mjk1bkI4QU93cmFWOU1DNFZwQWdTZUkyWEcwb2fSAcYBQVVfeXFMT2ZacUdDLWFhOWtGSlhSMWRhaDFqc1FGckowRHdHeUpZR29UZHllemlsdzV0ekxmblZvcFlCSFNjSFA3azZBTmsyMWNROVUwTVdDSktiR29XNW9uMFNhcmVkc0xkcExXYl9Ea1h4eFVDamJxTXNQcXUzTlJxQUhfanlkblB0enNkdDFEa0xlb2k5X2h3SGZfNDBzeTh3c0VIdXRuMDkxVGJXaXlBRmxTQWlqcFhNaXFJYnh2WE5EQlk1SG1WZGtn?oc=5",
+     "veiculo": "G1"
+    },
+    {
+     "titulo": "Alerj aprova aumento no salário do governador do RJ",
+     "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOUE1PaW5FRWJhNUl1QndXWUYtQ2NqRy1XWkwyQzBlQVJJZEZudWxMQnFvMEd3X3FKRVFVcC1nWnJaT2VDcUhrSVdGZWVHdG43UzJ6dFZhV1N2ODI2YWpxYnJ5Ykp2X1ZWXzZKeWFKSnVzQ2R3TmJ6aTlqaDFyUWZONW94YW9uQmhKTzFyUEVjU1RGYzZQZVRYNkxZRlp5MnRPZ1VneEZlTW03NGMzS1lF0gG0AUFVX3lxTFB4MTFvaHNmRWFnR19od0xSMkJEeUZsOWR2Sk5nb2dGekloVzMwUEpuVjFQdDB6eVRVcEliVFZwcThLMVYwZnRRUHFpMTFyR0EtZ1QyNEYxOEswZ290b1JBdjRma0dJMGllak96OWxVbEZLMEdBZ0kxd3IyTXo2U3ViNnAzbjYxR2s3QmFxN2xuVDRHODhJMzBVeWJQUUhFOXNEdjVHY2o0cjBLX1RRV3BoT2hLag?oc=5",
+     "veiculo": "O Dia"
+    },
+    {
+     "titulo": "Alerj aprova reajuste de 64,6% no salário do governador do RJ, que passará para R$ 36 mil",
+     "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQTGNjaDNCWXdGeTRqQTFpMm84bzI1T2o1Q3lGWV81RnJnblF4bXJYU1pTNWFyeHRoRTY3R3VkWVY4c0thMUlwd0RMcE5ZejQxX1RHczNVektPWkpRUElDU2JBZXlJU0hhMjRDS09MOXc4SWNYV1JTeWtCckVRc1hlYzdKREV5bWl2NTEtSkNQRElnclZaanBoSGF6Mjk1bkI4QU93cmFWOU1DNFZwQWdTZUkyWEcwb2fSAcYBQVVfeXFMT2ZacUdDLWFhOWtGSlhSMWRhaDFqc1FGckowRHdHeUpZR29UZHllemlsdzV0ekxmblZvcFlCSFNjSFA3azZBTmsyMWNROVUwTVdDSktiR29XNW9uMFNhcmVkc0xkcExXYl9Ea1h4eFVDamJxTXNQcXUzTlJxQUhfanlkblB0enNkdDFEa0xlb2k5X2h3SGZfNDBzeTh3c0VIdXRuMDkxVGJXaXlBRmxTQWlqcFhNaXFJYnh2WE5EQlk1SG1WZGtn?oc=5",
+     "veiculo": "G1"
+    },
+    {
+     "titulo": "Alerj aprova aumento de 64% no salário do alto escalão do Executivo; governador passará a receber R$ 36 mil, mas Ruas diz que 'abrirá mão' do valor",
+     "link": "https://news.google.com/rss/articles/CBMiqgJBVV95cUxOMzlTWVNhVXliRDgyQjZiVzRkcFFBRVFkcXdtdVVLeFdYLWdaV1VlbmF4Q2dwaXZfal80clBLUDVRQU1TVldleU5LT1hDZmpWTXlhNjhnWTJEcndUWGlhaTRuUm9zLXc1d0ZVNjEzWGlSZnpJUW41VFYtSkdhbXFad2J3cHZfYmdBYjNBbmlfd3M0b2h4amcxOUxZa2dhZmVEUWVZdnpoTDZxLU9Jdkd2Qm9zRlU3M3NKekcyYy10LUFmYlBsQWpVWFpSaldXblJyZXNEVzhhNXE5TmRjeklxTlNpVTdJMHVXc2lLNkRSazNCbzZZOG1MRHdUZUl3YVRPNUtrWDVXaDlMMkUwUnRhbVc4aWw4WUh0bWl2cUR4Z21sejhqVzhPdGR30gG4AkFVX3lxTE5qUVlDMngtV0hEWUFrS1pLZ3NPcmUwVHc4NzF0XzV1cTg1bi1jQjJ1c3ExbXlUSi1VM21mZGVXZTNKSGJtdnlDcGtfT25vNUgyYWw3al9vV044bzlEUU1jNUVyOXBIdUlrZUYyRGNqQWk1UTZFS2RVOU45SGdlTzBYTWNIWktia29nR2QzcnpyczNIMTROVXVDUmhEX05VM3lpWVR4d1RQb1dMZlkxcnY5M2lZWE5TRWlGcjcwSjZZQW9ad1gtMXRjODVfOERiYmtweVFEMEpFeWZlQU9seU5pOXBDcDRkdkhhMFVWMjM1MUVJa3BXZ3NsQl80NWctUjR6TDFMc0F4cXpPWV8zdFUxUnR0Yy1mVEFUeTVmYk4tR2MzXzk4bDZqWXF4eDJtendZazJnSE9aaw?oc=5",
+     "veiculo": "O GLOBO"
+    },
+    {
+     "titulo": "Alerj aprova aumento de 64,6% no salário do governador do Rio, que vai a R$ 36 mil",
+     "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOMGhuRnNGSHcwU3lDam1wcV90Ti1GR2VTZnBXRXhVbDVLS055aG5HMDBJN2JzU3NTVktaNWJiVVdhUU9ZQVBSNHdhVU5NTHhFckR1WGdJUXNHSjF1Zm9kZTU3R3ExaTZyVlR1dWNzeHR5czdpTVpRSDkxSzJwdng0ajdFRFY4ZkNmQVl0d3NCZ18ydEFYdWxocVlzZ3pqRHBFM1NoNHpFeEJqSkw2SkRBblRXME4zeXV2S1ZmZk12MA?oc=5",
+     "veiculo": "CartaCapital"
+    }
+   ],
+   "em_alta": [],
+   "rj": true,
+   "referencias_rj": [
+    "Rio de Janeiro",
+    "Alerj",
+    "do Rio",
+    "RJ"
+   ],
+   "area": "Emprego e renda",
+   "outras_areas": [],
+   "palavras_da_area": [
+    "salário"
+   ],
+   "sinais_de_problema": [
+    "lei",
+    "projeto de lei",
+    "aumento"
+   ],
+   "competencia_provavel": {
+    "tipo": "Misto",
+    "fundamento": "Direito do trabalho é da União (CF art. 22, I); o piso regional estadual é autorizado pela LC federal 103/2000",
+    "alerta": "Relação de emprego não pode ser regulada por lei estadual; cabem fomento, qualificação e crédito."
+   },
+   "alerj_semelhantes": [],
+   "potencial": 8.7,
+   "faixa": "alto",
+   "metodo": "Triagem automática por palavras-chave; não substitui a análise da matriz da seção 8.",
+   "primeira_vez_em": "2026-12-16T22:39:19+00:00",
+   "visto_em": "2026-12-16T22:39:19+00:00"
+  },
+  {
    "id": "620048d91436",
    "titulo": "Alerj vota nesta quarta aumento de 64,6% no salário do governador do RJ",
    "link": "https://g1.globo.com/rj/rio-de-janeiro/noticia/2026/12/16/alerj-vota-nesta-quarta-aumento-no-salario-do-governador-do-rj.ghtml",
    "veiculo": "G1 Rio",
    "resumo": "Projeto que aumenta salário de governador recebe 17 emendas na Alerj A Assembleia Legislativa do Rio de Janeiro (Alerj) vota nesta quarta-feira (16), em caráter definitivo, o projeto de lei que prevê reajustes de até 84,5% nos salários do governador, vice-governador, secretários e subsecretários estaduais. A proposta pode elevar a remuneração do chefe do Executivo fluminense dos atuais R$ 21.868,1",
-   "publicado_em": "2026-12-16T18:40:00+00:00",
+   "publicado_em": "2026-12-16T21:44:02+00:00",
    "veiculos": [
     "BOL",
-    "BPMoney",
     "CNN Brasil",
     "Diário da Guanabara",
     "Diário do Poder",
-    "Estadão",
-    "G1",
     "G1 Rio",
-    "InfoMoney",
-    "Povo na Rua",
+    "Portal VV8",
+    "R7",
+    "SBT News",
     "UOL Notícias"
    ],
    "n_veiculos": 11,
    "outras_materias": [
     {
-     "titulo": "Alerj vota nesta quarta aumento de 64,6% no salário do governador do RJ",
-     "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOcVpSenhzWFhiZDZiUXhlRWRpcTdRdjZIdzlBeXNUR0ZjdFVsM2xWMDVXclFTcUZpcjhMX1RJUGFId3J4dnlEbDU4S0FqNmg4SW1VeEJ1TDVRZTB1UU91SEluRExNREFPSkxGUGJfT0pDMzJnM1c3UFpTUmUyMTk3Mk9TQmlITFRUUDI4WnFtNmJodUNuTS1fcWlyQ0pHWW13RzJLalBsUHZzX19YM0VPMnZWMHp2cDRCSnhsZWtEU1F1OWx20gHTAUFVX3lxTE45dmNSSF9TVHF1MFd4ZmFpSDRZbzdRakpQakVaMGIyY0RKUFl3bWNERzhhaDB5MDZpa0tSY3dMOThCMUV2QzR4NTU0d2tTZnJHX1Mwb2w2aVRNQzdTLVJhTGNDS1VXWmJTa2Q5SjZvSnN6bnRMTkJFTWNJQmk3U3M4QTI4VjRmTVVBa3YxVFBoQlVtbk5xYW03cFpwcWgxTGMwY2Q2ZGNyYTRxTjlLblRXWWg3V3NQVndGVDBUampYb3Q0b3otMGw0SWEyaVpxLTdIaDg?oc=5",
-     "veiculo": "G1"
+     "titulo": "Alerj vota aumento salarial de mais de 60% para governador nesta quarta-feira (16)",
+     "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQLW15ODJuN1RYa1pTZnFPMnRaZTRPNGZwLTU1MG04TE5XcElnLVZVTk1aM0FRbGlLU0VwbG1tZThWdDZUV3pTZzVvLWpJTV94TjE5bGtma21oWmNvT3FUdDg5SGJxVGc4T1BhSDV4c21CYlVTTTkzTzMwdDdic3NvY0oyWjhYUXFNMERjWnpwMGczN2VHaHNBMFNtYTBCSG96dDhOekdpdW5TNFVpeWZRWDVCQXE3MG5qS3JObTVBSEtNMHRmZnZZ?oc=5",
+     "veiculo": "R7"
     },
     {
-     "titulo": "Alerj vota aumento de 64% do salário do governador em meio a déficit bilionário",
-     "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQX0RKclNXWl9RaGlyVGV5RmlBQWhuUmlYWFE4Y0FHZXRxTEFreURjTFFqTzNaSG1rRDBXZXlqN0RPXzQ1dEFoV041WkRYVHIyTTdjU3ZQN1Rwd2RUQU1EWnRlRTJuVVllWTdEX3RLM0EtLWFGTHBad3NlOUNaVnJvdzNKTG9jalA2eGxsVXdsdDNOSE03b2FvdXFBbVlIZF9xQ1JRMFIzbjB1ZzJXdS1Hb1FxUVgtNTd40gG-AUFVX3lxTE9Sc0ZRbkhNbkdvQjJRdTVUVWVmN1dVMlZQcHhQQ20xQ2g1TzRhN05KSEJIdHdjT0JwcU56QkhQTjhCcmpRNXdlbUJDUXBLY3hITWNqT3NqdDJ0clM5NTJJRFh2di1hc2xoQkU1RnpmdVByUndnZmxubW5WbnR2bGFNM2h0SThNWWpERFR2SmJOdXdHUU5xdTRicHVOdkJxbDdNV2dhUXVUVW5UaWZ2NkUwdWt1bmdHUGtpUnJERHc?oc=5",
-     "veiculo": "InfoMoney"
-    },
-    {
-     "titulo": "Alerj deve votar hoje aumento de 65% no salário do governador, para R$ 36 mil",
-     "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPZHlMemo1clluY3VDR3JVbFh5a1JiSTEtc2FiNmg1ZTVic0hhdnExZUZpSlZRSFVFSVp0Z2YwRExoQURiR1Z1RXNfcDVFQzRpRUlvVzhuRkd3ak9DaUJBTHhpRzR4U0Ryd3ZKa0FyajVZNS1jN2NrTnRmUE5Sc0RtVklLcDZsNDU1YTgtX3lsOU9uV2RKWkt5YlRfbEVmS3UxbmlzazBuRWhaSnJ4Q0FYVzAtNmNZeWhEUmx1TlhHSUFUaUg2UXV4dVlNWXNXSlQ2NXc?oc=5",
-     "veiculo": "UOL Notícias"
+     "titulo": "Alerj vota projeto de reajuste salarial para governador do Rio de Janeiro",
+     "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPQUVGd3BWWGw0MXhnQXR4UDRqT2JuY0dTUU5HOEc0N0NSbDlnQUYzRW41THAxdm84dXQtOUdObnJjQzdDcUtIdGZXX0FzX0hOWXg5M2xUM2FmcXlVSzhJOWt6R2d6V0Q3dElmSmZ6YndNZE9YSVVCVDNaekFVRE5ROVlPdnlRWlFma0lWWTZ5MFdDYXFLZEF1V2FJRlpsV0tHWkJVY19GdlhGUkZNeU02U3J3?oc=5",
+     "veiculo": "Portal VV8"
     },
     {
      "titulo": "Alerj vota reajuste que pode elevar salário de governador para R$ 36 mil",
      "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxQN0dwWEF0QzZSd3ZlWHBxSUN2QmFLazVESkZXRVRpeENFcmN1S2Q0Szl0MmdheGpodEJxd2tKNDh5c0JLTlZUcXotbE5keWFCUjZlSDhIejctQ3NpM1U0MTdoUWVVaGRVamJLX0RvTmpHQkdPUUh6ZGpYQ0lMSk9LT1djV3plUFFsV2RjUS11aFc5Y1Q2d3N6RlpxaVZLS2tfVVY4M3F2b0Q5X2swT2Fnb3BBVjV1Vy00OGJTMV9YSW0wLWxXbjUzM2tQS2Y0UVIwT2FIRzZBYUtka1k3czYxWTMyVHVRZ9IB6wFBVV95cUxPUU5RMnZoMTk3X0oydmdoMmFjNjF4djU2ZGRwZkRka0NyUzZUY0xsMjZEMFI0MHFWdEdwRWlDdHdkcExySEVTSkg0NUluMWFoOENYaE1ENVB2d203QW03dWxSOXF6R3Y3cGJxY1AzbjZlWHNGY3J5dXJBMFJldDJrOGtwY3pOWlItYkdFencyRkczR3ZmQklHc3VKRDhZaE8yU2M5bDl0VGRLZXVpandvNGx0RU5DS3lpQjdsNDBhZDBnQ0E0V0Z2QjFUYW1mODRnSDFRUHdzOFZ3ZWp1SXpJQkIwUS1RMnBaR2Jv?oc=5",
      "veiculo": "Diário do Poder"
+    },
+    {
+     "titulo": "Alerj deve votar hoje aumento de 65% no salário do governador, para R$ 36 mil",
+     "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPZHlMemo1clluY3VDR3JVbFh5a1JiSTEtc2FiNmg1ZTVic0hhdnExZUZpSlZRSFVFSVp0Z2YwRExoQURiR1Z1RXNfcDVFQzRpRUlvVzhuRkd3ak9DaUJBTHhpRzR4U0Ryd3ZKa0FyajVZNS1jN2NrTnRmUE5Sc0RtVklLcDZsNDU1YTgtX3lsOU9uV2RKWkt5YlRfbEVmS3UxbmlzazBuRWhaSnJ4Q0FYVzAtNmNZeWhEUmx1TlhHSUFUaUg2UXV4dVlNWXNXSlQ2NXc?oc=5",
+     "veiculo": "UOL Notícias"
     },
     {
      "titulo": "Alerj vota aumento de 64,6% no salário do governador do Rio de Janeiro",
@@ -223,7 +372,7 @@
    "faixa": "alto",
    "metodo": "Triagem automática por palavras-chave; não substitui a análise da matriz da seção 8.",
    "primeira_vez_em": "2026-12-16T04:27:03+00:00",
-   "visto_em": "2026-12-16T19:31:08+00:00"
+   "visto_em": "2026-12-16T22:39:19+00:00"
   },
   {
    "id": "5471577bd437",
@@ -693,11 +842,10 @@
    "link": "https://g1.globo.com/rj/rio-de-janeiro/noticia/2026/12/15/alerj-aprova-orcamento-de-2027-do-rj.ghtml",
    "veiculo": "G1 Rio",
    "resumo": "Alerj aprova orçamento do estado para 2027 A Assembleia Legislativa do Rio de Janeiro (Alerj) aprovou nesta terça-feira (15) o orçamento do estado para 2027, com previsão de déficit de R$ 12,29 bilhões. O rombo estimado nas contas públicas ficou R$ 1,69 bilhão menor do que o previsto inicialmente pelo Poder Executivo, após uma revisão que aumentou a expectativa de arrecadação para o próximo ano. A",
-   "publicado_em": "2026-12-15T23:43:00+00:00",
+   "publicado_em": "2026-12-16T20:12:53+00:00",
    "veiculos": [
-    "Agenda do Poder",
     "Alerj",
-    "Fala RIO",
+    "Diário da Guanabara",
     "G1",
     "G1 Rio",
     "O GLOBO",
@@ -706,6 +854,16 @@
    "n_veiculos": 7,
    "outras_materias": [
     {
+     "titulo": "Alerj aprova orçamento do Rio com déficit de R$ 12 bilhões no primeiro ano de governo de Douglas Ruas",
+     "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxNTVhUUW9iYkg0TnoxcktJVElXVy1NMUxaRTdjejJiVkk0TkVmZzc1R29qQ0VDWGI2SkM4eEoyMnlKbnhxSkVDU0R0SG10OEdlNmxqTENIajVkZU05SnVkaWdpWEI4bkQyWHVnVWFjVE1yb1A1VDdqM0laUW1MU1JiaGgwb2NtNXdjM1JnSUl3ekxVdFFfNVhsNXR4M2o3b09NdXNXUm1tNWdXX0ZoQk5EN3p0eWVFQ0tPdFBVYThBN1hwd3NZS2VsRUJzN0ZTR2VuTEx6Rkx5Zm5SR290U2EyY3A3MUVZQnJoZ3fSAfgBQVVfeXFMTXZwVkttRkhWR1hWelc5TUNDLVdfRGZBaUlHNEt6SVI3cUlhTm41OXVONWxqSi1pN2RFdElaWTVTc19aeTJfRG82UjEyUEQwOG1ZX04zSDBVT1dhLXhSaWFqc0JjZnZNSUlTbHY0WHNEbE1NZ09OWEdGclRNNzFhbFFxaFJhVm51S2RFSDYtTWp3V0VHS3J2cHNpNjE1RmFmRlZoTDZ6dksyanRPbjl0MDZ0TmhkdWxGWW9NbTUzNnB2YWY1R1pZNm9pakRRUDdQWHF0X19KZ3NaakdLZ29YUXFyN1ZfWHl4bnZJWWt5RUlVYUZjS1FwMjk?oc=5",
+     "veiculo": "O GLOBO"
+    },
+    {
+     "titulo": "ALERJ APROVA ORÇAMENTO DE 2027 COM DÉFICIT ESTIMADO EM R$ 12,29 BILHÕES",
+     "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1wSEFCMGxhS2RLeHA0OTNHcVNSZVcwQjk2UnJwOWgwRzdXQWhGdEozYU1DX2xRZnZqYTE1ZVNmU0lkcWtKVWdCT2xweXZEQndnUzV5OVBwQkFDUm43SEdRVW1B?oc=5",
+     "veiculo": "Alerj"
+    },
+    {
      "titulo": "ALERJ APROVA ORÇAMENTO DE 2027 COM DÉFICIT ESTIMADO EM R$ 12,29 BILHÕES",
      "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1wSEFCMGxhS2RLeHA0OTNHcVNSZVcwQjk2UnJwOWgwRzdXQWhGdEozYU1DX2xRZnZqYTE1ZVNmU0lkcWtKVWdCT2xweXZEQndnUzV5OVBwQkFDUm43SEdRVW1B?oc=5",
      "veiculo": "Alerj"
@@ -716,19 +874,9 @@
      "veiculo": "O GLOBO"
     },
     {
-     "titulo": "Alerj aprova orçamento de 2027 do RJ e reduz previsão de déficit para R$ 12,29 bilhões",
-     "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPSEE4M0w3cWhTTndwT1p0ZUQzZlJ3N3BURjNWTllzRmVTUEJzX2E5V1c4R3d0SE1kN2dKSXBKMC05eGUyS0ZPX25WZ1ZBcGVQWDRZeHBQU1J5MHJHNEkwc0VtbmpPY1JYeHhPd3l5XzNZTlRQUk5IZ1hHRGluZVVMWnFWY1NPVVAzdGM3R19WeEdCUHE4YXhSbjBwY3VGR3pWc0HSAbABQVVfeXFMTXNRa3BiM1RjVXh3ZEZ3QzA5R29ua3hPYjlKWWs1Q3NtZDQtcERzMWY1U1NocmRpVS1ZU0NLcHAwYXpHRTVIRUUtazR2QmtaTFNsWkZqQVowUzVqaWJnQVhyRG9aTVIyb0JCeXFZcjM4N1RtYXVRdHZjZ3F0a1FvelQ2Z01EZjF1d0hBQmNnbDR0QVJkRjhibFhfclNtWmRCYkZ1U285UzNvaDFwSmxCQU8?oc=5",
-     "veiculo": "G1"
-    },
-    {
-     "titulo": "ALERJ APROVA ORÇAMENTO DE 2027 COM DÉFICIT ESTIMADO EM R$ 12,29 BILHÕES",
-     "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1wSEFCMGxhS2RLeHA0OTNHcVNSZVcwQjk2UnJwOWgwRzdXQWhGdEozYU1DX2xRZnZqYTE1ZVNmU0lkcWtKVWdCT2xweXZEQndnUzV5OVBwQkFDUm43SEdRVW1B?oc=5",
-     "veiculo": "Alerj"
-    },
-    {
-     "titulo": "Alerj aprova orçamento do Rio com déficit de R$ 12 bilhões no primeiro ano de governo de Douglas Ruas",
-     "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxNTVhUUW9iYkg0TnoxcktJVElXVy1NMUxaRTdjejJiVkk0TkVmZzc1R29qQ0VDWGI2SkM4eEoyMnlKbnhxSkVDU0R0SG10OEdlNmxqTENIajVkZU05SnVkaWdpWEI4bkQyWHVnVWFjVE1yb1A1VDdqM0laUW1MU1JiaGgwb2NtNXdjM1JnSUl3ekxVdFFfNVhsNXR4M2o3b09NdXNXUm1tNWdXX0ZoQk5EN3p0eWVFQ0tPdFBVYThBN1hwd3NZS2VsRUJzN0ZTR2VuTEx6Rkx5Zm5SR290U2EyY3A3MUVZQnJoZ3fSAfgBQVVfeXFMTXZwVkttRkhWR1hWelc5TUNDLVdfRGZBaUlHNEt6SVI3cUlhTm41OXVONWxqSi1pN2RFdElaWTVTc19aeTJfRG82UjEyUEQwOG1ZX04zSDBVT1dhLXhSaWFqc0JjZnZNSUlTbHY0WHNEbE1NZ09OWEdGclRNNzFhbFFxaFJhVm51S2RFSDYtTWp3V0VHS3J2cHNpNjE1RmFmRlZoTDZ6dksyanRPbjl0MDZ0TmhkdWxGWW9NbTUzNnB2YWY1R1pZNm9pakRRUDdQWHF0X19KZ3NaakdLZ29YUXFyN1ZfWHl4bnZJWWt5RUlVYUZjS1FwMjk?oc=5",
-     "veiculo": "O GLOBO"
+     "titulo": "orçamento de 2027 do Rio de Janeiro: Alerj aprova texto com déficit de R$ 12,29 bilhões",
+     "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPRW9XWG0wcjZlMll5Mk9yc0I2ZWJxbVB4R3BCeDBNci1oUTFOa3FEM0dqLXdGSDdLejJsblFxcUJwcWZzdUpqUjAtdW14eTZNUXVHNmQ5M3ZMLWwzdHJlOE1vc2ZZUGFRRFNmNXJEaGRpbGYyUW5xeUdwaXJCR0w3UEZOZGQ?oc=5",
+     "veiculo": "Diário da Guanabara"
     }
    ],
    "em_alta": [],
@@ -756,7 +904,7 @@
    "faixa": "alto",
    "metodo": "Triagem automática por palavras-chave; não substitui a análise da matriz da seção 8.",
    "primeira_vez_em": "2026-12-16T04:27:03+00:00",
-   "visto_em": "2026-12-16T19:31:08+00:00"
+   "visto_em": "2026-12-16T22:39:19+00:00"
   },
   {
    "id": "326d5e710b94",
@@ -1227,21 +1375,15 @@
      "veiculo": "G1 Rio"
     }
    ],
-   "em_alta": [
-    {
-     "termo": "previsão do tempo campos dos goytacazes",
-     "trafego": "200+",
-     "origem": "Google Trends · Brasil"
-    }
-   ],
+   "em_alta": [],
    "rj": true,
    "referencias_rj": [
     "Rio de Janeiro",
     "Niterói",
     "São Gonçalo",
-    "Queimados",
-    "Japeri",
-    "Magé"
+    "Nova Iguaçu",
+    "São João de Meriti",
+    "Nilópolis"
    ],
    "area": "Defesa civil e chuvas",
    "outras_areas": [],
@@ -1262,7 +1404,7 @@
    "faixa": "alto",
    "metodo": "Triagem automática por palavras-chave; não substitui a análise da matriz da seção 8.",
    "primeira_vez_em": "2026-12-16T19:31:08+00:00",
-   "visto_em": "2026-12-16T19:31:08+00:00"
+   "visto_em": "2026-12-16T22:39:19+00:00"
   },
   {
    "id": "daf7ca6ea21b",
@@ -1469,6 +1611,81 @@
    "metodo": "Triagem automática por palavras-chave; não substitui a análise da matriz da seção 8.",
    "primeira_vez_em": "2026-12-08T11:22:15+00:00",
    "visto_em": "2026-12-10T09:46:06+00:00"
+  },
+  {
+   "id": "9f46f6355cbe",
+   "titulo": "Alerj aprova aumento de salário de governador do RJ e secretários",
+   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPcnJGc3VVaHBrY0hMWWtkNFc0RVR0UWYxWWhHV0NocHZyYjBFcXVlYWI0d2tDU3pxUDZtaDB1SmxUcXJwZGJwUjlWN0tEYzZTRE9QMk0yQ2xOTXo3MFhOcU5zdFhFMUVzaHNoNnctYXRjNWtYVVlkZjNwN1FJVllQMkxTZHpGVEpKVThTTnhuLV83UHplMTdHcU5MV0lERDJQblBNa2gyMGNfOUFaV1Z4T0gxTnZXQQ?oc=5",
+   "veiculo": "Folha de S.Paulo",
+   "resumo": "",
+   "publicado_em": "2026-12-16T22:25:00+00:00",
+   "veiculos": [
+    "A Voz da Cidade",
+    "BOL",
+    "CNN Brasil",
+    "Estadão",
+    "Folha de S.Paulo",
+    "G1",
+    "InfoMoney",
+    "O Dia",
+    "Repórter PB",
+    "SBT News",
+    "Tempo Real",
+    "Times Brasil | CNBC"
+   ],
+   "n_veiculos": 12,
+   "outras_materias": [
+    {
+     "titulo": "Alerj aprova aumento de 64% do salário do governador em meio a déficit bilionário",
+     "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQaWxncHV2dHRSMnBGNVdQLXE0QjJNYm9MWGs1TE11bEwxUE5vTDdtQ084dXltWmpMaG1CMGxYMExFd3dTcHpwZWp4TTk1Y2R5QVd3UGFXOFVrZlVjUG9qYUJpeVdmZDMyWGF2anI0dm5NakNxc2dRNzN4LWJsNmhsaWZZclgwY3VnSDRuQ1FsQlZYbXBYc0JGcm1NMnpKaUxZaXlicUJaSUpiY3NMZG1mVzZBYXJGcUZkdGNvNWVSelhWMGFfQTZjV2gxWFfSAdIBQVVfeXFMTkU5TUtKMUh2MUFrc1B5cW1sUjUwS0g3TTVUb3RoakFtd0lJUFhTbFhDSE5Fdm40UVVOR2JZZnNmWVRuV2JaeHBhM0wwQlVaQXUxOHRqbFRzTEVfTG1seFNTbEcxUXNmcDJPQVU1SlRxLWEya2dLMnk0d1NYMG1RVnloTXdmNHVFTWJLUVV5UEVNeGEtbjQwZVk4c2dNT2FUU1hraUtwVmxGenVxWVpiOVprUjFyMzJtTC05ZXRjTmFIM3pEUkRHR1JfUWhzNEc4WFB3?oc=5",
+     "veiculo": "Estadão"
+    },
+    {
+     "titulo": "Alerj aprova aumento e salário do governador vai para R$ 36 mil",
+     "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQOW5NRHJRNDhlVkZ3VEE0cGJtcGtpeE9tME5MSFRTazhseFBnN3V6RWJkaWFIQXZhUmJLT1dsV0lnbktWdDg3SGlWVTdGS3hqd2FvWWJPV0RDMk9ZenVQMW96NEE3WDYxRTZha0hhUUM1cjNtZFVkRExvemJnTm9IUmFHZ3Q2R2JPYkdHaW5VdWpfQVpReEE?oc=5",
+     "veiculo": "CNN Brasil"
+    },
+    {
+     "titulo": "Alerj vota nesta quarta aumento de 64,6% no salário do governador do RJ",
+     "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOcVpSenhzWFhiZDZiUXhlRWRpcTdRdjZIdzlBeXNUR0ZjdFVsM2xWMDVXclFTcUZpcjhMX1RJUGFId3J4dnlEbDU4S0FqNmg4SW1VeEJ1TDVRZTB1UU91SEluRExNREFPSkxGUGJfT0pDMzJnM1c3UFpTUmUyMTk3Mk9TQmlITFRUUDI4WnFtNmJodUNuTS1fcWlyQ0pHWW13RzJLalBsUHZzX19YM0VPMnZWMHp2cDRCSnhsZWtEU1F1OWx20gHTAUFVX3lxTE45dmNSSF9TVHF1MFd4ZmFpSDRZbzdRakpQakVaMGIyY0RKUFl3bWNERzhhaDB5MDZpa0tSY3dMOThCMUV2QzR4NTU0d2tTZnJHX1Mwb2w2aVRNQzdTLVJhTGNDS1VXWmJTa2Q5SjZvSnN6bnRMTkJFTWNJQmk3U3M4QTI4VjRmTVVBa3YxVFBoQlVtbk5xYW03cFpwcWgxTGMwY2Q2ZGNyYTRxTjlLblRXWWg3V3NQVndGVDBUampYb3Q0b3otMGw0SWEyaVpxLTdIaDg?oc=5",
+     "veiculo": "G1"
+    },
+    {
+     "titulo": "Alerj aprova aumento no salário do governador e de secretários do RJ",
+     "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNVzYtTFNHS0Z5elVfMkloRmhjSzBjZW5uSXRvQmgyMjZ3Q3B5ZXVhQm1NN2syOXh0V25yVkpQazZVWjVFZVRiajdoSXNPVUsxVmYwS253RUtJZ3BFVU5uRFc4YUZ5LXFUZ3JFaFhUX0twaklSV1JpazNLSUNBczF5R2JYRktXU2s2clN5c00yRC1DNXZpTkJGRExvWWZpS0lpREFqTmZYLVNJREJod21r?oc=5",
+     "veiculo": "SBT News"
+    },
+    {
+     "titulo": "Alerj vota aumento de 64% do salário do governador em meio a déficit bilionário",
+     "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQX0RKclNXWl9RaGlyVGV5RmlBQWhuUmlYWFE4Y0FHZXRxTEFreURjTFFqTzNaSG1rRDBXZXlqN0RPXzQ1dEFoV041WkRYVHIyTTdjU3ZQN1Rwd2RUQU1EWnRlRTJuVVllWTdEX3RLM0EtLWFGTHBad3NlOUNaVnJvdzNKTG9jalA2eGxsVXdsdDNOSE03b2FvdXFBbVlIZF9xQ1JRMFIzbjB1ZzJXdS1Hb1FxUVgtNTd40gG-AUFVX3lxTE9Sc0ZRbkhNbkdvQjJRdTVUVWVmN1dVMlZQcHhQQ20xQ2g1TzRhN05KSEJIdHdjT0JwcU56QkhQTjhCcmpRNXdlbUJDUXBLY3hITWNqT3NqdDJ0clM5NTJJRFh2di1hc2xoQkU1RnpmdVByUndnZmxubW5WbnR2bGFNM2h0SThNWWpERFR2SmJOdXdHUU5xdTRicHVOdkJxbDdNV2dhUXVUVW5UaWZ2NkUwdWt1bmdHUGtpUnJERHc?oc=5",
+     "veiculo": "InfoMoney"
+    }
+   ],
+   "em_alta": [],
+   "rj": true,
+   "referencias_rj": [
+    "Alerj",
+    "RJ"
+   ],
+   "area": "Emprego e renda",
+   "outras_areas": [],
+   "palavras_da_area": [
+    "salário"
+   ],
+   "sinais_de_problema": [
+    "aumento"
+   ],
+   "competencia_provavel": {
+    "tipo": "Misto",
+    "fundamento": "Direito do trabalho é da União (CF art. 22, I); o piso regional estadual é autorizado pela LC federal 103/2000",
+    "alerta": "Relação de emprego não pode ser regulada por lei estadual; cabem fomento, qualificação e crédito."
+   },
+   "alerj_semelhantes": [],
+   "potencial": 7.2,
+   "faixa": "alto",
+   "metodo": "Triagem automática por palavras-chave; não substitui a análise da matriz da seção 8.",
+   "primeira_vez_em": "2026-12-16T22:39:19+00:00",
+   "visto_em": "2026-12-16T22:39:19+00:00"
   },
   {
    "id": "4c5027d36601",
@@ -1998,6 +2215,53 @@
    "visto_em": "2026-12-11T02:45:20+00:00"
   },
   {
+   "id": "3a5022aeb962",
+   "titulo": "Defesa Civil de SP emite alerta extremo após fortes chuvas e mortes",
+   "link": "https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-12/defesa-civil-de-sp-emite-alerta-extremo-apos-fortes-chuvas-e-mortes",
+   "veiculo": "Agência Brasil",
+   "resumo": "Moradores da capital paulista receberam por volta das 12h30 desta quarta-feira (16) um alerta extremo de chuva para as zonas leste e norte de São Paulo, além de municípios vizinhos. O alerta extremo é o nível máximo de aviso da Defesa Civil do estado de São Paulo e tem um sinal sonoro mais longo e semelhante ao de uma sirene. Ele é diferente do alerta severo que emite um toque mais curto. Notícias",
+   "publicado_em": "2026-12-16T20:44:20+00:00",
+   "veiculos": [
+    "Agência Brasil",
+    "Prefeitura Municipal de Niterói"
+   ],
+   "n_veiculos": 2,
+   "outras_materias": [
+    {
+     "titulo": "Defesa Civil de Niterói emite alerta de chuva severa",
+     "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOQW1DMlAxSnJuOHJLWklMb1g0RDljeXUwMG1BYlZjeWxubVBlc2hRaktDM0I3S2RndWc3c1Y3eU1HckQtTU5SN1k4bm5fMy1pMnhJMWpjaXF6UlBuaGxtdFNLM3JMcmJTRkNnZTNVeHhDaVhvMGF3NWxtUkZZektDSXd6UWhOZw?oc=5",
+     "veiculo": "Prefeitura Municipal de Niterói"
+    }
+   ],
+   "em_alta": [],
+   "rj": true,
+   "referencias_rj": [
+    "Niterói"
+   ],
+   "area": "Defesa civil e chuvas",
+   "outras_areas": [],
+   "palavras_da_area": [
+    "chuva",
+    "chuvas",
+    "Defesa Civil"
+   ],
+   "sinais_de_problema": [
+    "mortes",
+    "alerta"
+   ],
+   "competencia_provavel": {
+    "tipo": "Comum",
+    "fundamento": "CF art. 23, IX e XI e art. 144, § 5º (Corpo de Bombeiros)",
+    "alerta": "Normas gerais de defesa civil são da União (CF art. 22, XXVIII); planos e obras dependem do Executivo."
+   },
+   "alerj_semelhantes": [],
+   "potencial": 7.1,
+   "faixa": "alto",
+   "metodo": "Triagem automática por palavras-chave; não substitui a análise da matriz da seção 8.",
+   "primeira_vez_em": "2026-12-16T22:39:19+00:00",
+   "visto_em": "2026-12-16T22:39:19+00:00"
+  },
+  {
    "id": "23b53e2c3c1d",
    "titulo": "Grupo neonazista que levou adolescente à morte no Paraná é alvo de operação no RJ e CE, diz delegado",
    "link": "https://g1.globo.com/pr/campos-gerais-sul/noticia/2026/12/15/operacao-grupo-neonazista.ghtml",
@@ -2039,7 +2303,7 @@
    "faixa": "alto",
    "metodo": "Triagem automática por palavras-chave; não substitui a análise da matriz da seção 8.",
    "primeira_vez_em": "2026-12-15T15:28:26+00:00",
-   "visto_em": "2026-12-16T19:31:08+00:00"
+   "visto_em": "2026-12-16T22:39:19+00:00"
   },
   {
    "id": "e43977378b55",
@@ -2281,10 +2545,17 @@
    "resumo": "Governo do RJ divulga calendário do IPVA O Governo do Estado do Rio de Janeiro divulgou, na última segunda-feira (14), o calendário de pagamento do Imposto sobre a Propriedade de Veículos Automotores (IPVA) de 2027. Os contribuintes poderão quitar o tributo em cota única, com desconto de 3%, ou parcelar o valor em três vezes iguais, sem abatimento. As regras foram estabelecidas por decreto do gove",
    "publicado_em": "2026-12-15T10:39:36+00:00",
    "veiculos": [
+    "G1",
     "G1 Rio"
    ],
    "n_veiculos": 9,
-   "outras_materias": [],
+   "outras_materias": [
+    {
+     "titulo": "Governo do RJ divulga calendário de pagamento do IPVA 2027",
+     "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxObjlWZTFOc1pfVG9rdDQydGFKMmdYdVlSajhQY05uR0FaTi11d2t4bmRqT2YwdFp3T3ROV3ZoRGpsRkJ0OEF4NGl1eHhKc29GdXh2Sm8yUnFwYXduX0EwaVFmbVpON1pDZjJTZXR2Z3FwRnJEb1lyTXk1MmRqLVQ0WTgtSGVXZk9zQS1UZE91bHNPYThCUENCUnJfVHFON3BSeDNhVi1NYml1MkVEUUpac3RaV21pNWlzc0puaEVUd9IBzgFBVV95cUxNTk5ZaE1SZ3NMQVI3aUF6aDZ0RDVLTXRQRXlLOWNCNW5SMmM3LVQ2cE5Mbm9fZ0R6VE1Qb3g3NHREak1lZWtnSzI3YkJOT284bVBpbXBZWGpuVlVQR1h3a3Y1U2VtRmpTSE5FRVd6VG5sbjdha1lNQTkxYWM3RGdPYUlVS2hrLWl0czZCRVNaOVZfTVBFNzdkWFY0ZXNmUk4taDZ4bVd4cWQ2enh4dTIzcE1obzhPZ1luVnVSc2VCejJ0YnRGZER2QzlWSlduZw?oc=5",
+     "veiculo": "G1"
+    }
+   ],
    "em_alta": [],
    "rj": true,
    "referencias_rj": [
@@ -2311,7 +2582,7 @@
    "faixa": "médio",
    "metodo": "Triagem automática por palavras-chave; não substitui a análise da matriz da seção 8.",
    "primeira_vez_em": "2026-12-15T12:03:01+00:00",
-   "visto_em": "2026-12-16T19:31:08+00:00"
+   "visto_em": "2026-12-16T22:39:19+00:00"
   },
   {
    "id": "1d8158d0f6e9",
@@ -2392,17 +2663,10 @@
    "resumo": "",
    "publicado_em": "2026-12-15T13:34:00+00:00",
    "veiculos": [
-    "A Cidade Costa Verde",
-    "Povo na Rua"
+    "A Cidade Costa Verde"
    ],
    "n_veiculos": 4,
-   "outras_materias": [
-    {
-     "titulo": "Isenção de IPVA para motos entra no orçamento de 2027 na Alerj",
-     "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9XUWI3dDJORFVvOGxhQkM4ZkVhVWQ5SHNRcWtLR0d2RFpUVGhaUkMzV2UtVEM2T082dzRMS2Z0NnJTazRZR1NpTklWSWc3OHhORng4blBSUVVDR3lGOVBGWVc2c0g0Q3gtVnluOURQSXlHZ2c?oc=5",
-     "veiculo": "Povo na Rua"
-    }
-   ],
+   "outras_materias": [],
    "em_alta": [],
    "rj": true,
    "referencias_rj": [
@@ -2426,7 +2690,7 @@
    "faixa": "médio",
    "metodo": "Triagem automática por palavras-chave; não substitui a análise da matriz da seção 8.",
    "primeira_vez_em": "2026-12-15T15:28:26+00:00",
-   "visto_em": "2026-12-16T19:31:08+00:00"
+   "visto_em": "2026-12-16T22:39:19+00:00"
   },
   {
    "id": "cb3eb368e332",
@@ -2915,6 +3179,103 @@
    "visto_em": "2026-12-14T09:33:38+00:00"
   },
   {
+   "id": "32860c6d9e6a",
+   "titulo": "Cotada para o Todo Mundo no Rio, Katy Perry faz show na cidade no sábado",
+   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOSFlXLUpoRnUzeG5WNzk0QXdsWk5id2trQzZVT01fd1hjdVVaX0JKenpjc25kVi0zSjUyMGtnaFlVOWE4d2p6THRqTTVaVnRYUEtGWDFTaDI0dWJ5VmlTVjU3OG4yOXE3Y0pORDNNWkg0TmlwYUxVbFFsZHZlcnRNWHQxU2FReFQ2R3VNWmZOeWZ0MHdvNUQyc3dHY3J5WThEQ0d0V0ctUENibHRob1VZMnhIQWtQNXQxY2FMVGVn?oc=5",
+   "veiculo": "UOL",
+   "resumo": "",
+   "publicado_em": "2026-12-16T21:41:38+00:00",
+   "veiculos": [
+    "POPLine",
+    "UOL"
+   ],
+   "n_veiculos": 2,
+   "outras_materias": [
+    {
+     "titulo": "Cotada para o “Todo Mundo no Rio”, Katy Perry vem ao Rio para evento secreto no Pão de Açúcar",
+     "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOUE9zdzBsMzJQaGp5X2QxT0h2bnJEQ3ZkTmhPNzhBQWRMWWJPczExU3laeTdJYkRWRm1ReGs0RjhNbE9xNkNmVG9sbVZvMjlDcUlwdXRRVHYwYnVpZkUtMmdrRVF5Uy1sTkhZN0ZEcGJZSkxtWTNXaTZxZHR1T0R5VEd1Sy1URUlGUk1Ud0o5VXJMdFFEWG9DSkZn?oc=5",
+     "veiculo": "POPLine"
+    }
+   ],
+   "em_alta": [
+    {
+     "termo": "Katy Perry",
+     "trafego": null,
+     "origem": "X (Twitter) · Rio"
+    }
+   ],
+   "rj": true,
+   "referencias_rj": [
+    "no Rio"
+   ],
+   "area": "Cultura, esporte e turismo",
+   "outras_areas": [],
+   "palavras_da_area": [
+    "evento",
+    "show"
+   ],
+   "sinais_de_problema": [],
+   "competencia_provavel": {
+    "tipo": "Concorrente",
+    "fundamento": "CF art. 24, VII e IX e art. 215 a 217",
+    "alerta": "Datas comemorativas e títulos têm baixo impacto; prefira medidas de acesso, segurança e fomento."
+   },
+   "alerj_semelhantes": [],
+   "potencial": 6.6,
+   "faixa": "médio",
+   "metodo": "Triagem automática por palavras-chave; não substitui a análise da matriz da seção 8.",
+   "primeira_vez_em": "2026-12-16T22:39:19+00:00",
+   "visto_em": "2026-12-16T22:39:19+00:00"
+  },
+  {
+   "id": "408d75ca582c",
+   "titulo": "Corte Interamericana condena Brasil por falhas na apuração de mortes de bebês em Cabo Frio nos anos 90",
+   "link": "https://g1.globo.com/rj/rio-de-janeiro/noticia/2026/12/16/corte-interamericana-condena-brasil-bebes-cabo-frio.ghtml",
+   "veiculo": "G1 Rio",
+   "resumo": "A Corte Interamericana de Direitos Humanos condenou o Brasil a pagar indenizações e oferecer tratamento médico e psicológico para as mães de bebês que morreram na Clínica Pediátrica da Região dos Lagos (Cl ipel), em Cabo Frio, na Região dos Lagos do Rio, entre março de 1996 e abril de 1997. A sentença, que cita 64 bebês como vítimas, estabeleceu ainda medidas de reparação às vítimas e mudanças na ",
+   "publicado_em": "2026-12-16T20:43:36+00:00",
+   "veiculos": [
+    "G1",
+    "G1 Rio"
+   ],
+   "n_veiculos": 2,
+   "outras_materias": [
+    {
+     "titulo": "Corte Interamericana condena Brasil por falhas na apuração de mortes de bebês em Cabo Frio nos anos 90",
+     "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPckRDVl9tT2Z0NjRHZGFjZEpoNC13bEladEEzUDlTWjZJNzk2Z3g3U2NZQXk0MU1Vc0tvNVVKNWozU05qcDNWOEFaS0NGamNDVVU0U2dKa2Z3X05oUUFPTFdBOU9kMXlmY3BNNlFucTBhNWtQWXVUZWh0NkxGY21SaGFWR1haZ3lHTFJYSFpFYURRbC1kN25WYmplZDFqd1Zhb0QwWjJaZTJNcGVxeHlBQXdPMHUyQdIBxAFBVV95cUxQNWk5WEhzaU5uVHk1dFNCVzNCSmp5Mk1zcUJVRUN3aUdsMFZoTlFOelpLYmdlN3NUQm1tWnJrOEUtTGx5a0NaclRHR2RmanE1eHl0ZW5UTmlCekxvNmhMR3BTaGZMaWlhdDBfQzlSaWtXUDV4eHpUbU1xZDZ3dmxueURSUDNWQ3hHdzdVcFJ0VV9KYnpyeHZDUXIxTDJ6ek1CRFJDNVFWZjdoVnlVYUxQbXpjbHZiLVA3SkxlU3lWZ0VGemxC?oc=5",
+     "veiculo": "G1"
+    }
+   ],
+   "em_alta": [],
+   "rj": true,
+   "referencias_rj": [
+    "Cabo Frio",
+    "Região dos Lagos",
+    "do Rio"
+   ],
+   "area": "Saúde",
+   "outras_areas": [],
+   "palavras_da_area": [
+    "médico",
+    "clínica"
+   ],
+   "sinais_de_problema": [
+    "vítimas",
+    "mortes"
+   ],
+   "competencia_provavel": {
+    "tipo": "Concorrente e comum",
+    "fundamento": "CF art. 24, XII (defesa da saúde) e art. 23, II",
+    "alerta": "Criar atribuição ou estrutura na Secretaria de Saúde esbarra na iniciativa do Governador (CF art. 61, § 1º, II, por simetria); o Tema 917 do STF admite lei parlamentar que gere despesa sem mexer na estrutura dos órgãos."
+   },
+   "alerj_semelhantes": [],
+   "potencial": 6.6,
+   "faixa": "médio",
+   "metodo": "Triagem automática por palavras-chave; não substitui a análise da matriz da seção 8.",
+   "primeira_vez_em": "2026-12-16T22:39:19+00:00",
+   "visto_em": "2026-12-16T22:39:19+00:00"
+  },
+  {
    "id": "682c4d5b0f76",
    "titulo": "Após calor de 38,6°C, RJ tem pancadas de chuva, raios e ventania",
    "link": "https://g1.globo.com/rj/rio-de-janeiro/noticia/2026/12/15/apos-calor-de-386c-rio-pancadas-de-chuva-raios-e-ventos.ghtml",
@@ -2956,7 +3317,7 @@
    "faixa": "médio",
    "metodo": "Triagem automática por palavras-chave; não substitui a análise da matriz da seção 8.",
    "primeira_vez_em": "2026-12-16T04:27:03+00:00",
-   "visto_em": "2026-12-16T19:31:08+00:00"
+   "visto_em": "2026-12-16T22:39:19+00:00"
   },
   {
    "id": "7b12d403ef9a",
@@ -3042,17 +3403,17 @@
    "link": "https://g1.globo.com/rj/rio-de-janeiro/noticia/2026/12/15/justica-mantem-prisao-de-tres-homens-que-invadiram-mosteiro-e-renderam-20-monges-na-gavea.ghtml",
    "veiculo": "G1 Rio",
    "resumo": "Trio é preso após invadir mosteiro na Rocinha (RJ) e roubar monges A Justiça do Rio converteu em preventiva, nesta terça-feira (15), a prisão em flagrante dos três homens que invadiram o Mosteiro de São Bento da Gávea, na Zona Sul do Rio, e renderam 20 monges durante um assalto no último domingo (13). A decisão atendeu a um pedido do Ministério Público do Rio de Janeiro (MPRJ), apresentado durante",
-   "publicado_em": "2026-12-15T23:37:42+00:00",
+   "publicado_em": "2026-12-16T01:45:15+00:00",
    "veiculos": [
-    "CNN Brasil",
-    "G1 Rio"
+    "G1 Rio",
+    "UOL Notícias"
    ],
    "n_veiculos": 3,
    "outras_materias": [
     {
-     "titulo": "Justiça do Rio mantém prisão de suspeitos de assalto a mosteiro",
-     "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPcHh2TEZVR3hlZ3JGTFpZeWktaWtxSnNHdFliQklCMWdxWVVzamhJRlUxSXE2R3J1UDRMRlBJYWIwaGhrRnV1Wm5tbVROOG5meUt0ZWllZEw0VzJtaUxqYUVsOVpDZVM5VWRibk1TQWI1Yml2RnNncTJkVW5EYnlCX1FSb3lKVi1BMHR5aGpQSzlRU0VVR196S2lieWpVcjlQVVVVY0JhRnV1N2wzQjBHTU8wUQ?oc=5",
-     "veiculo": "CNN Brasil"
+     "titulo": "Justiça mantém presos homens que fizeram monges reféns em mosteiro no Rio",
+     "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPSjRVbS1mOG5haGxzOXpkSWNOYlJGUXVEVmNJU3B3XzRBMEZ1MXY2al82eFFCQ1BJeEIwUm9ldHAxWDRRV3N2YXZ6Q3A5TlhGcXRPQVk5ekR6YllLYTFLRTVBczk2WG91eTZkMC1UMVM2YmxMOUNJN0ExSVR2OVE5WDItR0FkT2NNQ09FMjVDMGdpd3dVRV9FTzk5YnJjZDViM1lzaTJXc0dTaG5xMXZ6Q2NkbC0tN1oxSDhTaUdUTXBxQ0V5M0F6WHMtNEJOUmE0OXJ6M0RIVUxOLWcz?oc=5",
+     "veiculo": "UOL Notícias"
     }
    ],
    "em_alta": [],
@@ -3060,10 +3421,10 @@
    "referencias_rj": [
     "Rio de Janeiro",
     "Zona Sul",
+    "no Rio",
     "do Rio",
     "RJ",
-    "Rocinha",
-    "MPRJ"
+    "Rocinha"
    ],
    "area": "Segurança pública",
    "outras_areas": [
@@ -3085,7 +3446,7 @@
    "faixa": "médio",
    "metodo": "Triagem automática por palavras-chave; não substitui a análise da matriz da seção 8.",
    "primeira_vez_em": "2026-12-16T04:27:03+00:00",
-   "visto_em": "2026-12-16T19:31:08+00:00"
+   "visto_em": "2026-12-16T22:39:19+00:00"
   },
   {
    "id": "aacdd04b75b7",
@@ -4514,6 +4875,55 @@
    "visto_em": "2026-12-11T10:56:15+00:00"
   },
   {
+   "id": "bb88438cacad",
+   "titulo": "Professor espancado ao defender mulher no Rio tem alta após 1 mês: 'Animado com o tratamento'",
+   "link": "https://g1.globo.com/rj/rio-de-janeiro/noticia/2026/12/16/professor-espancado-no-centro-do-rio-ao-defender-mulher-estado-de-saude.ghtml",
+   "veiculo": "G1 Rio",
+   "resumo": "Professor é espancado após tentar defender mulher de agressão no Centro do Rio Redes sociais b O professor André Luiz de Oliveira, de 42 anos, espancado brutalmente após tentar defender uma mulher que estava sendo agredida no Centro do Rio, recebeu alta hospitalar nesta quarta-feira (16), um mês e um dia após o ataque. A informação foi confirmada por uma amiga e pelo advogado do professor. \"Já est",
+   "publicado_em": "2026-12-16T13:58:27+00:00",
+   "veiculos": [
+    "G1",
+    "G1 Rio"
+   ],
+   "n_veiculos": 2,
+   "outras_materias": [
+    {
+     "titulo": "Professor espancado ao defender mulher no Centro do Rio deve ter alta nesta quarta após 1 mês internado, diz advogado",
+     "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOazFHeS02U1FSd1BLV3VqNzRaUlRPRGFucWNlMnp3NnNyUGtJVmJOUVVQREVhNGNma1Q3UHVBUkhic1pPcnRfWWlQVjRnLVg3cWVwQXY5R3JTWjQxVzdOZHF0QkgxM1diSGFsODlhTkV2OVQ4aUt1ZERGSmRLWExMa2hKWUd3MGFYZGNINzVDMmpOSkVnajRaRTZFcEcwMUgxVnpSTy02eVJvdXhkb01fblpGOFR2TEVHQUJpRjJCN3lrbkhWbFd6blJRc2hqcUl20gHfAUFVX3lxTFBTSTJUX2d6THJsaWJoRUVHcXAwT3M1R1haUVFJX18tTE1yYzNtbnpvLUFNa1JzYWR3dkZLdVNKdmc1M3R0NHFIV3FuNDRFTGFYZGUxUHhQeU5jT3lpT0pVaGJFVzY3YnJ2OWh3bUE4NnhSR2ZoU0x1YTh6S1BjQkhoVEFYWmJlS0ZPRHZqYTlZNjZHUFBpYlFYaDEwNi1xLUM1UlhzM0dZLWtVQkN6TjdiODN6SXdGVFNOTkZxRmxVN1RVcmVZS25FVmg4dTFLRFNTOWNvelRDY2hmSXB6aEE?oc=5",
+     "veiculo": "G1"
+    }
+   ],
+   "em_alta": [],
+   "rj": true,
+   "referencias_rj": [
+    "no Rio",
+    "do Rio",
+    "Centro do Rio"
+   ],
+   "area": "Educação",
+   "outras_areas": [
+    "Tecnologia e dados"
+   ],
+   "palavras_da_area": [
+    "professor"
+   ],
+   "sinais_de_problema": [
+    "agressão",
+    "ataque"
+   ],
+   "competencia_provavel": {
+    "tipo": "Concorrente",
+    "fundamento": "CF art. 24, IX (educação e ensino)",
+    "alerta": "Diretrizes e bases da educação são da União (CF art. 22, XXIV). Currículo e rotina das escolas da rede estadual dependem do Executivo."
+   },
+   "alerj_semelhantes": [],
+   "potencial": 6.1,
+   "faixa": "médio",
+   "metodo": "Triagem automática por palavras-chave; não substitui a análise da matriz da seção 8.",
+   "primeira_vez_em": "2026-12-16T22:39:19+00:00",
+   "visto_em": "2026-12-16T22:39:19+00:00"
+  },
+  {
    "id": "7a911e07aac1",
    "titulo": "Homicídios no RJ sobem 21% em novembro, e roubos de veículos e carga caem mais de 50%, diz ISP",
    "link": "https://g1.globo.com/rj/rio-de-janeiro/noticia/2026/12/15/isp-homicidios-no-rj-sobem-em-novembro-e-roubos-de-veiculos-e-carga-caem.ghtml",
@@ -4552,7 +4962,7 @@
    "faixa": "médio",
    "metodo": "Triagem automática por palavras-chave; não substitui a análise da matriz da seção 8.",
    "primeira_vez_em": "2026-12-16T04:27:03+00:00",
-   "visto_em": "2026-12-16T19:31:08+00:00"
+   "visto_em": "2026-12-16T22:39:19+00:00"
   },
   {
    "id": "5a9da5d375e9",
@@ -5111,15 +5521,24 @@
    "link": "https://g1.globo.com/sp/santos-regiao/noticia/2026/12/15/torcedor-do-botafogo-investigado-por-morte-de-santista-se-entrega-a-policia.ghtml",
    "veiculo": "G1 Rio",
    "resumo": "Imagens mostram torcedores do Santos e Botafogo em confusão na Rodovia dos Imigrantes Um torcedor do Botafogo, investigado por envolvimento na morte de um torcedor do Santos, durante um confronto entre torcidas na Rodovia dos Imigrantes (SP), se entregou à polícia na noite de segunda-feira (14). De acordo com informações obtidas pelo g1, Igor Coelho, de 33 anos, se apresentou na Cidade da Polícia,",
-   "publicado_em": "2026-12-15T13:52:05+00:00",
+   "publicado_em": "2026-12-15T15:16:45+00:00",
    "veiculos": [
-    "G1 Rio"
+    "G1 Rio",
+    "R7"
    ],
    "n_veiculos": 3,
-   "outras_materias": [],
+   "outras_materias": [
+    {
+     "titulo": "Torcedor do Botafogo acusado de participação na morte de santista se entrega à polícia no Rio",
+     "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQQWgteTlET0tDa1NJYlBMalh2X0wxaWFSZVFlYS1UdVk2Zi1ZbDFDSEpiNW5qM01MNlFHenRlbEJXbzRWMThwX256YnNJbDhUSVBLVkpRWHBtY2ZvRWc3TVhFdTRsNG9wM3lhYnN6TF9RcXhUTjg2SmRyN0JiaVZYemtPdG5td2RrbTB1dEN1Q3BSakdTdzhUZlNFcjlfOE1EdVI3SnJabDJHalBEVEJKNWdNdmRoaDI3Y0FuTjJjeUFMSW8yQlhNYlFXeVBtY1JBaGVLNGYteXpZQQ?oc=5",
+     "veiculo": "R7"
+    }
+   ],
    "em_alta": [],
    "rj": true,
-   "referencias_rj": [],
+   "referencias_rj": [
+    "no Rio"
+   ],
    "area": "Segurança pública",
    "outras_areas": [
     "Cultura, esporte e turismo"
@@ -5140,7 +5559,7 @@
    "faixa": "médio",
    "metodo": "Triagem automática por palavras-chave; não substitui a análise da matriz da seção 8.",
    "primeira_vez_em": "2026-12-15T15:28:26+00:00",
-   "visto_em": "2026-12-16T19:31:08+00:00"
+   "visto_em": "2026-12-16T22:39:19+00:00"
   },
   {
    "id": "e5a05e3821ef",
@@ -5750,6 +6169,128 @@
    "visto_em": "2026-12-11T10:56:15+00:00"
   },
   {
+   "id": "e4386498ecee",
+   "titulo": "Chuva invade Câmara de Niterói e interrompe sessão; cidade está em estágio 3 e tem alerta 'severo'",
+   "link": "https://g1.globo.com/rj/rio-de-janeiro/noticia/2026/12/16/chuva-invade-camara-de-niteroi-e-interrompe-sessao-cidade-esta-em-estagio-3-e-tem-alerta-severo.ghtml",
+   "veiculo": "G1 Rio",
+   "resumo": "Chuva forte invade plenário da Câmara de Niterói e interrompe sessão A forte chuva que atingiu Niterói, na Região Metropolitana do Rio, nesta quarta-feira (16), provocou transtornos e chegou a invadir o plenário da Câmara de Vereadores. A sessão legislativa precisou ser interrompida por 45 minutos. Imagens mostram a água da chuva entrando no plenário durante os trabalhos. A Defesa Civil de Niterói",
+   "publicado_em": "2026-12-16T22:19:28+00:00",
+   "veiculos": [
+    "G1",
+    "G1 Rio"
+   ],
+   "n_veiculos": 2,
+   "outras_materias": [
+    {
+     "titulo": "Chuva invade Câmara de Niterói e interrompe sessão; cidade está em estágio 3 e tem alerta 'severo'",
+     "link": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxQNVdTTHFHQVZiRTVRajI0MHpQSGNOTFpyUHJqVjVzeXhoYUlUZnFBM3lHVjhmX0xtNnl1OTVJdDBXMmxSdWxvUDBJbDB0bkFvOUkxWlBnT2UtaVlCQ2pSV1pmS3ozTlphWWFiMWxIZU9Jd3FFUk4xdlM0ZXNaVnpXaTNHR2M3VHN0ekxjdzRHbUUzQ2NhSVlyVk8zOG9kYndEVjYyOVY1d3g1blNrcDRNNFNiT3EweEd6MGJPNHktOHg5VVJ2SFZEaHUyOTZKY1FxRTlYVFBnSm16Z3gwZnJlaGRJUmkyMUJtdno5RWhDaFHSAf8BQVVfeXFMTWJ0QXNSU19GWlV3YTFaUjJpY015LWQ2ZXJpMG5ab0NqUzAyUHlSRmRDbG1FSU9BZ3pIaUVHU3AwWERVUGF3MHJla0dQWi1Ib095TjB3N240Y2hfTEwwSXk5cUlQaFNUWUIzaUg3MUtGb2Q0YklVa3NGMDVkTFFkZ3BScTRWYUlseUZOZEFwT1FnS2hsa1JacHJrMEFtWlhPNUt3X3NIVm1fU013cTVzWG9UZTdpVTJVUW1XaEhHU3YzSWQtZUtFQ2VJakU0UlJDWTctcGlnYWIwV1B0dTZxUEUzLTVOSDlBemZfMHVCN2FZbThzSWNGYnNhbXVRcTU0?oc=5",
+     "veiculo": "G1"
+    },
+    {
+     "titulo": "Chuva invade Câmara de Niterói e interrompe sessão; cidade está em estágio 3 e tem alerta 'severo'",
+     "link": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxQNVdTTHFHQVZiRTVRajI0MHpQSGNOTFpyUHJqVjVzeXhoYUlUZnFBM3lHVjhmX0xtNnl1OTVJdDBXMmxSdWxvUDBJbDB0bkFvOUkxWlBnT2UtaVlCQ2pSV1pmS3ozTlphWWFiMWxIZU9Jd3FFUk4xdlM0ZXNaVnpXaTNHR2M3VHN0ekxjdzRHbUUzQ2NhSVlyVk8zOG9kYndEVjYyOVY1d3g1blNrcDRNNFNiT3EweEd6MGJPNHktOHg5VVJ2SFZEaHUyOTZKY1FxRTlYVFBnSm16Z3gwZnJlaGRJUmkyMUJtdno5RWhDaFHSAf8BQVVfeXFMTWJ0QXNSU19GWlV3YTFaUjJpY015LWQ2ZXJpMG5ab0NqUzAyUHlSRmRDbG1FSU9BZ3pIaUVHU3AwWERVUGF3MHJla0dQWi1Ib095TjB3N240Y2hfTEwwSXk5cUlQaFNUWUIzaUg3MUtGb2Q0YklVa3NGMDVkTFFkZ3BScTRWYUlseUZOZEFwT1FnS2hsa1JacHJrMEFtWlhPNUt3X3NIVm1fU013cTVzWG9UZTdpVTJVUW1XaEhHU3YzSWQtZUtFQ2VJakU0UlJDWTctcGlnYWIwV1B0dTZxUEUzLTVOSDlBemZfMHVCN2FZbThzSWNGYnNhbXVRcTU0?oc=5",
+     "veiculo": "G1"
+    }
+   ],
+   "em_alta": [],
+   "rj": true,
+   "referencias_rj": [
+    "Niterói",
+    "do Rio"
+   ],
+   "area": "Defesa civil e chuvas",
+   "outras_areas": [],
+   "palavras_da_area": [
+    "chuva",
+    "Defesa Civil"
+   ],
+   "sinais_de_problema": [
+    "alerta"
+   ],
+   "competencia_provavel": {
+    "tipo": "Comum",
+    "fundamento": "CF art. 23, IX e XI e art. 144, § 5º (Corpo de Bombeiros)",
+    "alerta": "Normas gerais de defesa civil são da União (CF art. 22, XXVIII); planos e obras dependem do Executivo."
+   },
+   "alerj_semelhantes": [],
+   "potencial": 5.8,
+   "faixa": "médio",
+   "metodo": "Triagem automática por palavras-chave; não substitui a análise da matriz da seção 8.",
+   "primeira_vez_em": "2026-12-16T22:39:19+00:00",
+   "visto_em": "2026-12-16T22:39:19+00:00"
+  },
+  {
+   "id": "cb0c56bf84f7",
+   "titulo": "Ruas anuncia mais três secretários no RJ; veja nomes",
+   "link": "https://g1.globo.com/rj/rio-de-janeiro/noticia/2026/12/16/ruas-anuncia-mais-tres-secretarios-no-rj-veja-nomes.ghtml",
+   "veiculo": "G1 Rio",
+   "resumo": "Ruas anuncia mais três secretários de governo O governador eleito Douglas Ruas (PL) anunciou, nesta quarta-feira (16), três novos secretários que integrarão o Governo do Estado do Rio de Janeiro a partir de 2027. Os escolhidos são (veja mais abaixo um perfil de cada um): Desenvolvimento Social: Aline Inglez; Esporte e Lazer: Anderson Lopes; Justiça e do Consumidor: Carlos Augusto Nogueira. Com iss",
+   "publicado_em": "2026-12-16T20:36:13+00:00",
+   "veiculos": [
+    "A Seguir Niterói",
+    "A Tribuna RJ",
+    "G1",
+    "G1 Rio"
+   ],
+   "n_veiculos": 4,
+   "outras_materias": [
+    {
+     "titulo": "Ruas anuncia mais três secretários e chega a 21 nomes confirmados para o novo governo do RJ",
+     "link": "https://g1.globo.com/rj/rio-de-janeiro/noticia/2026/12/16/ruas-anuncia-mais-tres-secretarios-para-o-novo-governo-do-rj.ghtml",
+     "veiculo": "G1 Rio"
+    },
+    {
+     "titulo": "Ruas anuncia mais três secretários no RJ; veja nomes",
+     "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNLUFDdUh3Y1dTSVhJRjIzRTR3eDl5R1Y1OVpNT1JRRVN2US0zSTNEaEVFSVM4c0FKcGlmOTQzQ1ltdER3U0VOeEdVQUtUcDN2dThnZElFOEZ3b1NlVWxGRFFHS0pNSEpudGhQcGt5cjRmY2IzVjFBTnRVemNWbUxZTXdBQ1lPQ085dEhCbmhWeDM3X1VDd3JYQ2d6V1c2Rk45NE1CaUg0a1pfMUQ4RzJuVm4wM3Fmd9IBxAFBVV95cUxOZzM0QjY4WldFdVBnZGs3dUxudTdQVklVeVhPS2JiNkozWmJYMDBLZFJFUUIyaTBGWDcxWkdkQ3VMcHdvOVA0X3k2N2cxZTN6N09IU1drMVM3OE5UU05hakZuYUx3aDloRmFIUXB4UjNkS2RWVm41YjZrWV83WGw5VjVVNHdhclZ2U2w0NWRaYkhKS08tTHduY21NN0w2YWZjZGtfUTNoUUFpbTgyVW1GQmUwU3NoVjhpREFhY25DMm1zTG9s?oc=5",
+     "veiculo": "G1"
+    },
+    {
+     "titulo": "Ruas anuncia mais três secretários no RJ; veja nomes",
+     "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNLUFDdUh3Y1dTSVhJRjIzRTR3eDl5R1Y1OVpNT1JRRVN2US0zSTNEaEVFSVM4c0FKcGlmOTQzQ1ltdER3U0VOeEdVQUtUcDN2dThnZElFOEZ3b1NlVWxGRFFHS0pNSEpudGhQcGt5cjRmY2IzVjFBTnRVemNWbUxZTXdBQ1lPQ085dEhCbmhWeDM3X1VDd3JYQ2d6V1c2Rk45NE1CaUg0a1pfMUQ4RzJuVm4wM3Fmd9IBxAFBVV95cUxOZzM0QjY4WldFdVBnZGs3dUxudTdQVklVeVhPS2JiNkozWmJYMDBLZFJFUUIyaTBGWDcxWkdkQ3VMcHdvOVA0X3k2N2cxZTN6N09IU1drMVM3OE5UU05hakZuYUx3aDloRmFIUXB4UjNkS2RWVm41YjZrWV83WGw5VjVVNHdhclZ2U2w0NWRaYkhKS08tTHduY21NN0w2YWZjZGtfUTNoUUFpbTgyVW1GQmUwU3NoVjhpREFhY25DMm1zTG9s?oc=5",
+     "veiculo": "G1"
+    },
+    {
+     "titulo": "Ruas anuncia mais três secretários e chega a 21 nomes confirmados para o novo governo do RJ",
+     "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOV1QzVmZVRE85LV84TkJhMWo0c3RhcEFSa01lOWZyUTVwd3JmZ21zTVloV3lhRTZESnFBREpZejNxd291RmZLZjJ2TFBpZXBvNmdtbG9odVZWY3pMV0luOWFsRjIzWlRrUXhMalIySS1scmxldG51T0JLdEV2V0lqOXZJR0RudkNkTnk1a04ycFdIbGpkdmR5WmdMVUZEcmRFMHQyYkFiRkZMbkJwWGRjaW1LQTJIYllPeDJOUDF3b0wxQdIB0AFBVV95cUxOYzNsMjVHbGhSTWFNenRnWHpUalF2QURGRzBObmtXeWJlQjZQVjNnMHF5Ump1WEp1dDRWVV9hSVJBcWxRd0o4dFJEZ0g5SFNRWXdENjZXUW1fZFFlbnViYzhBQmM4UTlHRFFRVzFMZFlvam0wTVktNGNsNklvWDViNDl4SVVmdkZIaHM1bV9OS1hCc29XSDN1djhVcmFaMDR6a0x4Vzd3OU9DWXpwcGRTR0VNUk5oM2dqZDZsbDcwcU53VEU0WFQ5ZEt4QlJmNFJi?oc=5",
+     "veiculo": "G1"
+    },
+    {
+     "titulo": "Douglas Ruas define mais três secretários para Governo do Rio",
+     "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPNkx5WWlUVlVMa1hqZk9rSTFQaW5Vc0wzTkRYVFVfR0RzdU44VTVwOEhXbXdtUzNUQjV2MnVYVy1pdEwzRlhqeHZTTlpzdGNvU1pUSVFFcWhCa1JoSVVIWk1fd0JReFBlNU9nY1FiZ2taSTJadXMtcmtBQUhyLU5JTE42Y2RrNmtSUWNQREYtR0lrdkhxSE9RbVpocVpidlZGTVVJ?oc=5",
+     "veiculo": "A Seguir Niterói"
+    }
+   ],
+   "em_alta": [],
+   "rj": true,
+   "referencias_rj": [
+    "Rio de Janeiro",
+    "estado do Rio",
+    "governo do Rio",
+    "Governo do Estado",
+    "do Rio",
+    "RJ"
+   ],
+   "area": "Consumidor",
+   "outras_areas": [
+    "Cultura, esporte e turismo"
+   ],
+   "palavras_da_area": [
+    "consumidor"
+   ],
+   "sinais_de_problema": [],
+   "competencia_provavel": {
+    "tipo": "Concorrente",
+    "fundamento": "CF art. 24, V e VIII (consumo e responsabilidade por dano ao consumidor)",
+    "alerta": "Regras de contrato, crédito, seguros e telecomunicações são da União (CF art. 22, I, IV e VII). Mire em informação, atendimento e fiscalização pelo PROCON-RJ."
+   },
+   "alerj_semelhantes": [],
+   "potencial": 5.8,
+   "faixa": "médio",
+   "metodo": "Triagem automática por palavras-chave; não substitui a análise da matriz da seção 8.",
+   "primeira_vez_em": "2026-12-16T22:39:19+00:00",
+   "visto_em": "2026-12-16T22:39:19+00:00"
+  },
+  {
    "id": "43129f91c1c0",
    "titulo": "Ruas anuncia mais três secretários e chega a 21 nomes confirmados para o novo governo do RJ",
    "link": "https://g1.globo.com/rj/rio-de-janeiro/noticia/2026/12/16/ruas-anuncia-mais-tres-secretarios-para-o-novo-governo-do-rj.ghtml",
@@ -5852,6 +6393,64 @@
    "visto_em": "2026-12-16T19:31:08+00:00"
   },
   {
+   "id": "89f0032ec68d",
+   "titulo": "Chuva intensa com raios e ventos fortes atinge cidades do RJ; Defesa Civil emite alertas",
+   "link": "https://g1.globo.com/rj/rio-de-janeiro/noticia/2026/12/16/alerta-de-chuva-intensa-atinge-cidades-do-rj.ghtml",
+   "veiculo": "G1 Rio",
+   "resumo": "Chuva intensa com raios e ventos fortes atinge cidades do RJ; Defesa Civil emite alertas A chuva forte que atingiu diferentes pontos do estado do Rio de Janeiro na tarde desta quarta-feira (16) provocou relatos de transtornos no Grande Rio e na Costa Verde. Na cidade do Rio, rajadas de vento chegaram a 53,7 km/h e pancadas de chuva são esperadas até a madrugada. De acordo o Sistema Alerta Rio, os ",
+   "publicado_em": "2026-12-16T18:34:30+00:00",
+   "veiculos": [
+    "G1",
+    "G1 Rio"
+   ],
+   "n_veiculos": 2,
+   "outras_materias": [
+    {
+     "titulo": "Chuva intensa com raios e ventos fortes atinge cidades do RJ; Defesa Civil emite alertas",
+     "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPejJSVlRVeUpUdnNONmNxaDc1X1dHUERZQTdMQjJJdDhuM1dleUFKb1NFOHBXRHdENDVwWThIakNTYnBrN0VCY3ZoZmtRT3luenFMeVotNVdZOTdGX0plR2hNMzEwSGhJMjBLb1o2MGxKUndwZlQ0ZzlDSktXdDJLTnlMNUFtQW5ScERnNlFZVV9KYmw5cXJSWDFjRHhaZGx4cVZBNHY2RHR0eVJK0gG7AUFVX3lxTE9NbWdvRk1OR3NxZXZPOGVoUEp6T1h3VldMc0Naem9VTVlYc3VWMThvTUZlalFSU0F1NGN6U29CQzVrRURtTUE4YkxTekVHQ0NkV1doQnZRaVNKUS1JMHB5MC1EVHRXZ3RKT1NqUXZyQTQ4NkhuTG1wQkdLOHVGaUNzcmdseklEQWZzN0IxREpwcFdFSXJYOXFWOWJQWXNWbWtVd29PclpiUzVjLUJ5MWVQSHlJdjZ2X3FCU0E?oc=5",
+     "veiculo": "G1"
+    },
+    {
+     "titulo": "Chuva intensa com raios e ventos fortes atinge cidades do RJ; Defesa Civil emite alertas",
+     "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPejJSVlRVeUpUdnNONmNxaDc1X1dHUERZQTdMQjJJdDhuM1dleUFKb1NFOHBXRHdENDVwWThIakNTYnBrN0VCY3ZoZmtRT3luenFMeVotNVdZOTdGX0plR2hNMzEwSGhJMjBLb1o2MGxKUndwZlQ0ZzlDSktXdDJLTnlMNUFtQW5ScERnNlFZVV9KYmw5cXJSWDFjRHhaZGx4cVZBNHY2RHR0eVJK0gG7AUFVX3lxTE9NbWdvRk1OR3NxZXZPOGVoUEp6T1h3VldMc0Naem9VTVlYc3VWMThvTUZlalFSU0F1NGN6U29CQzVrRURtTUE4YkxTekVHQ0NkV1doQnZRaVNKUS1JMHB5MC1EVHRXZ3RKT1NqUXZyQTQ4NkhuTG1wQkdLOHVGaUNzcmdseklEQWZzN0IxREpwcFdFSXJYOXFWOWJQWXNWbWtVd29PclpiUzVjLUJ5MWVQSHlJdjZ2X3FCU0E?oc=5",
+     "veiculo": "G1"
+    },
+    {
+     "titulo": "Chuva intensa com raios e ventos fortes atinge cidades do RJ; Defesa Civil emite alertas",
+     "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPejJSVlRVeUpUdnNONmNxaDc1X1dHUERZQTdMQjJJdDhuM1dleUFKb1NFOHBXRHdENDVwWThIakNTYnBrN0VCY3ZoZmtRT3luenFMeVotNVdZOTdGX0plR2hNMzEwSGhJMjBLb1o2MGxKUndwZlQ0ZzlDSktXdDJLTnlMNUFtQW5ScERnNlFZVV9KYmw5cXJSWDFjRHhaZGx4cVZBNHY2RHR0eVJK0gG7AUFVX3lxTE9NbWdvRk1OR3NxZXZPOGVoUEp6T1h3VldMc0Naem9VTVlYc3VWMThvTUZlalFSU0F1NGN6U29CQzVrRURtTUE4YkxTekVHQ0NkV1doQnZRaVNKUS1JMHB5MC1EVHRXZ3RKT1NqUXZyQTQ4NkhuTG1wQkdLOHVGaUNzcmdseklEQWZzN0IxREpwcFdFSXJYOXFWOWJQWXNWbWtVd29PclpiUzVjLUJ5MWVQSHlJdjZ2X3FCU0E?oc=5",
+     "veiculo": "G1"
+    }
+   ],
+   "em_alta": [],
+   "rj": true,
+   "referencias_rj": [
+    "Rio de Janeiro",
+    "estado do Rio",
+    "do Rio",
+    "RJ"
+   ],
+   "area": "Defesa civil e chuvas",
+   "outras_areas": [],
+   "palavras_da_area": [
+    "chuva",
+    "Defesa Civil"
+   ],
+   "sinais_de_problema": [
+    "alerta"
+   ],
+   "competencia_provavel": {
+    "tipo": "Comum",
+    "fundamento": "CF art. 23, IX e XI e art. 144, § 5º (Corpo de Bombeiros)",
+    "alerta": "Normas gerais de defesa civil são da União (CF art. 22, XXVIII); planos e obras dependem do Executivo."
+   },
+   "alerj_semelhantes": [],
+   "potencial": 5.8,
+   "faixa": "médio",
+   "metodo": "Triagem automática por palavras-chave; não substitui a análise da matriz da seção 8.",
+   "primeira_vez_em": "2026-12-16T22:39:19+00:00",
+   "visto_em": "2026-12-16T22:39:19+00:00"
+  },
+  {
    "id": "627f7347412f",
    "titulo": "'Barricadas de luxo', recarga sem risco e economia: por que o tráfico rouba carros elétricos no RJ",
    "link": "https://g1.globo.com/rj/rio-de-janeiro/noticia/2026/12/16/barricadas-de-luxo-recarga-sem-risco-e-economia-por-que-o-trafico-rouba-carros-eletricos-no-rj.ghtml",
@@ -5859,10 +6458,22 @@
    "resumo": "RJ lidera 'mercado' de roubos de carros elétricos no país com quase 60% dos casos Carros modernos, silenciosos, espaçosos e que não precisam de gasolina. As características que atraem consumidores para os veículos elétricos também despertaram o interesse de criminosos no Rio de Janeiro. Segundo especialistas ouvidos pelo g1, esses automóveis passaram a ser cobiçados por integrantes do tráfico de d",
    "publicado_em": "2026-12-16T06:43:51+00:00",
    "veiculos": [
+    "G1",
     "G1 Rio"
    ],
    "n_veiculos": 2,
-   "outras_materias": [],
+   "outras_materias": [
+    {
+     "titulo": "'Barricadas de luxo', recarga sem risco e economia: por que o tráfico rouba carros elétricos no RJ",
+     "link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxOQ2xTN082d2ZDcXNZVE14V244Y0FBV2U2WklsT2E1TnVkSHBBejZUQjJWQUVTNHNMY0J4UFdGN0psZW5KZUt0cTBOYkRGWVJPZGZCdkhLRzZuLWtXS1M0VVdSMHBFdExTMFhXekxRY2hJY2lqN3AwaDM2bUs0bGloZXpVdVVGWWp5Qk8zeDB5dlZUazhjeTl4YzNhZW5YdHFpNG1HSEp3V1FoWWpaTnRxM0V2VWxIQXNOcHFfcWJnRS1MaWRiR2VCblV2eU03Z0RhQlQ2VHZYTnFtdkc2b2hyRHF1ajlQSlVQaWlOMDk5ONIB_gFBVV95cUxPZGVET1JUb3ByM2hxazZoZTFTUk0zT0hfNm56ZXhnLUlUNUNOUHJ0SkY1UDRKdmk5dzlZSTBpMzI3U25NN19BM1hXcFpHbTZKUzQ2X1YzbDFLRTU0OVl3LW5EdEc0VlhEVkt0Uk9PT3pzZDZ0ODBOTUNDVWhjbXZBSWpPdkVkZ1QtS19pS2o2aTBSUnFzaTJxdEZGWlI0LW56UEhxb3U2SWV0d1BJVl8zWXFTcU1YbU9QSWxxT3hReUlMRE1jdXpZOVYxVXk5TWNOblppampPZUdoSldoRHRNMXVRZFl3Sk1taXhNa3BmRFEwaGc2Q1lvTHJ3THBpUQ?oc=5",
+     "veiculo": "G1"
+    },
+    {
+     "titulo": "'Barricadas de luxo', recarga sem risco e economia: por que o tráfico rouba carros elétricos no RJ",
+     "link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxOQ2xTN082d2ZDcXNZVE14V244Y0FBV2U2WklsT2E1TnVkSHBBejZUQjJWQUVTNHNMY0J4UFdGN0psZW5KZUt0cTBOYkRGWVJPZGZCdkhLRzZuLWtXS1M0VVdSMHBFdExTMFhXekxRY2hJY2lqN3AwaDM2bUs0bGloZXpVdVVGWWp5Qk8zeDB5dlZUazhjeTl4YzNhZW5YdHFpNG1HSEp3V1FoWWpaTnRxM0V2VWxIQXNOcHFfcWJnRS1MaWRiR2VCblV2eU03Z0RhQlQ2VHZYTnFtdkc2b2hyRHF1ajlQSlVQaWlOMDk5ONIB_gFBVV95cUxPZGVET1JUb3ByM2hxazZoZTFTUk0zT0hfNm56ZXhnLUlUNUNOUHJ0SkY1UDRKdmk5dzlZSTBpMzI3U25NN19BM1hXcFpHbTZKUzQ2X1YzbDFLRTU0OVl3LW5EdEc0VlhEVkt0Uk9PT3pzZDZ0ODBOTUNDVWhjbXZBSWpPdkVkZ1QtS19pS2o2aTBSUnFzaTJxdEZGWlI0LW56UEhxb3U2SWV0d1BJVl8zWXFTcU1YbU9QSWxxT3hReUlMRE1jdXpZOVYxVXk5TWNOblppampPZUdoSldoRHRNMXVRZFl3Sk1taXhNa3BmRFEwaGc2Q1lvTHJ3THBpUQ?oc=5",
+     "veiculo": "G1"
+    }
+   ],
    "em_alta": [],
    "rj": true,
    "referencias_rj": [
@@ -5889,7 +6500,7 @@
    "faixa": "médio",
    "metodo": "Triagem automática por palavras-chave; não substitui a análise da matriz da seção 8.",
    "primeira_vez_em": "2026-12-16T07:24:16+00:00",
-   "visto_em": "2026-12-16T19:31:08+00:00"
+   "visto_em": "2026-12-16T22:39:19+00:00"
   },
   {
    "id": "1da85ccc2777",
@@ -5938,7 +6549,58 @@
    "faixa": "médio",
    "metodo": "Triagem automática por palavras-chave; não substitui a análise da matriz da seção 8.",
    "primeira_vez_em": "2026-12-09T18:36:10+00:00",
-   "visto_em": "2026-12-16T19:31:08+00:00"
+   "visto_em": "2026-12-16T22:39:19+00:00"
+  },
+  {
+   "id": "d0c6ef3c1eb6",
+   "titulo": "Polícia indicia motoristas de ônibus e van por morte de universitária de 19 anos atropelada no Leblon",
+   "link": "https://g1.globo.com/rj/rio-de-janeiro/noticia/2026/12/15/policia-indicia-motoristas-por-atropelada-no-leblon.ghtml",
+   "veiculo": "G1 Rio",
+   "resumo": "Polícia indicia motoristas de ônibus e van por morte de estudante de 19 anos atropelada no Leblon A Polícia Civil do RJ indiciou nesta terça-feira (15) os motoristas de um ônibus e de uma van pela morte de uma estudante de Engenharia de Produção da Universidade do Estado do RJ (Uerj), de 19 anos, atropelada enquanto andava de bicicleta elétrica na Avenida Ataulfo de Paiva, no Leblon, na Zona Sul d",
+   "publicado_em": "2026-12-15T12:49:53+00:00",
+   "veiculos": [
+    "G1 Rio",
+    "UOL Notícias"
+   ],
+   "n_veiculos": 2,
+   "outras_materias": [
+    {
+     "titulo": "Polícia indicia dois motoristas por morte de estudante em bicicleta elétrica no Rio",
+     "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNTzBFZGJUdU1GRDBkZy1lZ292RlNGNWZadkV5dkNsUGxzd29WT2dLSG84MFFYXzlSVWRfY2ZCdDJleE5hNVBPa3RFbmNneXVETVZjeTV6ajBXbTRYSEkzVHc1eWk0aS1IclVDRlVrbXJSZmJfdlVkSUFGQWp3dU9SUDI2UTZzLUJpa3BWY3F6NjJlOTVBRXJBMVJZOGtUcjhjejBOVTh6NEJtc2hDSG5wOEZia3piVnhLQTVxckRVOWRvRFBYSmVfbGhXX0ZOczdaWnhubnpYZGp5ZEtSQ1E?oc=5",
+     "veiculo": "UOL Notícias"
+    }
+   ],
+   "em_alta": [],
+   "rj": true,
+   "referencias_rj": [
+    "Zona Sul",
+    "no Rio",
+    "RJ",
+    "Leblon"
+   ],
+   "area": "Educação",
+   "outras_areas": [
+    "Segurança pública",
+    "Transporte intermunicipal"
+   ],
+   "palavras_da_area": [
+    "estudante",
+    "Uerj"
+   ],
+   "sinais_de_problema": [
+    "morte"
+   ],
+   "competencia_provavel": {
+    "tipo": "Concorrente",
+    "fundamento": "CF art. 24, IX (educação e ensino)",
+    "alerta": "Diretrizes e bases da educação são da União (CF art. 22, XXIV). Currículo e rotina das escolas da rede estadual dependem do Executivo."
+   },
+   "alerj_semelhantes": [],
+   "potencial": 5.8,
+   "faixa": "médio",
+   "metodo": "Triagem automática por palavras-chave; não substitui a análise da matriz da seção 8.",
+   "primeira_vez_em": "2026-12-15T12:03:01+00:00",
+   "visto_em": "2026-12-16T22:39:19+00:00"
   },
   {
    "id": "b156ee85346e",
@@ -5979,50 +6641,7 @@
    "faixa": "médio",
    "metodo": "Triagem automática por palavras-chave; não substitui a análise da matriz da seção 8.",
    "primeira_vez_em": "2026-12-15T15:28:26+00:00",
-   "visto_em": "2026-12-16T19:31:08+00:00"
-  },
-  {
-   "id": "d0c6ef3c1eb6",
-   "titulo": "Polícia indicia motoristas de ônibus e van por morte de universitária de 19 anos atropelada no Leblon",
-   "link": "https://g1.globo.com/rj/rio-de-janeiro/noticia/2026/12/15/policia-indicia-motoristas-por-atropelada-no-leblon.ghtml",
-   "veiculo": "G1 Rio",
-   "resumo": "Polícia indicia motoristas de ônibus e van por morte de estudante de 19 anos atropelada no Leblon A Polícia Civil do RJ indiciou nesta terça-feira (15) os motoristas de um ônibus e de uma van pela morte de uma estudante de Engenharia de Produção da Universidade do Estado do RJ (Uerj), de 19 anos, atropelada enquanto andava de bicicleta elétrica na Avenida Ataulfo de Paiva, no Leblon, na Zona Sul d",
-   "publicado_em": "2026-12-15T10:38:59+00:00",
-   "veiculos": [
-    "G1 Rio"
-   ],
-   "n_veiculos": 2,
-   "outras_materias": [],
-   "em_alta": [],
-   "rj": true,
-   "referencias_rj": [
-    "Zona Sul",
-    "RJ",
-    "Leblon"
-   ],
-   "area": "Educação",
-   "outras_areas": [
-    "Segurança pública",
-    "Transporte intermunicipal"
-   ],
-   "palavras_da_area": [
-    "estudante",
-    "Uerj"
-   ],
-   "sinais_de_problema": [
-    "morte"
-   ],
-   "competencia_provavel": {
-    "tipo": "Concorrente",
-    "fundamento": "CF art. 24, IX (educação e ensino)",
-    "alerta": "Diretrizes e bases da educação são da União (CF art. 22, XXIV). Currículo e rotina das escolas da rede estadual dependem do Executivo."
-   },
-   "alerj_semelhantes": [],
-   "potencial": 5.8,
-   "faixa": "médio",
-   "metodo": "Triagem automática por palavras-chave; não substitui a análise da matriz da seção 8.",
-   "primeira_vez_em": "2026-12-15T12:03:01+00:00",
-   "visto_em": "2026-12-16T19:31:08+00:00"
+   "visto_em": "2026-12-16T22:39:19+00:00"
   },
   {
    "id": "f7c30976a726",
@@ -6103,7 +6722,7 @@
    "faixa": "médio",
    "metodo": "Triagem automática por palavras-chave; não substitui a análise da matriz da seção 8.",
    "primeira_vez_em": "2026-12-15T12:03:01+00:00",
-   "visto_em": "2026-12-16T19:31:08+00:00"
+   "visto_em": "2026-12-16T22:39:19+00:00"
   },
   {
    "id": "a8e218d5d59c",
@@ -6967,6 +7586,109 @@
    "visto_em": "2026-12-16T19:31:08+00:00"
   },
   {
+   "id": "2608c2ba4ceb",
+   "titulo": "PROJETO APROVADO AMPLIA BENEFÍCIO DA ISENÇÃO DO IPVA A PESSOAS COM DEFICIÊNCIA",
+   "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9JdTFYb1BuYjlQNVBxS2gzVDh6c2hGTVkzYlpxdmU5aTRMMTJVZnZzVUZqb01EcTEtS29NcmQ2eXkwU1ZCd2tZRC1vd0N2UlNXbjVxemxGdE9yYmlFTzEteg?oc=5",
+   "veiculo": "Alerj",
+   "resumo": "",
+   "publicado_em": "2026-12-16T18:38:38+00:00",
+   "veiculos": [
+    "Alerj",
+    "Jornal A Voz da Serra",
+    "Tempo Real"
+   ],
+   "n_veiculos": 3,
+   "outras_materias": [
+    {
+     "titulo": "Alerj aprova projeto que amplia isenção do IPVA a PCD",
+     "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxObnRReDZqdU5SYmcyVlBkSW8wOXA2VGtaVk1JOHdqQndZU1BRN3FOeV9mSFZxeEpwRkdaMzNORHphd1YwZHdXVU1KNW53QkNSU1FoZUZZbEp6ZmpfSUNGbFU3aVdwakJzQTA2ZVI2S1FXSHhkaWV6Sjk1QTd4dVoxUmdUYjU2YUlIcVQ4QXlWeXI?oc=5",
+     "veiculo": "Jornal A Voz da Serra"
+    },
+    {
+     "titulo": "Teto de isenção do IPVA para pessoas com deficiência deve aumentar no Rio; Alerj aprova limite de R$ 124 mil",
+     "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNbUxzcFRNWUo3NEhWRkJNTjVIZWJ5eEhkQ2ZSRDNoYTg1VnB0WXVjbGx5OHU2cktIN00wbXFwZXp2OUk5d2d3ZWxzNFpuNF9qN001NmFFeHdLWEN6STBZTzE4azBrMWlFc2pBT19xY21wcUpnNFhfZjFzdjI3bUpGUw?oc=5",
+     "veiculo": "Tempo Real"
+    }
+   ],
+   "em_alta": [],
+   "rj": true,
+   "referencias_rj": [
+    "Alerj",
+    "no Rio"
+   ],
+   "area": "Pessoa com deficiência",
+   "outras_areas": [
+    "Tributos e finanças"
+   ],
+   "palavras_da_area": [
+    "deficiência",
+    "PcD"
+   ],
+   "sinais_de_problema": [],
+   "competencia_provavel": {
+    "tipo": "Concorrente",
+    "fundamento": "CF art. 24, XIV (proteção e integração das pessoas com deficiência)",
+    "alerta": "Observar a Lei Brasileira de Inclusão (Lei federal 13.146/2015)."
+   },
+   "alerj_semelhantes": [],
+   "potencial": 5.7,
+   "faixa": "médio",
+   "metodo": "Triagem automática por palavras-chave; não substitui a análise da matriz da seção 8.",
+   "primeira_vez_em": "2026-12-09T18:36:10+00:00",
+   "visto_em": "2026-12-16T22:39:19+00:00"
+  },
+  {
+   "id": "88a8d1a10f5f",
+   "titulo": "Pastor é preso acusado de abusar sexualmente de crianças e adolescentes de igreja no Rio",
+   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOLW1seW5vTDJEa1BsSENIeUUtSzl2Rm1tNkdFeFVNNlhLQUJmcUxhQ2pwUk9EUF9SSzRHMG1tWnVZamZMaUtZVXF5OUlncmNDLS1FQ3BJU0diRnJRMTNsTG5feTBZdG5hTGZCbEZiTmlSeER2YThGRC1tcFp6Smk1cHlYRWtkYU90Njc3V2hjNWYyc29kRUZDbU82NmVWRVF6NEtjZXhlME5iNkJCTVJyZTNFUDFHNm1GTmtuOHZocw?oc=5",
+   "veiculo": "VEJA",
+   "resumo": "",
+   "publicado_em": "2026-12-16T12:46:34+00:00",
+   "veiculos": [
+    "G1",
+    "Metrópoles",
+    "VEJA"
+   ],
+   "n_veiculos": 3,
+   "outras_materias": [
+    {
+     "titulo": "Pastor é preso em operação contra rede de exploração sexual de crianças e adolescentes em Macaé",
+     "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxPZ0xWUllYUkVkQ0lYeUN3Qm03aWNFdGg1aXpRaTNXQ2s4ekZhMUFVX0JITzlScEVDSWstRDBYR3ZUaC1mYlB1NWtwQklDUWl5RklwODBjcVF4OWcweWJsWmJCUjlPWlMyTi1zalAwVkdZWGZ0RVREWHF1LWFJUWdoSUtKdWQzdk4xMWRHREVBdjYxb2pkdUxWT1RKRU9JMktXclY2ZUxxTVBoQ3hYM1NSa1JVWFdMNEo4VG9NcWZGQUVvZUhhOE9CckJ0TGFlOV9xUXdHZm9CemZGNnhKSW9XOGIzb1Q1bjRU0gH3AUFVX3lxTE9peWthR1lhVHlBUVlRT2pKdzBfWEtWc1V3QW5SdVlVaEdRMnVKWjI0QnpDbnBmRmU4TWxIU2hwaHpzTkgyWEZkRDZSc3haR2UtYnlkc1RHZHhZa1IycmM4S3FYR0g2a29qdE4tcFZWRXEta0JENGJmeXJiYzktT2JaUFlQOGphaHFsN2lockFXUXE4OTdsQmRSSzRiMWxBcjRpVldNRWFTWGZJV3Vjb1FxdkQ2a1pCUlhaZDd6VEx5S2pWOFlZdGZuVEtvNFRZYm13TWdXRjZVbWVSWEIwQ3dEOXY0X3lvemZQckVJT0pwTEgzb1JUVzg?oc=5",
+     "veiculo": "G1"
+    },
+    {
+     "titulo": "Pastor é preso no RJ em operação contra exploração sexual de crianças",
+     "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQdHFKY1gxVkROR3VsS214WmNpTzhzS2VQR281bHJ3WXhpSW92cmphcmtYMjhlbkN1XzFKYTE4cVlIZUhxcnJMRy1kNG5mbm5LZWdRc2dUQ1ZQSzFaQ28zRHZORGVjSUt5eEE3WEtsVnI2Vzg5Z2l4bkhieV9wb2pXTHV1QmNoNDlLUjFpMWNkV3BWdXozVmQyYm53M0xsb2t0YkNIZ3dkOHNTYlZKRUY4bU9tM0Q3aF9HMDNqRVln?oc=5",
+     "veiculo": "Metrópoles"
+    }
+   ],
+   "em_alta": [],
+   "rj": true,
+   "referencias_rj": [
+    "Macaé",
+    "no Rio",
+    "RJ"
+   ],
+   "area": "Criança e adolescente",
+   "outras_areas": [],
+   "palavras_da_area": [
+    "crianças",
+    "adolescentes"
+   ],
+   "sinais_de_problema": [],
+   "competencia_provavel": {
+    "tipo": "Concorrente",
+    "fundamento": "CF art. 24, XV (proteção à infância e à juventude) e art. 227",
+    "alerta": "Não pode alterar o ECA (lei federal); cabe suplementar com política estadual."
+   },
+   "alerj_semelhantes": [],
+   "potencial": 5.7,
+   "faixa": "médio",
+   "metodo": "Triagem automática por palavras-chave; não substitui a análise da matriz da seção 8.",
+   "primeira_vez_em": "2026-12-16T19:31:08+00:00",
+   "visto_em": "2026-12-16T22:39:19+00:00"
+  },
+  {
    "id": "e42941e50a32",
    "titulo": "Estudo aponta empobrecimento de favelas do Rio durante auge das UPPs",
    "link": "https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/estudo-aponta-empobrecimento-de-favelas-do-rio-durante-upps",
@@ -7160,6 +7882,16 @@
      "titulo": "MP e Polícia Civil combatem tráfico de animais silvestres no Rio",
      "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPOUNYTzBVaWpDM2pzQmRyWk96eHNIWkY1emZacmh6SWVSQlpYaE9kNmxMNzBnZjVUb29ybnEtMHByRFFYNDdsVkp5UGRmRkY1LXpKMEIyUkxGMUxxalZ3Z1JLV2xGcnVNYkhQRmFTbXc2NUdaWmNpU2VPSXVZcFdzOEE4eThoc3RRdmZXR3I3MDZ6d2NERzljcnNkbnJsT09sLWRMcWRSTnJ4ejV6Vzc3YW8zTU1kQWVTbGUw?oc=5",
      "veiculo": "Agência Brasil"
+    },
+    {
+     "titulo": "MP e Polícia Civil combatem tráfico de animais silvestres no Rio",
+     "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPOUNYTzBVaWpDM2pzQmRyWk96eHNIWkY1emZacmh6SWVSQlpYaE9kNmxMNzBnZjVUb29ybnEtMHByRFFYNDdsVkp5UGRmRkY1LXpKMEIyUkxGMUxxalZ3Z1JLV2xGcnVNYkhQRmFTbXc2NUdaWmNpU2VPSXVZcFdzOEE4eThoc3RRdmZXR3I3MDZ6d2NERzljcnNkbnJsT09sLWRMcWRSTnJ4ejV6Vzc3YW8zTU1kQWVTbGUw?oc=5",
+     "veiculo": "Agência Brasil"
+    },
+    {
+     "titulo": "MP e Polícia Civil combatem tráfico de animais silvestres no Rio",
+     "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPOUNYTzBVaWpDM2pzQmRyWk96eHNIWkY1emZacmh6SWVSQlpYaE9kNmxMNzBnZjVUb29ybnEtMHByRFFYNDdsVkp5UGRmRkY1LXpKMEIyUkxGMUxxalZ3Z1JLV2xGcnVNYkhQRmFTbXc2NUdaWmNpU2VPSXVZcFdzOEE4eThoc3RRdmZXR3I3MDZ6d2NERzljcnNkbnJsT09sLWRMcWRSTnJ4ejV6Vzc3YW8zTU1kQWVTbGUw?oc=5",
+     "veiculo": "Agência Brasil"
     }
    ],
    "em_alta": [],
@@ -7189,7 +7921,58 @@
    "faixa": "médio",
    "metodo": "Triagem automática por palavras-chave; não substitui a análise da matriz da seção 8.",
    "primeira_vez_em": "2026-12-15T12:03:01+00:00",
-   "visto_em": "2026-12-16T19:31:08+00:00"
+   "visto_em": "2026-12-16T22:39:19+00:00"
+  },
+  {
+   "id": "5a073b7e91c5",
+   "titulo": "Escritório do Crime de Caxias: operação mira criminosos ligados ao contraventor Adilsinho; 23 PMs são denunciados",
+   "link": "https://g1.globo.com/rj/rio-de-janeiro/noticia/2026/12/16/policia-civil-e-mp-deflagram-operacao.ghtml",
+   "veiculo": "G1 Rio",
+   "resumo": "MP e Polícia Civil cumprem 43 mandados de prisão; 23 PMs foram denunciados A Polícia Civil do RJ e o Ministério Público do Rio de Janeiro (MPRJ) prenderam, na manhã desta quarta-feira (16), 14 pessoas em uma operação contra a organização criminosa chefiada pelo contraventor Adilson Oliveira Coutinho Filho, o Adilsinho, que está preso no presídio de segurança máxima de Brasília. Segundo as investig",
+   "publicado_em": "2026-12-16T09:20:03+00:00",
+   "veiculos": [
+    "G1",
+    "G1 Rio"
+   ],
+   "n_veiculos": 2,
+   "outras_materias": [
+    {
+     "titulo": "Escritório do Crime de Caxias: operação mira criminosos ligados ao contraventor Adilsinho; 23 PMs são denunciados",
+     "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNVHk0ZHR5cmduaTJfMmZKbVlWVFFGb3hSYl9LYVQ0dXRfaVdVeExsdS1Scm9lTlBDb3ppNU1XaDNWYmhjS1BEYVo0dmJSekpTTEZLTldWaEJZQjY0ek1HRGxIQTgxTmtQN0E2RkZScXFkNHlDTm00ZFlLOE9iRjhLQld2VDhuMWhMUHRWMktiekdHbTg1YkxscXBXREhyZEtTUW5N0gGyAUFVX3lxTFBDTVlWRzVBM2E4TUdZc1A3Zjdxd202V1NncVRtMEtiZkp4UkwySXkzOE85SzRvcEIwV0tXcHVsVXRYRXQ0S3NFZVJ1WlV5TGJOb1dEYWhmOFBsbEx3UWpnQkhhZkhSUTJOcWM0LURKZFFwQVlPRjZKXzZJdFpZeFN0c1IxeHdpY1JQWjR1cnNCbFVXNG9JNzhwckdEVkxaYmg4dFFWSGFxM1Bza0xUeVdJMGc?oc=5",
+     "veiculo": "G1"
+    }
+   ],
+   "em_alta": [],
+   "rj": true,
+   "referencias_rj": [
+    "Rio de Janeiro",
+    "do Rio",
+    "RJ",
+    "MPRJ"
+   ],
+   "area": "Segurança pública",
+   "outras_areas": [
+    "Gestão pública e transparência"
+   ],
+   "palavras_da_area": [
+    "polícia",
+    "Polícia Civil",
+    "crime",
+    "criminosos",
+    "presídio"
+   ],
+   "sinais_de_problema": [],
+   "competencia_provavel": {
+    "tipo": "Estadual (atuação) com limites",
+    "fundamento": "CF art. 144, §§ 5º e 6º (polícias subordinadas ao Governador) e art. 24, XVI",
+    "alerta": "Crimes e penas são da União (CF art. 22, I). Organização das polícias e da Seap é de iniciativa do Governador."
+   },
+   "alerj_semelhantes": [],
+   "potencial": 5.6,
+   "faixa": "médio",
+   "metodo": "Triagem automática por palavras-chave; não substitui a análise da matriz da seção 8.",
+   "primeira_vez_em": "2026-12-16T19:31:08+00:00",
+   "visto_em": "2026-12-16T22:39:19+00:00"
   },
   {
    "id": "d50f498a3ece",
@@ -7228,7 +8011,7 @@
    "faixa": "médio",
    "metodo": "Triagem automática por palavras-chave; não substitui a análise da matriz da seção 8.",
    "primeira_vez_em": "2026-12-15T12:03:01+00:00",
-   "visto_em": "2026-12-16T19:31:08+00:00"
+   "visto_em": "2026-12-16T22:39:19+00:00"
   },
   {
    "id": "6a4dc4a3e2d9",
@@ -7387,6 +8170,141 @@
    "visto_em": "2026-12-11T07:39:27+00:00"
   },
   {
+   "id": "0eb69f7ac5a7",
+   "titulo": "Katy Perry fará show acústico de verão no Rio de Janeiro com transmissão da TV Globo",
+   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOelZsN0h3dXNLUXQ4SlZ1RnJQNkZTM3JDQzNGTFZyRDA4WjZEWUVrM192T0pvSm1PTklXd2dKR3ZWdUl4b2lNT1Q4QTc0UmJ1MWNrZExBMnJEYWViWGRNSjJRMndQRDhfb2wtVUp4WUZuREJueno2N3ZKWFc5U3U3Q0VMWDRlcVZrb2xDaS13Q1d6S3VqN1lZNTNmckxncEF0TXI3WnYzV1g0SzBmWlNjTjctclBWNi1jMHc?oc=5",
+   "veiculo": "papelpop",
+   "resumo": "",
+   "publicado_em": "2026-12-16T21:51:34+00:00",
+   "veiculos": [
+    "papelpop"
+   ],
+   "n_veiculos": 1,
+   "outras_materias": [],
+   "em_alta": [
+    {
+     "termo": "Katy Perry",
+     "trafego": null,
+     "origem": "X (Twitter) · Rio"
+    }
+   ],
+   "rj": true,
+   "referencias_rj": [
+    "Rio de Janeiro",
+    "no Rio"
+   ],
+   "area": "Cultura, esporte e turismo",
+   "outras_areas": [],
+   "palavras_da_area": [
+    "show"
+   ],
+   "sinais_de_problema": [],
+   "competencia_provavel": {
+    "tipo": "Concorrente",
+    "fundamento": "CF art. 24, VII e IX e art. 215 a 217",
+    "alerta": "Datas comemorativas e títulos têm baixo impacto; prefira medidas de acesso, segurança e fomento."
+   },
+   "alerj_semelhantes": [],
+   "potencial": 5.5,
+   "faixa": "médio",
+   "metodo": "Triagem automática por palavras-chave; não substitui a análise da matriz da seção 8.",
+   "primeira_vez_em": "2026-12-16T22:39:19+00:00",
+   "visto_em": "2026-12-16T22:39:19+00:00"
+  },
+  {
+   "id": "dc4f760b67ac",
+   "titulo": "ALERJ APROVA MEDIDAS DE PROTEÇÃO A PROFISSIONAIS DE SAÚDE VÍTIMAS DE VIOLÊNCIA",
+   "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5yQk9qUk9NdUlUdHd6aGJzdENYLUphWlIwbHQ5Nl9waVo2MDk1RUJkNUF1NkNxVGZOdWNhNkRwV1I1V3JIMmcwY0NwMDBUdFpZbGZLa2V5V0dreEVzVjVLRQ?oc=5",
+   "veiculo": "Alerj",
+   "resumo": "",
+   "publicado_em": "2026-12-16T20:30:00+00:00",
+   "veiculos": [
+    "Alerj"
+   ],
+   "n_veiculos": 1,
+   "outras_materias": [],
+   "em_alta": [],
+   "rj": true,
+   "referencias_rj": [
+    "Alerj"
+   ],
+   "area": "Saúde",
+   "outras_areas": [],
+   "palavras_da_area": [
+    "saúde"
+   ],
+   "sinais_de_problema": [
+    "vítimas",
+    "violência"
+   ],
+   "competencia_provavel": {
+    "tipo": "Concorrente e comum",
+    "fundamento": "CF art. 24, XII (defesa da saúde) e art. 23, II",
+    "alerta": "Criar atribuição ou estrutura na Secretaria de Saúde esbarra na iniciativa do Governador (CF art. 61, § 1º, II, por simetria); o Tema 917 do STF admite lei parlamentar que gere despesa sem mexer na estrutura dos órgãos."
+   },
+   "alerj_semelhantes": [
+    {
+     "numero": "8651/2026",
+     "ementa": "DISPÕE SOBRE MEDIDAS DE SEGURANÇA E O FORNECIMENTO DE EQUIPAMENTOS DE PROTEÇÃO E SALVAMENTO A PROFISSIONAIS QUE ATUAM EM EVENTOS EM AMBIENTES AQUÁTICOS NO ESTADO DO RIO DE JANEIRO.",
+     "autores": "ZEIDAN",
+     "link": "https://www3.alerj.rj.gov.br/lotus_notes/default.asp?id=161&url=L3NjcHJvMjMyNy5uc2YvMThjMWRkNjhmOTZiZTNlNzgzMjU2NmVjMDAxOGQ4MzMvOTc1Yjg0NGNlZjBkNWRjZDAzMjU4ZWNlMDA1ODRmMjU/T3BlbkRvY3VtZW50",
+     "palavras_em_comum": [
+      "medidas",
+      "profissionais",
+      "protecao"
+     ],
+     "similaridade": "Temática (triagem automática; confirmar)"
+    }
+   ],
+   "potencial": 5.5,
+   "faixa": "médio",
+   "metodo": "Triagem automática por palavras-chave; não substitui a análise da matriz da seção 8.",
+   "primeira_vez_em": "2026-12-16T22:39:19+00:00",
+   "visto_em": "2026-12-16T22:39:19+00:00"
+  },
+  {
+   "id": "ad88498caafc",
+   "titulo": "Katy Perry no Rio: cantora pode participar de evento da Corona e aumenta expectativa por megashow em Copacabana em 2027",
+   "link": "https://news.google.com/rss/articles/CBMigAJBVV95cUxOa3ZWTFpKOGFwUnpqbngxYU1XbUJkUXNiUWlwNFhDcGFLOWVtVXVVYjFIdTFOR3phV0RnQjlTV0tscUxqVEdpMkdWeTNIOHFranotclpqbXNQSEVPNVVYZGZOVHZIS1NVYTNYeWdwcTVxUkM2aDVrVjRULXdEXzFOb2VVVWxza21qc2drZm0yOTI5SERxU0ZmMGFob0FYQklTWnZoNF9DTWR0cUpRQV8xaUItbkcwNV80c3A2Tllxal9QclBqN1BpTG92cnYtQ1pNdUFVU3VzZ2VQS1gzQkJVbC1yalhIX3NObDNjcFlQNnNmQnU2dWRDT0hzckxMN2xW?oc=5",
+   "veiculo": "Mercado e Eventos",
+   "resumo": "",
+   "publicado_em": "2026-12-16T20:24:07+00:00",
+   "veiculos": [
+    "Mercado e Eventos"
+   ],
+   "n_veiculos": 1,
+   "outras_materias": [],
+   "em_alta": [
+    {
+     "termo": "Katy Perry",
+     "trafego": null,
+     "origem": "X (Twitter) · Rio"
+    }
+   ],
+   "rj": true,
+   "referencias_rj": [
+    "no Rio",
+    "Copacabana"
+   ],
+   "area": "Cultura, esporte e turismo",
+   "outras_areas": [],
+   "palavras_da_area": [
+    "evento"
+   ],
+   "sinais_de_problema": [],
+   "competencia_provavel": {
+    "tipo": "Concorrente",
+    "fundamento": "CF art. 24, VII e IX e art. 215 a 217",
+    "alerta": "Datas comemorativas e títulos têm baixo impacto; prefira medidas de acesso, segurança e fomento."
+   },
+   "alerj_semelhantes": [],
+   "potencial": 5.5,
+   "faixa": "médio",
+   "metodo": "Triagem automática por palavras-chave; não substitui a análise da matriz da seção 8.",
+   "primeira_vez_em": "2026-12-16T22:39:19+00:00",
+   "visto_em": "2026-12-16T22:39:19+00:00"
+  },
+  {
    "id": "fd4c56808d0d",
    "titulo": "Professor espancado ao defender mulher vai se mudar do Centro do Rio por medo de novos ataques",
    "link": "https://g1.globo.com/rj/rio-de-janeiro/noticia/2026/12/16/professor-espancado-ao-defender-mulher-se-muda-do-centro-do-rio-por-medo-de-novos-ataques.ghtml",
@@ -7473,7 +8391,7 @@
    "faixa": "médio",
    "metodo": "Triagem automática por palavras-chave; não substitui a análise da matriz da seção 8.",
    "primeira_vez_em": "2026-12-16T19:31:08+00:00",
-   "visto_em": "2026-12-16T19:31:08+00:00"
+   "visto_em": "2026-12-16T22:39:19+00:00"
   },
   {
    "id": "d185cb6d41b1",
@@ -8375,6 +9293,71 @@
    "visto_em": "2026-12-11T07:39:27+00:00"
   },
   {
+   "id": "56449040cf83",
+   "titulo": "Professor espancado ao defender mulher é indicado para ganhar Medalha Tiradentes na Alerj",
+   "link": "https://g1.globo.com/rj/rio-de-janeiro/noticia/2026/12/16/professor-espancado-indicado-para-ganhar-medalha-tiradentes-na-alerj.ghtml",
+   "veiculo": "G1 Rio",
+   "resumo": "Professor é espancado após tentar defender mulher de agressão no Centro do Rio Redes sociais O professor André Luís de Oliveira, de 42 anos, conhecido como André Aires, que foi espancado após tentar defender uma mulher de agressões no Centro do Rio, pode receber a Medalha Tiradentes, maior honraria concedida pela Assembleia Legislativa do Rio de Janeiro (Alerj). A homenagem foi proposta pelo deput",
+   "publicado_em": "2026-12-16T21:19:21+00:00",
+   "veiculos": [
+    "G1",
+    "G1 Rio"
+   ],
+   "n_veiculos": 2,
+   "outras_materias": [
+    {
+     "titulo": "Professor espancado ao defender mulher vai se mudar do Centro do Rio por medo de novos ataques",
+     "link": "https://g1.globo.com/rj/rio-de-janeiro/noticia/2026/12/16/professor-espancado-ao-defender-mulher-se-muda-do-centro-do-rio-por-medo-de-novos-ataques.ghtml",
+     "veiculo": "G1 Rio"
+    },
+    {
+     "titulo": "Professor espancado ao defender mulher vai se mudar do Centro do Rio por medo de novos ataques",
+     "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxOaE1HLU1mM2UxM1U2SkpXd0tPLWpYTzBSYVV3VE9ZWnJ4SnF2bVBOZHhIVVVkQzZFamU5WXRidTFkenRXQkQ4T0hlTHBrY25UdU8tbDlHcVNJQUdEYmJSRTZoVEEwb2k1OU1pc0NFRVlEVzRwVkwxMVUycEJVdF96OG42WkpGNFlNNVFkdVZORU5JYTRFQ0dqYlRVUlhxalMzOG9QdVhFbVBMZmt6QzdhNXE4Q0toaW12QzVvSXdCeTVRNWtxQ09tbGZnZDlYWjVDOG9wXzExbjlwdzFTSVFsajJBaEVEU21r0gH3AUFVX3lxTE14MzlZTzdUUW1VNjk2S2JjWmFtSlNkNnRpOG9SVGQ2MnkzNkpfT1N4MlF2S0VtYmswcnlPYXZUN3k0QTljNTItUkxfS0hxVTdGcVh3WUlrZEJRSFVadUZpWDE4cmNhRkRiRHV5aVNta3JKT0V3dzJWQTFUajRRQjVsb0NQX0FmUWRpcWNWZUlJTDZ5RkM1N1NGTnZKdlJZZm1CUUZ0S2NTYUJFQzdIMEdheFhjYjRBcUFQX3R6cklvOWFnZFVGZmh4MDJUS3hpY1NYY2Vmb2F6YWozZXhPckNCNHNLLXpPbm9wb1JqQ2l6RjAzb0pIekU?oc=5",
+     "veiculo": "G1"
+    },
+    {
+     "titulo": "Professor espancado ao defender mulher é indicado para ganhar Medalha Tiradentes na Alerj",
+     "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOMC1VUUh0dWhBTUk3RXdZSEpZYWxrdXhlOW1JeHJ6aDBEUEMzVmlnZUV1enFMUDhtNEJFTW95RWxOYWtXajg2c3hxMU9YQl9IR1J5dEpBQ2llU2QzcDQtVVpJeVh1bDhHcG5pbTdEZG0tZk51dTRUX2oyaDNUYXZUcTI4UGZtQmhTQTdhLVRtZW8xOUp6OTFpQUJOb25mMmpnNkZsaTZLaXpyQWljTVlrbnkzdnc5aWdWek5SbXpKQkVtdmhXRERpVnFZQ0_SAdsBQVVfeXFMUDJqQS1DR3BoSGdaZm1tZFZfNVM4elJDSW1pRzQ3TEVSREhnVmY5ckpjRmZZaGw3dHMwcEhNb0Zhb0wtWW55cU5paUlLM0h3bWQ0NURueGViRjhsbklRNXZBNTVLVHFZTE5FQW1HRGFYUGJBbFh0dU9RZkVqZzJ3TzFUajFWdkFuQ0pfWElQV3FYNVVjektLWjFyc0o4bFc2Mjc0UXBMSXAwQzdLNUZ3SHlySTM2amk4bDlEZF9uNkQtd1NRSEJuUjdaQ2JSUFNmX0RPZnJjajU3R2lr?oc=5",
+     "veiculo": "G1"
+    },
+    {
+     "titulo": "Professor espancado ao defender mulher é indicado para ganhar Medalha Tiradentes na Alerj",
+     "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOMC1VUUh0dWhBTUk3RXdZSEpZYWxrdXhlOW1JeHJ6aDBEUEMzVmlnZUV1enFMUDhtNEJFTW95RWxOYWtXajg2c3hxMU9YQl9IR1J5dEpBQ2llU2QzcDQtVVpJeVh1bDhHcG5pbTdEZG0tZk51dTRUX2oyaDNUYXZUcTI4UGZtQmhTQTdhLVRtZW8xOUp6OTFpQUJOb25mMmpnNkZsaTZLaXpyQWljTVlrbnkzdnc5aWdWek5SbXpKQkVtdmhXRERpVnFZQ0_SAdsBQVVfeXFMUDJqQS1DR3BoSGdaZm1tZFZfNVM4elJDSW1pRzQ3TEVSREhnVmY5ckpjRmZZaGw3dHMwcEhNb0Zhb0wtWW55cU5paUlLM0h3bWQ0NURueGViRjhsbklRNXZBNTVLVHFZTE5FQW1HRGFYUGJBbFh0dU9RZkVqZzJ3TzFUajFWdkFuQ0pfWElQV3FYNVVjektLWjFyc0o4bFc2Mjc0UXBMSXAwQzdLNUZ3SHlySTM2amk4bDlEZF9uNkQtd1NRSEJuUjdaQ2JSUFNmX0RPZnJjajU3R2lr?oc=5",
+     "veiculo": "G1"
+    }
+   ],
+   "em_alta": [],
+   "rj": true,
+   "referencias_rj": [
+    "Rio de Janeiro",
+    "Alerj",
+    "fluminense",
+    "do Rio",
+    "Centro do Rio"
+   ],
+   "area": "Educação",
+   "outras_areas": [
+    "Tecnologia e dados"
+   ],
+   "palavras_da_area": [
+    "professor"
+   ],
+   "sinais_de_problema": [
+    "agressão"
+   ],
+   "competencia_provavel": {
+    "tipo": "Concorrente",
+    "fundamento": "CF art. 24, IX (educação e ensino)",
+    "alerta": "Diretrizes e bases da educação são da União (CF art. 22, XXIV). Currículo e rotina das escolas da rede estadual dependem do Executivo."
+   },
+   "alerj_semelhantes": [],
+   "potencial": 5.3,
+   "faixa": "médio",
+   "metodo": "Triagem automática por palavras-chave; não substitui a análise da matriz da seção 8.",
+   "primeira_vez_em": "2026-12-16T22:39:19+00:00",
+   "visto_em": "2026-12-16T22:39:19+00:00"
+  },
+  {
    "id": "54bafaac032c",
    "titulo": "Concurso PC RJ tem comissão de fiscalização formada para delegado",
    "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQUVlyTmVWeGt2WU1xOE44MzRGV1NOTFo1dkR3ekQxdTJvZ3pRbTk2T19iajVNUy1xZUpiSEdqWFl6T055XzloWWVJZ1ZUTmxfM1lzMGJEd3VGQUNpajZHNG1WM25XWWdQUzcyY01uTWtqMHpXSmRDR24yU2hYMzRISjlKTFdkZDhxVzdWMg?oc=5",
@@ -8416,7 +9399,7 @@
    "faixa": "médio",
    "metodo": "Triagem automática por palavras-chave; não substitui a análise da matriz da seção 8.",
    "primeira_vez_em": "2026-12-16T19:31:08+00:00",
-   "visto_em": "2026-12-16T19:31:08+00:00"
+   "visto_em": "2026-12-16T22:39:19+00:00"
   },
   {
    "id": "e17b9bdf2a69",
@@ -8564,17 +9547,10 @@
    "resumo": "",
    "publicado_em": "2026-12-15T21:12:00+00:00",
    "veiculos": [
-    "Diário do Rio",
-    "Rádio Manchete Rio"
+    "Diário do Rio"
    ],
    "n_veiculos": 2,
-   "outras_materias": [
-    {
-     "titulo": "Alerj volta a discutir criação de Polícia Legislativa após 12 anos",
-     "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxONDNDQ2pRZWJWMjFPOWk1aFNwcWd3bXY5ZEtBU0ZrOVdxUzFLNWJXMmxrWlVWc2puMnY3U2dnU014WXVVSkNZOThpU2FwRXNqS2I0V3lxTmhKRTAyQUpzMUduWC1oVkh0MzJobjF1MEhzSHN0cHdwZDZhOTBJZ2xmSFFMSmZZWjVTN3FzbnNkUnBsY1BINWF6bm9B?oc=5",
-     "veiculo": "Rádio Manchete Rio"
-    }
-   ],
+   "outras_materias": [],
    "em_alta": [],
    "rj": true,
    "referencias_rj": [
@@ -8600,7 +9576,7 @@
    "faixa": "médio",
    "metodo": "Triagem automática por palavras-chave; não substitui a análise da matriz da seção 8.",
    "primeira_vez_em": "2026-12-16T07:24:16+00:00",
-   "visto_em": "2026-12-16T19:31:08+00:00"
+   "visto_em": "2026-12-16T22:39:19+00:00"
   },
   {
    "id": "b7e5f37808b2",
@@ -9802,7 +10778,7 @@
    "faixa": "médio",
    "metodo": "Triagem automática por palavras-chave; não substitui a análise da matriz da seção 8.",
    "primeira_vez_em": "2026-12-15T15:28:26+00:00",
-   "visto_em": "2026-12-16T19:31:08+00:00"
+   "visto_em": "2026-12-16T22:39:19+00:00"
   },
   {
    "id": "f7b1491bf0ea",
@@ -9841,6 +10817,44 @@
    "metodo": "Triagem automática por palavras-chave; não substitui a análise da matriz da seção 8.",
    "primeira_vez_em": "2026-12-15T12:03:01+00:00",
    "visto_em": "2026-12-15T12:03:01+00:00"
+  },
+  {
+   "id": "544d7a5b6cba",
+   "titulo": "Protesto faz MC Carol desistir de show no réveillon de Maricá",
+   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNTzhfQzNsQ2hmUzdsZjdtZXZLM25CUlhxYjQ4YmQxUVRfRnJmOVY0cmtRUG5DVTJPbmVhSFlMZmxwR2Q4Vnl5aWNzbVJodk5ab2tBQmlBVHdBeVBSUmx3aXRLVFdzOVdqUVFmb1pERXdNRlNocFQwcjFwZGZBb1NrajYyY2hlVUVFMzUyb0I2aXV3N25TaUl5MkR3?oc=5",
+   "veiculo": "OFuxico",
+   "resumo": "",
+   "publicado_em": "2026-12-15T10:38:00+00:00",
+   "veiculos": [
+    "OFuxico"
+   ],
+   "n_veiculos": 1,
+   "outras_materias": [],
+   "em_alta": [],
+   "rj": true,
+   "referencias_rj": [
+    "Maricá"
+   ],
+   "area": "Cultura, esporte e turismo",
+   "outras_areas": [],
+   "palavras_da_area": [
+    "show",
+    "réveillon"
+   ],
+   "sinais_de_problema": [
+    "protesto"
+   ],
+   "competencia_provavel": {
+    "tipo": "Concorrente",
+    "fundamento": "CF art. 24, VII e IX e art. 215 a 217",
+    "alerta": "Datas comemorativas e títulos têm baixo impacto; prefira medidas de acesso, segurança e fomento."
+   },
+   "alerj_semelhantes": [],
+   "potencial": 5.2,
+   "faixa": "médio",
+   "metodo": "Triagem automática por palavras-chave; não substitui a análise da matriz da seção 8.",
+   "primeira_vez_em": "2026-12-16T22:39:19+00:00",
+   "visto_em": "2026-12-16T22:39:19+00:00"
   },
   {
    "id": "cd53ffb8ed37",
@@ -11426,49 +12440,107 @@
    "visto_em": "2026-12-10T09:46:06+00:00"
   },
   {
-   "id": "2608c2ba4ceb",
-   "titulo": "PROJETO APROVADO AMPLIA BENEFÍCIO DA ISENÇÃO DO IPVA A PESSOAS COM DEFICIÊNCIA",
-   "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9JdTFYb1BuYjlQNVBxS2gzVDh6c2hGTVkzYlpxdmU5aTRMMTJVZnZzVUZqb01EcTEtS29NcmQ2eXkwU1ZCd2tZRC1vd0N2UlNXbjVxemxGdE9yYmlFTzEteg?oc=5",
-   "veiculo": "Alerj",
-   "resumo": "",
-   "publicado_em": "2026-12-16T18:38:38+00:00",
+   "id": "77c492b6dcb5",
+   "titulo": "Acervo da Biblioteca Nacional será usado para criar inteligência artificial brasileira",
+   "link": "https://g1.globo.com/rj/rio-de-janeiro/noticia/2026/12/15/acervo-da-biblioteca-nacional-sera-usado-para-criar-inteligencia-artificial-brasileira.ghtml",
+   "veiculo": "G1 Rio",
+   "resumo": "Biblioteca Nacional do Rio de Janeiro. Fundação Biblioteca Nacional A Biblioteca Nacional anunciou nesta terça-feira (15) que seu acervo será usado na criação de uma inteligência artificial brasileira em língua portuguesa. O projeto é resultado de uma parceria entre a Fundação Biblioteca Nacional (FBN), a Agência Brasileira de Inteligência (Abin) e o Laboratório Nacional de Computação Científica (",
+   "publicado_em": "2026-12-16T20:16:00+00:00",
    "veiculos": [
-    "Alerj",
-    "Jornal A Voz da Serra"
+    "Agência Brasil",
+    "G1 Rio"
    ],
    "n_veiculos": 2,
    "outras_materias": [
     {
-     "titulo": "Alerj aprova projeto que amplia isenção do IPVA a PCD",
-     "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxObnRReDZqdU5SYmcyVlBkSW8wOXA2VGtaVk1JOHdqQndZU1BRN3FOeV9mSFZxeEpwRkdaMzNORHphd1YwZHdXVU1KNW53QkNSU1FoZUZZbEp6ZmpfSUNGbFU3aVdwakJzQTA2ZVI2S1FXSHhkaWV6Sjk1QTd4dVoxUmdUYjU2YUlIcVQ4QXlWeXI?oc=5",
-     "veiculo": "Jornal A Voz da Serra"
+     "titulo": "Acervo da Biblioteca Nacional será usado para criar IA brasileira",
+     "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNRmY2Ykk4YnNFZmdGY0VOdDV3UjBwT04walFxZnh1QkZ2RFhURkViZGdxeTZsOTVidTd1ZnpMRUtBZ2gwM09rT0lteHdjTzJzT09SazVNZ2txRU1VZ0hnT3BESThwd0gzUGFWaGdTcktoU1Utam1QY3cwTDhfVHFnNFZyN0FYRUMzNjI5cFp0RVh3YWtvMHFVVGk4QlEyZlRjUXVwdm9zdDRVWEk0cDV0aVVMYUIwTzJwcnBxc0FvcEE?oc=5",
+     "veiculo": "Agência Brasil"
+    },
+    {
+     "titulo": "Acervo da Biblioteca Nacional será usado para criar IA brasileira",
+     "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/acervo-da-biblioteca-nacional-sera-usado-para-criar-ia-brasileira",
+     "veiculo": "Agência Brasil"
+    },
+    {
+     "titulo": "Acervo da Biblioteca Nacional será usado para criar IA brasileira",
+     "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNRmY2Ykk4YnNFZmdGY0VOdDV3UjBwT04walFxZnh1QkZ2RFhURkViZGdxeTZsOTVidTd1ZnpMRUtBZ2gwM09rT0lteHdjTzJzT09SazVNZ2txRU1VZ0hnT3BESThwd0gzUGFWaGdTcktoU1Utam1QY3cwTDhfVHFnNFZyN0FYRUMzNjI5cFp0RVh3YWtvMHFVVGk4QlEyZlRjUXVwdm9zdDRVWEk0cDV0aVVMYUIwTzJwcnBxc0FvcEE?oc=5",
+     "veiculo": "Agência Brasil"
     }
    ],
    "em_alta": [],
    "rj": true,
    "referencias_rj": [
-    "Alerj"
+    "Rio de Janeiro",
+    "do Rio"
    ],
-   "area": "Pessoa com deficiência",
-   "outras_areas": [
-    "Tributos e finanças"
-   ],
+   "area": "Tecnologia e dados",
+   "outras_areas": [],
    "palavras_da_area": [
-    "deficiência",
-    "PcD"
+    "inteligência artificial",
+    "IA"
    ],
    "sinais_de_problema": [],
    "competencia_provavel": {
-    "tipo": "Concorrente",
-    "fundamento": "CF art. 24, XIV (proteção e integração das pessoas com deficiência)",
-    "alerta": "Observar a Lei Brasileira de Inclusão (Lei federal 13.146/2015)."
+    "tipo": "Misto",
+    "fundamento": "Proteção de dados e telecomunicações são da União (CF art. 22, IV e XXX)",
+    "alerta": "Cabe ao Estado usar tecnologia nos próprios serviços, informar e proteger o consumidor; regular plataformas e apostas é da União."
    },
    "alerj_semelhantes": [],
    "potencial": 5.1,
    "faixa": "médio",
    "metodo": "Triagem automática por palavras-chave; não substitui a análise da matriz da seção 8.",
-   "primeira_vez_em": "2026-12-09T18:36:10+00:00",
-   "visto_em": "2026-12-16T19:31:08+00:00"
+   "primeira_vez_em": "2026-12-16T04:27:03+00:00",
+   "visto_em": "2026-12-16T22:39:19+00:00"
+  },
+  {
+   "id": "7d4f25ff9b81",
+   "titulo": "Réveillon de Copacabana: show pirotécnico terá 12 minutos, com queima de 24 mil fogos",
+   "link": "https://g1.globo.com/rj/rio-de-janeiro/noticia/2026/12/16/reveillon-de-copacabana-show-pirotecnico-numeros.ghtml",
+   "veiculo": "G1 Rio",
+   "resumo": "Fogos de artifício explodem durante as comemorações de Ano Novo na praia de Copacabana, no Rio de Janeiro Reuters A queima de fogos do réveillon de Copacabana, na Zona Sul do Rio, terá mais de 24 mil disparos durante 12 minutos para celebrar a chegada de 2027. O espetáculo será realizado a partir de 19 balsas posicionadas ao longo da orla. Os fogos serão disparados automaticamente, por meio de um ",
+   "publicado_em": "2026-12-16T19:16:34+00:00",
+   "veiculos": [
+    "G1",
+    "G1 Rio"
+   ],
+   "n_veiculos": 2,
+   "outras_materias": [
+    {
+     "titulo": "Réveillon de Copacabana: show pirotécnico terá 12 minutos, com 24 mil disparos de fogos",
+     "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOX016SHd1M1ViQzNsOENTZjdMN1VxQnFXWWxkVFpORkFXZk10aEdaZzJLUHI0MjFzS0lmN3EyZndsdWNISTZ0RE1xX0E3RVNyZnd6N1J2Wl9uVVBYQWswY0RtbDhYZWdEUzNBSUJldldEcUdtZkVrRW1HTUR3a0hQSTNmb1JIQXBNSFhkdjRtOGFWNUFhcWw5T2pEOVVac1NwQTFQQjhVOTU4TWNEUXNLOGN3?oc=5",
+     "veiculo": "G1"
+    }
+   ],
+   "em_alta": [],
+   "rj": true,
+   "referencias_rj": [
+    "Rio de Janeiro",
+    "Zona Sul",
+    "no Rio",
+    "do Rio",
+    "Copacabana"
+   ],
+   "area": "Cultura, esporte e turismo",
+   "outras_areas": [
+    "Meio ambiente e animais"
+   ],
+   "palavras_da_area": [
+    "show",
+    "réveillon"
+   ],
+   "sinais_de_problema": [],
+   "competencia_provavel": {
+    "tipo": "Concorrente",
+    "fundamento": "CF art. 24, VII e IX e art. 215 a 217",
+    "alerta": "Datas comemorativas e títulos têm baixo impacto; prefira medidas de acesso, segurança e fomento."
+   },
+   "alerj_semelhantes": [],
+   "potencial": 5.1,
+   "faixa": "médio",
+   "metodo": "Triagem automática por palavras-chave; não substitui a análise da matriz da seção 8.",
+   "primeira_vez_em": "2026-12-16T22:39:19+00:00",
+   "visto_em": "2026-12-16T22:39:19+00:00"
   },
   {
    "id": "04ef7b2d42b3",
@@ -11509,7 +12581,7 @@
    "faixa": "médio",
    "metodo": "Triagem automática por palavras-chave; não substitui a análise da matriz da seção 8.",
    "primeira_vez_em": "2026-12-16T09:31:15+00:00",
-   "visto_em": "2026-12-16T19:31:08+00:00"
+   "visto_em": "2026-12-16T22:39:19+00:00"
   },
   {
    "id": "f183bcb00bc3",
@@ -11555,7 +12627,7 @@
    "faixa": "médio",
    "metodo": "Triagem automática por palavras-chave; não substitui a análise da matriz da seção 8.",
    "primeira_vez_em": "2026-12-15T15:28:26+00:00",
-   "visto_em": "2026-12-16T19:31:08+00:00"
+   "visto_em": "2026-12-16T22:39:19+00:00"
   },
   {
    "id": "f14438f0061a",
@@ -11593,7 +12665,7 @@
    "faixa": "médio",
    "metodo": "Triagem automática por palavras-chave; não substitui a análise da matriz da seção 8.",
    "primeira_vez_em": "2026-12-16T04:27:03+00:00",
-   "visto_em": "2026-12-16T19:31:08+00:00"
+   "visto_em": "2026-12-16T22:39:19+00:00"
   },
   {
    "id": "44fd57dcc8fd",
@@ -12182,6 +13254,43 @@
    "visto_em": "2026-12-10T09:46:06+00:00"
   },
   {
+   "id": "581b63fcada7",
+   "titulo": "Alerj aprova isenção de IPVA para motociclistas com impacto de R$ 144 milhões na arrecadação",
+   "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOOUZZc2FIeDdmNDBUWjNmYWxHbXh5MU5nZzM4dTZ4VVF5RjhDRXpRVFpnZVlMbkdwc2xkMnZ3U3I1VlFodTFsTEo0Y1o5RGN0aGxIemVrd000aTByTWhic3JTdnd6eWFhb0wtYlZXX1hDT05YRm1jV0Z6TFpkMllVd1hJWlc3UXhGSXk5YTVQWE51MG5zQkVyLVlQamJIa3laQkNDZW5PYVlYdERKUTh6T3RYbE9tVGJsclpFR2x1TXVSOE0wbzJOTjdBTnpUcXBwa3A0MHV0QWk?oc=5",
+   "veiculo": "Diário do Rio",
+   "resumo": "",
+   "publicado_em": "2026-12-16T19:34:00+00:00",
+   "veiculos": [
+    "Diário do Rio"
+   ],
+   "n_veiculos": 1,
+   "outras_materias": [],
+   "em_alta": [],
+   "rj": true,
+   "referencias_rj": [
+    "Alerj"
+   ],
+   "area": "Tributos e finanças",
+   "outras_areas": [],
+   "palavras_da_area": [
+    "IPVA",
+    "isenção",
+    "arrecadação"
+   ],
+   "sinais_de_problema": [],
+   "competencia_provavel": {
+    "tipo": "Estadual",
+    "fundamento": "CF art. 155 e art. 24, I",
+    "alerta": "Benefício de ICMS exige convênio no CONFAZ (CF art. 155, § 2º, XII, g); renúncia de receita exige estimativa de impacto (LRF art. 14; ADCT art. 113)."
+   },
+   "alerj_semelhantes": [],
+   "potencial": 5.0,
+   "faixa": "médio",
+   "metodo": "Triagem automática por palavras-chave; não substitui a análise da matriz da seção 8.",
+   "primeira_vez_em": "2026-12-16T22:39:19+00:00",
+   "visto_em": "2026-12-16T22:39:19+00:00"
+  },
+  {
    "id": "c7176aa906b3",
    "titulo": "Polícia prende dupla suspeita de abastecer tráfico do RJ com produtos químicos para fabricação de loló e lança-perfume",
    "link": "https://g1.globo.com/rj/rio-de-janeiro/noticia/2026/12/16/policia-prende-dupla-suspeita-trafico.ghtml",
@@ -12220,7 +13329,7 @@
    "faixa": "médio",
    "metodo": "Triagem automática por palavras-chave; não substitui a análise da matriz da seção 8.",
    "primeira_vez_em": "2026-12-16T19:31:08+00:00",
-   "visto_em": "2026-12-16T19:31:08+00:00"
+   "visto_em": "2026-12-16T22:39:19+00:00"
   },
   {
    "id": "a624e3c40877",
@@ -12264,50 +13373,6 @@
    "visto_em": "2026-12-16T09:31:15+00:00"
   },
   {
-   "id": "5a073b7e91c5",
-   "titulo": "Escritório do Crime de Caxias: operação mira criminosos ligados ao contraventor Adilsinho; 23 PMs são denunciados",
-   "link": "https://g1.globo.com/rj/rio-de-janeiro/noticia/2026/12/16/policia-civil-e-mp-deflagram-operacao.ghtml",
-   "veiculo": "G1 Rio",
-   "resumo": "MP e Polícia Civil cumprem 43 mandados de prisão; 23 PMs foram denunciados A Polícia Civil do RJ e o Ministério Público do Rio de Janeiro (MPRJ) prenderam, na manhã desta quarta-feira (16), 14 pessoas em uma operação contra a organização criminosa chefiada pelo contraventor Adilson Oliveira Coutinho Filho, o Adilsinho, que está preso no presídio de segurança máxima de Brasília. Segundo as investig",
-   "publicado_em": "2026-12-16T09:20:03+00:00",
-   "veiculos": [
-    "G1 Rio"
-   ],
-   "n_veiculos": 1,
-   "outras_materias": [],
-   "em_alta": [],
-   "rj": true,
-   "referencias_rj": [
-    "Rio de Janeiro",
-    "do Rio",
-    "RJ",
-    "MPRJ"
-   ],
-   "area": "Segurança pública",
-   "outras_areas": [
-    "Gestão pública e transparência"
-   ],
-   "palavras_da_area": [
-    "polícia",
-    "Polícia Civil",
-    "crime",
-    "criminosos",
-    "presídio"
-   ],
-   "sinais_de_problema": [],
-   "competencia_provavel": {
-    "tipo": "Estadual (atuação) com limites",
-    "fundamento": "CF art. 144, §§ 5º e 6º (polícias subordinadas ao Governador) e art. 24, XVI",
-    "alerta": "Crimes e penas são da União (CF art. 22, I). Organização das polícias e da Seap é de iniciativa do Governador."
-   },
-   "alerj_semelhantes": [],
-   "potencial": 5.0,
-   "faixa": "médio",
-   "metodo": "Triagem automática por palavras-chave; não substitui a análise da matriz da seção 8.",
-   "primeira_vez_em": "2026-12-16T19:31:08+00:00",
-   "visto_em": "2026-12-16T19:31:08+00:00"
-  },
-  {
    "id": "0b7bce7ee8c7",
    "titulo": "De macaco com corrente dourada no pescoço a cobras: polícia desmantela tráfico de animais vendidos na internet",
    "link": "https://g1.globo.com/rj/rio-de-janeiro/noticia/2026/12/15/policia-desmantela-trafico-de-animais-vendidos-na-internet.ghtml",
@@ -12345,7 +13410,7 @@
    "faixa": "médio",
    "metodo": "Triagem automática por palavras-chave; não substitui a análise da matriz da seção 8.",
    "primeira_vez_em": "2026-12-16T04:27:03+00:00",
-   "visto_em": "2026-12-16T19:31:08+00:00"
+   "visto_em": "2026-12-16T22:39:19+00:00"
   },
   {
    "id": "8bc38669dee0",
