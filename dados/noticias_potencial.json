@@ -1,5 +1,5 @@
 {
- "atualizado_em": "2026-12-16T07:24:16+00:00",
+ "atualizado_em": "2026-12-16T09:31:15+00:00",
  "janela_dias": 7,
  "fontes": [
   {
@@ -20,12 +20,12 @@
   {
    "nome": "Google Notícias · Alerj e leis",
    "url": "https://news.google.com/rss/search?q=%28Alerj%20OR%20%22lei%20estadual%22%20OR%20%22projeto%20de%20lei%22%29%20Rio%20when%3A3d&hl=pt-BR&gl=BR&ceid=BR:pt-419",
-   "itens_lidos": 72
+   "itens_lidos": 70
   },
   {
    "nome": "Google Notícias · Rio (seção)",
    "url": "https://news.google.com/rss/headlines/section/geo/Rio%20de%20Janeiro?hl=pt-BR&gl=BR&ceid=BR:pt-419",
-   "itens_lidos": 70
+   "itens_lidos": 0
   },
   {
    "nome": "Google Notícias · Brasil (destaques)",
@@ -59,7 +59,7 @@
   }
  ],
  "aviso": "Triagem automática. Competência e semelhança na ALERJ são indicações preliminares; confirme antes de protocolar.",
- "total": 275,
+ "total": 279,
  "noticias": [
   {
    "id": "a91928ed9d1e",
@@ -156,11 +156,12 @@
    "veiculos": [
     "BPMoney",
     "Bem Paraná",
+    "Diário do Centro do Mundo",
     "Folha de S.Paulo",
     "Gazeta Mercantil",
     "Gazeta de São Paulo"
    ],
-   "n_veiculos": 5,
+   "n_veiculos": 6,
    "outras_materias": [
     {
      "titulo": "Golpe da maquininha no Rio soma R$ 572 mil em prejuízo a turistas estrangeiros",
@@ -171,6 +172,11 @@
      "titulo": "Turistas de 22 países são vítimas de golpe da maquininha no Rio e prejuízo chega a R$ 72,6 mil em menos de duas semanas",
      "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxPMWRZYjM0enV0TzdHSGlMRHpwZGN2SXBjeHNCakJmYm1xaGFDd1NfcjZyZ1lkNGJIUzJkZ05OM05mOVpqSFRDTWMzWnpGR3J3R3F4b0xFdWNIUkRzbUlUcjl5cmtldjRpNWU4UHNoc0FtVlpIUnFpUU5XNnd1TFVPNFRja1dnbGdOY2lDcnMwam9sOHQ4UjYzQ2kycEdqZGphdXVndzA3dXFpLUpPYjVMNjNOaXA3SkpjUngxcHhRcFByb2J3M3lYMVRsM1RwZTZVeWNiN0RsU0gwVF9ISUJYc2tFMXNiOUh5?oc=5",
      "veiculo": "Gazeta de São Paulo"
+    },
+    {
+     "titulo": "Golpe da maquininha lesa 42 turistas estrangeiros no Rio",
+     "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQaUs5VXFiRVROYnVsdzJBdngyRGNCTkdEaEpIMTg5bWZMTk96RmVlNk1VLVA1MDNMT2daTlFSSF9CVWJUSzdaXzkwbEJTS2FhRGN0V1gxY1I4S2xFWWhoQ0RRemJ1b2R3MGFGN19QQ1JoR0Y1WVR4ckQxX1Z2SG1EOUxBalRpREN2akFuTnRVaG9uR1ZaZThKNWRZaEktUFJEdkh6VE1vaXAzcGwzX0plWEJEWXVtNENNMWdJYi1iMjVKWHBTOTdEbA?oc=5",
+     "veiculo": "Diário do Centro do Mundo"
     },
     {
      "titulo": "Bebida de R$ 20 por R$ 44 mil no Rio; golpe da maquininha lesa 42 turistas estrangeiros",
@@ -211,7 +217,7 @@
    "faixa": "alto",
    "metodo": "Triagem automática por palavras-chave; não substitui a análise da matriz da seção 8.",
    "primeira_vez_em": "2026-12-15T12:03:01+00:00",
-   "visto_em": "2026-12-16T07:24:16+00:00"
+   "visto_em": "2026-12-16T09:31:15+00:00"
   },
   {
    "id": "5471577bd437",
@@ -263,7 +269,7 @@
    "faixa": "alto",
    "metodo": "Triagem automática por palavras-chave; não substitui a análise da matriz da seção 8.",
    "primeira_vez_em": "2026-12-14T05:43:06+00:00",
-   "visto_em": "2026-12-16T07:24:16+00:00"
+   "visto_em": "2026-12-16T09:31:15+00:00"
   },
   {
    "id": "da12dd40b8b8",
@@ -605,22 +611,17 @@
    "publicado_em": "2026-12-15T23:43:00+00:00",
    "veiculos": [
     "Alerj",
-    "Fala RIO",
     "G1",
     "G1 Rio",
     "O GLOBO",
+    "Tempo Real",
     "Tribuna do Sertão"
    ],
    "n_veiculos": 6,
    "outras_materias": [
     {
-     "titulo": "Alerj aprova orçamento do Rio com déficit de R$ 12 bilhões no primeiro ano de governo de Douglas Ruas",
-     "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxNTVhUUW9iYkg0TnoxcktJVElXVy1NMUxaRTdjejJiVkk0TkVmZzc1R29qQ0VDWGI2SkM4eEoyMnlKbnhxSkVDU0R0SG10OEdlNmxqTENIajVkZU05SnVkaWdpWEI4bkQyWHVnVWFjVE1yb1A1VDdqM0laUW1MU1JiaGgwb2NtNXdjM1JnSUl3ekxVdFFfNVhsNXR4M2o3b09NdXNXUm1tNWdXX0ZoQk5EN3p0eWVFQ0tPdFBVYThBN1hwd3NZS2VsRUJzN0ZTR2VuTEx6Rkx5Zm5SR290U2EyY3A3MUVZQnJoZ3fSAfgBQVVfeXFMTXZwVkttRkhWR1hWelc5TUNDLVdfRGZBaUlHNEt6SVI3cUlhTm41OXVONWxqSi1pN2RFdElaWTVTc19aeTJfRG82UjEyUEQwOG1ZX04zSDBVT1dhLXhSaWFqc0JjZnZNSUlTbHY0WHNEbE1NZ09OWEdGclRNNzFhbFFxaFJhVm51S2RFSDYtTWp3V0VHS3J2cHNpNjE1RmFmRlZoTDZ6dksyanRPbjl0MDZ0TmhkdWxGWW9NbTUzNnB2YWY1R1pZNm9pakRRUDdQWHF0X19KZ3NaakdLZ29YUXFyN1ZfWHl4bnZJWWt5RUlVYUZjS1FwMjk?oc=5",
-     "veiculo": "O GLOBO"
-    },
-    {
      "titulo": "ALERJ APROVA ORÇAMENTO DE 2027 COM DÉFICIT ESTIMADO EM R$ 12,29 BILHÕES",
-     "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1wSEFCMGxhS2RLeHA0OTNHcVNSZVcwQjk2UnJwOWgwRzdXQWhGdEozYU1DX2xRZnZqYTE1ZVNmU0lkcWtKVWdCT2xweXZEQndnUzV5OVBwQkFDUm43SEdRVW1B?oc=5",
+     "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE11RFY4OHg0THpTZF9aY0hQV0laNGhOTWJGLUQ0RV9EYWlfUG5RR0piMlJrb29VUHNHNHdYeXl2SUlVM3lOc2hsNk1jRU9iaC1zZnZ4YVdxXzBGQVNaLURBTA?oc=5",
      "veiculo": "Alerj"
     },
     {
@@ -637,15 +638,14 @@
      "titulo": "Alerj aprova orçamento de 2027 do RJ e reduz previsão de déficit para R$ 12,29 bilhões",
      "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPSEE4M0w3cWhTTndwT1p0ZUQzZlJ3N3BURjNWTllzRmVTUEJzX2E5V1c4R3d0SE1kN2dKSXBKMC05eGUyS0ZPX25WZ1ZBcGVQWDRZeHBQU1J5MHJHNEkwc0VtbmpPY1JYeHhPd3l5XzNZTlRQUk5IZ1hHRGluZVVMWnFWY1NPVVAzdGM3R19WeEdCUHE4YXhSbjBwY3VGR3pWc0HSAbABQVVfeXFMTXNRa3BiM1RjVXh3ZEZ3QzA5R29ua3hPYjlKWWs1Q3NtZDQtcERzMWY1U1NocmRpVS1ZU0NLcHAwYXpHRTVIRUUtazR2QmtaTFNsWkZqQVowUzVqaWJnQVhyRG9aTVIyb0JCeXFZcjM4N1RtYXVRdHZjZ3F0a1FvelQ2Z01EZjF1d0hBQmNnbDR0QVJkRjhibFhfclNtWmRCYkZ1U285UzNvaDFwSmxCQU8?oc=5",
      "veiculo": "G1"
-    }
-   ],
-   "em_alta": [
+    },
     {
-     "termo": "pe de meia",
-     "trafego": "500+",
-     "origem": "Google Trends · Brasil"
+     "titulo": "Plenário da Alerj aprova orçamento estadual de 2027 com déficit previsto em R$ 12,29 bilhões",
+     "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPcmpKUTV4ZUpTSmVJRGNvSU5TUUVQZ3UyYjFFaFlZN0ZUd0VBNGlFbnp4YUo0eWJoTnRXaUVZWVg1U3p4bnFld3NVMWhoNEdMQVBBM2tvcmpkbjNqYzBHN1R5dGU4X0QwSzY4cHRoUjFuaGhLcjV0SzRfRkk4WFItUg?oc=5",
+     "veiculo": "Tempo Real"
     }
    ],
+   "em_alta": [],
    "rj": true,
    "referencias_rj": [
     "Rio de Janeiro",
@@ -669,7 +669,7 @@
    "faixa": "alto",
    "metodo": "Triagem automática por palavras-chave; não substitui a análise da matriz da seção 8.",
    "primeira_vez_em": "2026-12-16T04:27:03+00:00",
-   "visto_em": "2026-12-16T07:24:16+00:00"
+   "visto_em": "2026-12-16T09:31:15+00:00"
   },
   {
    "id": "326d5e710b94",
@@ -924,11 +924,6 @@
      "veiculo": "G1"
     },
     {
-     "titulo": "Alerj vota nesta quarta aumento de 64,6% no salário do governador do RJ",
-     "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOcVpSenhzWFhiZDZiUXhlRWRpcTdRdjZIdzlBeXNUR0ZjdFVsM2xWMDVXclFTcUZpcjhMX1RJUGFId3J4dnlEbDU4S0FqNmg4SW1VeEJ1TDVRZTB1UU91SEluRExNREFPSkxGUGJfT0pDMzJnM1c3UFpTUmUyMTk3Mk9TQmlITFRUUDI4WnFtNmJodUNuTS1fcWlyQ0pHWW13RzJLalBsUHZzX19YM0VPMnZWMHp2cDRCSnhsZWtEU1F1OWx20gHTAUFVX3lxTE45dmNSSF9TVHF1MFd4ZmFpSDRZbzdRakpQakVaMGIyY0RKUFl3bWNERzhhaDB5MDZpa0tSY3dMOThCMUV2QzR4NTU0d2tTZnJHX1Mwb2w2aVRNQzdTLVJhTGNDS1VXWmJTa2Q5SjZvSnN6bnRMTkJFTWNJQmk3U3M4QTI4VjRmTVVBa3YxVFBoQlVtbk5xYW03cFpwcWgxTGMwY2Q2ZGNyYTRxTjlLblRXWWg3V3NQVndGVDBUampYb3Q0b3otMGw0SWEyaVpxLTdIaDg?oc=5",
-     "veiculo": "G1"
-    },
-    {
      "titulo": "Alerj vota na terça-feira o aumento do salário do governador do Rio",
      "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTFAxcEJTMmdQTzZiOVl6XzI2QmhCUGM0OEdoVVA5TTFNc1ZxQ2Nqd3VkOHdXc2tKNkI5NEVxaTJYT0YwZ2k0VHF3c0RNQlVYMHRwZW1UYkh1NGlFS0ZJTkRMbmlHTVNyamV0SGRnNk9oNF80S0JT?oc=5",
      "veiculo": "Diário da Guanabara"
@@ -963,7 +958,7 @@
    "faixa": "alto",
    "metodo": "Triagem automática por palavras-chave; não substitui a análise da matriz da seção 8.",
    "primeira_vez_em": "2026-12-16T04:27:03+00:00",
-   "visto_em": "2026-12-16T07:24:16+00:00"
+   "visto_em": "2026-12-16T09:31:15+00:00"
   },
   {
    "id": "6ed6f0a5004c",
@@ -1527,17 +1522,10 @@
    "resumo": "Quem era Bruno Ribeiro, socorrista que morreu no mar de Copacabana O Corpo de Bombeiros encontrou, por volta das 22h15 desta segunda-feira (14), o corpo do socorrista Bruno Ribeiro, de 44 anos, que desapareceu no mar de Copacabana, na Zona Sul do Rio, durante a competição Rei e Rainha do Mar. Segundo a corporação, o corpo estava na areia, na altura do Posto 5 e meio. A família foi chamada para faz",
    "publicado_em": "2026-12-15T02:48:28+00:00",
    "veiculos": [
-    "G1",
     "G1 Rio"
    ],
    "n_veiculos": 7,
-   "outras_materias": [
-    {
-     "titulo": "Corpo de socorrista que desapareceu no mar de Copacabana durante competição é encontrado",
-     "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxONnNyOGM2VlZzcWM4dDhKTmNlVHRaZ1RzV2x6ZjVLWF9Xa1hGSEVUbF84blhjdlJNSnBGZm1tbDA4dFl1TGlnY2J3YkRqdkQ2dWR2dldtUEljeFMtSDBGQ0w4dTRUWkFITGNhS3FWTDBoSWRkdEp0ZktKNXVlYm01SmdESUlxTFJTODEzZHI3N2d4NFNiZGtVcGxaOVIyWXdGRzZhaUg3VElFZ1hMTWVtNnRENFlsZnRRYXR5SEFWMGVwS1VOWlBKNWwxLV9MZnYyVF9vZjlLRE5BUTF3Q2ltNGk2ekxUQlnSAfYBQVVfeXFMUG5HYjJJQ2NCblZwV2xKSXZqUnRlNmRPeXE0M05YY3BQOHhVZ0VMVVhuejBtSjROZjMxVzJHVUp1X1ZFZHBfUWppZjVZcmZWVHdGcGlmc1E1VEZmcUVHbHNmNHpRbjNyX2F5T2tESzV6QzBQVWY0b21ZcUJ4VnJ3QTFZYmxpaHBUSU5oV0pCUXQ5a29rYTdvQy0zY3p5ZlRzSGJ0dGpmMDVTS3A4SlJGd0NrQ3VrbEhSNzQ3U2F4ZTFIN0ZIVGVnWVFiUFZFbERlWEpvQVVzb3V5a1VBT251QWswa241UmFaY1BHZ2J4UUV2QWk4bDln?oc=5",
-     "veiculo": "G1"
-    }
-   ],
+   "outras_materias": [],
    "em_alta": [],
    "rj": true,
    "referencias_rj": [
@@ -1557,7 +1545,7 @@
    "faixa": "alto",
    "metodo": "Triagem automática por palavras-chave; não substitui a análise da matriz da seção 8.",
    "primeira_vez_em": "2026-12-15T06:50:11+00:00",
-   "visto_em": "2026-12-16T07:24:16+00:00"
+   "visto_em": "2026-12-16T09:31:15+00:00"
   },
   {
    "id": "b22d0c9aa947",
@@ -1949,7 +1937,7 @@
    "faixa": "alto",
    "metodo": "Triagem automática por palavras-chave; não substitui a análise da matriz da seção 8.",
    "primeira_vez_em": "2026-12-15T15:28:26+00:00",
-   "visto_em": "2026-12-16T07:24:16+00:00"
+   "visto_em": "2026-12-16T09:31:15+00:00"
   },
   {
    "id": "e43977378b55",
@@ -2259,16 +2247,10 @@
    "publicado_em": "2026-12-15T20:37:00+00:00",
    "veiculos": [
     "Agência Brasil",
-    "G1",
     "G1 Rio"
    ],
    "n_veiculos": 9,
    "outras_materias": [
-    {
-     "titulo": "Governo do RJ divulga calendário de pagamento do IPVA 2027",
-     "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxObjlWZTFOc1pfVG9rdDQydGFKMmdYdVlSajhQY05uR0FaTi11d2t4bmRqT2YwdFp3T3ROV3ZoRGpsRkJ0OEF4NGl1eHhKc29GdXh2Sm8yUnFwYXduX0EwaVFmbVpON1pDZjJTZXR2Z3FwRnJEb1lyTXk1MmRqLVQ0WTgtSGVXZk9zQS1UZE91bHNPYThCUENCUnJfVHFON3BSeDNhVi1NYml1MkVEUUpac3RaV21pNWlzc0puaEVUd9IBzgFBVV95cUxNTk5ZaE1SZ3NMQVI3aUF6aDZ0RDVLTXRQRXlLOWNCNW5SMmM3LVQ2cE5Mbm9fZ0R6VE1Qb3g3NHREak1lZWtnSzI3YkJOT284bVBpbXBZWGpuVlVQR1h3a3Y1U2VtRmpTSE5FRVd6VG5sbjdha1lNQTkxYWM3RGdPYUlVS2hrLWl0czZCRVNaOVZfTVBFNzdkWFY0ZXNmUk4taDZ4bVd4cWQ2enh4dTIzcE1obzhPZ1luVnVSc2VCejJ0YnRGZER2QzlWSlduZw?oc=5",
-     "veiculo": "G1"
-    },
     {
      "titulo": "Confira o calendário de pagamento do IPVA de 2027 no Rio de Janeiro",
      "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNc0I2aDVLRVg0RDhEZGNxYlJjdkFnUU5SemZ0NzFQYzhIYXN3ZXFTaENNcGpqRnV0WUg2X0tWTEFaZklMSVQweU1iSHUxcmR5bWFqTTFyWEpRYWZmUTV4c190S1Vwb1ZoaUlMeGtnWXI1bXluUElZd1NQZVRhRFN1QlYyQjVvMnR1UmdYc1VjYXJfeGtTTkFWVVZNNU05cGVhUnotb2NRMDR4ckQ1WUlOT1psa2NfbHF6Zi1hYVlhNGZ3ekkzSjZMUlZOcEN6TFZhNVVKVXhOYncwQQ?oc=5",
@@ -2302,7 +2284,7 @@
    "faixa": "médio",
    "metodo": "Triagem automática por palavras-chave; não substitui a análise da matriz da seção 8.",
    "primeira_vez_em": "2026-12-15T12:03:01+00:00",
-   "visto_em": "2026-12-16T07:24:16+00:00"
+   "visto_em": "2026-12-16T09:31:15+00:00"
   },
   {
    "id": "1d8158d0f6e9",
@@ -2417,7 +2399,7 @@
    "faixa": "médio",
    "metodo": "Triagem automática por palavras-chave; não substitui a análise da matriz da seção 8.",
    "primeira_vez_em": "2026-12-15T15:28:26+00:00",
-   "visto_em": "2026-12-16T07:24:16+00:00"
+   "visto_em": "2026-12-16T09:31:15+00:00"
   },
   {
    "id": "cb3eb368e332",
@@ -2922,11 +2904,6 @@
      "titulo": "Após calor de 38,6°C, RJ tem pancadas de chuva, raios e ventania",
      "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOakJUMTJDNU9nVVEtaG9mbllwWTlJemxURGRmSkhvc1o2M281YVU4WEhBellJZHl3SnlWR05Ra0NySDhXSXpsd1RRcVE2NXV0Y1JLZEtkY09jN3UwQ01WdjgwWER0MmZZcTdtSzlDYjZTd1Jra1ZHRGdxWFRpVkZYX2VTalVDQTA3R3pFWU0tRlQ2aC1ENm5iQnFfYUtoQ1BVSFVtcUJwRVF6amdVZXlUcFIzTk1MQk12YWFZ0gHKAUFVX3lxTFA4ZExTZVhsMHpzcTIxTW1jYXlJVnZRS212VnVqclJRQW5JRzVmRUxrYmxFZ3JLbHE4NFl3NmxsUV9IeEg0YUVoTXNCVTVWMVBkdDVvWUlIZmJsWkpQeGxFUksyMkVTTHMwMGNaS01PNUptTWtGTTRxelY4d0xwV1E0OHBGM25mSGl1UERVcXNCdS0yaWNqVkVNWVpfMXlZMkpzV01kRjVPWmdZeEZPeTBoV3JRVTlES24wa0dISzlNU3Yzc05nVTEwS2c?oc=5",
      "veiculo": "G1"
-    },
-    {
-     "titulo": "Após calor de 38,6°C, RJ tem pancadas de chuva, raios e ventania",
-     "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOakJUMTJDNU9nVVEtaG9mbllwWTlJemxURGRmSkhvc1o2M281YVU4WEhBellJZHl3SnlWR05Ra0NySDhXSXpsd1RRcVE2NXV0Y1JLZEtkY09jN3UwQ01WdjgwWER0MmZZcTdtSzlDYjZTd1Jra1ZHRGdxWFRpVkZYX2VTalVDQTA3R3pFWU0tRlQ2aC1ENm5iQnFfYUtoQ1BVSFVtcUJwRVF6amdVZXlUcFIzTk1MQk12YWFZ0gHKAUFVX3lxTFA4ZExTZVhsMHpzcTIxTW1jYXlJVnZRS212VnVqclJRQW5JRzVmRUxrYmxFZ3JLbHE4NFl3NmxsUV9IeEg0YUVoTXNCVTVWMVBkdDVvWUlIZmJsWkpQeGxFUksyMkVTTHMwMGNaS01PNUptTWtGTTRxelY4d0xwV1E0OHBGM25mSGl1UERVcXNCdS0yaWNqVkVNWVpfMXlZMkpzV01kRjVPWmdZeEZPeTBoV3JRVTlES24wa0dISzlNU3Yzc05nVTEwS2c?oc=5",
-     "veiculo": "G1"
     }
    ],
    "em_alta": [],
@@ -2959,7 +2936,7 @@
    "faixa": "médio",
    "metodo": "Triagem automática por palavras-chave; não substitui a análise da matriz da seção 8.",
    "primeira_vez_em": "2026-12-16T04:27:03+00:00",
-   "visto_em": "2026-12-16T07:24:16+00:00"
+   "visto_em": "2026-12-16T09:31:15+00:00"
   },
   {
    "id": "7b12d403ef9a",
@@ -3045,17 +3022,23 @@
    "link": "https://g1.globo.com/rj/rio-de-janeiro/noticia/2026/12/15/justica-mantem-prisao-de-tres-homens-que-invadiram-mosteiro-e-renderam-20-monges-na-gavea.ghtml",
    "veiculo": "G1 Rio",
    "resumo": "Trio é preso após invadir mosteiro na Rocinha (RJ) e roubar monges A Justiça do Rio converteu em preventiva, nesta terça-feira (15), a prisão em flagrante dos três homens que invadiram o Mosteiro de São Bento da Gávea, na Zona Sul do Rio, e renderam 20 monges durante um assalto no último domingo (13). A decisão atendeu a um pedido do Ministério Público do Rio de Janeiro (MPRJ), apresentado durante",
-   "publicado_em": "2026-12-16T01:45:15+00:00",
+   "publicado_em": "2026-12-15T23:37:42+00:00",
    "veiculos": [
-    "G1 Rio",
-    "UOL Notícias"
+    "Agência Brasil",
+    "CNN Brasil",
+    "G1 Rio"
    ],
-   "n_veiculos": 2,
+   "n_veiculos": 3,
    "outras_materias": [
     {
-     "titulo": "Justiça mantém presos homens que fizeram monges reféns em mosteiro no Rio",
-     "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPSjRVbS1mOG5haGxzOXpkSWNOYlJGUXVEVmNJU3B3XzRBMEZ1MXY2al82eFFCQ1BJeEIwUm9ldHAxWDRRV3N2YXZ6Q3A5TlhGcXRPQVk5ekR6YllLYTFLRTVBczk2WG91eTZkMC1UMVM2YmxMOUNJN0ExSVR2OVE5WDItR0FkT2NNQ09FMjVDMGdpd3dVRV9FTzk5YnJjZDViM1lzaTJXc0dTaG5xMXZ6Q2NkbC0tN1oxSDhTaUdUTXBxQ0V5M0F6WHMtNEJOUmE0OXJ6M0RIVUxOLWcz?oc=5",
-     "veiculo": "UOL Notícias"
+     "titulo": "Justiça mantém prisão de assaltantes de mosteiro no Rio",
+     "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPZmdMR3hnQVFaMzh5Z0dvSS1yeXpxOFpCU3dPS1RpRUFWMUJ0UmVHam1IMWEzQ0I1SUJFRDhRSDAyNS11NHcwNVhiUWhqNnk3NVdwdGZvd0xOOHhlM0ItYURhaHctWU1rNzBLV1Q3WEpVRXlvNVpvOTh3RFZBeWNIak94TzBXRW1VU1dKV1p0VVc3bTg0aGRaanE4MlZoUWRxaF9sZjlEN0xnRjB4RTRIV2xR?oc=5",
+     "veiculo": "Agência Brasil"
+    },
+    {
+     "titulo": "Justiça do Rio mantém prisão de suspeitos de assalto a mosteiro",
+     "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPcHh2TEZVR3hlZ3JGTFpZeWktaWtxSnNHdFliQklCMWdxWVVzamhJRlUxSXE2R3J1UDRMRlBJYWIwaGhrRnV1Wm5tbVROOG5meUt0ZWllZEw0VzJtaUxqYUVsOVpDZVM5VWRibk1TQWI1Yml2RnNncTJkVW5EYnlCX1FSb3lKVi1BMHR5aGpQSzlRU0VVR196S2lieWpVcjlQVVVVY0JhRnV1N2wzQjBHTU8wUQ?oc=5",
+     "veiculo": "CNN Brasil"
     }
    ],
    "em_alta": [],
@@ -3088,7 +3071,7 @@
    "faixa": "médio",
    "metodo": "Triagem automática por palavras-chave; não substitui a análise da matriz da seção 8.",
    "primeira_vez_em": "2026-12-16T04:27:03+00:00",
-   "visto_em": "2026-12-16T07:24:16+00:00"
+   "visto_em": "2026-12-16T09:31:15+00:00"
   },
   {
    "id": "aacdd04b75b7",
@@ -3103,6 +3086,11 @@
    ],
    "n_veiculos": 4,
    "outras_materias": [
+    {
+     "titulo": "Chacina da Candelária: reconhecimento oficial prevê reparação a vítimas 33 anos depois",
+     "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPTnpOMUtvTElmak9kcDdjRVFhd1AyTk5LTFoxbDFjSmNaUUV1MDVBa0RKYXpnX0ZiUG4xZzZPZnJFa1hHeFZfYlVyZW1nTHpXeXV1UWRCb3BlWlVpOHkxQXFDMVlYSE1obDFSNEhoYWEzVWRJNVcxQ3pLTmNHbnRVSUdQMnNkbFE1bHNOOXoxV1k2VFJkaWVhOHV6cE9rRzZxcDZXRDFhN2d3eXliMzZ5cUVwUm5HSFRPV1dfaNIBywFBVV95cUxNLWdJNkRQOWRySWFBZ1cxaGJ0MHhMTUR1bzM4bThac3IwX3NKMEkwR0hjaE5CSDhobFJHcnpvN2ZmQ05oTVVPSHJBUWxTcVUxNFRlZ0ZsSmVSRHRCTXhRZG8xLVZlVUFpWm9tUUdGUlZjeHMtOGY5X1lXcGZ1b1JoLTlXZmtkYWhmbVUxVUt0V0hsd29nTDFZWFRMRDBLclFwdkx6QjVsSmlIUHJnRmJZMkVmS1U0WXh6MV9FSndlUFJDejdzYUdQcDZJRQ?oc=5",
+     "veiculo": "G1"
+    },
     {
      "titulo": "Chacina da Candelária: reconhecimento oficial prevê reparação a vítimas 33 anos depois",
      "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxOQzRNcEkwQndWVFNocnJYeE5pRVNtajBXTXV4SFg1akRCM3lqRzNsSERGQ1gtRjZxTmZvVWpKUjdTNGJzcFd2QWNsNGlsY283WmpDTVJLVXFZTnRRMW5EaUhFZmY5ZVF1NVRRRHFWY3BOUWNuckFUSWluRThzRVBPX2VkdVU5ZFk3OWREZVBDQlNOUk9pZy0wc01ULVMyaFJ2MDgtb2JmNkNTV3hveXRnVmFqdWtQTGJHUmxoOEF3RE4yZUtRckQxc3pZdG4tdWQ5TnZsekxkT1FnZ3RMV0wwX3ZhZ9IB8gFBVV95cUxQanFuTFYyZkpMVkNjVjAxcTNhdGhGUmJXSXZXQ24xUWNjQ1RkZkpzQnExX3JPamZ0VVVFcm52YW0zY3QwYjh5b1BLVkxYOXZSR2N5Q3lZYXJ6UWs4MlNhdXNIZmxzSVZUWHhFZWdEUEgwRHpCSUFvSmhaSkcyY2w5b19HbWg2QmI4b3NhYzBHZGZhUTV5bm5idnNJaTlHUTllRTlOdEE1UlRjUFlfQ191cWVLaEFTNlBRdmhZYkx5ZDMtVm1uSGJ4dGVVM3YteHlJZmhFVHV4cjBEeHVvYXBSVVY0RGxKajVlWnhnSUx3QXlLUQ?oc=5",
@@ -3132,7 +3120,7 @@
    "faixa": "médio",
    "metodo": "Triagem automática por palavras-chave; não substitui a análise da matriz da seção 8.",
    "primeira_vez_em": "2026-12-15T06:50:11+00:00",
-   "visto_em": "2026-12-16T07:24:16+00:00"
+   "visto_em": "2026-12-16T09:31:15+00:00"
   },
   {
    "id": "b851fb37810f",
@@ -3171,7 +3159,7 @@
    "faixa": "médio",
    "metodo": "Triagem automática por palavras-chave; não substitui a análise da matriz da seção 8.",
    "primeira_vez_em": "2026-12-15T06:50:11+00:00",
-   "visto_em": "2026-12-16T07:24:16+00:00"
+   "visto_em": "2026-12-16T09:31:15+00:00"
   },
   {
    "id": "091ca9da2bf4",
@@ -3188,14 +3176,14 @@
    "n_veiculos": 4,
    "outras_materias": [
     {
-     "titulo": "Casal é investigado por golpe de até R$ 50 milhões com falsas vendas de bolsas Hermès",
-     "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNMzdWa3cyRE1PZ0hxeTNhNU50LVRGbDB6bEhiZXlkamw0aWExcGxYeTFYMnU0NnVRU0lCbUlicjM2bS0zTHpWaHhRajVpc2tiMkM5SUcxeHM3dFJ5bkVQR2h5UnREWldvQjctYnNSTFZJbm03SkZTR0I5UHIzcGJHTUNYMEEyeS05SExuMEY4elJ6eE9fR2wzbXdYN05aVm5BS1NWcDRub3Z1TFhpcW5mUU5NTUw4QQ?oc=5",
-     "veiculo": "MundoBA"
-    },
-    {
      "titulo": "Casal é investigado por golpe de até R$ 50 milhões com falsas vendas de bolsas de luxo",
      "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQaDExZWpoM3hrTEUweHRtSTAyeFZVSFhBX2FYNVNORkpkVVBEZmFDTEV3RGNSOTg1QjBzVlNVQ3VZUzNUdUh4ZXdWQm1vUkdxTTFDeUo2bUdmZUxRdGQ4YWU0MlZsOVVIdmxGMHVWc3RSZG1jQXNIVTQxV3hoR2lXQThPbnAxaDVVckJHSXN5X2pNZnB4aUV1RzNvYU5fdllLb2x0R29maVMxMjhTNV9YWURTeDhZVjJJRE94ekdMNHpKNW9XN2pV?oc=5",
      "veiculo": "Única News"
+    },
+    {
+     "titulo": "Casal é investigado por golpe de até R$ 50 milhões com falsas vendas de bolsas Hermès",
+     "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNMzdWa3cyRE1PZ0hxeTNhNU50LVRGbDB6bEhiZXlkamw0aWExcGxYeTFYMnU0NnVRU0lCbUlicjM2bS0zTHpWaHhRajVpc2tiMkM5SUcxeHM3dFJ5bkVQR2h5UnREWldvQjctYnNSTFZJbm03SkZTR0I5UHIzcGJHTUNYMEEyeS05SExuMEY4elJ6eE9fR2wzbXdYN05aVm5BS1NWcDRub3Z1TFhpcW5mUU5NTUw4QQ?oc=5",
+     "veiculo": "MundoBA"
     }
    ],
    "em_alta": [],
@@ -3223,7 +3211,7 @@
    "faixa": "médio",
    "metodo": "Triagem automática por palavras-chave; não substitui a análise da matriz da seção 8.",
    "primeira_vez_em": "2026-12-15T06:50:11+00:00",
-   "visto_em": "2026-12-16T07:24:16+00:00"
+   "visto_em": "2026-12-16T09:31:15+00:00"
   },
   {
    "id": "ae0cf5406d2b",
@@ -3602,7 +3590,7 @@
    "faixa": "médio",
    "metodo": "Triagem automática por palavras-chave; não substitui a análise da matriz da seção 8.",
    "primeira_vez_em": "2026-12-15T06:50:11+00:00",
-   "visto_em": "2026-12-16T07:24:16+00:00"
+   "visto_em": "2026-12-16T09:31:15+00:00"
   },
   {
    "id": "8dd750b90933",
@@ -4254,7 +4242,7 @@
    "faixa": "médio",
    "metodo": "Triagem automática por palavras-chave; não substitui a análise da matriz da seção 8.",
    "primeira_vez_em": "2026-12-15T06:50:11+00:00",
-   "visto_em": "2026-12-16T07:24:16+00:00"
+   "visto_em": "2026-12-16T09:31:15+00:00"
   },
   {
    "id": "0f014d57e6ae",
@@ -4532,17 +4520,10 @@
    "resumo": "O número de homicídios dolosos no estado do Rio de Janeiro aumentou 21,4% em novembro de 2026, na comparação com o mesmo mês do ano passado. Foram 250 vítimas, contra 206 em novembro de 2025. No mesmo período, os roubos de veículos e carga caíram mais de 50,9%. Os dados foram divulgados nesta terça-feira (15) pelo Instituto de Segurança Pública (ISP). O aumento dos homicídios também se refletiu no",
    "publicado_em": "2026-12-15T21:06:33+00:00",
    "veiculos": [
-    "G1",
     "G1 Rio"
    ],
    "n_veiculos": 2,
-   "outras_materias": [
-    {
-     "titulo": "Homicídios no RJ sobem 21% em novembro, e roubos de veículos e carga caem mais de 50%, diz ISP",
-     "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPNkRpam1PdnRjVHNOMnNEb0ZUZk1QZmY3M1QzTUxjUDZpcEoxX0VhS0J4eWZILURGNFpvbDNkZ0hmREZ6TVFhUEtoSmw4b2NzN0Z3TER4ZjNZNTEwUHBLOF9Wc1dISDZxSkYzQUJyOWs0Y25uRzM5ek5nLS1FQzN1WEJhcEdEVVZfSmEwZGRTRWJscUtBd0dybTgtbi0telpyRlVtalU4aTVuZk94VzZxWmF4dVZsRFpSSGpiWGZMU2ZkTUc5Q1RoXzFHTGNMaW9xZGfSAeABQVVfeXFMT1BpM2pMei1iZDhJdmlWc3RoQnNXOW80VERPMlJIVWVweENURnI4VWpaUjJrcVozQ2RuSUpSMWM4Z21IbWNXQk9LU1NRemdVNnVnVmFqNG5wdE0wSVVIRGdpN0ZHNm5XU2Q1UnBCSWd3QmtCSVdBM3Y5SXNtWGo1aU9fbjlFeUkxMFZtTk9IYUY4aWZaMXFBdmthcDc2WnUwTGZhWExyb00teE53TXgyR0w0T25pYWIzdU44c3U3a3pRd3JISXRKd3otbERldWMxR0xTYkNXZDFqMURWcGJRcXg?oc=5",
-     "veiculo": "G1"
-    }
-   ],
+   "outras_materias": [],
    "em_alta": [],
    "rj": true,
    "referencias_rj": [
@@ -4570,7 +4551,7 @@
    "faixa": "médio",
    "metodo": "Triagem automática por palavras-chave; não substitui a análise da matriz da seção 8.",
    "primeira_vez_em": "2026-12-16T04:27:03+00:00",
-   "visto_em": "2026-12-16T07:24:16+00:00"
+   "visto_em": "2026-12-16T09:31:15+00:00"
   },
   {
    "id": "5a9da5d375e9",
@@ -5169,7 +5150,44 @@
    "faixa": "médio",
    "metodo": "Triagem automática por palavras-chave; não substitui a análise da matriz da seção 8.",
    "primeira_vez_em": "2026-12-09T18:36:10+00:00",
-   "visto_em": "2026-12-16T07:24:16+00:00"
+   "visto_em": "2026-12-16T09:31:15+00:00"
+  },
+  {
+   "id": "20b853e3571f",
+   "titulo": "Torcedor do Botafogo investigado por morte de santista se entrega à polícia",
+   "link": "https://g1.globo.com/sp/santos-regiao/noticia/2026/12/15/torcedor-do-botafogo-investigado-por-morte-de-santista-se-entrega-a-policia.ghtml",
+   "veiculo": "G1 Rio",
+   "resumo": "Imagens mostram torcedores do Santos e Botafogo em confusão na Rodovia dos Imigrantes Um torcedor do Botafogo, investigado por envolvimento na morte de um torcedor do Santos, durante um confronto entre torcidas na Rodovia dos Imigrantes (SP), se entregou à polícia na noite de segunda-feira (14). De acordo com informações obtidas pelo g1, Igor Coelho, de 33 anos, se apresentou na Cidade da Polícia,",
+   "publicado_em": "2026-12-15T13:52:05+00:00",
+   "veiculos": [
+    "G1 Rio"
+   ],
+   "n_veiculos": 3,
+   "outras_materias": [],
+   "em_alta": [],
+   "rj": true,
+   "referencias_rj": [],
+   "area": "Segurança pública",
+   "outras_areas": [
+    "Cultura, esporte e turismo"
+   ],
+   "palavras_da_area": [
+    "polícia"
+   ],
+   "sinais_de_problema": [
+    "morte"
+   ],
+   "competencia_provavel": {
+    "tipo": "Estadual (atuação) com limites",
+    "fundamento": "CF art. 144, §§ 5º e 6º (polícias subordinadas ao Governador) e art. 24, XVI",
+    "alerta": "Crimes e penas são da União (CF art. 22, I). Organização das polícias e da Seap é de iniciativa do Governador."
+   },
+   "alerj_semelhantes": [],
+   "potencial": 6.0,
+   "faixa": "médio",
+   "metodo": "Triagem automática por palavras-chave; não substitui a análise da matriz da seção 8.",
+   "primeira_vez_em": "2026-12-15T15:28:26+00:00",
+   "visto_em": "2026-12-16T09:31:15+00:00"
   },
   {
    "id": "72902dfc1d76",
@@ -5177,10 +5195,9 @@
    "link": "https://g1.globo.com/rj/rio-de-janeiro/noticia/2026/12/15/rio-nivel-calor.ghtml",
    "veiculo": "G1 Rio",
    "resumo": "Rio pode chegar a 40°C nesta terça-feira após entrar no nível 3 de calor O Rio de Janeiro pode registrar temperaturas de até 40°C nesta terça-feira (15), em meio à onda de calor que atinge a cidade, segundo o Climatempo. Pouco depois das 12h, as praiais do Arpoador e Ipanema estavam cheias. Nesta segunda-feira (14), o município entrou no nível 3 do Protocolo de Calor, após registrar índices entre ",
-   "publicado_em": "2026-12-15T15:39:23+00:00",
+   "publicado_em": "2026-12-15T13:44:00+00:00",
    "veiculos": [
     "Folha de S.Paulo",
-    "G1",
     "G1 Rio"
    ],
    "n_veiculos": 3,
@@ -5189,11 +5206,6 @@
      "titulo": "Rio de Janeiro pode chegar a 40°C nesta terça-feira (15)",
      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOdWhiaTM1REphd1RVblk0bmtSZXZoYXJHOWQ2S3JqeUgteFVkMnYxTHdnSDY1bWJpTWU2NmpiX1E0eVRXa3dhWGFqdno1R3l6SUo2Y1NYckF1aUhWVkNmdmY2Z2tKenRCellGQzRiWmtuU3Ftdm9UdzdxOFIzNmx3QlhYbDJJckFtbWI5NXVwV2dubC02anFLN2o5VWNNWGFqX2ZFNEZOb0JWRnc?oc=5",
      "veiculo": "Folha de S.Paulo"
-    },
-    {
-     "titulo": "Rio pode chegar a 40°C nesta terça-feira após entrar no nível 3 de calor",
-     "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxObW1MQkZJczEtb0RlMnAzdEVrV0VYQXltWmJpd1NSX3ZhQ3hucTlHaU55bFN5NDFOcGxzSm44dG10a0NvUlA2aERtQmlCdFVYRUlPdGVBeWZiZHBaSENkeUlWOXhuYnN3YUxaSnFKNlJGcmVWdWE5VlNyelJOVVBhVHcyS1NwX2dlMWdaR2lsbEY2LVBYVTd0Q0dkYllHRUtSYmV3eDNpLTRrOFZqZUtWNTlUcjlzSXpuOVNfZzhrQWZDQ3hFQkItVU9MX2RnZlBZ0gHfAUFVX3lxTFB5dHhSUzlTanlUNlNFdXNIa0RsRHM5b2FPdkN4ek1CNHdiNVpWUTcxYmQwM1E0MC13anhkYWgxalpNS3JXLTU3amJ2VTFHSnVzLXhPS0ZiRy1ZZFMxR1JjcWowcldjc3k0bUNjcVNfUmZtVlFWZnZMcnlrSGdWcHlFaVpVdkk4RWZqNXRjc1UxU0p5Z1ZhM2hJQjYzdUx3bkxvZE5VeGlOTlpGc2x2WWRMNE1xQ3B0akNUbTYwMUJhVGhib3U0SnlEZk1NSnRZRlVyR2tmcjVoNTZOeU9UQkE?oc=5",
-     "veiculo": "G1"
     }
    ],
    "em_alta": [],
@@ -5219,53 +5231,7 @@
    "faixa": "médio",
    "metodo": "Triagem automática por palavras-chave; não substitui a análise da matriz da seção 8.",
    "primeira_vez_em": "2026-12-15T06:50:11+00:00",
-   "visto_em": "2026-12-16T07:24:16+00:00"
-  },
-  {
-   "id": "20b853e3571f",
-   "titulo": "Torcedor do Botafogo investigado por morte de santista se entrega à polícia",
-   "link": "https://g1.globo.com/sp/santos-regiao/noticia/2026/12/15/torcedor-do-botafogo-investigado-por-morte-de-santista-se-entrega-a-policia.ghtml",
-   "veiculo": "G1 Rio",
-   "resumo": "Imagens mostram torcedores do Santos e Botafogo em confusão na Rodovia dos Imigrantes Um torcedor do Botafogo, investigado por envolvimento na morte de um torcedor do Santos, durante um confronto entre torcidas na Rodovia dos Imigrantes (SP), se entregou à polícia na noite de segunda-feira (14). De acordo com informações obtidas pelo g1, Igor Coelho, de 33 anos, se apresentou na Cidade da Polícia,",
-   "publicado_em": "2026-12-15T15:16:45+00:00",
-   "veiculos": [
-    "G1 Rio",
-    "R7"
-   ],
-   "n_veiculos": 3,
-   "outras_materias": [
-    {
-     "titulo": "Torcedor do Botafogo acusado de participação na morte de santista se entrega à polícia no Rio",
-     "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQQWgteTlET0tDa1NJYlBMalh2X0wxaWFSZVFlYS1UdVk2Zi1ZbDFDSEpiNW5qM01MNlFHenRlbEJXbzRWMThwX256YnNJbDhUSVBLVkpRWHBtY2ZvRWc3TVhFdTRsNG9wM3lhYnN6TF9RcXhUTjg2SmRyN0JiaVZYemtPdG5td2RrbTB1dEN1Q3BSakdTdzhUZlNFcjlfOE1EdVI3SnJabDJHalBEVEJKNWdNdmRoaDI3Y0FuTjJjeUFMSW8yQlhNYlFXeVBtY1JBaGVLNGYteXpZQQ?oc=5",
-     "veiculo": "R7"
-    }
-   ],
-   "em_alta": [],
-   "rj": true,
-   "referencias_rj": [
-    "no Rio"
-   ],
-   "area": "Segurança pública",
-   "outras_areas": [
-    "Cultura, esporte e turismo"
-   ],
-   "palavras_da_area": [
-    "polícia"
-   ],
-   "sinais_de_problema": [
-    "morte"
-   ],
-   "competencia_provavel": {
-    "tipo": "Estadual (atuação) com limites",
-    "fundamento": "CF art. 144, §§ 5º e 6º (polícias subordinadas ao Governador) e art. 24, XVI",
-    "alerta": "Crimes e penas são da União (CF art. 22, I). Organização das polícias e da Seap é de iniciativa do Governador."
-   },
-   "alerj_semelhantes": [],
-   "potencial": 6.0,
-   "faixa": "médio",
-   "metodo": "Triagem automática por palavras-chave; não substitui a análise da matriz da seção 8.",
-   "primeira_vez_em": "2026-12-15T15:28:26+00:00",
-   "visto_em": "2026-12-16T07:24:16+00:00"
+   "visto_em": "2026-12-16T09:31:15+00:00"
   },
   {
    "id": "e5a05e3821ef",
@@ -5882,58 +5848,7 @@
    "faixa": "médio",
    "metodo": "Triagem automática por palavras-chave; não substitui a análise da matriz da seção 8.",
    "primeira_vez_em": "2026-12-16T07:24:16+00:00",
-   "visto_em": "2026-12-16T07:24:16+00:00"
-  },
-  {
-   "id": "d0c6ef3c1eb6",
-   "titulo": "Polícia indicia motoristas de ônibus e van por morte de universitária de 19 anos atropelada no Leblon",
-   "link": "https://g1.globo.com/rj/rio-de-janeiro/noticia/2026/12/15/policia-indicia-motoristas-por-atropelada-no-leblon.ghtml",
-   "veiculo": "G1 Rio",
-   "resumo": "Polícia indicia motoristas de ônibus e van por morte de estudante de 19 anos atropelada no Leblon A Polícia Civil do RJ indiciou nesta terça-feira (15) os motoristas de um ônibus e de uma van pela morte de uma estudante de Engenharia de Produção da Universidade do Estado do RJ (Uerj), de 19 anos, atropelada enquanto andava de bicicleta elétrica na Avenida Ataulfo de Paiva, no Leblon, na Zona Sul d",
-   "publicado_em": "2026-12-15T12:49:53+00:00",
-   "veiculos": [
-    "G1 Rio",
-    "UOL Notícias"
-   ],
-   "n_veiculos": 2,
-   "outras_materias": [
-    {
-     "titulo": "Polícia indicia dois motoristas por morte de estudante em bicicleta elétrica no Rio",
-     "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNTzBFZGJUdU1GRDBkZy1lZ292RlNGNWZadkV5dkNsUGxzd29WT2dLSG84MFFYXzlSVWRfY2ZCdDJleE5hNVBPa3RFbmNneXVETVZjeTV6ajBXbTRYSEkzVHc1eWk0aS1IclVDRlVrbXJSZmJfdlVkSUFGQWp3dU9SUDI2UTZzLUJpa3BWY3F6NjJlOTVBRXJBMVJZOGtUcjhjejBOVTh6NEJtc2hDSG5wOEZia3piVnhLQTVxckRVOWRvRFBYSmVfbGhXX0ZOczdaWnhubnpYZGp5ZEtSQ1E?oc=5",
-     "veiculo": "UOL Notícias"
-    }
-   ],
-   "em_alta": [],
-   "rj": true,
-   "referencias_rj": [
-    "Zona Sul",
-    "no Rio",
-    "RJ",
-    "Leblon"
-   ],
-   "area": "Educação",
-   "outras_areas": [
-    "Segurança pública",
-    "Transporte intermunicipal"
-   ],
-   "palavras_da_area": [
-    "estudante",
-    "Uerj"
-   ],
-   "sinais_de_problema": [
-    "morte"
-   ],
-   "competencia_provavel": {
-    "tipo": "Concorrente",
-    "fundamento": "CF art. 24, IX (educação e ensino)",
-    "alerta": "Diretrizes e bases da educação são da União (CF art. 22, XXIV). Currículo e rotina das escolas da rede estadual dependem do Executivo."
-   },
-   "alerj_semelhantes": [],
-   "potencial": 5.8,
-   "faixa": "médio",
-   "metodo": "Triagem automática por palavras-chave; não substitui a análise da matriz da seção 8.",
-   "primeira_vez_em": "2026-12-15T12:03:01+00:00",
-   "visto_em": "2026-12-16T07:24:16+00:00"
+   "visto_em": "2026-12-16T09:31:15+00:00"
   },
   {
    "id": "b156ee85346e",
@@ -5943,17 +5858,10 @@
    "resumo": "Família vive momento de pânico durante assalto na Avenida Marechal Rondon Uma família foi rendida por criminosos armados durante um assalto na Avenida Marechal Rondon, no bairro do Sampaio, na Zona Norte do Rio, no sábado (12). Imagens de uma câmera de segurança registraram a ação. Os ladrões levaram o carro e pertences das vítimas, que tinham acabado de sair do veículo. Segundo o relato de uma da",
    "publicado_em": "2026-12-15T12:17:19+00:00",
    "veiculos": [
-    "G1",
     "G1 Rio"
    ],
    "n_veiculos": 2,
-   "outras_materias": [
-    {
-     "titulo": "VÍDEO: criminosos armados rendem família e jogam motorista no chão durante assalto no Sampaio, Zona Norte do Rio",
-     "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOUXp2cDlQQ3RQX1pHT3Bkd08zaWdKandGTW10dXdFLTZoN1VEYlBIUC0yN0FXMUs2dmloTDVzU2lyZUpIbk1zSWpiWGNxTFJNc09MNWxkN0FsVllBX3FWaEJMM0F2MWRpVnMzLVJrQjVrTXZ1LWZNVUNrbmhwZGtsZTRsZmJfSUtLbnVMc3VmTE9LZFdoYjFEeTVIZ2dfbUZOc0RCVnZtTHM0ZzhMY0xKSVo3NVFuaTdYWXV3cNIBywFBVV95cUxPeURPemc1M2h0U3VrSEJHaDlCMmFrRUNnTXZucmJmYzljMks0NGNkenphLU1hUVlXbk9MN0gtVExjckMwX2dKbnVJLUptTjVGNlVCVlFQeW5LUzZDRVFpTHBqbVdZTjlVRkd2UmlxUzBSdjFyMTFhYkk1bGVBaEpTcDY3MUd2VWdRYnlKNGU3YzdCc3JNQkdxSk9MTUo3VGdJcTBNbDZteE1TUlN4ODlkeE9ucDRnSWI4eFlvM3FfcFNMYXV1NW9uRENmRQ?oc=5",
-     "veiculo": "G1"
-    }
-   ],
+   "outras_materias": [],
    "em_alta": [],
    "rj": true,
    "referencias_rj": [
@@ -5981,52 +5889,50 @@
    "faixa": "médio",
    "metodo": "Triagem automática por palavras-chave; não substitui a análise da matriz da seção 8.",
    "primeira_vez_em": "2026-12-15T15:28:26+00:00",
-   "visto_em": "2026-12-16T07:24:16+00:00"
+   "visto_em": "2026-12-16T09:31:15+00:00"
   },
   {
-   "id": "a8e218d5d59c",
-   "titulo": "MC Carol desiste de show no réveillon de Maricá após protesto de moradores: ‘Energia ruim’",
-   "link": "https://news.google.com/rss/articles/CBMijAJBVV95cUxQUDUwOTRObFlkeWRhT2xwWkRPM3RHOUN6ZzVYaWJxWXZHQ3lFMmVtbno3OHRBWHpWT0RZOE5nLVJ6TTJtb2llVl91WnNjX19Na0ZsQlhISkg0LWdpeGhheVVxYzIyZmJFVXF1QVFGTmoyQUZwZUNKMW9WbHdRRjFPNng4UmpsTnVOS3FSazVZbm9SaG9VcVRaUW1reGtmbUlhWDkyTlFSREktZ3l5NThkZXlwcmROQ1BuT1pmRTlYdnQ0SEl0MHdqWlJ5ZklXcGMyTjJwYUg3dm1IMWkxMTdfR1RvVWhfdGI3MHFiZno2Sk5fdW5mZGpHWUZobGljaE5KRzM4cU8zRmxsSUI0?oc=5",
-   "veiculo": "Terra",
-   "resumo": "",
-   "publicado_em": "2026-12-15T10:38:00+00:00",
+   "id": "d0c6ef3c1eb6",
+   "titulo": "Polícia indicia motoristas de ônibus e van por morte de universitária de 19 anos atropelada no Leblon",
+   "link": "https://g1.globo.com/rj/rio-de-janeiro/noticia/2026/12/15/policia-indicia-motoristas-por-atropelada-no-leblon.ghtml",
+   "veiculo": "G1 Rio",
+   "resumo": "Polícia indicia motoristas de ônibus e van por morte de estudante de 19 anos atropelada no Leblon A Polícia Civil do RJ indiciou nesta terça-feira (15) os motoristas de um ônibus e de uma van pela morte de uma estudante de Engenharia de Produção da Universidade do Estado do RJ (Uerj), de 19 anos, atropelada enquanto andava de bicicleta elétrica na Avenida Ataulfo de Paiva, no Leblon, na Zona Sul d",
+   "publicado_em": "2026-12-15T10:38:59+00:00",
    "veiculos": [
-    "OFuxico",
-    "Terra"
+    "G1 Rio"
    ],
    "n_veiculos": 2,
-   "outras_materias": [
-    {
-     "titulo": "Protesto faz MC Carol desistir de show no réveillon de Maricá",
-     "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNTzhfQzNsQ2hmUzdsZjdtZXZLM25CUlhxYjQ4YmQxUVRfRnJmOVY0cmtRUG5DVTJPbmVhSFlMZmxwR2Q4Vnl5aWNzbVJodk5ab2tBQmlBVHdBeVBSUmx3aXRLVFdzOVdqUVFmb1pERXdNRlNocFQwcjFwZGZBb1NrajYyY2hlVUVFMzUyb0I2aXV3N25TaUl5MkR3?oc=5",
-     "veiculo": "OFuxico"
-    }
-   ],
+   "outras_materias": [],
    "em_alta": [],
    "rj": true,
    "referencias_rj": [
-    "Maricá"
+    "Zona Sul",
+    "RJ",
+    "Leblon"
    ],
-   "area": "Cultura, esporte e turismo",
-   "outras_areas": [],
+   "area": "Educação",
+   "outras_areas": [
+    "Segurança pública",
+    "Transporte intermunicipal"
+   ],
    "palavras_da_area": [
-    "show",
-    "réveillon"
+    "estudante",
+    "Uerj"
    ],
    "sinais_de_problema": [
-    "protesto"
+    "morte"
    ],
    "competencia_provavel": {
     "tipo": "Concorrente",
-    "fundamento": "CF art. 24, VII e IX e art. 215 a 217",
-    "alerta": "Datas comemorativas e títulos têm baixo impacto; prefira medidas de acesso, segurança e fomento."
+    "fundamento": "CF art. 24, IX (educação e ensino)",
+    "alerta": "Diretrizes e bases da educação são da União (CF art. 22, XXIV). Currículo e rotina das escolas da rede estadual dependem do Executivo."
    },
    "alerj_semelhantes": [],
    "potencial": 5.8,
    "faixa": "médio",
    "metodo": "Triagem automática por palavras-chave; não substitui a análise da matriz da seção 8.",
-   "primeira_vez_em": "2026-12-15T06:50:11+00:00",
-   "visto_em": "2026-12-16T07:24:16+00:00"
+   "primeira_vez_em": "2026-12-15T12:03:01+00:00",
+   "visto_em": "2026-12-16T09:31:15+00:00"
   },
   {
    "id": "f7c30976a726",
@@ -6063,7 +5969,7 @@
    "faixa": "médio",
    "metodo": "Triagem automática por palavras-chave; não substitui a análise da matriz da seção 8.",
    "primeira_vez_em": "2026-12-15T12:03:01+00:00",
-   "visto_em": "2026-12-16T07:24:16+00:00"
+   "visto_em": "2026-12-16T09:31:15+00:00"
   },
   {
    "id": "001d6c77b184",
@@ -6107,7 +6013,45 @@
    "faixa": "médio",
    "metodo": "Triagem automática por palavras-chave; não substitui a análise da matriz da seção 8.",
    "primeira_vez_em": "2026-12-15T12:03:01+00:00",
-   "visto_em": "2026-12-16T07:24:16+00:00"
+   "visto_em": "2026-12-16T09:31:15+00:00"
+  },
+  {
+   "id": "a8e218d5d59c",
+   "titulo": "MC Carol desiste de show no réveillon de Maricá após protesto de moradores: ‘Energia ruim’",
+   "link": "https://news.google.com/rss/articles/CBMijAJBVV95cUxQUDUwOTRObFlkeWRhT2xwWkRPM3RHOUN6ZzVYaWJxWXZHQ3lFMmVtbno3OHRBWHpWT0RZOE5nLVJ6TTJtb2llVl91WnNjX19Na0ZsQlhISkg0LWdpeGhheVVxYzIyZmJFVXF1QVFGTmoyQUZwZUNKMW9WbHdRRjFPNng4UmpsTnVOS3FSazVZbm9SaG9VcVRaUW1reGtmbUlhWDkyTlFSREktZ3l5NThkZXlwcmROQ1BuT1pmRTlYdnQ0SEl0MHdqWlJ5ZklXcGMyTjJwYUg3dm1IMWkxMTdfR1RvVWhfdGI3MHFiZno2Sk5fdW5mZGpHWUZobGljaE5KRzM4cU8zRmxsSUI0?oc=5",
+   "veiculo": "Terra",
+   "resumo": "",
+   "publicado_em": "2026-12-14T20:28:00+00:00",
+   "veiculos": [
+    "Terra"
+   ],
+   "n_veiculos": 2,
+   "outras_materias": [],
+   "em_alta": [],
+   "rj": true,
+   "referencias_rj": [
+    "Maricá"
+   ],
+   "area": "Cultura, esporte e turismo",
+   "outras_areas": [],
+   "palavras_da_area": [
+    "show",
+    "réveillon"
+   ],
+   "sinais_de_problema": [
+    "protesto"
+   ],
+   "competencia_provavel": {
+    "tipo": "Concorrente",
+    "fundamento": "CF art. 24, VII e IX e art. 215 a 217",
+    "alerta": "Datas comemorativas e títulos têm baixo impacto; prefira medidas de acesso, segurança e fomento."
+   },
+   "alerj_semelhantes": [],
+   "potencial": 5.8,
+   "faixa": "médio",
+   "metodo": "Triagem automática por palavras-chave; não substitui a análise da matriz da seção 8.",
+   "primeira_vez_em": "2026-12-15T06:50:11+00:00",
+   "visto_em": "2026-12-16T09:31:15+00:00"
   },
   {
    "id": "222dd0f420dc",
@@ -6215,7 +6159,7 @@
    "faixa": "médio",
    "metodo": "Triagem automática por palavras-chave; não substitui a análise da matriz da seção 8.",
    "primeira_vez_em": "2026-12-15T06:50:11+00:00",
-   "visto_em": "2026-12-16T07:24:16+00:00"
+   "visto_em": "2026-12-16T09:31:15+00:00"
   },
   {
    "id": "195577b0aa99",
@@ -6977,7 +6921,7 @@
    "faixa": "médio",
    "metodo": "Triagem automática por palavras-chave; não substitui a análise da matriz da seção 8.",
    "primeira_vez_em": "2026-12-16T04:27:03+00:00",
-   "visto_em": "2026-12-16T07:24:16+00:00"
+   "visto_em": "2026-12-16T09:31:15+00:00"
   },
   {
    "id": "bd72c4d82b89",
@@ -7206,17 +7150,10 @@
    "resumo": "Criminosos invadem clube de tiro e furtam armas na Zona Sul do Rio Criminosos invadiram um clube de tiro na Rua Alice, em Laranjeiras, na Zona Sul do Rio, e furtaram armas de fogo. O crime só foi descoberto na manhã desta segunda-feira (14). Segundo o proprietário do estabelecimento, 30 armas estavam guardadas em um cofre. A Polícia Civil ainda faz um levantamento para determinar quantas foram lev",
    "publicado_em": "2026-12-15T11:07:26+00:00",
    "veiculos": [
-    "G1",
     "G1 Rio"
    ],
    "n_veiculos": 2,
-   "outras_materias": [
-    {
-     "titulo": "Criminosos invadem clube de tiro e furtam armas na Zona Sul do Rio",
-     "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOR0E3T0Ywd0xRcHduaUlmckstUFBZZlRacVppWmpXeG5zem5wM3E3YTA0QWY5R1FKZ2hxeEE1OFVKYlZaWkREckcwbWJiX0R3bEpDNFh1VXBNLU9PM0UxQm40N2tyWmJEeUh1RUdRMmVqaFdRN3Via2JaTmJQMGw5X1B1bURycE5hT3NITnpMTnVqVm5QVmRuYkNVOWNuR2JEX3U2eGE2eEFNUdIBuAFBVV95cUxPTlBnNFVwT2hYUXpPc3BZaWdCTXZRcVp0RlprMkh1dl9sd2Frb2VTTklBR0JtRXdqLUpqSGRsbFMxRU94ZklfRE1ZWjB3Y1pGYVRGU2UwNEpTeHJWeTU0SFF4dGlhcXRxYnhERjdYb1FTVjFMekVXN0VBb1ozTTE1Qy1kT0Z3RFh4SG50Z1ltN1VxQWxoLWRveTc1M1RLQmI1VnZYcHFRUFV4ZGdMMldmd3N4UTg1cy05?oc=5",
-     "veiculo": "G1"
-    }
-   ],
+   "outras_materias": [],
    "em_alta": [],
    "rj": true,
    "referencias_rj": [
@@ -7242,7 +7179,7 @@
    "faixa": "médio",
    "metodo": "Triagem automática por palavras-chave; não substitui a análise da matriz da seção 8.",
    "primeira_vez_em": "2026-12-15T12:03:01+00:00",
-   "visto_em": "2026-12-16T07:24:16+00:00"
+   "visto_em": "2026-12-16T09:31:15+00:00"
   },
   {
    "id": "2c6094bbcb9a",
@@ -7252,17 +7189,10 @@
    "resumo": "Polícia faz operação em 3 estados contra tráfico de animais silvestres Agentes da Delegacia de Proteção ao Meio Ambiente (DPMA) da Polícia Civil do Rio realizam, nesta terça-feira (15), uma operação contra uma rede de tráfico e venda ilegal de animais silvestres. Segundo as investigações, o grupo utilizava cerca de 50 grupos em aplicativos de mensagens para anunciar e negociar animais de diferente",
    "publicado_em": "2026-12-15T10:36:14+00:00",
    "veiculos": [
-    "G1",
     "G1 Rio"
    ],
    "n_veiculos": 2,
-   "outras_materias": [
-    {
-     "titulo": "Polícia faz operação em 3 estados contra tráfico de animais silvestres que usava cerca de 50 grupos de mensagens",
-     "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxORkwwVDBlWmdKclJrY09DeEpsZnAzQjhnZUpMY21tVmVqdzB3U21aeUtwMF9ERklySWZlcHpZTnFHYXhxZ1l3YXBRTlUtR2VrVXZya01XR0RoOFhTYzNOaGVrbEJBc2dELURYMk41NzBCUTNYeEdUN1RIZUQ0YmJBSUswNkN2Qmg1TEs1OXlMdnUtMVZ6dE83NkFNbWxRZnlxZEJCdldJMmR6SmhFZHNiMFN2SjFabTI1NHVvbmJn0gHMAUFVX3lxTE5ySExFNVZrY0NxVVJpS1NwVGNYQ2xBNjhBdkZ4SGdySHRkbllsYUlIb243V0prZzVoOHZ2YUtlTWlUc3VzSHFaYjg4TWNKZ3Rsd3UtSWJ1VHB0b3F0amw0WGw1c2pJVTJNLWVteGViS3RNX25fUzlCNGhWS3J0MkNZTUNmQVFkTG9KbWNhUmg4d1Y2b21UakdiZnhxWUtYbURVbUlDNlRUUWVQZUFIYjhTdFJSMHpfbUQwTmh5QUFTTVg3eThpal9XVWx4OA?oc=5",
-     "veiculo": "G1"
-    }
-   ],
+   "outras_materias": [],
    "em_alta": [],
    "rj": true,
    "referencias_rj": [
@@ -7289,7 +7219,7 @@
    "faixa": "médio",
    "metodo": "Triagem automática por palavras-chave; não substitui a análise da matriz da seção 8.",
    "primeira_vez_em": "2026-12-15T12:03:01+00:00",
-   "visto_em": "2026-12-16T07:24:16+00:00"
+   "visto_em": "2026-12-16T09:31:15+00:00"
   },
   {
    "id": "6a4dc4a3e2d9",
@@ -7522,7 +7452,7 @@
    "faixa": "médio",
    "metodo": "Triagem automática por palavras-chave; não substitui a análise da matriz da seção 8.",
    "primeira_vez_em": "2026-12-16T07:24:16+00:00",
-   "visto_em": "2026-12-16T07:24:16+00:00"
+   "visto_em": "2026-12-16T09:31:15+00:00"
   },
   {
    "id": "690f67054103",
@@ -7598,7 +7528,7 @@
    "faixa": "médio",
    "metodo": "Triagem automática por palavras-chave; não substitui a análise da matriz da seção 8.",
    "primeira_vez_em": "2026-12-15T06:50:11+00:00",
-   "visto_em": "2026-12-16T07:24:16+00:00"
+   "visto_em": "2026-12-16T09:31:15+00:00"
   },
   {
    "id": "1b4146f73aae",
@@ -7636,7 +7566,7 @@
    "faixa": "médio",
    "metodo": "Triagem automática por palavras-chave; não substitui a análise da matriz da seção 8.",
    "primeira_vez_em": "2026-12-15T06:50:11+00:00",
-   "visto_em": "2026-12-16T07:24:16+00:00"
+   "visto_em": "2026-12-16T09:31:15+00:00"
   },
   {
    "id": "2b7b90287e67",
@@ -7676,6 +7606,44 @@
    "metodo": "Triagem automática por palavras-chave; não substitui a análise da matriz da seção 8.",
    "primeira_vez_em": "2026-12-13T01:20:04+00:00",
    "visto_em": "2026-12-16T07:24:16+00:00"
+  },
+  {
+   "id": "787f1642c51d",
+   "titulo": "Golpe das bolsas de luxo deixa vítimas com perdas de até R$ 3 milhões no Rio",
+   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOTGxPNnEzaFVIdDE1eGFidjBXcWxUa19tcmYtcXczRGxaS0hVc0tWRzYyaU56RURVaHY2bnpXZTdPeHpjbDRtRkxrN0VDclgzVkt2RnFvZXlGTkJWUG9hUmloQzRkc21qZFFmTE03bDJ1YVBLVnhyV1p2UjRfWndjaVh6d2o0eEo3MUhNamJwZjJLeDUzZGVsV3QxZEVPQktTUUE?oc=5",
+   "veiculo": "Diário do Centro do Mundo",
+   "resumo": "",
+   "publicado_em": "2026-12-14T19:00:31+00:00",
+   "veiculos": [
+    "Diário do Centro do Mundo"
+   ],
+   "n_veiculos": 1,
+   "outras_materias": [],
+   "em_alta": [],
+   "rj": true,
+   "referencias_rj": [
+    "no Rio"
+   ],
+   "area": "Consumidor",
+   "outras_areas": [],
+   "palavras_da_area": [
+    "golpe"
+   ],
+   "sinais_de_problema": [
+    "golpe",
+    "vítimas"
+   ],
+   "competencia_provavel": {
+    "tipo": "Concorrente",
+    "fundamento": "CF art. 24, V e VIII (consumo e responsabilidade por dano ao consumidor)",
+    "alerta": "Regras de contrato, crédito, seguros e telecomunicações são da União (CF art. 22, I, IV e VII). Mire em informação, atendimento e fiscalização pelo PROCON-RJ."
+   },
+   "alerj_semelhantes": [],
+   "potencial": 5.5,
+   "faixa": "médio",
+   "metodo": "Triagem automática por palavras-chave; não substitui a análise da matriz da seção 8.",
+   "primeira_vez_em": "2026-12-16T09:31:15+00:00",
+   "visto_em": "2026-12-16T09:31:15+00:00"
   },
   {
    "id": "830bd2180b20",
@@ -8454,7 +8422,7 @@
    "faixa": "médio",
    "metodo": "Triagem automática por palavras-chave; não substitui a análise da matriz da seção 8.",
    "primeira_vez_em": "2026-12-16T07:24:16+00:00",
-   "visto_em": "2026-12-16T07:24:16+00:00"
+   "visto_em": "2026-12-16T09:31:15+00:00"
   },
   {
    "id": "a062b4154f16",
@@ -8523,7 +8491,7 @@
    "faixa": "médio",
    "metodo": "Triagem automática por palavras-chave; não substitui a análise da matriz da seção 8.",
    "primeira_vez_em": "2026-12-16T07:24:16+00:00",
-   "visto_em": "2026-12-16T07:24:16+00:00"
+   "visto_em": "2026-12-16T09:31:15+00:00"
   },
   {
    "id": "e7333833c074",
@@ -8569,7 +8537,7 @@
    "faixa": "médio",
    "metodo": "Triagem automática por palavras-chave; não substitui a análise da matriz da seção 8.",
    "primeira_vez_em": "2026-12-16T07:24:16+00:00",
-   "visto_em": "2026-12-16T07:24:16+00:00"
+   "visto_em": "2026-12-16T09:31:15+00:00"
   },
   {
    "id": "b7e5f37808b2",
@@ -9752,6 +9720,57 @@
    "visto_em": "2026-12-10T09:46:06+00:00"
   },
   {
+   "id": "b153698d0b1f",
+   "titulo": "Motorista se veste de Papai Noel e transforma ônibus em atração de Natal em Niterói; VÍDEO",
+   "link": "https://g1.globo.com/rj/rio-de-janeiro/bom-dia-rio/noticia/2026/12/15/motorista-se-veste-de-papai-noel-e-transforma-onibus-em-atracao-de-natal-em-niteroi.ghtml",
+   "veiculo": "G1 Rio",
+   "resumo": "Motorista se veste de Papai Noel e transforma ônibus em atração de Natal em Niterói Um ônibus da linha 48, que liga Rio do Ouro ao Terminal João Goulart, em Niterói, na Região Metropolitana do Rio, ganhou uma decoração especial para o Natal. O motorista Mauro Nascimento enfeitou o veículo com motivos natalinos e passou a fazer as viagens vestido de Papai Noel. A iniciativa chama a atenção dos pass",
+   "publicado_em": "2026-12-16T08:27:00+00:00",
+   "veiculos": [
+    "G1",
+    "G1 Rio",
+    "O Dia"
+   ],
+   "n_veiculos": 3,
+   "outras_materias": [
+    {
+     "titulo": "Papai Noel leva magia do Natal a crianças no CAIS de Niterói",
+     "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOWVp2X3JidF9CM0hpQW4zam9KQTNUN0RWQmtwOWhhTHlhUlhzZDd6UGx3SERJUG5rU0ZsRmFiWmNvOTljMFBGWG1nVDM1azVMUEJCcFFCRFhKMGkxaDFfUlV0ZmRQSWV0YU5mU3lrcDBqVjlwUU1OVjVCWjZwem16Y3hyakhwVkxWcVhwdVJJWE5YR2hOTTJyeWM3Zkpocng5RDdqejVkRkx4aXRvMWE0eWVn?oc=5",
+     "veiculo": "O Dia"
+    },
+    {
+     "titulo": "Motorista se veste de Papai Noel e transforma ônibus em atração de Natal em Niterói; VÍDEO",
+     "link": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxQZkE5UnRWQVVMTEF5RkVFN2lKT1lJbnV4LTFxWHFYMHNmUGtjSlNmZUtWM2FYeVc3Y21qeGV2cnh0MXEzaXpxNk9DdTBpSldHbTczZXcwdngza1VMYUI1d3ZoT0x4Sm84QnJobXoxTUJONnllUjRvNzVUbzFkc3oxWkVaaWdWbWtPc1ZsRGt1Q0kwdVk2MW5Bd3R5T3RPbFdGR2pnelh1UldZdlV6dGFITzdvb00yT1RmWWlwTnMwNjlBa0l4ekJOaEZta0RRQVJfZnRVcmhaRG5ZeGllQ2ZJZFp0bEwxMlFVQVowNk9Rb2HSAf8BQVVfeXFMTS1TNndYazE2dk13bGhFTUZqQkgtVWtYODg2Mk1qTkY3T2tPV2V4c19yb3hxMFJ3VE1nYkwxNHl1QUc1dEU5SVk3d1d5NGxCZDc2d25HcGRDblljZ2R6Z0xSYWQ4d3JXUHA4NTh2YVA0Wm1vVzFtVkZybUJUVmROcUxrLThxc3BGQ1cxRTdURTRIWkE4NzNiNDFIR0R6TjJoUDJ5YklmLURnclVRTjVkenVTN1lGbFB6SE9tZU5EOEYxZ2I4UHV5Uk1fcTFrOEFuRlp5Q3d4OExaWnZmc3NLY05mdEVuMFhLTGFUSXNrOVhZVV9KS2hwbEx4TzZQaHE0?oc=5",
+     "veiculo": "G1"
+    }
+   ],
+   "em_alta": [],
+   "rj": true,
+   "referencias_rj": [
+    "Niterói",
+    "do Rio"
+   ],
+   "area": "Criança e adolescente",
+   "outras_areas": [
+    "Trânsito"
+   ],
+   "palavras_da_area": [
+    "crianças"
+   ],
+   "sinais_de_problema": [],
+   "competencia_provavel": {
+    "tipo": "Concorrente",
+    "fundamento": "CF art. 24, XV (proteção à infância e à juventude) e art. 227",
+    "alerta": "Não pode alterar o ECA (lei federal); cabe suplementar com política estadual."
+   },
+   "alerj_semelhantes": [],
+   "potencial": 5.2,
+   "faixa": "médio",
+   "metodo": "Triagem automática por palavras-chave; não substitui a análise da matriz da seção 8.",
+   "primeira_vez_em": "2026-12-15T15:28:26+00:00",
+   "visto_em": "2026-12-16T09:31:15+00:00"
+  },
+  {
    "id": "b52d39965e6f",
    "titulo": "Defesa Civil emite alerta para chuva intensa nesta terça em Niterói",
    "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPd2ZzdW15ejBvREs3QklGUXpzUzhCVHhSeXQwM05vRHd5WEN3dVZwMmJuR1lsbm56dE11OTdyME9sSmc0NzZfUkItQmxQMEpUa1U0NEI3LXZ6WjJ2cU1jZTJSUjU0WWR1bkpJRTRyNS1aVmk3RGVMdG8zV1E4M3I1WUwyQl9tZHhVTGVVTjJ2R0w4SWV3WEE2UXZSS2ZydVU1SFBYWXpObVA1cVU?oc=5",
@@ -10033,7 +10052,7 @@
    "faixa": "médio",
    "metodo": "Triagem automática por palavras-chave; não substitui a análise da matriz da seção 8.",
    "primeira_vez_em": "2026-12-15T06:50:11+00:00",
-   "visto_em": "2026-12-16T07:24:16+00:00"
+   "visto_em": "2026-12-16T09:31:15+00:00"
   },
   {
    "id": "7b87a642c720",
@@ -11492,6 +11511,54 @@
    "visto_em": "2026-12-10T09:46:06+00:00"
   },
   {
+   "id": "04ef7b2d42b3",
+   "titulo": "Crianças expõem pinturas feitas em projeto de artes na Maré",
+   "link": "https://g1.globo.com/rj/rio-de-janeiro/noticia/2026/12/16/criancas-expoem-pinturas-feitas-em-projeto-de-artes-na-mare.ghtml",
+   "veiculo": "G1 Rio",
+   "resumo": "Crianças da Maré expõem pinturas feitas em projeto de artes na Nova Holanda Daniel Wicke/ Luiz Menezes/ Divulgação Crianças e adolescentes participantes do projeto Encontro das Artes, na comunidade da Nova Holanda, no Conjunto de Favelas da Maré, na Zona Norte do Rio, apresentaram suas pinturas em uma exposição realizada neste último fim de semana. O evento reuniu familiares dos alunos e marcou a ",
+   "publicado_em": "2026-12-16T09:00:01+00:00",
+   "veiculos": [
+    "G1",
+    "G1 Rio"
+   ],
+   "n_veiculos": 2,
+   "outras_materias": [
+    {
+     "titulo": "Crianças expõem pinturas feitas em projeto de artes na Maré",
+     "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQekxXSTlhaHpoQ1lJbzR1Zy1lZUgtVEE0WWxJb0cxTU1pckowTFY5bjZzN2xhZzRKMVV2azhWdnFGR2h6ZTMzR3FUeTJEeVB5dVp0bEU5RkxhWTROTF9EWUhxLTlxanJaNW1GTTNyOENuSHhQRFlqNFFSUjhXRE5TTWN5bkdOQ2ZxMFJJWmxZbWtUeUtVSHpvenRBMGl1SFVxWjc0UGFZamw1bXNmVzlnemhLb3ZPQWlVTGx6Tklsa0jSAc8BQVVfeXFMT1NkRTlZWVZrdFNodEdHbEgyQjFPWUw2a3RkSkUwXzRxYUxRT2pVQXdZV1J5U0RxYXBkMGtaT29qQ0JNc043UVFzX0dVWVFIWml5dkU2YkRIZWljWEZTeDFnQVlYZEU2Snp3Sk53N19LNEstZ0w2N3FBZmxXMk9XRmNuamlEVk5kakVCLUp6YjBvMlh1OUx3RkFabERHUjBvbENHbnVxTzZMNVlXV0Jhc1FEM2g1Nm1HcVdCLU9WUl82M1Jud2FjMDlyVnNmd1Br?oc=5",
+     "veiculo": "G1"
+    }
+   ],
+   "em_alta": [],
+   "rj": true,
+   "referencias_rj": [
+    "Zona Norte",
+    "do Rio",
+    "Maré"
+   ],
+   "area": "Criança e adolescente",
+   "outras_areas": [
+    "Educação",
+    "Habitação e urbanismo"
+   ],
+   "palavras_da_area": [
+    "crianças",
+    "adolescentes"
+   ],
+   "sinais_de_problema": [],
+   "competencia_provavel": {
+    "tipo": "Concorrente",
+    "fundamento": "CF art. 24, XV (proteção à infância e à juventude) e art. 227",
+    "alerta": "Não pode alterar o ECA (lei federal); cabe suplementar com política estadual."
+   },
+   "alerj_semelhantes": [],
+   "potencial": 5.1,
+   "faixa": "médio",
+   "metodo": "Triagem automática por palavras-chave; não substitui a análise da matriz da seção 8.",
+   "primeira_vez_em": "2026-12-16T09:31:15+00:00",
+   "visto_em": "2026-12-16T09:31:15+00:00"
+  },
+  {
    "id": "f183bcb00bc3",
    "titulo": "Rio de Janeiro reforça vigilância nas praias. Quem vai passar o Réveillon ou o Carnaval deve estar atento às novas regras",
    "link": "https://news.google.com/rss/articles/CBMiwgJBVV95cUxPRjQxaWo0dmkybXYxckJJc2pqZ0MzVUdXUlhRY1M1NW9uM0VWZEpzSWh4dHRKTWI5WDc1Y3ZZUl9leERRT2N0YUN1eVcwQVA3a3JiWHFZUjM4cDVEX3pkbEtNOXY5WHp1LWNzTXVnOVBUeDBZNlEtVUt1SExQOFRxLWhzb1BXSlJhMFBCUnFyLVRRSmtYYVlDRTBKam1FZ2JXOVZBS09hRWJOZTRfd0FfejQ0T0JlTHFFXzAxR0d6dTF1alY3Z04yQml3V0ZnanUxSElCM1V6R0dLc3NVblhpeV9DUkgyNjJTVUp1Z0ZmelJNaV9WTXRmei1ndXUxU09MTmhaREx3RWhoXzllanNnQ1c5SlZMN21zZzEtWWlVZzVHcWJMWUtkc09zenl0a0pEcTlTbkFTTTRURXRWRE5aeVRn?oc=5",
@@ -11535,7 +11602,7 @@
    "faixa": "médio",
    "metodo": "Triagem automática por palavras-chave; não substitui a análise da matriz da seção 8.",
    "primeira_vez_em": "2026-12-15T15:28:26+00:00",
-   "visto_em": "2026-12-16T07:24:16+00:00"
+   "visto_em": "2026-12-16T09:31:15+00:00"
   },
   {
    "id": "f14438f0061a",
@@ -11580,7 +11647,7 @@
    "faixa": "médio",
    "metodo": "Triagem automática por palavras-chave; não substitui a análise da matriz da seção 8.",
    "primeira_vez_em": "2026-12-16T04:27:03+00:00",
-   "visto_em": "2026-12-16T07:24:16+00:00"
+   "visto_em": "2026-12-16T09:31:15+00:00"
   },
   {
    "id": "44fd57dcc8fd",
@@ -11620,7 +11687,7 @@
    "faixa": "médio",
    "metodo": "Triagem automática por palavras-chave; não substitui a análise da matriz da seção 8.",
    "primeira_vez_em": "2026-12-15T06:50:11+00:00",
-   "visto_em": "2026-12-16T07:24:16+00:00"
+   "visto_em": "2026-12-16T09:31:15+00:00"
   },
   {
    "id": "0f28f984ee57",
@@ -11656,7 +11723,7 @@
    "faixa": "médio",
    "metodo": "Triagem automática por palavras-chave; não substitui a análise da matriz da seção 8.",
    "primeira_vez_em": "2026-12-15T06:50:11+00:00",
-   "visto_em": "2026-12-16T07:24:16+00:00"
+   "visto_em": "2026-12-16T09:31:15+00:00"
   },
   {
    "id": "bd35b3f03623",
@@ -12289,6 +12356,47 @@
    "visto_em": "2026-12-09T18:36:10+00:00"
   },
   {
+   "id": "a624e3c40877",
+   "titulo": "Operação mira criminosos ligados ao contraventor Adilsinho; 11 pessoas foram presas",
+   "link": "https://g1.globo.com/rj/rio-de-janeiro/noticia/2026/12/16/policia-civil-e-mp-deflagram-operacao.ghtml",
+   "veiculo": "G1 Rio",
+   "resumo": "Operação mira contraventor Adilson Oliveira Coutinho Filho, o Adilsinho Divulgação A Polícia Civil e o Ministério Público do Rio de Janeiro (MPRJ) prenderam, na manhã desta quarta-feira (16), 11 pessoas em uma operação contra a organização criminosa chefiada pelo contraventor Adilson Oliveira Coutinho Filho, o Adilsinho. Segundo as investigações, o grupo atua no comércio ilegal de cigarros e na ex",
+   "publicado_em": "2026-12-16T09:20:03+00:00",
+   "veiculos": [
+    "G1 Rio"
+   ],
+   "n_veiculos": 1,
+   "outras_materias": [],
+   "em_alta": [],
+   "rj": true,
+   "referencias_rj": [
+    "Rio de Janeiro",
+    "do Rio",
+    "MPRJ"
+   ],
+   "area": "Segurança pública",
+   "outras_areas": [
+    "Gestão pública e transparência"
+   ],
+   "palavras_da_area": [
+    "polícia",
+    "Polícia Civil",
+    "criminosos"
+   ],
+   "sinais_de_problema": [],
+   "competencia_provavel": {
+    "tipo": "Estadual (atuação) com limites",
+    "fundamento": "CF art. 144, §§ 5º e 6º (polícias subordinadas ao Governador) e art. 24, XVI",
+    "alerta": "Crimes e penas são da União (CF art. 22, I). Organização das polícias e da Seap é de iniciativa do Governador."
+   },
+   "alerj_semelhantes": [],
+   "potencial": 5.0,
+   "faixa": "médio",
+   "metodo": "Triagem automática por palavras-chave; não substitui a análise da matriz da seção 8.",
+   "primeira_vez_em": "2026-12-16T09:31:15+00:00",
+   "visto_em": "2026-12-16T09:31:15+00:00"
+  },
+  {
    "id": "0b7bce7ee8c7",
    "titulo": "De macaco com corrente dourada no pescoço a cobras: polícia desmantela tráfico de animais vendidos na internet",
    "link": "https://g1.globo.com/rj/rio-de-janeiro/noticia/2026/12/15/policia-desmantela-trafico-de-animais-vendidos-na-internet.ghtml",
@@ -12326,7 +12434,7 @@
    "faixa": "médio",
    "metodo": "Triagem automática por palavras-chave; não substitui a análise da matriz da seção 8.",
    "primeira_vez_em": "2026-12-16T04:27:03+00:00",
-   "visto_em": "2026-12-16T07:24:16+00:00"
+   "visto_em": "2026-12-16T09:31:15+00:00"
   },
   {
    "id": "8bc38669dee0",
@@ -12359,7 +12467,7 @@
    "faixa": "médio",
    "metodo": "Triagem automática por palavras-chave; não substitui a análise da matriz da seção 8.",
    "primeira_vez_em": "2026-12-15T06:50:11+00:00",
-   "visto_em": "2026-12-16T07:24:16+00:00"
+   "visto_em": "2026-12-16T09:31:15+00:00"
   },
   {
    "id": "9d2773e89a63",
