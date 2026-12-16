@@ -1,36 +1,36 @@
 {
- "atualizado_em": "2026-12-15T15:28:26+00:00",
+ "atualizado_em": "2026-12-16T04:27:03+00:00",
  "janela_dias": 7,
  "fontes": [
   {
    "nome": "Google Notícias · Rio de Janeiro",
    "url": "https://news.google.com/rss/search?q=%22Rio%20de%20Janeiro%22%20when%3A1d&hl=pt-BR&gl=BR&ceid=BR:pt-419",
-   "itens_lidos": 100
+   "itens_lidos": 0
   },
   {
    "nome": "Google Notícias · Estado do Rio",
    "url": "https://news.google.com/rss/search?q=%28%22estado%20do%20Rio%22%20OR%20%22governo%20do%20Rio%22%20OR%20Alerj%20OR%20%22Baixada%20Fluminense%22%20OR%20Niter%C3%B3i%20OR%20%22S%C3%A3o%20Gon%C3%A7alo%22%20OR%20%22Duque%20de%20Caxias%22%20OR%20%22Nova%20Igua%C3%A7u%22%29%20when%3A2d&hl=pt-BR&gl=BR&ceid=BR:pt-419",
-   "itens_lidos": 100
+   "itens_lidos": 0
   },
   {
    "nome": "Google Notícias · problemas no RJ",
    "url": "https://news.google.com/rss/search?q=%22Rio%20de%20Janeiro%22%20%28den%C3%BAncia%20OR%20golpe%20OR%20v%C3%ADtimas%20OR%20%22falta%20de%22%20OR%20abuso%20OR%20irregular%20OR%20fiscaliza%C3%A7%C3%A3o%20OR%20protesto%29%20when%3A2d&hl=pt-BR&gl=BR&ceid=BR:pt-419",
-   "itens_lidos": 100
+   "itens_lidos": 0
   },
   {
    "nome": "Google Notícias · Alerj e leis",
    "url": "https://news.google.com/rss/search?q=%28Alerj%20OR%20%22lei%20estadual%22%20OR%20%22projeto%20de%20lei%22%29%20Rio%20when%3A3d&hl=pt-BR&gl=BR&ceid=BR:pt-419",
-   "itens_lidos": 55
+   "itens_lidos": 0
   },
   {
    "nome": "Google Notícias · Rio (seção)",
    "url": "https://news.google.com/rss/headlines/section/geo/Rio%20de%20Janeiro?hl=pt-BR&gl=BR&ceid=BR:pt-419",
-   "itens_lidos": 70
+   "itens_lidos": 0
   },
   {
    "nome": "Google Notícias · Brasil (destaques)",
    "url": "https://news.google.com/rss?hl=pt-BR&gl=BR&ceid=BR:pt-419",
-   "itens_lidos": 34
+   "itens_lidos": 0
   },
   {
    "nome": "G1 Rio",
@@ -59,7 +59,7 @@
   }
  ],
  "aviso": "Triagem automática. Competência e semelhança na ALERJ são indicações preliminares; confirme antes de protocolar.",
- "total": 261,
+ "total": 266,
  "noticias": [
   {
    "id": "a91928ed9d1e",
@@ -152,43 +152,12 @@
    "link": "https://g1.globo.com/rj/rio-de-janeiro/noticia/2026/12/14/alerj-vota-essa-semana-reajuste-salarial-para-governador-vice-e-secretarios.ghtml",
    "veiculo": "G1 Rio",
    "resumo": "Salário do governador do RJ pode subir de R$ 21,8 mil para R$ 36 mil A Assembleia Legislativa do Rio vota, na próxima quarta-feira (16), o projeto de lei que reajusta em mais de 60% os salários do governador, vice, secretários e subsecretários de estado. A proposta, apresentada pela Comissão de Orçamento da casa, atualiza os salários em percentuais que vão de 62%, no caso dos secretários, a 84,5%,",
-   "publicado_em": "2026-12-14T14:26:12+00:00",
+   "publicado_em": "2026-12-14T03:00:00+00:00",
    "veiculos": [
-    "G1",
-    "G1 Rio",
-    "LSM Notícias",
-    "Manchete RJ",
-    "Rádio Manchete Rio",
-    "UOL"
+    "G1 Rio"
    ],
    "n_veiculos": 6,
-   "outras_materias": [
-    {
-     "titulo": "Alerj vota essa semana reajuste salarial para governador, vice e secretários",
-     "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNbzNDVURWdmR4ZUZoWmxxa0lTSGcwZ1VsZHJpUmpUejRza0d4cUw1eWxDU0s2cm94eWtvQnNpckYwNENzcDljNnNaMXU3QzhDa0ZrY0ZQRlIyeFVORElMS0lBUGVndnBzeEh4SElXNGlNdVhwTGlHb3dzVjV2b2E5OVNCRHEtN3ZGLXNiZ3ZqMUtQTEdLaFRTMTNWbS1jckxlZzJtak5BWm5oUmpZMFVKdi1vV3lWTmQ0WnZUcWRlV09yR3RENHIyZlhxd0JrQU55bW5hN1J30gHkAUFVX3lxTFB0RGRnUHVFSks1VHFZNFhXNjFDME9Zell3bE5GeDVNdU9mS0MyXzc1V3Z0UDZicWU2UlBfazlPNVBBcFZ0aUNJYjlHZW04X3FhYVlfeFdrSk1qNmtIUUlvSThSTGYwRExURW8tOFpyTnFGOFFYUy1LN2d0WTlMV29MeTVpRXBuMDY1V2xPcm9UVTFuTjhZbFJqRVdDYV9VakpENlBUa1gzMHphX1BWLVYxS0VTdmI2TlhxQk1sWWw3SFR5OVJXRWFnc2NURU4yRFhiTW9qdDRJR3Itb281bzJnUmNIdQ?oc=5",
-     "veiculo": "G1"
-    },
-    {
-     "titulo": "Alerj vota essa semana reajuste salarial para governador, vice e secretários",
-     "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNbzNDVURWdmR4ZUZoWmxxa0lTSGcwZ1VsZHJpUmpUejRza0d4cUw1eWxDU0s2cm94eWtvQnNpckYwNENzcDljNnNaMXU3QzhDa0ZrY0ZQRlIyeFVORElMS0lBUGVndnBzeEh4SElXNGlNdVhwTGlHb3dzVjV2b2E5OVNCRHEtN3ZGLXNiZ3ZqMUtQTEdLaFRTMTNWbS1jckxlZzJtak5BWm5oUmpZMFVKdi1vV3lWTmQ0WnZUcWRlV09yR3RENHIyZlhxd0JrQU55bW5hN1J30gHkAUFVX3lxTFB0RGRnUHVFSks1VHFZNFhXNjFDME9Zell3bE5GeDVNdU9mS0MyXzc1V3Z0UDZicWU2UlBfazlPNVBBcFZ0aUNJYjlHZW04X3FhYVlfeFdrSk1qNmtIUUlvSThSTGYwRExURW8tOFpyTnFGOFFYUy1LN2d0WTlMV29MeTVpRXBuMDY1V2xPcm9UVTFuTjhZbFJqRVdDYV9VakpENlBUa1gzMHphX1BWLVYxS0VTdmI2TlhxQk1sWWw3SFR5OVJXRWFnc2NURU4yRFhiTW9qdDRJR3Itb281bzJnUmNIdQ?oc=5",
-     "veiculo": "G1"
-    },
-    {
-     "titulo": "Alerj vota essa semana reajuste salarial para governador, vice e secretários",
-     "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPa3d4OWtzdVVWVEdRWkxBcVhGRzQtMVZwTzdjZl9fUmJBYkdYQm5lMUFScGtSVmxzaE1YOVVxMWFnMkF6SXZvX3NhZ1dXVWl1Z0NzNDh5LS1yb2FYYjJyUnRWZjYxR1NDX3JMLVlZWVk1SjdhTEo3bVl1VkNGMGwtVk1WMGc1amVHVkxqbHZ6dlN4c1hzMVo3dHpiYkRoaGhwb2t3bldB?oc=5",
-     "veiculo": "Rádio Manchete Rio"
-    },
-    {
-     "titulo": "Alerj vota na quarta-feira reajuste de até 84,5% para governador, vice e secretários do Rio",
-     "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxORjFKYnVJOE5hLU9URHRTaDE5VTVIejcyMFphYktVdV9HVEdTRXg1MWFtS2xZM3pDTUFfR3ZBSFY1WVdvTlZBNkFubEV5MjRCYkczaXFSYlN5WE9QX05KajRyeURKanpTSDFYc2hITUlDYTJYQldXaTZPb2EwTDRTTWJOZ2Fya1NManZDZDlCaE5WTTlHcGg2UXU3QU9sdVBFV3N4MXlFUHFuS0ZsUXdmZ3FzbTdrdVFVNTFN?oc=5",
-     "veiculo": "UOL"
-    },
-    {
-     "titulo": "Alerj vota nesta quarta-feira aumento salarial para governador, vice e secretários estaduais",
-     "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNaHVCYy00X1pmMzF6U3hrdnJRUkxDSTNyeUVnUUdhTE53a3I5V1RNWmtmRnRQMHdYaDVPYndLTnE0MDRkbFZaSDJTeU1JMGNyaTQxSXhQb0IzMmxYcjRIaEc3LUlOQ0MtV1hHS21UTFQxNjE3NjlxX3FWcnBoNmRzUDJBVWExYl9OT2hUZzlVQ3d6bHBaQW5LUFUxRGpzS0RaeHNnNFlnWmt2bkY3YWlHZ0t0WGVKdw?oc=5",
-     "veiculo": "Manchete RJ"
-    }
-   ],
+   "outras_materias": [],
    "em_alta": [],
    "rj": true,
    "referencias_rj": [
@@ -205,8 +174,7 @@
    ],
    "sinais_de_problema": [
     "lei",
-    "projeto de lei",
-    "aumento"
+    "projeto de lei"
    ],
    "competencia_provavel": {
     "tipo": "Estadual",
@@ -218,7 +186,7 @@
    "faixa": "alto",
    "metodo": "Triagem automática por palavras-chave; não substitui a análise da matriz da seção 8.",
    "primeira_vez_em": "2026-12-14T05:43:06+00:00",
-   "visto_em": "2026-12-15T15:28:26+00:00"
+   "visto_em": "2026-12-16T04:27:03+00:00"
   },
   {
    "id": "da12dd40b8b8",
@@ -684,17 +652,10 @@
    "resumo": "Justiça retoma audiência de acusados pela morte de três médicos em quiosque na Barra A Justiça do Rio retoma, nesta segunda-feira (14), a audiência de instrução e julgamento dos 5 acusados de envolvimento no ataque a tiros contra quatro médicos em um quiosque na Barra da Tijuca, na Zona Sudoeste do Rio. O crime aconteceu em outubro de 2023 e deixou três mortos e um ferido. As vítimas tinham viajad",
    "publicado_em": "2026-12-14T11:26:31+00:00",
    "veiculos": [
-    "G1",
     "G1 Rio"
    ],
    "n_veiculos": 2,
-   "outras_materias": [
-    {
-     "titulo": "Justiça retoma audiência de acusados pela morte de três médicos em quiosque na Barra",
-     "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxONVdBUFdGM2tUMFhwcmpxUGlkZTJHZEdtaEdqQUxXNG4wYURFSGdSMVhUc01URElmMHRjbXU0dnZLajdVVHRZR2daMExLZThvLWRlZ2Q4TUxyQzQ2VXIxeXJtaVdlWFNUV2tndlVyc1AxYW1jWWJXbzNxaE5lT29ZQnZwVzE0UnMtQkVoR1BjN2JQUEVQMzJjSUlZNHdWbzFvR1hEOWp1Z3FnbVhZU2dITkxEdGE0dF9L0gHHAUFVX3lxTE9NaXY1MW9Fc1VoZTJsc2J4Sjd5a0x2SHI4MUhYYUtLUW15SThyQVpOWUY3QWM2Z0EyZ1NpcWdjR0FqVFNoMjR3ZHllUzBtWVlEZW44V0h3bDhuRWpLM09KMlVac2dJYzF6MGZUNkIxSmZvUHA1Y3VrVHV4VXhXU2JxbkpDQm0xMXJwYmhSVVpWcEw5ZGpwQ3VmWFhTTUw4NFg0alZPT1Y4YWdseTVkVV9oVFhfdzFlZnJOUXdSN3JsR3FmcVdMeG8?oc=5",
-     "veiculo": "G1"
-    }
-   ],
+   "outras_materias": [],
    "em_alta": [],
    "rj": true,
    "referencias_rj": [
@@ -725,7 +686,7 @@
    "faixa": "alto",
    "metodo": "Triagem automática por palavras-chave; não substitui a análise da matriz da seção 8.",
    "primeira_vez_em": "2026-12-15T06:50:11+00:00",
-   "visto_em": "2026-12-15T15:28:26+00:00"
+   "visto_em": "2026-12-16T04:27:03+00:00"
   },
   {
    "id": "6a88fcd54e33",
@@ -994,19 +955,12 @@
    "link": "https://g1.globo.com/rj/rio-de-janeiro/noticia/2026/12/13/justica-converte-em-preventiva-prisao-de-homem-que-confessou-morte-do-prefeito-de-rio-bonito.ghtml",
    "veiculo": "G1 Rio",
    "resumo": "Preso pela morte do prefeito de Rio Bonito confessa crime e diz que tinha desavença há duas décadas com Marcos Abrahão A Justiça do Rio de Janeiro converteu em preventiva, na tarde deste sábado (12), a prisão de Valdemir Macedo, investigado pelo assassinato do prefeito de Rio Bonito, Marcos Abrahão (União Brasil). O pedido foi feito pelo Núcleo de Atuação perante a Central de Audiência de Custódia",
-   "publicado_em": "2026-12-15T10:32:00+00:00",
+   "publicado_em": "2026-12-13T12:32:30+00:00",
    "veiculos": [
-    "Agência Brasil",
     "G1 Rio"
    ],
    "n_veiculos": 2,
-   "outras_materias": [
-    {
-     "titulo": "Homem que matou prefeito de Rio Bonito tem prisão preventiva decretada",
-     "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxObkdFcGhrZkZyak1HcFdlQ0pRQzRuRzd5bTdNN3hJNmNqcDJmMFE2MVRIRU5YNEtPWnZmVnYzRDM1ZjY0bl9ISWpMTU9WZ2tXbldYX3k5cjBkY2RzTjJQTXlPNjF3NW5OaE5qb3V1SGRQRFdMSk5ta1d4Z3lKUmtrYVZtTEdHeGJlZlRQaTBCR29WdjdOMWJSNHBBTEFjTHo1eEpkNGF6cUo5N3Q5X25wRjE0NzEwNjVKUEpxazJCdzdDTFE?oc=5",
-     "veiculo": "Agência Brasil"
-    }
-   ],
+   "outras_materias": [],
    "em_alta": [],
    "rj": true,
    "referencias_rj": [
@@ -1032,7 +986,7 @@
    "faixa": "alto",
    "metodo": "Triagem automática por palavras-chave; não substitui a análise da matriz da seção 8.",
    "primeira_vez_em": "2026-12-14T01:07:30+00:00",
-   "visto_em": "2026-12-15T15:28:26+00:00"
+   "visto_em": "2026-12-16T04:27:03+00:00"
   },
   {
    "id": "4a0810df14e4",
@@ -1275,79 +1229,6 @@
    "visto_em": "2026-12-15T12:03:01+00:00"
   },
   {
-   "id": "bd51f26c98cc",
-   "titulo": "Corpo de socorrista que desapareceu no mar de Copacabana durante competição é encontrado",
-   "link": "https://g1.globo.com/rj/rio-de-janeiro/noticia/2026/12/14/corpo-de-socorrista-que-desapareceu-no-mar-de-copacabana-durante-competicao-e-encontrado.ghtml",
-   "veiculo": "G1 Rio",
-   "resumo": "Quem era Bruno Ribeiro, socorrista que morreu no mar de Copacabana O Corpo de Bombeiros encontrou, por volta das 22h15 desta segunda-feira (14), o corpo do socorrista Bruno Ribeiro, de 44 anos, que desapareceu no mar de Copacabana, na Zona Sul do Rio, durante a competição Rei e Rainha do Mar. Segundo a corporação, o corpo estava na areia, na altura do Posto 5 e meio. A família foi chamada para faz",
-   "publicado_em": "2026-12-15T11:06:45+00:00",
-   "veiculos": [
-    "CNN Brasil",
-    "G1",
-    "G1 Rio",
-    "O Dia",
-    "O GLOBO",
-    "SBT News",
-    "UOL Notícias"
-   ],
-   "n_veiculos": 7,
-   "outras_materias": [
-    {
-     "titulo": "Buscas por socorrista que desapareceu durante competição no mar de Copacabana continuam",
-     "link": "https://g1.globo.com/rj/rio-de-janeiro/noticia/2026/12/14/buscas-por-socorrista-que-desapareceu-durante-competicao-no-mar-de-copacabana-continuam.ghtml",
-     "veiculo": "G1 Rio"
-    },
-    {
-     "titulo": "Bombeiros fazem buscas por socorrista que desapareceu no mar durante competição em Copacabana",
-     "link": "https://g1.globo.com/rj/rio-de-janeiro/noticia/2026/12/12/bombeiros-fazem-buscas-por-homem-que-desapareceu-no-mar-em-copacabana.ghtml",
-     "veiculo": "G1 Rio"
-    },
-    {
-     "titulo": "Corpo é encontrado durante buscas por socorrista desaparecido em Copacabana",
-     "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQNVhlSnFPZEFNb1B4MmlBUWZwT29FdGloV3gxX1RyNUk2V0tsZ1AxZmZRd2pPelNqRmU2QkRtYndpRDhVSHdjeUFRcUJEUWRxS3ZTcUptMHFTdlA3VHZuUERvOHNQMXB2SGpkUWZrYnZmZHNhUEZ4NlIwZnoxcFhDMDJCYnZjZ2YxczZNanBYcTllZ0VMZ1I0YzRSNGtrWi1aWVh2eEEwVVJXT1RaZEU1SUtBeGNYS1hFMEE1VDhfb3Z0NC1N?oc=5",
-     "veiculo": "UOL Notícias"
-    },
-    {
-     "titulo": "Corpo de socorrista que desapareceu no mar de Copacabana durante competição é encontrado",
-     "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxONnNyOGM2VlZzcWM4dDhKTmNlVHRaZ1RzV2x6ZjVLWF9Xa1hGSEVUbF84blhjdlJNSnBGZm1tbDA4dFl1TGlnY2J3YkRqdkQ2dWR2dldtUEljeFMtSDBGQ0w4dTRUWkFITGNhS3FWTDBoSWRkdEp0ZktKNXVlYm01SmdESUlxTFJTODEzZHI3N2d4NFNiZGtVcGxaOVIyWXdGRzZhaUg3VElFZ1hMTWVtNnRENFlsZnRRYXR5SEFWMGVwS1VOWlBKNWwxLV9MZnYyVF9vZjlLRE5BUTF3Q2ltNGk2ekxUQlnSAfYBQVVfeXFMUG5HYjJJQ2NCblZwV2xKSXZqUnRlNmRPeXE0M05YY3BQOHhVZ0VMVVhuejBtSjROZjMxVzJHVUp1X1ZFZHBfUWppZjVZcmZWVHdGcGlmc1E1VEZmcUVHbHNmNHpRbjNyX2F5T2tESzV6QzBQVWY0b21ZcUJ4VnJ3QTFZYmxpaHBUSU5oV0pCUXQ5a29rYTdvQy0zY3p5ZlRzSGJ0dGpmMDVTS3A4SlJGd0NrQ3VrbEhSNzQ3U2F4ZTFIN0ZIVGVnWVFiUFZFbERlWEpvQVVzb3V5a1VBT251QWswa241UmFaY1BHZ2J4UUV2QWk4bDln?oc=5",
-     "veiculo": "G1"
-    },
-    {
-     "titulo": "Corpo de socorrista que desapareceu no mar em Copacabana é encontrado",
-     "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQZU55MHlxaGRmck1SdS1fWVlPelcyS1Q5WS1JVVBTWmNRUXRVSlJpMng3TWlmaXdmYU1ZeVVOZEhKaURiU3NZdDZIakRRaGhTYnRwa0VoeTdFcUtwbTNMYUtUV2d3YWZranJsMEpfOGg5b3c5dVZjengwN3JTbGJJNE9xdnNCRlJyMDc2RkNHakdXVjVsNmxodlRzWmhuZFNnajlpLXNmWEZhYkpFcVVGeVl0MlVTbmVfaDBNUzJJbTNYaWFVMEVZ0gHMAUFVX3lxTE1rbnF0S05BbGJMdWVkUHR6WjJBdXFlNjRsaFUwT0tZdnE2UDhfR0VYTkFGRmx5ZHNWMllMLUdFd3pybUUyUmt1VnF5T2dFeG1Oa2lmbzEyUjBWQ0tDUWpfSklVUEFOM1prT1BtT0hNS0VvQkJabGV1a0tqcnNkcHhlTk1QZFdLRG0zZjh3dFBHVGVvMWd5VmZ3SEFLZE5sVExCYUUyNzdjdmpKOFBvSWtJR09Wdml5bXpDaVJGa00zMlAtalRQcnQ2S0NpdA?oc=5",
-     "veiculo": "O Dia"
-    }
-   ],
-   "em_alta": [],
-   "rj": true,
-   "referencias_rj": [
-    "Zona Sul",
-    "do Rio",
-    "Copacabana"
-   ],
-   "area": "Meio ambiente e animais",
-   "outras_areas": [
-    "Cultura, esporte e turismo"
-   ],
-   "palavras_da_area": [
-    "praia"
-   ],
-   "sinais_de_problema": [
-    "morreu"
-   ],
-   "competencia_provavel": {
-    "tipo": "Concorrente",
-    "fundamento": "CF art. 24, VI e VIII e art. 225",
-    "alerta": "Licenciamento e fiscalização pelo Inea dependem do Executivo; normas gerais são federais."
-   },
-   "alerj_semelhantes": [],
-   "potencial": 7.2,
-   "faixa": "alto",
-   "metodo": "Triagem automática por palavras-chave; não substitui a análise da matriz da seção 8.",
-   "primeira_vez_em": "2026-12-15T06:50:11+00:00",
-   "visto_em": "2026-12-15T15:28:26+00:00"
-  },
-  {
    "id": "a4bfcfd498db",
    "titulo": "Chacina da Candelária: governo reconhece responsabilidade e pede desculpas",
    "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPdWlhUDJTNEx0MlBvSmNPdVR1OWJsOHRvQTM5NF9ZZ2JFWDBBbERjel9IcnFRZVdlaWsxWDBkYnpnMUw0ZzE1TUF6VjdmQlRra1ZaM2JfR04xWXlINWs3ZEZMQm90Y2ZkU0JWak9MRWt0MkhOTVR1SExWcVZzX29GR1JkMXVNbkpPVENMSnN1Ums0azdiWWRxUzJYdEI0TjM5dFpuMTFzWUZubTdvd0hhbEdjTmZNWnhXV25QaFRhYUpNUmt4REJaY3Jzbw?oc=5",
@@ -1419,6 +1300,51 @@
    "metodo": "Triagem automática por palavras-chave; não substitui a análise da matriz da seção 8.",
    "primeira_vez_em": "2026-12-15T06:50:11+00:00",
    "visto_em": "2026-12-15T06:50:11+00:00"
+  },
+  {
+   "id": "bd51f26c98cc",
+   "titulo": "Corpo de socorrista que desapareceu no mar de Copacabana durante competição é encontrado",
+   "link": "https://g1.globo.com/rj/rio-de-janeiro/noticia/2026/12/14/corpo-de-socorrista-que-desapareceu-no-mar-de-copacabana-durante-competicao-e-encontrado.ghtml",
+   "veiculo": "G1 Rio",
+   "resumo": "Quem era Bruno Ribeiro, socorrista que morreu no mar de Copacabana O Corpo de Bombeiros encontrou, por volta das 22h15 desta segunda-feira (14), o corpo do socorrista Bruno Ribeiro, de 44 anos, que desapareceu no mar de Copacabana, na Zona Sul do Rio, durante a competição Rei e Rainha do Mar. Segundo a corporação, o corpo estava na areia, na altura do Posto 5 e meio. A família foi chamada para faz",
+   "publicado_em": "2026-12-15T02:48:28+00:00",
+   "veiculos": [
+    "G1 Rio"
+   ],
+   "n_veiculos": 7,
+   "outras_materias": [
+    {
+     "titulo": "Buscas por socorrista que desapareceu durante competição no mar de Copacabana continuam",
+     "link": "https://g1.globo.com/rj/rio-de-janeiro/noticia/2026/12/14/buscas-por-socorrista-que-desapareceu-durante-competicao-no-mar-de-copacabana-continuam.ghtml",
+     "veiculo": "G1 Rio"
+    }
+   ],
+   "em_alta": [],
+   "rj": true,
+   "referencias_rj": [
+    "Zona Sul",
+    "do Rio",
+    "Copacabana"
+   ],
+   "area": "Cultura, esporte e turismo",
+   "outras_areas": [],
+   "palavras_da_area": [
+    "evento"
+   ],
+   "sinais_de_problema": [
+    "morreu"
+   ],
+   "competencia_provavel": {
+    "tipo": "Concorrente",
+    "fundamento": "CF art. 24, VII e IX e art. 215 a 217",
+    "alerta": "Datas comemorativas e títulos têm baixo impacto; prefira medidas de acesso, segurança e fomento."
+   },
+   "alerj_semelhantes": [],
+   "potencial": 7.2,
+   "faixa": "alto",
+   "metodo": "Triagem automática por palavras-chave; não substitui a análise da matriz da seção 8.",
+   "primeira_vez_em": "2026-12-15T06:50:11+00:00",
+   "visto_em": "2026-12-16T04:27:03+00:00"
   },
   {
    "id": "b22d0c9aa947",
@@ -1776,17 +1702,10 @@
    "resumo": "Grupo neonazista que levou adolescente à morte no Paraná é alvo de operação no RJ e CE Um grupo suspeito de discriminação e apologia ao nazismo que extorquiu dinheiro e levou à morte de um adolescente de Pitanga, cidade de 34,5 mil habitantes da região central do Paraná, foi alvo de uma operação policial nesta terça-feira (15). Segundo a Polícia Civil do Paraná, os criminosos fazem parte de um gru",
    "publicado_em": "2026-12-15T14:39:55+00:00",
    "veiculos": [
-    "G1",
     "G1 Rio"
    ],
    "n_veiculos": 2,
-   "outras_materias": [
-    {
-     "titulo": "Grupo neonazista que levou adolescente à morte no Paraná é alvo de operação no RJ e CE, diz delegado",
-     "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOLU44T3ZqTUttR3NhNWN1TGYwX3VDZlVLUklSZDVnU21SaHREZUxtTXFMbXE0SnhpUS1xRDJYVTlEajBjeGJmSGozM3hZRVNBdkExcnVUMHptcG9YX0ZaUDZEZkhpNGZHSWozaFBHSS1fTFpwdXhwN1E3VllRbFduVGctM2tMa2VvaHhpUjZlZVlacU41bjZF0gGmAUFVX3lxTE83d2tETzJFSkVQYTIzck9YczUxd0owMkItZEMyZjljRk4xZG9sOXI2RVB0QlFnVlYyY2w2ZkJGd1BjbDVnOWdjVlUzNmdMdlhjTWNJNEY3TzRKMm8zWU9pd2VkeEJXS2pCQ0V2UUxibHhvZFJEamg3REFiWnQ5UzdfMWJ5RVgwV3llV3hySDBqYWhxN2hUQ0xwckc0aG43X1pNSXdvWFE?oc=5",
-     "veiculo": "G1"
-    }
-   ],
+   "outras_materias": [],
    "em_alta": [],
    "rj": true,
    "referencias_rj": [
@@ -1817,7 +1736,7 @@
    "faixa": "alto",
    "metodo": "Triagem automática por palavras-chave; não substitui a análise da matriz da seção 8.",
    "primeira_vez_em": "2026-12-15T15:28:26+00:00",
-   "visto_em": "2026-12-15T15:28:26+00:00"
+   "visto_em": "2026-12-16T04:27:03+00:00"
   },
   {
    "id": "e43977378b55",
@@ -2124,52 +2043,17 @@
    "link": "https://g1.globo.com/rj/rio-de-janeiro/noticia/2026/12/15/governo-do-rj-divulga-calendario-de-pagamento-do-ipva-2027.ghtml",
    "veiculo": "G1 Rio",
    "resumo": "Governo do RJ divulga calendário do IPVA O Governo do Estado do Rio de Janeiro divulgou, na última segunda-feira (14), o calendário de pagamento do Imposto sobre a Propriedade de Veículos Automotores (IPVA) de 2027. Os contribuintes poderão quitar o tributo em cota única, com desconto de 3%, ou parcelar o valor em três vezes iguais, sem abatimento. As regras foram estabelecidas por decreto do gove",
-   "publicado_em": "2026-12-15T14:59:00+00:00",
+   "publicado_em": "2026-12-15T10:39:36+00:00",
    "veiculos": [
-    "A Cidade Costa Verde",
-    "A Tribuna RJ",
-    "CBN",
-    "Correio da Lavoura",
-    "Folha de S.Paulo",
-    "G1",
-    "G1 Rio",
-    "O Dia",
-    "O GLOBO"
+    "G1 Rio"
    ],
    "n_veiculos": 9,
-   "outras_materias": [
-    {
-     "titulo": "Governo do RJ divulga calendário de pagamento do IPVA 2027",
-     "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxObjlWZTFOc1pfVG9rdDQydGFKMmdYdVlSajhQY05uR0FaTi11d2t4bmRqT2YwdFp3T3ROV3ZoRGpsRkJ0OEF4NGl1eHhKc29GdXh2Sm8yUnFwYXduX0EwaVFmbVpON1pDZjJTZXR2Z3FwRnJEb1lyTXk1MmRqLVQ0WTgtSGVXZk9zQS1UZE91bHNPYThCUENCUnJfVHFON3BSeDNhVi1NYml1MkVEUUpac3RaV21pNWlzc0puaEVUd9IBzgFBVV95cUxNTk5ZaE1SZ3NMQVI3aUF6aDZ0RDVLTXRQRXlLOWNCNW5SMmM3LVQ2cE5Mbm9fZ0R6VE1Qb3g3NHREak1lZWtnSzI3YkJOT284bVBpbXBZWGpuVlVQR1h3a3Y1U2VtRmpTSE5FRVd6VG5sbjdha1lNQTkxYWM3RGdPYUlVS2hrLWl0czZCRVNaOVZfTVBFNzdkWFY0ZXNmUk4taDZ4bVd4cWQ2enh4dTIzcE1obzhPZ1luVnVSc2VCejJ0YnRGZER2QzlWSlduZw?oc=5",
-     "veiculo": "G1"
-    },
-    {
-     "titulo": "Governo do Rio divulga calendário de desconto e parcelamento do IPVA 2027; veja por placa",
-     "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPSTUxQzEzOTNBbUYyR0xCcHhQT3QtQTlDXzRkQ0FDWXd3WGNEUWFmSHRSSmJrcU5CbnJlQnl5aGt2bTh4TUJ5YVJWWU5fbVB4OFZwVk5qUjR4MDdmRWxwQXBsNWZhaEJvUzZtZGtjOVFwbTdYLVFSRUhpRjlnOTV4amdkRTFsRzEtMkNLejVPZmNISkphbW1nNkt1c2JlWDI2ekdiaURkTVFGTksyclZIYTJMSXJlZUJITWkxbVBOWWN0ejc2SDNfYk1xbUFCUlRTVmt4cVVNRQ?oc=5",
-     "veiculo": "Folha de S.Paulo"
-    },
-    {
-     "titulo": "Governo do RJ divulga calendário de pagamento do IPVA 2027",
-     "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxObjlWZTFOc1pfVG9rdDQydGFKMmdYdVlSajhQY05uR0FaTi11d2t4bmRqT2YwdFp3T3ROV3ZoRGpsRkJ0OEF4NGl1eHhKc29GdXh2Sm8yUnFwYXduX0EwaVFmbVpON1pDZjJTZXR2Z3FwRnJEb1lyTXk1MmRqLVQ0WTgtSGVXZk9zQS1UZE91bHNPYThCUENCUnJfVHFON3BSeDNhVi1NYml1MkVEUUpac3RaV21pNWlzc0puaEVUd9IBzgFBVV95cUxNTk5ZaE1SZ3NMQVI3aUF6aDZ0RDVLTXRQRXlLOWNCNW5SMmM3LVQ2cE5Mbm9fZ0R6VE1Qb3g3NHREak1lZWtnSzI3YkJOT284bVBpbXBZWGpuVlVQR1h3a3Y1U2VtRmpTSE5FRVd6VG5sbjdha1lNQTkxYWM3RGdPYUlVS2hrLWl0czZCRVNaOVZfTVBFNzdkWFY0ZXNmUk4taDZ4bVd4cWQ2enh4dTIzcE1obzhPZ1luVnVSc2VCejJ0YnRGZER2QzlWSlduZw?oc=5",
-     "veiculo": "G1"
-    },
-    {
-     "titulo": "IPVA 2027: governo do Estado do Rio divulga calendário de pagamento; confira as datas",
-     "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOVUV2Nm9naUplNlRJSTQzUnJsN19oUzdiY1V3TGExQzVPalNFT0NpWnh3UjBJTkNVRUQtUVJ2MWh1dmI0UTZiR3h0U0YxeHR3dm5OREphNmlCY2YxRlJuU01PWnRxa2Y2QlVFZ3ZaU0ZkTHNRWHlMN3Rtdmx2X2ZWa3VONXNmdmRvMkRJdWZOa1kzbnV1VWtTZHg0aEFzS2pERVR6VTJobDdwREQ2dE1GZUYtRktaeWZ5RnkwU1VWX1hnSENLZkoyYXRCazdEUy1yeWtodFRMMFlqQdIB6AFBVV95cUxNUHFRTkNSdFBSXzFPbk1jbmFOcWhfM3pJR1ZnYTNyNENpLWtLOU1QdzdBUmVlb2p0bUtwQmVZbXpnbng4ZW9DV1Q4NUNmczFMU3d6YWIxWWpkYVppVUJkVlpkZ0N6M0JEMWNxczhYb2JZYUY1M2k3YmZoTDlSb1BPQ1ZRMmlfZk55Uy1mZ3lRdmdFVzV3aG04UzgtUWVTRVlWWFBnTmE2MTRVUjdYRGxDM2hJZVFreENTSlNIVF9UQjhwazF1Q0ljYUczZFBVbk1ITDVvTHRyUWNHMGRQLXRNVm1OYjhSYmxM?oc=5",
-     "veiculo": "O GLOBO"
-    },
-    {
-     "titulo": "Governo do RJ divulga calendário do IPVA",
-     "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPUS1jd0dvRndyRWhjVUlEb1pHNVBQX2FxWFpIUGI2VTVxdHNldG90Q1RGRnJCejlYUzNPZXdibVU1aVNlbGZMSW9JeHhqNTZzQnlHZm85UTJrSkFYTTN3NG9mNFpRdTZWdXhuNHBxUS1LVHhvY0U2akJDQlFwVjFVWmFCQlZJUGJkZGNlV1k2ZnNIZXhBTDVSS2xxbTg0MUZ4SVNveXRMSUtVSnI2U0hnbDl30gHAAUFVX3lxTFBTQS1UU1J1SWZhZGQ0YnF6VTN3dDhhN0syVnVUQ1pOanJzd3FfUG9DakpMdTktYWxUd1E5c1cySDg5ay1pWEI4dG0wSjJPUkF3OFlrWmlPQ2RvT3pJUEo5ektKZUhGX0tySEVVekx3VkpzMEM4emZya3ltWHp5ZVpEdlNSQnN4WGxjb045VFFuUmZHTldCYlQ0VU1acDNaMGsxcFJDZ1E0VlJKS2ZPdDdadjFqOVA3VExqcmFHeDkzNw?oc=5",
-     "veiculo": "G1"
-    }
-   ],
+   "outras_materias": [],
    "em_alta": [],
    "rj": true,
    "referencias_rj": [
     "Rio de Janeiro",
     "estado do Rio",
-    "governo do Rio",
     "Governo do Estado",
     "do Rio",
     "RJ"
@@ -2191,7 +2075,7 @@
    "faixa": "médio",
    "metodo": "Triagem automática por palavras-chave; não substitui a análise da matriz da seção 8.",
    "primeira_vez_em": "2026-12-15T12:03:01+00:00",
-   "visto_em": "2026-12-15T15:28:26+00:00"
+   "visto_em": "2026-12-16T04:27:03+00:00"
   },
   {
    "id": "1d8158d0f6e9",
@@ -2885,36 +2769,71 @@
    "visto_em": "2026-12-13T09:09:06+00:00"
   },
   {
+   "id": "9427b277836a",
+   "titulo": "Justiça mantém prisão de três homens que invadiram mosteiro e renderam 20 monges na Gávea",
+   "link": "https://g1.globo.com/rj/rio-de-janeiro/noticia/2026/12/15/justica-mantem-prisao-de-tres-homens-que-invadiram-mosteiro-e-renderam-20-monges-na-gavea.ghtml",
+   "veiculo": "G1 Rio",
+   "resumo": "Trio é preso após invadir mosteiro na Rocinha (RJ) e roubar monges A Justiça do Rio converteu em preventiva, nesta terça-feira (15), a prisão em flagrante dos três homens que invadiram o Mosteiro de São Bento da Gávea, na Zona Sul do Rio, e renderam 20 monges durante um assalto no último domingo (13). A decisão atendeu a um pedido do Ministério Público do Rio de Janeiro (MPRJ), apresentado durante",
+   "publicado_em": "2026-12-15T19:47:29+00:00",
+   "veiculos": [
+    "G1 Rio"
+   ],
+   "n_veiculos": 1,
+   "outras_materias": [
+    {
+     "titulo": "Três homens são presos após invadirem mosteiro e renderem 20 monges por 2 horas na Gávea",
+     "link": "https://g1.globo.com/rj/rio-de-janeiro/noticia/2026/12/13/invasao-mosteiro-gavea.ghtml",
+     "veiculo": "G1 Rio"
+    }
+   ],
+   "em_alta": [],
+   "rj": true,
+   "referencias_rj": [
+    "Rio de Janeiro",
+    "Zona Sul",
+    "do Rio",
+    "RJ",
+    "Rocinha",
+    "MPRJ"
+   ],
+   "area": "Segurança pública",
+   "outras_areas": [
+    "Tecnologia e dados",
+    "Gestão pública e transparência"
+   ],
+   "palavras_da_area": [
+    "polícia",
+    "assalto",
+    "criminosos"
+   ],
+   "sinais_de_problema": [
+    "vítimas",
+    "flagrante"
+   ],
+   "competencia_provavel": {
+    "tipo": "Estadual (atuação) com limites",
+    "fundamento": "CF art. 144, §§ 5º e 6º (polícias subordinadas ao Governador) e art. 24, XVI",
+    "alerta": "Crimes e penas são da União (CF art. 22, I). Organização das polícias e da Seap é de iniciativa do Governador."
+   },
+   "alerj_semelhantes": [],
+   "potencial": 6.5,
+   "faixa": "médio",
+   "metodo": "Triagem automática por palavras-chave; não substitui a análise da matriz da seção 8.",
+   "primeira_vez_em": "2026-12-16T04:27:03+00:00",
+   "visto_em": "2026-12-16T04:27:03+00:00"
+  },
+  {
    "id": "aacdd04b75b7",
    "titulo": "Chacina da Candelária: reconhecimento oficial prevê reparação a vítimas 33 anos depois",
    "link": "https://g1.globo.com/rj/rio-de-janeiro/noticia/2026/12/14/chacina-da-candelaria-reconhecimento-reparacao-a-vitimas.ghtml",
    "veiculo": "G1 Rio",
    "resumo": "Chacina da Candelária: reconhecimento oficial prevê reparação a vítimas 33 anos depois Mais de três décadas depois da Chacina da Candelária, o Estado brasileiro reconheceu oficialmente a responsabilidade pelo crime e pediu desculpas às vítimas e aos familiares. O ato foi realizado em uma cerimônia com a presença da ministra dos Direitos Humanos, Janine Mello, e do governador interino do Rio de Jan",
-   "publicado_em": "2026-12-15T10:26:00+00:00",
+   "publicado_em": "2026-12-14T16:11:22+00:00",
    "veiculos": [
-    "G1",
-    "G1 Rio",
-    "MINUTO MT",
-    "Rádio Manchete Rio"
+    "G1 Rio"
    ],
    "n_veiculos": 4,
-   "outras_materias": [
-    {
-     "titulo": "Chacina da Candelária: reconhecimento oficial prevê reparação a vítimas 33 anos depois",
-     "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxOQzRNcEkwQndWVFNocnJYeE5pRVNtajBXTXV4SFg1akRCM3lqRzNsSERGQ1gtRjZxTmZvVWpKUjdTNGJzcFd2QWNsNGlsY283WmpDTVJLVXFZTnRRMW5EaUhFZmY5ZVF1NVRRRHFWY3BOUWNuckFUSWluRThzRVBPX2VkdVU5ZFk3OWREZVBDQlNOUk9pZy0wc01ULVMyaFJ2MDgtb2JmNkNTV3hveXRnVmFqdWtQTGJHUmxoOEF3RE4yZUtRckQxc3pZdG4tdWQ5TnZsekxkT1FnZ3RMV0wwX3ZhZ9IB8gFBVV95cUxQanFuTFYyZkpMVkNjVjAxcTNhdGhGUmJXSXZXQ24xUWNjQ1RkZkpzQnExX3JPamZ0VVVFcm52YW0zY3QwYjh5b1BLVkxYOXZSR2N5Q3lZYXJ6UWs4MlNhdXNIZmxzSVZUWHhFZWdEUEgwRHpCSUFvSmhaSkcyY2w5b19HbWg2QmI4b3NhYzBHZGZhUTV5bm5idnNJaTlHUTllRTlOdEE1UlRjUFlfQ191cWVLaEFTNlBRdmhZYkx5ZDMtVm1uSGJ4dGVVM3YteHlJZmhFVHV4cjBEeHVvYXBSVVY0RGxKajVlWnhnSUx3QXlLUQ?oc=5",
-     "veiculo": "G1"
-    },
-    {
-     "titulo": "AGU participa de acordo histórico de reparação às vítimas da Chacina da Candelária",
-     "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPd0dqdWNBanNCaXpydVFqNHBPQlpsb1NYMXA4Q2VOQ0wwUGRBQzBMWXFHVTNqWU9oOXM0bEt0QW53bk5HWDhJSDg5WG85RFVUNlBETFVEenhtQ2JWQWdGRlhKZ1Y3UkpEdEdYTmRrSDRMNTF0MFFxY0JSaGtzd1hMNDI0czNQV1BSbFVTSS05bkZqaG1HZV9nRGhSeXU2cUFVemlOd0lETzZRTmJkWERQZzFlVQ?oc=5",
-     "veiculo": "MINUTO MT"
-    },
-    {
-     "titulo": "Chacina da Candelária: reconhecimento oficial prevê reparação a vítimas 33 anos depois",
-     "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNYWs0VGxvSXRHT09wQlMxd2lUQ2RaOUdBbkg2LVFYNTJRZnJOQXlzNHlJZUFPdDVCdjZLaTV0OHlvZ1BVQXBZelVpeTY0ZWViV0VDUUxQa1Eya3E5MWhLN2ZZLUZObXRUa3NCN21XS2NDTDR1QWJVekd5ampLVk9lRFg5SENMeS00T2xyV2czSnBNMGNycVFKNkc0R2liV3RvSFBNZTM1TDRCNEw5ZHU0R3htSQ?oc=5",
-     "veiculo": "Rádio Manchete Rio"
-    }
-   ],
+   "outras_materias": [],
    "em_alta": [],
    "rj": true,
    "referencias_rj": [
@@ -2938,7 +2857,7 @@
    "faixa": "médio",
    "metodo": "Triagem automática por palavras-chave; não substitui a análise da matriz da seção 8.",
    "primeira_vez_em": "2026-12-15T06:50:11+00:00",
-   "visto_em": "2026-12-15T15:28:26+00:00"
+   "visto_em": "2026-12-16T04:27:03+00:00"
   },
   {
    "id": "b851fb37810f",
@@ -2948,17 +2867,10 @@
    "resumo": "Polícia interdita clínica psiquiátrica suspeita de maus-tratos em Jacarepaguá A Polícia Civil interditou, nesta segunda-feira (14), a Clínica Psiquiátrica Acolhida, na Estrada do Boiúna, na Taquara, em Jacarepaguá, na Zona Sudoeste do Rio. O estabelecimento é alvo de denúncias de maus-tratos a pacientes e de irregularidades nas condições de atendimento. 112 pacientes estavam internados na clínica.",
    "publicado_em": "2026-12-14T13:07:59+00:00",
    "veiculos": [
-    "G1",
     "G1 Rio"
    ],
    "n_veiculos": 3,
-   "outras_materias": [
-    {
-     "titulo": "Polícia interdita clínica psiquiátrica suspeita de maus-tratos em Jacarepaguá",
-     "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQU0tVYV9yRk1kbERUWGp2VVgxMWtDOTJUNVZkQWZvRGxvNEJ5MWRoa1RqdVlFTnJfa3ZZVTMwS3luVGxxeDNkeWlIeEh6VzFwak9NMUdRSjdBVm15TTQ1YWdpQ0tQRlRDU25XZXRWN3VyaDUyblM3UXh5dm5Zcy1kTW1pYTBPemttM0dkZzhGZ0FvbVlrN1lLQmJ1NXRTQWdtZ3NrWmxDV0FrbnoxclEwQmtMU3EzR3hK0gHHAUFVX3lxTFBlbnk2aGpqdnlrN2IzUk5DTXlKV241aHZWbzFQTUx5X1dkdFlwQ19rNWFDMmdUUUpCNmFPaVlhOXNuNWlYT1dNTUgwei1Db1REdFBtaTUxVnIyVVFIaEkyU3FiZHNqUnhMcHBNdV9POTF3SFJ0bGswV1JGRkhreC1Mb3hXZnJKTy1naDJXbFdaRW1XRVd0U0w2eVZ4NlowbXFoVXF0ZFgwSDhxMGpLTXoxakpyR2xxaGczbTk0XzVtUS1MWG5HdUE?oc=5",
-     "veiculo": "G1"
-    }
-   ],
+   "outras_materias": [],
    "em_alta": [],
    "rj": true,
    "referencias_rj": [
@@ -2984,7 +2896,7 @@
    "faixa": "médio",
    "metodo": "Triagem automática por palavras-chave; não substitui a análise da matriz da seção 8.",
    "primeira_vez_em": "2026-12-15T06:50:11+00:00",
-   "visto_em": "2026-12-15T15:28:26+00:00"
+   "visto_em": "2026-12-16T04:27:03+00:00"
   },
   {
    "id": "091ca9da2bf4",
@@ -3379,47 +3291,20 @@
    "link": "https://g1.globo.com/rj/rio-de-janeiro/noticia/2026/12/14/onibus-tomba-em-sao-goncalo-e-deixa-feridos-na-rj-104.ghtml",
    "veiculo": "G1 Rio",
    "resumo": "Ônibus tomba em São Gonçalo e deixa quatro feridos na RJ-104 Jol Oliveira da Rosa, de 77 anos, está sendo atendido na mesma unidade. Ele também está estável e chegou ao hospital por meios próprios às 17h, duas horas depois do acidente. a Um ônibus da Viação Fagundes tombou na tarde desta segunda-feira (14), na RJ-104. O acidente aconteceu na altura do bairro Vista Alegre, em São Gonçalo, na Região",
-   "publicado_em": "2026-12-15T09:49:16+00:00",
+   "publicado_em": "2026-12-14T19:05:42+00:00",
    "veiculos": [
-    "G1",
-    "G1 Rio",
-    "R7",
-    "TV Prefeito"
+    "G1 Rio"
    ],
    "n_veiculos": 6,
-   "outras_materias": [
-    {
-     "titulo": "Ônibus tomba e deixa uma criança e cinco adultos feridos na RJ-104, em São Gonçalo (RJ)",
-     "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQUEN5RXFla2tUWkc3NVEzb2JFMzdZTXZOMFVQV09jSDJ3aHBGQUkyT3ViM2tDdUtWWXhucXI1R0pLLXY1VWpyMEhpTnk0Vk1vQ1hTaHBReGgya0REejFFQ0tzbmktcG8wQURBN0JMYjF5Zmt6cUh0cVZPbk1FcU1pQWtvdWprY0thT2dUZlhqdXpmN2R4OXVuZkZDdVRGNUFIZXpVT0lHQTNFLTN4eVk4LUxnd3BqeUVadlNrR0o5djduLWl5OUNWV2NqLUJvQQ?oc=5",
-     "veiculo": "R7"
-    },
-    {
-     "titulo": "Ônibus tomba em São Gonçalo e deixa seis feridos na RJ-104",
-     "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPNWhna0NFX3ZsYlUxWmpwS2lsUWJBbGk2VV9iT1FFNTlMS3FVR2JjejRaUGc1MmVQWWxmdFByQk5NZnRmZ21SOGw0WU84M3pXSTJoYjZKOUNhU1d3SE5Yek0yeVZlaDEzYWo0bF9LeWVqYjc5SHU5YW05a196OWx0ZnpQWFRoVjk2VTJoaTR4eDFKdUFIZ1FSQXY3el9SamQtRHFPSTMtdXU1MTZhRGhnb1lfOGNtdGs00gHHAUFVX3lxTE0xZjY1djBZTW9udkpPWWlrQjFkSVVDRmlDNno3MUlvTzRSd05ZdzRDVllvY0pDSy1sZDhQZTk5clNMa2x5TGZtbi1nSFg4NzhzVGJNVlIxRDhDcTkxQ0R0LVlsWnI5THpJcEJrREpVZGtGN3EydmpyNlZmTmRVVWU2Zjk3eVZOb2Zvdmd0TGgzS3ZhLW8za2xNTHI4UFRmOWFaMmRhZkpPTGZhV0dVUmhVb21xQU0tQjFxaGZqSWF2RmhEai1IQzg?oc=5",
-     "veiculo": "G1"
-    },
-    {
-     "titulo": "Ônibus tomba em São Gonçalo e deixa quatro feridos na RJ-104",
-     "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPR2dGbDFxbEZFanBWY2tBLU4teXBlYzFCbllKcUJQMzgzbnVwbHdUQjJ2Q3VycGVFcExrdG5DRE5hSnNvX0o2NUVfRFNuUWpjYVRpNUw4UXBiMFQxT1pIeXdWVWRMTEZmeFJ5OHF3SWVUMGxTWFo4VFlEZklvUzhIS3FNdUFTOEI3UEp0TUVKN1R2ZkJQaF9oSXJhS0F0MWNNS0pwWlY0cW5JR3BTOS1fVmtBOVFsRVA4czJVTdIBywFBVV95cUxNel8wSHB3ZHJNdG5wOWVtUDVwMXJEdzg3YlVod0Z1WnlEMjVVV3hlOENFZjlxQ3ZNUmRHaG1kZVE4WTJXV19JVDVqdnRVczl5MkhEQjFGb3dWMGlfaGJSRURyeUtWcWxxMnZ2YVgyaktsaU1LaXdHSzlVZUE0eGNHSHZUQ2F4VVd4RGtMUldNWV9HWjR6ZmVwTnVSaG5iZzNrNUdGYVNYRk9rZnFaZXJrMUNZeEhXNUxrdll6U2R6MTloU21ON05BT29jRQ?oc=5",
-     "veiculo": "G1"
-    },
-    {
-     "titulo": "Acidente de ônibus deixa feridos em São Gonçalo | Rio de Janeiro",
-     "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPZm1wZXFtR2RGa3U2MWJSbTlPTHlwQ1d5NnFZbHRjWTNPdGtJS0xCTnRkMHlxX0VMT3ZMcFpjSENLbklWWElkMXYyQWZnMGk2NnhNU05ja1JLeERzU0FvVFVHdlRyZWJwZmMtNktXazFkOHFHRnNBaWxJX044N3lpNWJDSVlQRGVPVDhHeFY0OA?oc=5",
-     "veiculo": "TV Prefeito"
-    }
-   ],
+   "outras_materias": [],
    "em_alta": [],
    "rj": true,
    "referencias_rj": [
-    "Rio de Janeiro",
     "São Gonçalo",
     "RJ"
    ],
    "area": "Saúde",
-   "outras_areas": [
-    "Criança e adolescente"
-   ],
+   "outras_areas": [],
    "palavras_da_area": [
     "hospital"
    ],
@@ -3434,7 +3319,7 @@
    "faixa": "médio",
    "metodo": "Triagem automática por palavras-chave; não substitui a análise da matriz da seção 8.",
    "primeira_vez_em": "2026-12-15T06:50:11+00:00",
-   "visto_em": "2026-12-15T15:28:26+00:00"
+   "visto_em": "2026-12-16T04:27:03+00:00"
   },
   {
    "id": "8dd750b90933",
@@ -3878,7 +3763,7 @@
    "faixa": "médio",
    "metodo": "Triagem automática por palavras-chave; não substitui a análise da matriz da seção 8.",
    "primeira_vez_em": "2026-12-15T06:50:11+00:00",
-   "visto_em": "2026-12-15T15:28:26+00:00"
+   "visto_em": "2026-12-16T04:27:03+00:00"
   },
   {
    "id": "95297d3edaca",
@@ -4049,6 +3934,49 @@
    "visto_em": "2026-12-10T09:46:06+00:00"
   },
   {
+   "id": "620048d91436",
+   "titulo": "Alerj vota nesta quarta aumento de 64,6% no salário do governador do RJ",
+   "link": "https://g1.globo.com/rj/rio-de-janeiro/noticia/2026/12/16/alerj-vota-nesta-quarta-aumento-no-salario-do-governador-do-rj.ghtml",
+   "veiculo": "G1 Rio",
+   "resumo": "Projeto que aumenta salário de governador recebe 17 emendas na Alerj A Assembleia Legislativa do Rio de Janeiro (Alerj) vota nesta quarta-feira (16), em caráter definitivo, o projeto de lei que prevê reajustes de até 84,5% nos salários do governador, vice-governador, secretários e subsecretários estaduais. A proposta pode elevar a remuneração do chefe do Executivo fluminense dos atuais R$ 21.868,1",
+   "publicado_em": "2026-12-16T03:00:00+00:00",
+   "veiculos": [
+    "G1 Rio"
+   ],
+   "n_veiculos": 1,
+   "outras_materias": [],
+   "em_alta": [],
+   "rj": true,
+   "referencias_rj": [
+    "Rio de Janeiro",
+    "Alerj",
+    "fluminense",
+    "do Rio",
+    "RJ"
+   ],
+   "area": "Emprego e renda",
+   "outras_areas": [],
+   "palavras_da_area": [
+    "salário"
+   ],
+   "sinais_de_problema": [
+    "lei",
+    "projeto de lei",
+    "aumento"
+   ],
+   "competencia_provavel": {
+    "tipo": "Misto",
+    "fundamento": "Direito do trabalho é da União (CF art. 22, I); o piso regional estadual é autorizado pela LC federal 103/2000",
+    "alerta": "Relação de emprego não pode ser regulada por lei estadual; cabem fomento, qualificação e crédito."
+   },
+   "alerj_semelhantes": [],
+   "potencial": 6.2,
+   "faixa": "médio",
+   "metodo": "Triagem automática por palavras-chave; não substitui a análise da matriz da seção 8.",
+   "primeira_vez_em": "2026-12-16T04:27:03+00:00",
+   "visto_em": "2026-12-16T04:27:03+00:00"
+  },
+  {
    "id": "592c57434d49",
    "titulo": "MP pede bloqueio de R$ 109 milhões em bens de ex-gestores de fundo de previdência de Itaguaí por investimentos no Banco Master",
    "link": "https://g1.globo.com/rj/rio-de-janeiro/noticia/2026/12/14/mp-pede-bloqueio-de-r-109-milhoes-em-bens-de-ex-gestores-de-fundo-de-previdencia-de-itaguai-por-investimentos-no-banco-master.ghtml",
@@ -4060,13 +3988,7 @@
    ],
    "n_veiculos": 2,
    "outras_materias": [],
-   "em_alta": [
-    {
-     "termo": "Banco Master",
-     "trafego": null,
-     "origem": "X (Twitter) · Rio"
-    }
-   ],
+   "em_alta": [],
    "rj": true,
    "referencias_rj": [
     "Rio de Janeiro",
@@ -4092,7 +4014,7 @@
    "faixa": "médio",
    "metodo": "Triagem automática por palavras-chave; não substitui a análise da matriz da seção 8.",
    "primeira_vez_em": "2026-12-15T06:50:11+00:00",
-   "visto_em": "2026-12-15T15:28:26+00:00"
+   "visto_em": "2026-12-16T04:27:03+00:00"
   },
   {
    "id": "0f014d57e6ae",
@@ -4895,35 +4817,64 @@
    "visto_em": "2026-12-10T09:46:06+00:00"
   },
   {
+   "id": "682c4d5b0f76",
+   "titulo": "Após calor de 38,6°C, RJ tem pancadas de chuva, raios e ventania",
+   "link": "https://g1.globo.com/rj/rio-de-janeiro/noticia/2026/12/15/apos-calor-de-386c-rio-pancadas-de-chuva-raios-e-ventos.ghtml",
+   "veiculo": "G1 Rio",
+   "resumo": "Rio tem previsão de chuva com raios entre terça e quinta-feira Reprodução/ TV Globo Foram registrados alagamentos em Miguel ode Nova Iguaçu, na Baixada Fluminense. Segundo o Sistema Alerta Rio, entre 15h e 16h, houve registro de vento forte na Base Aérea do Campo dos Afonsos. Vários pontos da Região Metropolitana do Rio de Janeiro tiveram pancadas de chuva nesta terça-feira (15), após um dia de fo",
+   "publicado_em": "2026-12-15T19:30:41+00:00",
+   "veiculos": [
+    "G1 Rio"
+   ],
+   "n_veiculos": 1,
+   "outras_materias": [],
+   "em_alta": [],
+   "rj": true,
+   "referencias_rj": [
+    "Rio de Janeiro",
+    "Nova Iguaçu",
+    "Baixada Fluminense",
+    "fluminense",
+    "do Rio",
+    "RJ"
+   ],
+   "area": "Defesa civil e chuvas",
+   "outras_areas": [],
+   "palavras_da_area": [
+    "chuva",
+    "ventania"
+   ],
+   "sinais_de_problema": [
+    "calor",
+    "alerta"
+   ],
+   "competencia_provavel": {
+    "tipo": "Comum",
+    "fundamento": "CF art. 23, IX e XI e art. 144, § 5º (Corpo de Bombeiros)",
+    "alerta": "Normas gerais de defesa civil são da União (CF art. 22, XXVIII); planos e obras dependem do Executivo."
+   },
+   "alerj_semelhantes": [],
+   "potencial": 6.0,
+   "faixa": "médio",
+   "metodo": "Triagem automática por palavras-chave; não substitui a análise da matriz da seção 8.",
+   "primeira_vez_em": "2026-12-16T04:27:03+00:00",
+   "visto_em": "2026-12-16T04:27:03+00:00"
+  },
+  {
    "id": "20b853e3571f",
    "titulo": "Torcedor do Botafogo investigado por morte de santista se entrega à polícia",
    "link": "https://g1.globo.com/sp/santos-regiao/noticia/2026/12/15/torcedor-do-botafogo-investigado-por-morte-de-santista-se-entrega-a-policia.ghtml",
    "veiculo": "G1 Rio",
    "resumo": "Imagens mostram torcedores do Santos e Botafogo em confusão na Rodovia dos Imigrantes Um torcedor do Botafogo, investigado por envolvimento na morte de um torcedor do Santos, durante um confronto entre torcidas na Rodovia dos Imigrantes (SP), se entregou à polícia na noite de segunda-feira (14). De acordo com informações obtidas pelo g1, Igor Coelho, de 33 anos, se apresentou na Cidade da Polícia,",
-   "publicado_em": "2026-12-15T15:16:45+00:00",
+   "publicado_em": "2026-12-15T13:52:05+00:00",
    "veiculos": [
-    "G1",
-    "G1 Rio",
-    "R7"
+    "G1 Rio"
    ],
    "n_veiculos": 3,
-   "outras_materias": [
-    {
-     "titulo": "Torcedor do Botafogo acusado de participação na morte de santista se entrega à polícia no Rio",
-     "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQQWgteTlET0tDa1NJYlBMalh2X0wxaWFSZVFlYS1UdVk2Zi1ZbDFDSEpiNW5qM01MNlFHenRlbEJXbzRWMThwX256YnNJbDhUSVBLVkpRWHBtY2ZvRWc3TVhFdTRsNG9wM3lhYnN6TF9RcXhUTjg2SmRyN0JiaVZYemtPdG5td2RrbTB1dEN1Q3BSakdTdzhUZlNFcjlfOE1EdVI3SnJabDJHalBEVEJKNWdNdmRoaDI3Y0FuTjJjeUFMSW8yQlhNYlFXeVBtY1JBaGVLNGYteXpZQQ?oc=5",
-     "veiculo": "R7"
-    },
-    {
-     "titulo": "Torcedor do Botafogo investigado por morte de santista se entrega à polícia",
-     "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOV3dwSC1Qem1ZWnNTNGlQbGdXZ1NBWWNGMUVtd0FHOU5lejNHVENXWWdVVF90S055VmhNYkpkdzJNZ2tQZlpSa09zM1NkQzhsYU9jNW5tVlNsZFV4b3pLdTBiSEpQWXh2Y0dfam5NVzNFdlJvdjJsY2tiT1NQM1pwYlpyUnQzVzE4TnhWR2JhNFVLdmRIbS1jWW9xSUROMmNydk4tb1JVbS1YSUNmeHhDQm9DeURzU0xNbWE5a1ctMEFkc1k0UVBMRFRzMUZKZVlmZFhlQdIB4wFBVV95cUxQRHJPSlZkdjZqVUxfSmlfZHB2dVZVekxqQkJZR0dDVmJTSGZkVHhkcXY1WE5Lekg3dmJVZFZBVGprRDBmWmpiZjBzc0xzeHJFeGFmNkhOR3RFUFRrempia0JLTm1MSmRhV3VWdzZoRzBqelFWLWhldTVCTnVJN2N4V3dNZUNYbHNuaWtETmxVanN5eDdYY3RSZHBzWHVtN1lyV19LU1hrZDdsMkhSRllucVlRTF9LUm9YZ0M0NDN2d0R6a0JOZC1ibFhqVWxpRUw2ZnQtMDBPT2txTGNwUWg5OEMyMA?oc=5",
-     "veiculo": "G1"
-    }
-   ],
+   "outras_materias": [],
    "em_alta": [],
    "rj": true,
-   "referencias_rj": [
-    "no Rio"
-   ],
+   "referencias_rj": [],
    "area": "Segurança pública",
    "outras_areas": [
     "Cultura, esporte e turismo"
@@ -4944,38 +4895,88 @@
    "faixa": "médio",
    "metodo": "Triagem automática por palavras-chave; não substitui a análise da matriz da seção 8.",
    "primeira_vez_em": "2026-12-15T15:28:26+00:00",
-   "visto_em": "2026-12-15T15:28:26+00:00"
+   "visto_em": "2026-12-16T04:27:03+00:00"
+  },
+  {
+   "id": "e5a05e3821ef",
+   "titulo": "Previsão do tempo hoje para o Rio de Janeiro (RJ): Sol e aumento de nuvens de manhã; pancadas de chuva à tarde e à noite",
+   "link": "https://g1.globo.com/rj/rio-de-janeiro/previsao-do-tempo/noticia/2026/12/15/previsao-do-tempo-hoje-para-o-rio-de-janeiro-rj-sol-e-aumento-de-nuvens-de-manha-pancadas-de-chuva-a-tarde-e-a-noite.ghtml",
+   "veiculo": "G1 Rio",
+   "resumo": "Previsão do tempo hoje em Rio de Janeiro g1 A previsão do tempo para esta terça-feira (15) para o Rio de Janeiro (RJ) é de sol e aumento de nuvens de manhã. Pancadas de chuva à tarde e à noite. As máximas são de 40°C e as mínimas de 23°C. Clique aqui para ver a previsão em todo o Brasil. Durante a manhã, sol com algumas nuvens. No período da tarde, sol, pancadas de chuva e trovoadas. À noite, panc",
+   "publicado_em": "2026-12-15T07:30:26+00:00",
+   "veiculos": [
+    "G1 Rio"
+   ],
+   "n_veiculos": 3,
+   "outras_materias": [
+    {
+     "titulo": "Previsão do tempo hoje para Guapimirim (RJ): Sol com muitas nuvens e períodos de céu nublado; noite com pancadas de chuva",
+     "link": "https://g1.globo.com/rj/rio-de-janeiro/previsao-do-tempo/noticia/2026/12/15/previsao-do-tempo-hoje-para-guapimirim-rj-sol-com-muitas-nuvens-e-periodos-de-ceu-nublado-noite-com-pancadas-de-chuva.ghtml",
+     "veiculo": "G1 Rio"
+    },
+    {
+     "titulo": "Previsão do tempo hoje para Nilópolis (RJ): Sol com muitas nuvens durante o dia e períodos de céu nublado; noite com poucas nuvens",
+     "link": "https://g1.globo.com/rj/rio-de-janeiro/previsao-do-tempo/noticia/2026/12/15/previsao-do-tempo-hoje-para-nilopolis-rj-sol-com-muitas-nuvens-durante-o-dia-e-periodos-de-ceu-nublado-noite-com-muitas-nuvens.ghtml",
+     "veiculo": "G1 Rio"
+    },
+    {
+     "titulo": "Previsão do tempo hoje para Mesquita (RJ): Sol com muitas nuvens durante o dia e períodos de céu nublado; noite com poucas nuvens",
+     "link": "https://g1.globo.com/rj/rio-de-janeiro/previsao-do-tempo/noticia/2026/12/15/previsao-do-tempo-hoje-para-mesquita-rj-sol-com-muitas-nuvens-durante-o-dia-e-periodos-de-ceu-nublado-noite-com-muitas-nuvens.ghtml",
+     "veiculo": "G1 Rio"
+    },
+    {
+     "titulo": "Previsão do tempo hoje para Itaboraí (RJ): Sol com muitas nuvens durante o dia e períodos de céu nublado; noite com poucas nuvens",
+     "link": "https://g1.globo.com/rj/rio-de-janeiro/previsao-do-tempo/noticia/2026/12/15/previsao-do-tempo-hoje-para-itaborai-rj-sol-com-muitas-nuvens-durante-o-dia-e-periodos-de-ceu-nublado-noite-com-poucas-nuvens.ghtml",
+     "veiculo": "G1 Rio"
+    },
+    {
+     "titulo": "Previsão do tempo hoje para o Rio de Janeiro (RJ): sol e aumento de nuvens de manhã; pancadas de chuva à tarde e à noite",
+     "link": "https://g1.globo.com/rj/rio-de-janeiro/previsao-do-tempo/noticia/2026/12/14/previsao-do-tempo-hoje-para-o-rio-de-janeiro-rj-sol-e-aumento-de-nuvens-de-manha-pancadas-de-chuva-a-tarde-e-a-noite.ghtml",
+     "veiculo": "G1 Rio"
+    }
+   ],
+   "em_alta": [],
+   "rj": true,
+   "referencias_rj": [
+    "Rio de Janeiro",
+    "Mesquita",
+    "Nilópolis",
+    "Guapimirim",
+    "Itaboraí",
+    "RJ"
+   ],
+   "area": "Defesa civil e chuvas",
+   "outras_areas": [],
+   "palavras_da_area": [
+    "chuva"
+   ],
+   "sinais_de_problema": [
+    "aumento"
+   ],
+   "competencia_provavel": {
+    "tipo": "Comum",
+    "fundamento": "CF art. 23, IX e XI e art. 144, § 5º (Corpo de Bombeiros)",
+    "alerta": "Normas gerais de defesa civil são da União (CF art. 22, XXVIII); planos e obras dependem do Executivo."
+   },
+   "alerj_semelhantes": [],
+   "potencial": 6.0,
+   "faixa": "médio",
+   "metodo": "Triagem automática por palavras-chave; não substitui a análise da matriz da seção 8.",
+   "primeira_vez_em": "2026-12-15T06:50:11+00:00",
+   "visto_em": "2026-12-16T04:27:03+00:00"
   },
   {
    "id": "72902dfc1d76",
    "titulo": "Rio pode chegar a 40°C nesta terça-feira após entrar no nível 3 de calor",
    "link": "https://g1.globo.com/rj/rio-de-janeiro/noticia/2026/12/15/rio-nivel-calor.ghtml",
    "veiculo": "G1 Rio",
-   "resumo": "Rio pode chegar aos 40°C nesta terça-feira (15) g1 Rio O Rio de Janeiro pode registrar temperaturas de até 40°C nesta terça-feira (15), em meio à onda de calor que atinge a cidade, segundo o Climatempo. Nesta segunda-feira (14), o município entrou no nível 3 do Protocolo de Calor, após registrar índices entre 36°C e 40°C. O nível 3 é caracterizado pela ocorrência de índices de calor nessa faixa, c",
-   "publicado_em": "2026-12-15T13:44:00+00:00",
+   "resumo": "Rio pode chegar a 40°C nesta terça-feira após entrar no nível 3 de calor O Rio de Janeiro pode registrar temperaturas de até 40°C nesta terça-feira (15), em meio à onda de calor que atinge a cidade, segundo o Climatempo. Pouco depois das 12h, as praiais do Arpoador e Ipanema estavam cheias. Nesta segunda-feira (14), o município entrou no nível 3 do Protocolo de Calor, após registrar índices entre ",
+   "publicado_em": "2026-12-15T03:00:00+00:00",
    "veiculos": [
-    "Folha de S.Paulo",
-    "G1",
     "G1 Rio"
    ],
    "n_veiculos": 3,
-   "outras_materias": [
-    {
-     "titulo": "Rio pode chegar a 40°C nesta terça-feira após entrar no nível 3 de calor",
-     "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQTHdOSWE2TWJ5T0RyNWhrZ2U1ZEhvSFpJM092bUMxbnpvT2U5blRteU14NGJsS0Myc0NSSTVUS1NXRHY5QWhDcTJMNk0wcnJ0c2JUN0VsQUNKSkJmaXAzMjVheUt2bmZnT2JWUUZrT1BKcVpPYXFxX25NTXYtc3YtWG93NlBvd9IBlAFBVV95cUxPYW9Ea2JhbHVGc2x4QjVDTldTUEg1UHUtT3ZCSjBxUEIzcUNBYUVwMzY5ZDZIeld5U0tma0FiWjZXSDRFQTFDdUx4UnhtOXFtb0xFX1ZZbmdSRXlRbkF1aWNDM01xZTlNUGNrbGhkMXF4QmV5RHhaU28xVG0xSFR6NTdkaEdjTGJtNFp2aV9vVmZ6blRp?oc=5",
-     "veiculo": "G1"
-    },
-    {
-     "titulo": "Rio pode chegar a 40°C nesta terça-feira após entrar no nível 3 de calor",
-     "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQTHdOSWE2TWJ5T0RyNWhrZ2U1ZEhvSFpJM092bUMxbnpvT2U5blRteU14NGJsS0Myc0NSSTVUS1NXRHY5QWhDcTJMNk0wcnJ0c2JUN0VsQUNKSkJmaXAzMjVheUt2bmZnT2JWUUZrT1BKcVpPYXFxX25NTXYtc3YtWG93NlBvd9IBlAFBVV95cUxPYW9Ea2JhbHVGc2x4QjVDTldTUEg1UHUtT3ZCSjBxUEIzcUNBYUVwMzY5ZDZIeld5U0tma0FiWjZXSDRFQTFDdUx4UnhtOXFtb0xFX1ZZbmdSRXlRbkF1aWNDM01xZTlNUGNrbGhkMXF4QmV5RHhaU28xVG0xSFR6NTdkaEdjTGJtNFp2aV9vVmZ6blRp?oc=5",
-     "veiculo": "G1"
-    },
-    {
-     "titulo": "Rio de Janeiro pode chegar a 40°C nesta terça-feira (15)",
-     "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOdWhiaTM1REphd1RVblk0bmtSZXZoYXJHOWQ2S3JqeUgteFVkMnYxTHdnSDY1bWJpTWU2NmpiX1E0eVRXa3dhWGFqdno1R3l6SUo2Y1NYckF1aUhWVkNmdmY2Z2tKenRCellGQzRiWmtuU3Ftdm9UdzdxOFIzNmx3QlhYbDJJckFtbWI5NXVwV2dubC02anFLN2o5VWNNWGFqX2ZFNEZOb0JWRnc?oc=5",
-     "veiculo": "Folha de S.Paulo"
-    }
-   ],
+   "outras_materias": [],
    "em_alta": [],
    "rj": true,
    "referencias_rj": [
@@ -4999,68 +5000,7 @@
    "faixa": "médio",
    "metodo": "Triagem automática por palavras-chave; não substitui a análise da matriz da seção 8.",
    "primeira_vez_em": "2026-12-15T06:50:11+00:00",
-   "visto_em": "2026-12-15T15:28:26+00:00"
-  },
-  {
-   "id": "e5a05e3821ef",
-   "titulo": "Previsão do tempo hoje para o Rio de Janeiro (RJ): sol e aumento de nuvens de manhã; pancadas de chuva à tarde e à noite",
-   "link": "https://g1.globo.com/rj/rio-de-janeiro/previsao-do-tempo/noticia/2026/12/14/previsao-do-tempo-hoje-para-o-rio-de-janeiro-rj-sol-e-aumento-de-nuvens-de-manha-pancadas-de-chuva-a-tarde-e-a-noite.ghtml",
-   "veiculo": "G1 Rio",
-   "resumo": "Previsão do tempo hoje em Rio de Janeiro g1 A previsão do tempo para esta segunda-feira (14) para o Rio de Janeiro (RJ) é de sol e aumento de nuvens de manhã. Pancadas de chuva à tarde e à noite. As máximas são de 36ºC e as mínimas de 23ºC. Clique aqui para ver a previsão em todo o Brasil. Durante a manhã, sol com algumas nuvens. No período da tarde, sol e chuva. À noite, pancadas de chuva. Previs",
-   "publicado_em": "2026-12-15T05:37:41+00:00",
-   "veiculos": [
-    "G1",
-    "G1 Rio",
-    "Revista Fórum"
-   ],
-   "n_veiculos": 3,
-   "outras_materias": [
-    {
-     "titulo": "Previsão do tempo hoje para o Rio de Janeiro (RJ): sol com muitas nuvens; pancadas de chuva à tarde e à noite",
-     "link": "https://g1.globo.com/rj/rio-de-janeiro/previsao-do-tempo/noticia/2026/12/13/previsao-do-tempo-hoje-para-o-rio-de-janeiro-rj-sol-com-muitas-nuvens-pancadas-de-chuva-a-tarde-e-a-noite.ghtml",
-     "veiculo": "G1 Rio"
-    },
-    {
-     "titulo": "Previsão do tempo hoje para o Rio de Janeiro (RJ): sol com muitas nuvens; pancadas de chuva à tarde e à noite",
-     "link": "https://g1.globo.com/rj/rio-de-janeiro/previsao-do-tempo/noticia/2026/12/12/previsao-do-tempo-hoje-para-o-rio-de-janeiro-rj-sol-com-muitas-nuvens-pancadas-de-chuva-a-tarde-e-a-noite.ghtml",
-     "veiculo": "G1 Rio"
-    },
-    {
-     "titulo": "Previsão do tempo hoje para o Rio de Janeiro (RJ): sol e aumento de nuvens de manhã; pancadas de chuva à tarde e à noite",
-     "link": "https://news.google.com/rss/articles/CBMipAJBVV95cUxQN3VfS1NiZlpmbVdycFlJdHlOaThjYnZLbEtEclJkVXEzWnFXTndMbDFzV3RDQ2lGMmdTTWhKRTVZRUlOM21XMVhDal90NU9oaHVFYVJnYlNrS3IxamxsTTI0VmlzUlhSeGhsOTROT3pvMUk5VUVFYTc3Mk5SWGVBeUdfY09qMlBMYzNkcjdmcWFGMUlsaEhLbF9GU0RRYVkzWEV1ZXlFcE01XzI5YWFIT1lwejI4RkNhX1hLeU1GeVg0ajJpX21VT2dEYUNCd0xGUmdyNkxpVk9LM1hPMGF3a0tBSktwa1VqN1pCcU5jVUdBT2h1T2V6Q0tyblVUbWtIYzlRX3BUZzNvVlBQSU5rQ3VZYVlYQ0txakVtcDR4U1VlX2Zr0gGzAkFVX3lxTFBuN09sWXp6XzhtQmR6VF8zbU0weW5IMnlMYm54bVE1YmtEcHFNM25WOFY2V1lQeWNuOWRlbFVCVWVPcmlqTEVQb3l0elBteFhsV0JheXF5YW1TS05VTnVDSWZCTFVrNlJXVl9ZcTBJYm1IZ25QeFAtNnRIYjVyekJXUVh1eWliaFg3SXpYbTZmSDhiS0Zka3pVSXBjU19wNlZPbG9JX0t5VGZfcmpxNl9tUHU5RWRpRHFEWWQ4dkNGbUMydEJia3ozSnROUU4tN2o2RnVvbGRvVDdNMklLVUlwV2ZXRnRxOW00YzRKMW5vSUVqQUw1QjBlRFNJSTE3TXd1cmIxaXFGZ2l1UldXQmlCcHpEQzN2dkk3R1FkMnNrQ2tvc0Q2UnVFOXN1eDNHOGFLVGs?oc=5",
-     "veiculo": "G1"
-    },
-    {
-     "titulo": "Previsão do tempo para Rio de Janeiro hoje: alta nas temperaturas e pancadas de chuva isoladas",
-     "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBHWHlwU2JZN1RxbFc0dFBlVzIzaUM1MklETWQ4a3ktR0dEY2VZb09sMHpYczAzUXhMMTVNdlZJUTJHYThLT0NNeldiTThyQW5xWlBIOUNjYlFxRU1rQTF1eG1PZW1Mb3M0cFIzdThvRkF5RUNaX2REcg?oc=5",
-     "veiculo": "Revista Fórum"
-    }
-   ],
-   "em_alta": [],
-   "rj": true,
-   "referencias_rj": [
-    "Rio de Janeiro",
-    "RJ"
-   ],
-   "area": "Defesa civil e chuvas",
-   "outras_areas": [],
-   "palavras_da_area": [
-    "chuva"
-   ],
-   "sinais_de_problema": [
-    "aumento"
-   ],
-   "competencia_provavel": {
-    "tipo": "Comum",
-    "fundamento": "CF art. 23, IX e XI e art. 144, § 5º (Corpo de Bombeiros)",
-    "alerta": "Normas gerais de defesa civil são da União (CF art. 22, XXVIII); planos e obras dependem do Executivo."
-   },
-   "alerj_semelhantes": [],
-   "potencial": 6.0,
-   "faixa": "médio",
-   "metodo": "Triagem automática por palavras-chave; não substitui a análise da matriz da seção 8.",
-   "primeira_vez_em": "2026-12-15T06:50:11+00:00",
-   "visto_em": "2026-12-15T12:03:01+00:00"
+   "visto_em": "2026-12-16T04:27:03+00:00"
   },
   {
    "id": "89d45cd75cdb",
@@ -5691,22 +5631,10 @@
    "resumo": "Família vive momento de pânico durante assalto na Avenida Marechal Rondon Uma família foi rendida por criminosos armados durante um assalto na Avenida Marechal Rondon, no bairro do Sampaio, na Zona Norte do Rio, no sábado (12). Imagens de uma câmera de segurança registraram a ação. Os ladrões levaram o carro e pertences das vítimas, que tinham acabado de sair do veículo. Segundo o relato de uma da",
    "publicado_em": "2026-12-15T12:17:19+00:00",
    "veiculos": [
-    "G1",
     "G1 Rio"
    ],
    "n_veiculos": 2,
-   "outras_materias": [
-    {
-     "titulo": "VÍDEO: criminosos armados rendem família e jogam motorista no chão durante assalto no Sampaio, Zona Norte do Rio",
-     "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOUXp2cDlQQ3RQX1pHT3Bkd08zaWdKandGTW10dXdFLTZoN1VEYlBIUC0yN0FXMUs2dmloTDVzU2lyZUpIbk1zSWpiWGNxTFJNc09MNWxkN0FsVllBX3FWaEJMM0F2MWRpVnMzLVJrQjVrTXZ1LWZNVUNrbmhwZGtsZTRsZmJfSUtLbnVMc3VmTE9LZFdoYjFEeTVIZ2dfbUZOc0RCVnZtTHM0ZzhMY0xKSVo3NVFuaTdYWXV3cNIBywFBVV95cUxPeURPemc1M2h0U3VrSEJHaDlCMmFrRUNnTXZucmJmYzljMks0NGNkenphLU1hUVlXbk9MN0gtVExjckMwX2dKbnVJLUptTjVGNlVCVlFQeW5LUzZDRVFpTHBqbVdZTjlVRkd2UmlxUzBSdjFyMTFhYkk1bGVBaEpTcDY3MUd2VWdRYnlKNGU3YzdCc3JNQkdxSk9MTUo3VGdJcTBNbDZteE1TUlN4ODlkeE9ucDRnSWI4eFlvM3FfcFNMYXV1NW9uRENmRQ?oc=5",
-     "veiculo": "G1"
-    },
-    {
-     "titulo": "VÍDEO: criminosos armados rendem família e jogam motorista no chão durante assalto no Sampaio, Zona Norte do Rio",
-     "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOUXp2cDlQQ3RQX1pHT3Bkd08zaWdKandGTW10dXdFLTZoN1VEYlBIUC0yN0FXMUs2dmloTDVzU2lyZUpIbk1zSWpiWGNxTFJNc09MNWxkN0FsVllBX3FWaEJMM0F2MWRpVnMzLVJrQjVrTXZ1LWZNVUNrbmhwZGtsZTRsZmJfSUtLbnVMc3VmTE9LZFdoYjFEeTVIZ2dfbUZOc0RCVnZtTHM0ZzhMY0xKSVo3NVFuaTdYWXV3cNIBywFBVV95cUxPeURPemc1M2h0U3VrSEJHaDlCMmFrRUNnTXZucmJmYzljMks0NGNkenphLU1hUVlXbk9MN0gtVExjckMwX2dKbnVJLUptTjVGNlVCVlFQeW5LUzZDRVFpTHBqbVdZTjlVRkd2UmlxUzBSdjFyMTFhYkk1bGVBaEpTcDY3MUd2VWdRYnlKNGU3YzdCc3JNQkdxSk9MTUo3VGdJcTBNbDZteE1TUlN4ODlkeE9ucDRnSWI4eFlvM3FfcFNMYXV1NW9uRENmRQ?oc=5",
-     "veiculo": "G1"
-    }
-   ],
+   "outras_materias": [],
    "em_alta": [],
    "rj": true,
    "referencias_rj": [
@@ -5734,58 +5662,7 @@
    "faixa": "médio",
    "metodo": "Triagem automática por palavras-chave; não substitui a análise da matriz da seção 8.",
    "primeira_vez_em": "2026-12-15T15:28:26+00:00",
-   "visto_em": "2026-12-15T15:28:26+00:00"
-  },
-  {
-   "id": "001d6c77b184",
-   "titulo": "Ex-servidor da Prefeitura de Magé é preso por espancar e matar motorista de aplicativo",
-   "link": "https://g1.globo.com/rj/rio-de-janeiro/noticia/2026/12/15/homem-e-preso-por-homicidio-cometido-na-baixada-fluminense.ghtml",
-   "veiculo": "G1 Rio",
-   "resumo": "Ex-servidor da Prefeitura de Magé é preso por espancar e matar motorista de aplicativo Um ex-servidor da Prefeitura de Magé, na Baixada Fluminense, foi preso nesta segunda-feira (14), por espancar e matar o motorista de aplicativo Bruno Pencinato Antônio, de 43 anos, no dia 30 de novembro. Segundo a Polícia Civil do RJ, a vítima foi agredida com socos e chutes na cabeça, em Pau Grande, distrito do",
-   "publicado_em": "2026-12-15T11:41:27+00:00",
-   "veiculos": [
-    "G1 Rio",
-    "O Dia"
-   ],
-   "n_veiculos": 2,
-   "outras_materias": [
-    {
-     "titulo": "Suspeito de matar motorista em Magé é preso",
-     "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPclJmOFZPYkFSOXJ5QkhjVkZLWHdEZEw2WEQ5RFZPb0RBVm1FY3ZqNTd6Y1ltd2pIQ0ZYTHlMVmhDSjlMV2g2MG1xbEMzZmZCdzNSNkNtbG96MXNJLTZwNm1tS0lRRHVSVkNyM2E1eUY3UUVveFVFV3BJUTZsVHBvRlBJZzhiY0RTWXNaRFN4a0lmdHlmOHJfMjN1ZWt4THF6MlhaLdIBqgFBVV95cUxNaEZaQ0FJRXJfQWpPNXk3cFQzSjU0OHZreWlxMGRSQXVTUmpMU0dKcnpaaWN1bGpMZ0hrM3YzRFBGYWZvSUc5bDBmei03cXNkMmE5VnBGdVYzVVRlaGt5emVnLUkxUXRWUE9oLXB4LVJzQm5jS1BBX0swN1dObGpvTDJ5MFZESks0R2lYUjdtR0NCU2E4bjJCa29yODdBU3VsVkRxeGFQZmZldw?oc=5",
-     "veiculo": "O Dia"
-    }
-   ],
-   "em_alta": [],
-   "rj": true,
-   "referencias_rj": [
-    "Magé",
-    "Baixada Fluminense",
-    "fluminense",
-    "RJ"
-   ],
-   "area": "Segurança pública",
-   "outras_areas": [
-    "Trânsito",
-    "Tecnologia e dados"
-   ],
-   "palavras_da_area": [
-    "polícia",
-    "Polícia Civil"
-   ],
-   "sinais_de_problema": [
-    "vítima"
-   ],
-   "competencia_provavel": {
-    "tipo": "Estadual (atuação) com limites",
-    "fundamento": "CF art. 144, §§ 5º e 6º (polícias subordinadas ao Governador) e art. 24, XVI",
-    "alerta": "Crimes e penas são da União (CF art. 22, I). Organização das polícias e da Seap é de iniciativa do Governador."
-   },
-   "alerj_semelhantes": [],
-   "potencial": 5.8,
-   "faixa": "médio",
-   "metodo": "Triagem automática por palavras-chave; não substitui a análise da matriz da seção 8.",
-   "primeira_vez_em": "2026-12-15T12:03:01+00:00",
-   "visto_em": "2026-12-15T15:28:26+00:00"
+   "visto_em": "2026-12-16T04:27:03+00:00"
   },
   {
    "id": "d0c6ef3c1eb6",
@@ -5793,24 +5670,12 @@
    "link": "https://g1.globo.com/rj/rio-de-janeiro/noticia/2026/12/15/policia-indicia-motoristas-por-atropelada-no-leblon.ghtml",
    "veiculo": "G1 Rio",
    "resumo": "Polícia indicia motoristas de ônibus e van por morte de estudante de 19 anos atropelada no Leblon A Polícia Civil do RJ indiciou nesta terça-feira (15) os motoristas de um ônibus e de uma van pela morte de uma estudante de Engenharia de Produção da Universidade do Estado do RJ (Uerj), de 19 anos, atropelada enquanto andava de bicicleta elétrica na Avenida Ataulfo de Paiva, no Leblon, na Zona Sul d",
-   "publicado_em": "2026-12-15T11:08:01+00:00",
+   "publicado_em": "2026-12-15T10:38:59+00:00",
    "veiculos": [
-    "G1",
     "G1 Rio"
    ],
    "n_veiculos": 2,
-   "outras_materias": [
-    {
-     "titulo": "Polícia indicia motoristas de ônibus e van por morte de universitária de 19 anos atropelada no Leblon",
-     "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNTmtvbWlhMFl4QmdBd0VmeGlIQ3o4Y2VpQUJ2VXB1RHVmemRJeV9kMms2WUZDbV9oUmJYYTVDVHZmNldOVkxqRDBTNW1BcDBIV3hIWURmY1FpdWVBNmQ3VEhDMDV0a1BMTzN3ZFhHZU83X2REZXlZLVJuclRzc1Y4MFM2bmw4el9IU2psM3htRmV1bmdnWjR5bEdlQWJFOGMtQUx1SXNGRzNYOG1fSXpONVJhdWlIUdIBxAFBVV95cUxQeXN3cWF6MDY0ekdtNUhRM0RtMVRja1laYzBGUmJjVEpqX2d5TEtHY1lFVlYwZVN5VGRsVU1zcTZlVl92eV9vNnRQdFhCQUU2UzBGYVA3WWliZ2U5M0h1NHpaSzkyRXdWd1BmemMzWXZBMlpVSFdGMjZvdndvenNQUExLeERMQ2ZXZFRPWEFhd2pRTzVDTlBNenJtSjNOTWUyeG5HYVo5LUtMWFJJN0Jjc3ppREozX3RGMTZWelVybG9jbkhy?oc=5",
-     "veiculo": "G1"
-    },
-    {
-     "titulo": "Polícia indicia motoristas de ônibus e van por morte de estudante de 19 anos atropelada no Leblon",
-     "link": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxPUzdjOWEySUlWOGpQeVd6TUp3ay1vVEpkb3dtWTlYRGVkejRKcnduNG5IY3FXZV9sUEZDRHZuSlBlVzl1VTZucXp3YU8yUVVlMGFmYTZ5b0Q3VHdlYWVqdGE2TG95WlRwT0FOaTVrM0F4SDBCdEJuUmdKdG9NalZndHhZQ1p0OUIzMWowRnVaY3hXVEVnQ1RmUW9JRzg5NU1JbUpRRlRIcEdaV2FacFEwelZrU3U0MTJLYVV1dXUtbUkwU19vZFJqM3FDbVpoMjhxRjJmMlU4T29EcDhKVHdWTmg5bFpxelJLMzdzaWg5N25vMDQzZlhlZnlSYzBIZ9IBjAJBVV95cUxQeUZOeUlldkVRUndHOXdDc25vNFN0NTVXaHFoajUwbEQ0bDdhWGdDalZOSVA2TlZGSXpobmhtZ1B5dXVuY0V1MkFYd3M4V193THJBZ3BoOUtlQnNWVkZ6ZlAwenZNZXJJVzZsdGRxbGtLRDJTVnpId1pPSjFvZ0R6bVhXc01DZU40ajJQNmpCaVBVOFpjOGIxSkQwZFF2MU1oUGdZNHhKN2hfWUM3cndCNVNKUE9hWEUxSEYtaDRNbWZydlRoa3N1LWdVSXYtYW5XX2xTYXloZlBsdHJnbTg0NjVQU2V1UkhGTHhpUHlaV01jNmp0QUVwOUhpdEI3dGFkZUdMRzh5aEo4VkZx?oc=5",
-     "veiculo": "G1"
-    }
-   ],
+   "outras_materias": [],
    "em_alta": [],
    "rj": true,
    "referencias_rj": [
@@ -5840,7 +5705,7 @@
    "faixa": "médio",
    "metodo": "Triagem automática por palavras-chave; não substitui a análise da matriz da seção 8.",
    "primeira_vez_em": "2026-12-15T12:03:01+00:00",
-   "visto_em": "2026-12-15T15:28:26+00:00"
+   "visto_em": "2026-12-16T04:27:03+00:00"
   },
   {
    "id": "a8e218d5d59c",
@@ -5925,6 +5790,50 @@
    "visto_em": "2026-12-15T15:28:26+00:00"
   },
   {
+   "id": "001d6c77b184",
+   "titulo": "Ex-servidor da Prefeitura de Magé é preso por espancar e matar motorista de aplicativo",
+   "link": "https://g1.globo.com/rj/rio-de-janeiro/noticia/2026/12/15/homem-e-preso-por-homicidio-cometido-na-baixada-fluminense.ghtml",
+   "veiculo": "G1 Rio",
+   "resumo": "Ex-servidor da Prefeitura de Magé é preso por espancar e matar motorista de aplicativo Um ex-servidor da Prefeitura de Magé, na Baixada Fluminense, foi preso nesta segunda-feira (14), por espancar e matar o motorista de aplicativo Bruno Pencinato Antônio, de 43 anos, no dia 30 de novembro. Segundo a Polícia Civil do RJ, a vítima foi agredida com socos e chutes na cabeça, em Pau Grande, distrito do",
+   "publicado_em": "2026-12-15T09:47:38+00:00",
+   "veiculos": [
+    "G1 Rio"
+   ],
+   "n_veiculos": 2,
+   "outras_materias": [],
+   "em_alta": [],
+   "rj": true,
+   "referencias_rj": [
+    "Magé",
+    "Baixada Fluminense",
+    "fluminense",
+    "RJ"
+   ],
+   "area": "Segurança pública",
+   "outras_areas": [
+    "Trânsito",
+    "Tecnologia e dados"
+   ],
+   "palavras_da_area": [
+    "polícia",
+    "Polícia Civil"
+   ],
+   "sinais_de_problema": [
+    "vítima"
+   ],
+   "competencia_provavel": {
+    "tipo": "Estadual (atuação) com limites",
+    "fundamento": "CF art. 144, §§ 5º e 6º (polícias subordinadas ao Governador) e art. 24, XVI",
+    "alerta": "Crimes e penas são da União (CF art. 22, I). Organização das polícias e da Seap é de iniciativa do Governador."
+   },
+   "alerj_semelhantes": [],
+   "potencial": 5.8,
+   "faixa": "médio",
+   "metodo": "Triagem automática por palavras-chave; não substitui a análise da matriz da seção 8.",
+   "primeira_vez_em": "2026-12-15T12:03:01+00:00",
+   "visto_em": "2026-12-16T04:27:03+00:00"
+  },
+  {
    "id": "3e849685cbf4",
    "titulo": "Polícia investiga bando especializado em golpes da maquininha; turista perdeu R$ 44 mil ao comprar bebida de R$ 20",
    "link": "https://g1.globo.com/rj/rio-de-janeiro/noticia/2026/12/14/policia-investiga-golpe-da-maquininha-contra-turista.ghtml",
@@ -5932,22 +5841,10 @@
    "resumo": "Golpe da maquininha de cartão Divulgação A Polícia Civil do RJ identificou e investiga há meses quadrilhas especializadas em aplicar golpes contra turistas estrangeiros nas praias da Zona Sul do Rio. Em um dos casos, um turista chinês comprou uma bebida de R$ 20 em Copacabana e acabou perdendo R$ 44,3 mil após o vendedor passar seu cartão quatro vezes em uma máquina, alegando problemas no pagament",
    "publicado_em": "2026-12-14T14:49:26+00:00",
    "veiculos": [
-    "G1",
     "G1 Rio"
    ],
    "n_veiculos": 2,
-   "outras_materias": [
-    {
-     "titulo": "Polícia investiga bando especializado em golpes da maquininha; turista perdeu R$ 44 mil ao comprar bebida de R$ 20",
-     "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOa2cwZWJ0MkRTTEpoUUxtRVFGdXBtbDBXQTZkelk4akJoSWF5b3ZpcThmbzA1VFRjQlhiTXdZQXhKRXNBZnVqN0tSejR0dkVEZ05pZ3pnclpNOTFHV21weEJaekoyeUx2N3F6OEZ4MGx1WWZBT3RiOWYyS0lQaEpaZnZhLWhwN1dYVUR5U0xZNFpoS0oycmJyel9kTHNjb3V2OWwyT2JpTGlMcm9feERqM19LV0RsbEnSAcYBQVVfeXFMTmRabS1QdjY0X25jYm9mSWFUNXNVS1FBc1hRUmo4cG1ULUtQLTV5ZFI1b2ZOODV2ZFVrbmlLNk1DVFdvWF9zRFZvRzMwWGM3cGctVVVNWGZUS1doSlNZc3d1M2lRWDltekVBX3BPa3pLb2hnLTdBeXNEQ2pDS21CR0FkZFhjODBGV2lyQ3E1Q1RyNzdzcjFjaG43anQ5bWJiNTU1VHBDTnVma2ZhU0t6Ml9SLWJoellhMW5SYnR2WGdEdVNiTjN3?oc=5",
-     "veiculo": "G1"
-    },
-    {
-     "titulo": "Polícia investiga bando especializado em golpes da maquininha; turista perdeu R$ 44 mil ao comprar bebida de R$ 20",
-     "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOa2cwZWJ0MkRTTEpoUUxtRVFGdXBtbDBXQTZkelk4akJoSWF5b3ZpcThmbzA1VFRjQlhiTXdZQXhKRXNBZnVqN0tSejR0dkVEZ05pZ3pnclpNOTFHV21weEJaekoyeUx2N3F6OEZ4MGx1WWZBT3RiOWYyS0lQaEpaZnZhLWhwN1dYVUR5U0xZNFpoS0oycmJyel9kTHNjb3V2OWwyT2JpTGlMcm9feERqM19LV0RsbEnSAcYBQVVfeXFMTmRabS1QdjY0X25jYm9mSWFUNXNVS1FBc1hRUmo4cG1ULUtQLTV5ZFI1b2ZOODV2ZFVrbmlLNk1DVFdvWF9zRFZvRzMwWGM3cGctVVVNWGZUS1doSlNZc3d1M2lRWDltekVBX3BPa3pLb2hnLTdBeXNEQ2pDS21CR0FkZFhjODBGV2lyQ3E1Q1RyNzdzcjFjaG43anQ5bWJiNTU1VHBDTnVma2ZhU0t6Ml9SLWJoellhMW5SYnR2WGdEdVNiTjN3?oc=5",
-     "veiculo": "G1"
-    }
-   ],
+   "outras_materias": [],
    "em_alta": [],
    "rj": true,
    "referencias_rj": [
@@ -5978,7 +5875,7 @@
    "faixa": "médio",
    "metodo": "Triagem automática por palavras-chave; não substitui a análise da matriz da seção 8.",
    "primeira_vez_em": "2026-12-15T06:50:11+00:00",
-   "visto_em": "2026-12-15T15:28:26+00:00"
+   "visto_em": "2026-12-16T04:27:03+00:00"
   },
   {
    "id": "195577b0aa99",
@@ -6020,7 +5917,7 @@
    "faixa": "médio",
    "metodo": "Triagem automática por palavras-chave; não substitui a análise da matriz da seção 8.",
    "primeira_vez_em": "2026-12-14T05:43:06+00:00",
-   "visto_em": "2026-12-15T15:28:26+00:00"
+   "visto_em": "2026-12-16T04:27:03+00:00"
   },
   {
    "id": "f6b7aafe4a09",
@@ -6723,7 +6620,7 @@
    "faixa": "médio",
    "metodo": "Triagem automática por palavras-chave; não substitui a análise da matriz da seção 8.",
    "primeira_vez_em": "2026-12-14T01:07:30+00:00",
-   "visto_em": "2026-12-15T15:28:26+00:00"
+   "visto_em": "2026-12-16T04:27:03+00:00"
   },
   {
    "id": "02c328950276",
@@ -6914,22 +6811,10 @@
    "resumo": "Criminosos invadem clube de tiro e furtam armas na Zona Sul do Rio Criminosos invadiram um clube de tiro na Rua Alice, em Laranjeiras, na Zona Sul do Rio, e furtaram armas de fogo. O crime só foi descoberto na manhã desta segunda-feira (14). Segundo o proprietário do estabelecimento, 30 armas estavam guardadas em um cofre. A Polícia Civil ainda faz um levantamento para determinar quantas foram lev",
    "publicado_em": "2026-12-15T11:07:26+00:00",
    "veiculos": [
-    "G1",
     "G1 Rio"
    ],
    "n_veiculos": 2,
-   "outras_materias": [
-    {
-     "titulo": "Criminosos invadem clube de tiro e furtam armas na Zona Sul do Rio",
-     "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOR0E3T0Ywd0xRcHduaUlmckstUFBZZlRacVppWmpXeG5zem5wM3E3YTA0QWY5R1FKZ2hxeEE1OFVKYlZaWkREckcwbWJiX0R3bEpDNFh1VXBNLU9PM0UxQm40N2tyWmJEeUh1RUdRMmVqaFdRN3Via2JaTmJQMGw5X1B1bURycE5hT3NITnpMTnVqVm5QVmRuYkNVOWNuR2JEX3U2eGE2eEFNUdIBuAFBVV95cUxPTlBnNFVwT2hYUXpPc3BZaWdCTXZRcVp0RlprMkh1dl9sd2Frb2VTTklBR0JtRXdqLUpqSGRsbFMxRU94ZklfRE1ZWjB3Y1pGYVRGU2UwNEpTeHJWeTU0SFF4dGlhcXRxYnhERjdYb1FTVjFMekVXN0VBb1ozTTE1Qy1kT0Z3RFh4SG50Z1ltN1VxQWxoLWRveTc1M1RLQmI1VnZYcHFRUFV4ZGdMMldmd3N4UTg1cy05?oc=5",
-     "veiculo": "G1"
-    },
-    {
-     "titulo": "Criminosos invadem clube de tiro e furtam armas na Zona Sul do Rio",
-     "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOR0E3T0Ywd0xRcHduaUlmckstUFBZZlRacVppWmpXeG5zem5wM3E3YTA0QWY5R1FKZ2hxeEE1OFVKYlZaWkREckcwbWJiX0R3bEpDNFh1VXBNLU9PM0UxQm40N2tyWmJEeUh1RUdRMmVqaFdRN3Via2JaTmJQMGw5X1B1bURycE5hT3NITnpMTnVqVm5QVmRuYkNVOWNuR2JEX3U2eGE2eEFNUdIBuAFBVV95cUxPTlBnNFVwT2hYUXpPc3BZaWdCTXZRcVp0RlprMkh1dl9sd2Frb2VTTklBR0JtRXdqLUpqSGRsbFMxRU94ZklfRE1ZWjB3Y1pGYVRGU2UwNEpTeHJWeTU0SFF4dGlhcXRxYnhERjdYb1FTVjFMekVXN0VBb1ozTTE1Qy1kT0Z3RFh4SG50Z1ltN1VxQWxoLWRveTc1M1RLQmI1VnZYcHFRUFV4ZGdMMldmd3N4UTg1cy05?oc=5",
-     "veiculo": "G1"
-    }
-   ],
+   "outras_materias": [],
    "em_alta": [],
    "rj": true,
    "referencias_rj": [
@@ -6955,7 +6840,7 @@
    "faixa": "médio",
    "metodo": "Triagem automática por palavras-chave; não substitui a análise da matriz da seção 8.",
    "primeira_vez_em": "2026-12-15T12:03:01+00:00",
-   "visto_em": "2026-12-15T15:28:26+00:00"
+   "visto_em": "2026-12-16T04:27:03+00:00"
   },
   {
    "id": "2c6094bbcb9a",
@@ -6965,22 +6850,10 @@
    "resumo": "Polícia faz operação em 3 estados contra tráfico de animais silvestres Agentes da Delegacia de Proteção ao Meio Ambiente (DPMA) da Polícia Civil do Rio realizam, nesta terça-feira (15), uma operação contra uma rede de tráfico e venda ilegal de animais silvestres. Segundo as investigações, o grupo utilizava cerca de 50 grupos em aplicativos de mensagens para anunciar e negociar animais de diferente",
    "publicado_em": "2026-12-15T10:36:14+00:00",
    "veiculos": [
-    "G1",
     "G1 Rio"
    ],
    "n_veiculos": 2,
-   "outras_materias": [
-    {
-     "titulo": "Polícia faz operação em 3 estados contra tráfico de animais silvestres que usava cerca de 50 grupos de mensagens",
-     "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxORkwwVDBlWmdKclJrY09DeEpsZnAzQjhnZUpMY21tVmVqdzB3U21aeUtwMF9ERklySWZlcHpZTnFHYXhxZ1l3YXBRTlUtR2VrVXZya01XR0RoOFhTYzNOaGVrbEJBc2dELURYMk41NzBCUTNYeEdUN1RIZUQ0YmJBSUswNkN2Qmg1TEs1OXlMdnUtMVZ6dE83NkFNbWxRZnlxZEJCdldJMmR6SmhFZHNiMFN2SjFabTI1NHVvbmJn0gHMAUFVX3lxTE5ySExFNVZrY0NxVVJpS1NwVGNYQ2xBNjhBdkZ4SGdySHRkbllsYUlIb243V0prZzVoOHZ2YUtlTWlUc3VzSHFaYjg4TWNKZ3Rsd3UtSWJ1VHB0b3F0amw0WGw1c2pJVTJNLWVteGViS3RNX25fUzlCNGhWS3J0MkNZTUNmQVFkTG9KbWNhUmg4d1Y2b21UakdiZnhxWUtYbURVbUlDNlRUUWVQZUFIYjhTdFJSMHpfbUQwTmh5QUFTTVg3eThpal9XVWx4OA?oc=5",
-     "veiculo": "G1"
-    },
-    {
-     "titulo": "Polícia faz operação em 3 estados contra tráfico de animais silvestres que usava cerca de 50 grupos de mensagens",
-     "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxORkwwVDBlWmdKclJrY09DeEpsZnAzQjhnZUpMY21tVmVqdzB3U21aeUtwMF9ERklySWZlcHpZTnFHYXhxZ1l3YXBRTlUtR2VrVXZya01XR0RoOFhTYzNOaGVrbEJBc2dELURYMk41NzBCUTNYeEdUN1RIZUQ0YmJBSUswNkN2Qmg1TEs1OXlMdnUtMVZ6dE83NkFNbWxRZnlxZEJCdldJMmR6SmhFZHNiMFN2SjFabTI1NHVvbmJn0gHMAUFVX3lxTE5ySExFNVZrY0NxVVJpS1NwVGNYQ2xBNjhBdkZ4SGdySHRkbllsYUlIb243V0prZzVoOHZ2YUtlTWlUc3VzSHFaYjg4TWNKZ3Rsd3UtSWJ1VHB0b3F0amw0WGw1c2pJVTJNLWVteGViS3RNX25fUzlCNGhWS3J0MkNZTUNmQVFkTG9KbWNhUmg4d1Y2b21UakdiZnhxWUtYbURVbUlDNlRUUWVQZUFIYjhTdFJSMHpfbUQwTmh5QUFTTVg3eThpal9XVWx4OA?oc=5",
-     "veiculo": "G1"
-    }
-   ],
+   "outras_materias": [],
    "em_alta": [],
    "rj": true,
    "referencias_rj": [
@@ -7007,7 +6880,7 @@
    "faixa": "médio",
    "metodo": "Triagem automática por palavras-chave; não substitui a análise da matriz da seção 8.",
    "primeira_vez_em": "2026-12-15T12:03:01+00:00",
-   "visto_em": "2026-12-15T15:28:26+00:00"
+   "visto_em": "2026-12-16T04:27:03+00:00"
   },
   {
    "id": "6a4dc4a3e2d9",
@@ -7203,6 +7076,47 @@
    "metodo": "Triagem automática por palavras-chave; não substitui a análise da matriz da seção 8.",
    "primeira_vez_em": "2026-12-07T11:22:45+00:00",
    "visto_em": "2026-12-09T18:36:10+00:00"
+  },
+  {
+   "id": "7a911e07aac1",
+   "titulo": "Homicídios no RJ sobem 21% em novembro, e roubos de veículos e carga caem mais de 50%, diz ISP",
+   "link": "https://g1.globo.com/rj/rio-de-janeiro/noticia/2026/12/15/isp-homicidios-no-rj-sobem-em-novembro-e-roubos-de-veiculos-e-carga-caem.ghtml",
+   "veiculo": "G1 Rio",
+   "resumo": "O número de homicídios dolosos no estado do Rio de Janeiro aumentou 21,4% em novembro de 2026, na comparação com o mesmo mês do ano passado. Foram 250 vítimas, contra 206 em novembro de 2025. No mesmo período, os roubos de veículos e carga caíram mais de 50,9%. Os dados foram divulgados nesta terça-feira (15) pelo Instituto de Segurança Pública (ISP). O aumento dos homicídios também se refletiu no",
+   "publicado_em": "2026-12-15T21:06:33+00:00",
+   "veiculos": [
+    "G1 Rio"
+   ],
+   "n_veiculos": 1,
+   "outras_materias": [],
+   "em_alta": [],
+   "rj": true,
+   "referencias_rj": [
+    "Rio de Janeiro",
+    "estado do Rio",
+    "do Rio",
+    "RJ"
+   ],
+   "area": "Segurança pública",
+   "outras_areas": [],
+   "palavras_da_area": [
+    "segurança pública"
+   ],
+   "sinais_de_problema": [
+    "vítimas",
+    "aumento"
+   ],
+   "competencia_provavel": {
+    "tipo": "Estadual (atuação) com limites",
+    "fundamento": "CF art. 144, §§ 5º e 6º (polícias subordinadas ao Governador) e art. 24, XVI",
+    "alerta": "Crimes e penas são da União (CF art. 22, I). Organização das polícias e da Seap é de iniciativa do Governador."
+   },
+   "alerj_semelhantes": [],
+   "potencial": 5.5,
+   "faixa": "médio",
+   "metodo": "Triagem automática por palavras-chave; não substitui a análise da matriz da seção 8.",
+   "primeira_vez_em": "2026-12-16T04:27:03+00:00",
+   "visto_em": "2026-12-16T04:27:03+00:00"
   },
   {
    "id": "690f67054103",
@@ -8261,7 +8175,7 @@
    "faixa": "médio",
    "metodo": "Triagem automática por palavras-chave; não substitui a análise da matriz da seção 8.",
    "primeira_vez_em": "2026-12-15T06:50:11+00:00",
-   "visto_em": "2026-12-15T15:28:26+00:00"
+   "visto_em": "2026-12-16T04:27:03+00:00"
   },
   {
    "id": "59046a9aec9f",
@@ -8271,17 +8185,10 @@
    "resumo": "Monges são feitos reféns em assalto no Rio O que deveria ser um domingo (13) de descanso e confraternização se transformou em momentos de terror para 20 monges do Mosteiro de São Bento da Gávea, na Zona Sul do Rio. Três homens armados invadiram o imóvel, renderam os religiosos e passaram cerca de 2 horas ameaçando as vítimas enquanto procuravam dinheiro e objetos de valor. Durante o assalto, um do",
    "publicado_em": "2026-12-14T09:09:47+00:00",
    "veiculos": [
-    "G1",
     "G1 Rio"
    ],
    "n_veiculos": 2,
-   "outras_materias": [
-    {
-     "titulo": "Monges rendidos por ladrões em mosteiro na Gávea relatam momentos de terror: 'Colocou um facão próximo ao meu pescoço'",
-     "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQS1FvTFYtVE5PNm9jTnI5ZUxxTnNycFFYb3lOLWhEcU94MEVjYXZGNjB5VzgxOWdoZWFqT2hfM2dHREE3NmNfZlluUmE3c0lwUnNjMGZlYjZZanB6V1IydGwwMHJmbTJkLUFiTnMyWWdkT0VpT29IcUVJb3B5QXRxMVI3andxNHF1RUZnM3NUMl9KLWdkNEswa3pHQy12blhpMGwyQlZJUjJQQVJxYm8tRU04Zzc4MjdjSTdtaFI2MGktR3Q0QzMybEo2QldzNFI5LUhFeUpB0gHkAUFVX3lxTE1TUFRDX3pialgtLVdWTkNiWFljbjlQb2ExNnh4dkJyM2hHNmN6MkJ3TVdOWThfX1RRVml0aXlLdkF4YTdMV29wSU9TNDQ5ZEhvUmxkY2xjR2RTMmN5Q1NDRXNrUnlEN2tEZmhaZUFSTTJVZlhZcWN2a3VmbFd2a3FWWVpUZGVMOFJyMVV3bmpnTXA5ZTFhbzZ5cFd1WjBZZnJlM0JVaVJYQ2VJQ1RheC1vNzh2eGJ1eFBSRk9YMDhKd3JHNFRRTVRJZlR5dkZNem9XajlEN0Nwdk9tU084M2lVOVJHRw?oc=5",
-     "veiculo": "G1"
-    }
-   ],
+   "outras_materias": [],
    "em_alta": [],
    "rj": true,
    "referencias_rj": [
@@ -8309,7 +8216,7 @@
    "faixa": "médio",
    "metodo": "Triagem automática por palavras-chave; não substitui a análise da matriz da seção 8.",
    "primeira_vez_em": "2026-12-14T09:33:38+00:00",
-   "visto_em": "2026-12-15T15:28:26+00:00"
+   "visto_em": "2026-12-16T04:27:03+00:00"
   },
   {
    "id": "adf1a0b5f5df",
@@ -8474,7 +8381,7 @@
    "faixa": "médio",
    "metodo": "Triagem automática por palavras-chave; não substitui a análise da matriz da seção 8.",
    "primeira_vez_em": "2026-12-14T01:07:30+00:00",
-   "visto_em": "2026-12-15T15:28:26+00:00"
+   "visto_em": "2026-12-16T04:27:03+00:00"
   },
   {
    "id": "3dcf6a01f087",
@@ -9462,63 +9369,6 @@
    "visto_em": "2026-12-15T15:28:26+00:00"
   },
   {
-   "id": "7b87a642c720",
-   "titulo": "Jovens de São Gonçalo vencem competição nacional de robótica com laboratório inspirado em colega com deficiência visual",
-   "link": "https://g1.globo.com/rj/rio-de-janeiro/noticia/2026/12/14/jovens-de-sao-goncalo-robotica-competicao.ghtml",
-   "veiculo": "G1 Rio",
-   "resumo": "Jovens de São Gonçalo criam laboratório inclusivo e vão à final nacional de robótica Os estudantes de São Gonçalo que foram para Curitiba, no Paraná, disputar a final da etapa nacional do Torneio Brasil de Robótica venceram a competição, neste domingo (13). O evento foi entre sexta (11) e domingo (13). O grupo garantiu a classificação para a final após conquistar o primeiro lugar geral na etapa re",
-   "publicado_em": "2026-12-14T21:00:00+00:00",
-   "veiculos": [
-    "ErreJota Notícias",
-    "G1",
-    "G1 Rio"
-   ],
-   "n_veiculos": 3,
-   "outras_materias": [
-    {
-     "titulo": "Inspirados por colega com deficiência visual, jovens de São Gonçalo criam laboratório inclusivo e vão à final nacional de robótica",
-     "link": "https://g1.globo.com/rj/rio-de-janeiro/noticia/2026/12/12/jovens-de-sao-goncalo-criam-laboratorio-inclusivo-e-vao-a-final-nacional-de-robotica.ghtml",
-     "veiculo": "G1 Rio"
-    },
-    {
-     "titulo": "Estudantes de São Gonçalo vencem torneio nacional de robótica com projeto de laboratório inclusivo",
-     "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPaURJZ3dmT2NGaWh3S0JSSmw2a2VQUUpWbGwzcHBiVUlhYzNHd19oQ3FWVF9EaS0ySFhmQkMxQnhnYzZmaDhaSnNnWGxlR2EtN1VvNlhEMXcyWWxoOG9LSkxVYTF6bmtocmNELTE5OC11ZGs2dzAxSkV3VDctQVhYclFkU2pIdURTM3BPTWhUS01Pd3E5cUp0MFVUSjdEMzdMbWQ1X1JlZFB2S1ZiajBsbFB1RGFyYXJJRWNPem1hVzdxUWRtOXhnMzUzcw?oc=5",
-     "veiculo": "ErreJota Notícias"
-    },
-    {
-     "titulo": "Jovens de São Gonçalo vencem competição nacional de robótica com laboratório inspirado em colega com deficiência visual",
-     "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxObWhfTGF2T1piQWRZeWhXQnZWY2RtU1hRNmU1anBFUlBEOEM0TnByVThaRXV4S29kanRqSkQ5X3pPVVRSLWwtaDhtMjFmT2dOR2ZBTVlNMm4wWVBVMlpxU0I0ZmtHZHlKZ3QtT1E4NUFYYjRxTWRRZG4zWnVFamhWQ3ptTEZoTk9NTjF1LTN0aHBHZVZWamJTSUNPbnFzYnZYUkZ2SUhOcnXSAbcBQVVfeXFMT0JzLXJhQWhaeHVNYWF3ZERFR2lWUUxIUTRsc0l3LV9xRkg2MEd6MFMtbGdtRkNXbTFGTnFDX2VfckxpSV9Rdk5TemZFbVM5dHFyMzc3d0RvSVZRZ1ZZcVpJS29sUkVGSklmNGtPZVpXRzRwMXpkeUVPZXVtaEhjUzhyM3VuTGJfTVh1a2VONE1ic2pneVhQekJMbDJyaUtCc2p3N1NaMkt5UlJYZzlQTGlkVUJ6MTRn?oc=5",
-     "veiculo": "G1"
-    }
-   ],
-   "em_alta": [],
-   "rj": true,
-   "referencias_rj": [
-    "São Gonçalo",
-    "do Rio"
-   ],
-   "area": "Criança e adolescente",
-   "outras_areas": [
-    "Pessoa com deficiência",
-    "Cultura, esporte e turismo"
-   ],
-   "palavras_da_area": [
-    "adolescente"
-   ],
-   "sinais_de_problema": [],
-   "competencia_provavel": {
-    "tipo": "Concorrente",
-    "fundamento": "CF art. 24, XV (proteção à infância e à juventude) e art. 227",
-    "alerta": "Não pode alterar o ECA (lei federal); cabe suplementar com política estadual."
-   },
-   "alerj_semelhantes": [],
-   "potencial": 5.2,
-   "faixa": "médio",
-   "metodo": "Triagem automática por palavras-chave; não substitui a análise da matriz da seção 8.",
-   "primeira_vez_em": "2026-12-15T06:50:11+00:00",
-   "visto_em": "2026-12-15T15:28:26+00:00"
-  },
-  {
    "id": "76df14f1b608",
    "titulo": "Réveillon de Niterói terá shows de João Gomes, Alceu Valença e Viradouro na Praia de Icaraí",
    "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOX054ajUyaVhvYWw0bHIydEU2ZUhiX2JyWHVfdGtaWWU3bEFUZmtBczlfWXl2MnlwUFpfdW83X1cwemhObFRNTXgwaE9sR2pKcU9GVWhURU5MY1ViVWVSb1VuYXhBd0RhUnRYY3pnVlIxOWFhdFQ4ZEFuMjNuYUJGNkFTZHBUQXZCUHhzeXpWbk5JaF9OM1IxcWNhTzZaYnN2Z0V4b3oxbUt2eURwWHo0ZlVJQjdTeXM1?oc=5",
@@ -9648,7 +9498,44 @@
    "faixa": "médio",
    "metodo": "Triagem automática por palavras-chave; não substitui a análise da matriz da seção 8.",
    "primeira_vez_em": "2026-12-15T06:50:11+00:00",
-   "visto_em": "2026-12-15T15:28:26+00:00"
+   "visto_em": "2026-12-16T04:27:03+00:00"
+  },
+  {
+   "id": "7b87a642c720",
+   "titulo": "Jovens de São Gonçalo vencem competição nacional de robótica com laboratório inspirado em colega com deficiência visual",
+   "link": "https://g1.globo.com/rj/rio-de-janeiro/noticia/2026/12/14/jovens-de-sao-goncalo-robotica-competicao.ghtml",
+   "veiculo": "G1 Rio",
+   "resumo": "Jovens de São Gonçalo criam laboratório inclusivo e vão à final nacional de robótica Os estudantes de São Gonçalo que foram para Curitiba, no Paraná, disputar a final da etapa nacional do Torneio Brasil de Robótica venceram a competição, neste domingo (13). O evento foi entre sexta (11) e domingo (13). O grupo garantiu a classificação para a final após conquistar o primeiro lugar geral na etapa re",
+   "publicado_em": "2026-12-14T11:42:53+00:00",
+   "veiculos": [
+    "G1 Rio"
+   ],
+   "n_veiculos": 3,
+   "outras_materias": [],
+   "em_alta": [],
+   "rj": true,
+   "referencias_rj": [
+    "São Gonçalo"
+   ],
+   "area": "Pessoa com deficiência",
+   "outras_areas": [
+    "Cultura, esporte e turismo"
+   ],
+   "palavras_da_area": [
+    "deficiência"
+   ],
+   "sinais_de_problema": [],
+   "competencia_provavel": {
+    "tipo": "Concorrente",
+    "fundamento": "CF art. 24, XIV (proteção e integração das pessoas com deficiência)",
+    "alerta": "Observar a Lei Brasileira de Inclusão (Lei federal 13.146/2015)."
+   },
+   "alerj_semelhantes": [],
+   "potencial": 5.2,
+   "faixa": "médio",
+   "metodo": "Triagem automática por palavras-chave; não substitui a análise da matriz da seção 8.",
+   "primeira_vez_em": "2026-12-15T06:50:11+00:00",
+   "visto_em": "2026-12-16T04:27:03+00:00"
   },
   {
    "id": "02a5004799b7",
@@ -11077,17 +10964,10 @@
    "resumo": "Réveillon de Copacabana: 400 PMs são capacitados para prevenir desaparecimento de crianças Divulgação Quatrocentos policiais militares participaram, nesta segunda-feira (14), de um curso de capacitação para a prevenção do desaparecimento de crianças e adolescentes no Réveillon de Copacabana. A ação partiu da Fundação para a Infância e Adolescência (FIA-RJ), do Governo do Estado. A formação, realiz",
    "publicado_em": "2026-12-14T20:02:24+00:00",
    "veiculos": [
-    "G1",
     "G1 Rio"
    ],
    "n_veiculos": 2,
-   "outras_materias": [
-    {
-     "titulo": "Réveillon de Copacabana: 400 PMs são capacitados para prevenir desaparecimento de crianças",
-     "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxQU2NudGVfdFFmVFZGNmF4QkpFYzR0WkpROWp3YkhfRUlmM3N4S0wzWF9TYldXWEhZZDBLU0xna210TFcwbzNHbHZ0NldtWllFOFdiZ3NLYnVnVWZ6eXg3bmozY2ZuM0NKdVRoMUVwbGZubXVVaGNyclhGME1fTUxUZ2tNaEF3MEg2dWxfUjZETGtZYlNOTElmdVZkWW0xMUJGNTJ2V3htTFJDcktDQmxZWk1jX1ItemIwOWtQRU1tdVFnZzJ6VFFZMUU0Y3oteGpoNzVaT1B1MWtUZ2ZjS2ZXZGszdG9DRjk30gH3AUFVX3lxTE5VZ1gyTVl5OXI1YnB0eUhFcEdMVkhJSW1KcW1yV1lBa0sxb0MycGpHamJlMWdfX240WFlwMEhZYzR1TU5VOGVtTUVfcjNUZXFiNXAwaFRtTXFTcFdpd0ZsdzdZUUJ4X1dnNDJ3cklrWVllMThlMlRyZXFRaHNWZGd2c2VFbWQ2WXFRZTRfYzJDMWR2bHlvUk5GTU9MQWJDX1NCZWNWc0N6b3cxYVVsbEtiRXpNMlowY0ZvQTNCN2ZtY3k0Qk1jU0hMWnZEVzBaYjVRMF9xcmVSMWI2NFprUHJSNXBSSHZmSHFoWV9tZHZGU2dHeGliYUU?oc=5",
-     "veiculo": "G1"
-    }
-   ],
+   "outras_materias": [],
    "em_alta": [],
    "rj": true,
    "referencias_rj": [
@@ -11114,7 +10994,7 @@
    "faixa": "médio",
    "metodo": "Triagem automática por palavras-chave; não substitui a análise da matriz da seção 8.",
    "primeira_vez_em": "2026-12-15T06:50:11+00:00",
-   "visto_em": "2026-12-15T15:28:26+00:00"
+   "visto_em": "2026-12-16T04:27:03+00:00"
   },
   {
    "id": "0f28f984ee57",
@@ -11124,17 +11004,10 @@
    "resumo": "Investigado por fornecer munições a facções criminosas comprou 17 mil projéteis em menos de 4 meses A Polícia Civil do RJ realizou, na manhã desta segunda-feira (14), uma operação contra um grupo criminoso investigado por fornecer munições a facções criminosas. Um dos investigados comprou quase 17 mil munições de fuzil em menos de 4 meses. Segundo as investigações, a quantidade adquirida é quase 3",
    "publicado_em": "2026-12-14T13:57:15+00:00",
    "veiculos": [
-    "G1",
     "G1 Rio"
    ],
    "n_veiculos": 2,
-   "outras_materias": [
-    {
-     "titulo": "Polícia mira grupo que abastecia facções no RJ; investigado comprou quase 17 mil munições de fuzil em menos de 4 meses",
-     "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNNTQ3TURLNkN3YkR2VjZuTG1hZm02amEyTUNNQTEyaWZBYlAtOE15ZHNjMWliSzBGS1drdDRnLXlNcGUzVkh1a2xDaVBvb2dVX3pRN0JsdlUxdzBwNVhJaDFTRW5ZV1VScG11RGFMWGdqaEtFQjQtYnhTTUhfMmN4bmEtYmViNFphdFlWOFZVZlBFQdIBoAFBVV95cUxQdmUyZTNTVzZhb29oVVZ6Tkt2V21VNUdoS3BYaEIzNWJiM0g0VUNnNXgzSkVwS2JEaVBCR0lqVE9aWkNWNk8yODloMUxXaXdLSWZiV1ZHNE1XOUVfMkxfZG5QeEZobUVUbHgzc3M2VlAyMkhYc3V5TzNxR0kweHpCVnJPeXFBX3dSWVNpdlJrVjc5T3N0dDdReDRwbm5waVJP?oc=5",
-     "veiculo": "G1"
-    }
-   ],
+   "outras_materias": [],
    "em_alta": [],
    "rj": true,
    "referencias_rj": [
@@ -11157,7 +11030,7 @@
    "faixa": "médio",
    "metodo": "Triagem automática por palavras-chave; não substitui a análise da matriz da seção 8.",
    "primeira_vez_em": "2026-12-15T06:50:11+00:00",
-   "visto_em": "2026-12-15T15:28:26+00:00"
+   "visto_em": "2026-12-16T04:27:03+00:00"
   },
   {
    "id": "bd35b3f03623",
@@ -11197,7 +11070,7 @@
    "faixa": "médio",
    "metodo": "Triagem automática por palavras-chave; não substitui a análise da matriz da seção 8.",
    "primeira_vez_em": "2026-12-14T01:07:30+00:00",
-   "visto_em": "2026-12-15T15:28:26+00:00"
+   "visto_em": "2026-12-16T04:27:03+00:00"
   },
   {
    "id": "95a38bdd89fc",
@@ -11790,6 +11663,46 @@
    "visto_em": "2026-12-09T18:36:10+00:00"
   },
   {
+   "id": "0b7bce7ee8c7",
+   "titulo": "De macaco com corrente dourada no pescoço a cobras: polícia desmantela tráfico de animais vendidos na internet",
+   "link": "https://g1.globo.com/rj/rio-de-janeiro/noticia/2026/12/15/policia-desmantela-trafico-de-animais-vendidos-na-internet.ghtml",
+   "veiculo": "G1 Rio",
+   "resumo": "De macaco com corrente dourada no pescoço a cobras: polícia desmantela tráfico de animais vendidos na internet Um macaco com uma corrente dourada no pescoço, uma jiboia anunciada por R$ 850 com entrega por motoboy e até ofertas de filhotes de araras e papagaios. Esses são alguns dos exemplos de como funcionava uma rede de tráfico de animais silvestres investigada pela Polícia Civil do RJ. O esquem",
+   "publicado_em": "2026-12-15T15:47:49+00:00",
+   "veiculos": [
+    "G1 Rio"
+   ],
+   "n_veiculos": 1,
+   "outras_materias": [],
+   "em_alta": [],
+   "rj": true,
+   "referencias_rj": [
+    "RJ"
+   ],
+   "area": "Segurança pública",
+   "outras_areas": [
+    "Meio ambiente e animais",
+    "Tecnologia e dados"
+   ],
+   "palavras_da_area": [
+    "polícia",
+    "Polícia Civil",
+    "tráfico"
+   ],
+   "sinais_de_problema": [],
+   "competencia_provavel": {
+    "tipo": "Estadual (atuação) com limites",
+    "fundamento": "CF art. 144, §§ 5º e 6º (polícias subordinadas ao Governador) e art. 24, XVI",
+    "alerta": "Crimes e penas são da União (CF art. 22, I). Organização das polícias e da Seap é de iniciativa do Governador."
+   },
+   "alerj_semelhantes": [],
+   "potencial": 5.0,
+   "faixa": "médio",
+   "metodo": "Triagem automática por palavras-chave; não substitui a análise da matriz da seção 8.",
+   "primeira_vez_em": "2026-12-16T04:27:03+00:00",
+   "visto_em": "2026-12-16T04:27:03+00:00"
+  },
+  {
    "id": "8bc38669dee0",
    "titulo": "Rio entra no nível 3 de calor, com previsão de temperaturas de até 40°C",
    "link": "https://g1.globo.com/rj/rio-de-janeiro/noticia/2026/12/14/rio-nivel-calor.ghtml",
@@ -11797,17 +11710,10 @@
    "resumo": "Rio entra no nível 3 de calor e pode ter temperaturas de até 40°C A cidade do Rio de Janeiro entrou no nível 3 do Protocolo de Calor (NC3) às 12h35 desta segunda-feira (14), segundo o Centro de Operações e Resiliência da Prefeitura do Rio (COR). O nível é caracterizado pelo registro de índices de calor entre 36°C e 40°C, com previsão de permanência ou aumento por pelo menos três dias consecutivos.",
    "publicado_em": "2026-12-14T15:41:17+00:00",
    "veiculos": [
-    "G1",
     "G1 Rio"
    ],
    "n_veiculos": 4,
-   "outras_materias": [
-    {
-     "titulo": "Rio entra no nível 3 de calor, com previsão de temperaturas de até 40°C",
-     "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQaWhDYk44TVNkekRnQkxXVHQzZGpkTFBEdWd5UmUtaW5GeVk2cFBSd1hhck1EblJRZFFLcHJRa21vRExTV0E5TTlnUHA0eUdMQUNvSFI2RmZ0bGhudHdRQXliU05JVXJrSWdsdy1CRHlYb1dWR0NHU0pDZTlOUEs4OGhENXJPUdIBlAFBVV95cUxQT0xLSjc5R1ViTWMyaDNQSk9WanFmRHZzRjVZdkdlcmd3Ui01TVZwWHcySjhDUjBFQWZtNURhZ1I0VS1URTlBMWd3c1V4aDB4d2EwWkkxSzEwbS1MVFI0NmhjdEkyUzQ5Z2lmR1Z4TnI3MFBFNHNBaENSYU50TmwxVlc5N1BWZ2FJZjNBdmtWOVpsNGN0?oc=5",
-     "veiculo": "G1"
-    }
-   ],
+   "outras_materias": [],
    "em_alta": [],
    "rj": true,
    "referencias_rj": [
@@ -11827,7 +11733,7 @@
    "faixa": "médio",
    "metodo": "Triagem automática por palavras-chave; não substitui a análise da matriz da seção 8.",
    "primeira_vez_em": "2026-12-15T06:50:11+00:00",
-   "visto_em": "2026-12-15T15:28:26+00:00"
+   "visto_em": "2026-12-16T04:27:03+00:00"
   },
   {
    "id": "9d2773e89a63",
@@ -11864,7 +11770,7 @@
    "faixa": "médio",
    "metodo": "Triagem automática por palavras-chave; não substitui a análise da matriz da seção 8.",
    "primeira_vez_em": "2026-12-15T06:50:11+00:00",
-   "visto_em": "2026-12-15T15:28:26+00:00"
+   "visto_em": "2026-12-16T04:27:03+00:00"
   },
   {
    "id": "ca7b92bb64d5",
