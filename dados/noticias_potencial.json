@@ -1,5 +1,5 @@
 {
- "atualizado_em": "2026-12-18T15:51:15+00:00",
+ "atualizado_em": "2026-12-18T19:48:24+00:00",
  "janela_dias": 7,
  "fontes": [
   {
@@ -10,12 +10,12 @@
   {
    "nome": "Google Notícias · Estado do Rio",
    "url": "https://news.google.com/rss/search?q=%28%22estado%20do%20Rio%22%20OR%20%22governo%20do%20Rio%22%20OR%20Alerj%20OR%20%22Baixada%20Fluminense%22%20OR%20Niter%C3%B3i%20OR%20%22S%C3%A3o%20Gon%C3%A7alo%22%20OR%20%22Duque%20de%20Caxias%22%20OR%20%22Nova%20Igua%C3%A7u%22%29%20when%3A2d&hl=pt-BR&gl=BR&ceid=BR:pt-419",
-   "itens_lidos": 0
+   "itens_lidos": 100
   },
   {
    "nome": "Google Notícias · problemas no RJ",
    "url": "https://news.google.com/rss/search?q=%22Rio%20de%20Janeiro%22%20%28den%C3%BAncia%20OR%20golpe%20OR%20v%C3%ADtimas%20OR%20%22falta%20de%22%20OR%20abuso%20OR%20irregular%20OR%20fiscaliza%C3%A7%C3%A3o%20OR%20protesto%29%20when%3A2d&hl=pt-BR&gl=BR&ceid=BR:pt-419",
-   "itens_lidos": 91
+   "itens_lidos": 78
   },
   {
    "nome": "Google Notícias · Alerj e leis",
@@ -59,7 +59,7 @@
   }
  ],
  "aviso": "Triagem automática. Competência e semelhança na ALERJ são indicações preliminares; confirme antes de protocolar.",
- "total": 300,
+ "total": 307,
  "noticias": [
   {
    "id": "a91928ed9d1e",
@@ -163,7 +163,62 @@
    "faixa": "alto",
    "metodo": "Triagem automática por palavras-chave; não substitui a análise da matriz da seção 8.",
    "primeira_vez_em": "2026-12-16T22:39:19+00:00",
-   "visto_em": "2026-12-18T15:51:15+00:00"
+   "visto_em": "2026-12-18T19:48:24+00:00"
+  },
+  {
+   "id": "f325e9985a86",
+   "titulo": "Alerj aprova reajuste de 64,6% no salário do governador do RJ, que passará para R$ 36 mil",
+   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQTGNjaDNCWXdGeTRqQTFpMm84bzI1T2o1Q3lGWV81RnJnblF4bXJYU1pTNWFyeHRoRTY3R3VkWVY4c0thMUlwd0RMcE5ZejQxX1RHczNVektPWkpRUElDU2JBZXlJU0hhMjRDS09MOXc4SWNYV1JTeWtCckVRc1hlYzdKREV5bWl2NTEtSkNQRElnclZaanBoSGF6Mjk1bkI4QU93cmFWOU1DNFZwQWdTZUkyWEcwb2fSAcYBQVVfeXFMT2ZacUdDLWFhOWtGSlhSMWRhaDFqc1FGckowRHdHeUpZR29UZHllemlsdzV0ekxmblZvcFlCSFNjSFA3azZBTmsyMWNROVUwTVdDSktiR29XNW9uMFNhcmVkc0xkcExXYl9Ea1h4eFVDamJxTXNQcXUzTlJxQUhfanlkblB0enNkdDFEa0xlb2k5X2h3SGZfNDBzeTh3c0VIdXRuMDkxVGJXaXlBRmxTQWlqcFhNaXFJYnh2WE5EQlk1SG1WZGtn?oc=5",
+   "veiculo": "G1",
+   "resumo": "",
+   "publicado_em": "2026-12-16T22:30:55+00:00",
+   "veiculos": [
+    "G1",
+    "Sepe-RJ"
+   ],
+   "n_veiculos": 8,
+   "outras_materias": [
+    {
+     "titulo": "Vergonha: um dia após negar reajuste ao funcionalismo, ALERJ aprova até 84,6% para governador, vice e secretários",
+     "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOU1lqdHg5cUdLY0p1dW1OSTM3ZUR6SHhXTVk5cklwR19kaV9QU2xZN1pQRFh5WE0tRGRiWGNDWmhkM2lnYnJuRkdqWk9MSXpMRkxCa1c3eDVJVENvNFRJSEtIN0VTV3Z2WWhEWUF0S1ZLLXVqWkNYcEZrUzBRYks0ZmVDOGZKNWowa0dReGw5aTNfcDBpWGVfM2hmWTBKdTFQMmhQTjg1VS1BbnY4Q3BPNVFQWk1GN0h0bC1KSi1yeWFYNm4tQVJ1QmhNUQ?oc=5",
+     "veiculo": "Sepe-RJ"
+    },
+    {
+     "titulo": "Vergonha: um dia após negar reajuste ao funcionalismo, ALERJ aprova até 84,6% para governador, vice e secretários",
+     "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOU1lqdHg5cUdLY0p1dW1OSTM3ZUR6SHhXTVk5cklwR19kaV9QU2xZN1pQRFh5WE0tRGRiWGNDWmhkM2lnYnJuRkdqWk9MSXpMRkxCa1c3eDVJVENvNFRJSEtIN0VTV3Z2WWhEWUF0S1ZLLXVqWkNYcEZrUzBRYks0ZmVDOGZKNWowa0dReGw5aTNfcDBpWGVfM2hmWTBKdTFQMmhQTjg1VS1BbnY4Q3BPNVFQWk1GN0h0bC1KSi1yeWFYNm4tQVJ1QmhNUQ?oc=5",
+     "veiculo": "Sepe-RJ"
+    },
+    {
+     "titulo": "Alerj aprova aumento de governador, vice e secretários",
+     "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPQWx1c2RUQUVGRjhjbUhBeTkxOHFNQ0dKZTdyallnOFp6MFo0bzlkd3ltUGFPU0g3ZWNYU3hvMzhDSmdBd1VDTjFfWDdhc09tajRzeEFFbmxmQTA0Y1BYMmFSTFpYbkxEdG5uNU5OOGtKLUU0c1JzOXBpZXFuV19NbnMyR0pHVEpZZV80OGpLTzhNZjZHQnpwWlVzbGxUVS02MEUzMzRha01GMlZvV29oWEJuYk9JQ2kw0gHHAUFVX3lxTE9UdElrU1kxYk5EOC1rMXNlclpTYzlyTXcySE8wMjk3WEQyclQ2NW03LS1raGJQbkwzOUJyckdYOGFpODhiS2VmZ2p6R2VDMElWTlgxbmVBdkQwd0JkUTM4MkF2VzI0TmVjWDlEd0RBM2RMSW5mVURUZzJydXZ3R2RReEtVZ2lPbnlOOTJZVGRmdXhlRVFmZXBOTkdDd0o5eEhfN3B6dHF5a0U4ZVNTQ0FnWE51dE5HSkxmdnBkTFNoRXpibzV1NWs?oc=5",
+     "veiculo": "G1"
+    }
+   ],
+   "em_alta": [],
+   "rj": true,
+   "referencias_rj": [
+    "Alerj",
+    "RJ"
+   ],
+   "area": "Emprego e renda",
+   "outras_areas": [],
+   "palavras_da_area": [
+    "salário"
+   ],
+   "sinais_de_problema": [
+    "aumento"
+   ],
+   "competencia_provavel": {
+    "tipo": "Misto",
+    "fundamento": "Direito do trabalho é da União (CF art. 22, I); o piso regional estadual é autorizado pela LC federal 103/2000",
+    "alerta": "Relação de emprego não pode ser regulada por lei estadual; cabem fomento, qualificação e crédito."
+   },
+   "alerj_semelhantes": [],
+   "potencial": 8.7,
+   "faixa": "alto",
+   "metodo": "Triagem automática por palavras-chave; não substitui a análise da matriz da seção 8.",
+   "primeira_vez_em": "2026-12-16T22:39:19+00:00",
+   "visto_em": "2026-12-18T19:48:24+00:00"
   },
   {
    "id": "620048d91436",
@@ -171,9 +226,8 @@
    "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOcVpSenhzWFhiZDZiUXhlRWRpcTdRdjZIdzlBeXNUR0ZjdFVsM2xWMDVXclFTcUZpcjhMX1RJUGFId3J4dnlEbDU4S0FqNmg4SW1VeEJ1TDVRZTB1UU91SEluRExNREFPSkxGUGJfT0pDMzJnM1c3UFpTUmUyMTk3Mk9TQmlITFRUUDI4WnFtNmJodUNuTS1fcWlyQ0pHWW13RzJLalBsUHZzX19YM0VPMnZWMHp2cDRCSnhsZWtEU1F1OWx20gHTAUFVX3lxTE45dmNSSF9TVHF1MFd4ZmFpSDRZbzdRakpQakVaMGIyY0RKUFl3bWNERzhhaDB5MDZpa0tSY3dMOThCMUV2QzR4NTU0d2tTZnJHX1Mwb2w2aVRNQzdTLVJhTGNDS1VXWmJTa2Q5SjZvSnN6bnRMTkJFTWNJQmk3U3M4QTI4VjRmTVVBa3YxVFBoQlVtbk5xYW03cFpwcWgxTGMwY2Q2ZGNyYTRxTjlLblRXWWg3V3NQVndGVDBUampYb3Q0b3otMGw0SWEyaVpxLTdIaDg?oc=5",
    "veiculo": "G1",
    "resumo": "",
-   "publicado_em": "2026-12-17T18:54:58+00:00",
+   "publicado_em": "2026-12-16T22:25:00+00:00",
    "veiculos": [
-    "A Seguir Niterói",
     "CNN Brasil",
     "Folha de S.Paulo",
     "G1",
@@ -235,68 +289,7 @@
    "faixa": "alto",
    "metodo": "Triagem automática por palavras-chave; não substitui a análise da matriz da seção 8.",
    "primeira_vez_em": "2026-12-16T04:27:03+00:00",
-   "visto_em": "2026-12-18T15:51:15+00:00"
-  },
-  {
-   "id": "f325e9985a86",
-   "titulo": "Alerj aprova reajuste de 64,6% no salário do governador do RJ, que passará para R$ 36 mil",
-   "link": "https://g1.globo.com/rj/rio-de-janeiro/noticia/2026/12/16/alerj-aprova-reajuste-no-salario-do-governador-do-rj.ghtml",
-   "veiculo": "G1 Rio",
-   "resumo": "Alerj aprova reajuste de 64,6% no salário do governador do RJ, que passará para R$ 36 mil A Assembleia Legislativa do Rio de Janeiro (Alerj) aprovou, nesta quarta-feira (16), o projeto de lei que reajusta em 64,6% o salário do governador do estado, elevando a remuneração dos atuais R$ 21.868,14 para R$ 36 mil. A proposta também prevê aumentos para o vice-governador e secretários estaduais, com per",
-   "publicado_em": "2026-12-16T21:06:55+00:00",
-   "veiculos": [
-    "CartaCapital",
-    "G1",
-    "G1 Rio",
-    "O GLOBO"
-   ],
-   "n_veiculos": 8,
-   "outras_materias": [
-    {
-     "titulo": "Alerj aprova aumento de 64% no salário do alto escalão do Executivo; governador passará a receber R$ 36 mil, mas Ruas diz que 'abrirá mão' do valor",
-     "link": "https://news.google.com/rss/articles/CBMiqgJBVV95cUxOMzlTWVNhVXliRDgyQjZiVzRkcFFBRVFkcXdtdVVLeFdYLWdaV1VlbmF4Q2dwaXZfal80clBLUDVRQU1TVldleU5LT1hDZmpWTXlhNjhnWTJEcndUWGlhaTRuUm9zLXc1d0ZVNjEzWGlSZnpJUW41VFYtSkdhbXFad2J3cHZfYmdBYjNBbmlfd3M0b2h4amcxOUxZa2dhZmVEUWVZdnpoTDZxLU9Jdkd2Qm9zRlU3M3NKekcyYy10LUFmYlBsQWpVWFpSaldXblJyZXNEVzhhNXE5TmRjeklxTlNpVTdJMHVXc2lLNkRSazNCbzZZOG1MRHdUZUl3YVRPNUtrWDVXaDlMMkUwUnRhbVc4aWw4WUh0bWl2cUR4Z21sejhqVzhPdGR30gG4AkFVX3lxTE5qUVlDMngtV0hEWUFrS1pLZ3NPcmUwVHc4NzF0XzV1cTg1bi1jQjJ1c3ExbXlUSi1VM21mZGVXZTNKSGJtdnlDcGtfT25vNUgyYWw3al9vV044bzlEUU1jNUVyOXBIdUlrZUYyRGNqQWk1UTZFS2RVOU45SGdlTzBYTWNIWktia29nR2QzcnpyczNIMTROVXVDUmhEX05VM3lpWVR4d1RQb1dMZlkxcnY5M2lZWE5TRWlGcjcwSjZZQW9ad1gtMXRjODVfOERiYmtweVFEMEpFeWZlQU9seU5pOXBDcDRkdkhhMFVWMjM1MUVJa3BXZ3NsQl80NWctUjR6TDFMc0F4cXpPWV8zdFUxUnR0Yy1mVEFUeTVmYk4tR2MzXzk4bDZqWXF4eDJtendZazJnSE9aaw?oc=5",
-     "veiculo": "O GLOBO"
-    },
-    {
-     "titulo": "Alerj aprova reajuste de 64,6% no salário do governador do RJ, que passará para R$ 36 mil",
-     "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQTGNjaDNCWXdGeTRqQTFpMm84bzI1T2o1Q3lGWV81RnJnblF4bXJYU1pTNWFyeHRoRTY3R3VkWVY4c0thMUlwd0RMcE5ZejQxX1RHczNVektPWkpRUElDU2JBZXlJU0hhMjRDS09MOXc4SWNYV1JTeWtCckVRc1hlYzdKREV5bWl2NTEtSkNQRElnclZaanBoSGF6Mjk1bkI4QU93cmFWOU1DNFZwQWdTZUkyWEcwb2fSAcYBQVVfeXFMT2ZacUdDLWFhOWtGSlhSMWRhaDFqc1FGckowRHdHeUpZR29UZHllemlsdzV0ekxmblZvcFlCSFNjSFA3azZBTmsyMWNROVUwTVdDSktiR29XNW9uMFNhcmVkc0xkcExXYl9Ea1h4eFVDamJxTXNQcXUzTlJxQUhfanlkblB0enNkdDFEa0xlb2k5X2h3SGZfNDBzeTh3c0VIdXRuMDkxVGJXaXlBRmxTQWlqcFhNaXFJYnh2WE5EQlk1SG1WZGtn?oc=5",
-     "veiculo": "G1"
-    },
-    {
-     "titulo": "Alerj aprova aumento de 64,6% no salário do governador do Rio, que vai a R$ 36 mil",
-     "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOMGhuRnNGSHcwU3lDam1wcV90Ti1GR2VTZnBXRXhVbDVLS055aG5HMDBJN2JzU3NTVktaNWJiVVdhUU9ZQVBSNHdhVU5NTHhFckR1WGdJUXNHSjF1Zm9kZTU3R3ExaTZyVlR1dWNzeHR5czdpTVpRSDkxSzJwdng0ajdFRFY4ZkNmQVl0d3NCZ18ydEFYdWxocVlzZ3pqRHBFM1NoNHpFeEJqSkw2SkRBblRXME4zeXV2S1ZmZk12MA?oc=5",
-     "veiculo": "CartaCapital"
-    }
-   ],
-   "em_alta": [],
-   "rj": true,
-   "referencias_rj": [
-    "Rio de Janeiro",
-    "Alerj",
-    "do Rio",
-    "RJ"
-   ],
-   "area": "Emprego e renda",
-   "outras_areas": [],
-   "palavras_da_area": [
-    "salário"
-   ],
-   "sinais_de_problema": [
-    "lei",
-    "projeto de lei",
-    "aumento"
-   ],
-   "competencia_provavel": {
-    "tipo": "Misto",
-    "fundamento": "Direito do trabalho é da União (CF art. 22, I); o piso regional estadual é autorizado pela LC federal 103/2000",
-    "alerta": "Relação de emprego não pode ser regulada por lei estadual; cabem fomento, qualificação e crédito."
-   },
-   "alerj_semelhantes": [],
-   "potencial": 8.7,
-   "faixa": "alto",
-   "metodo": "Triagem automática por palavras-chave; não substitui a análise da matriz da seção 8.",
-   "primeira_vez_em": "2026-12-16T22:39:19+00:00",
-   "visto_em": "2026-12-18T15:51:15+00:00"
+   "visto_em": "2026-12-18T19:48:24+00:00"
   },
   {
    "id": "5471577bd437",
@@ -646,17 +639,17 @@
    "link": "https://g1.globo.com/rj/rio-de-janeiro/noticia/2026/12/17/mp-denuncia-11-pela-morte-de-policial-civil-durante-megaoperacao.ghtml",
    "veiculo": "G1 Rio",
    "resumo": "Cenas de guerra: megaoperação contra facção é a mais letal da história do RJ O Ministério Público do Rio de Janeiro (MPRJ) denunciou o traficante Doca e mais 10 pessoas pela morte do policial civil Marcus Vinicius Cardoso de Carvalho, conhecido como Máscara, durante a megaoperação – realizada nos complexos da Penha e do Alemão, na Zona Norte do Rio, em outubro de 2025. A Justiça aceitou a denúncia",
-   "publicado_em": "2026-12-18T11:02:19+00:00",
+   "publicado_em": "2026-12-17T19:32:26+00:00",
    "veiculos": [
-    "G1 Rio",
-    "O GLOBO"
+    "G1",
+    "G1 Rio"
    ],
    "n_veiculos": 2,
    "outras_materias": [
     {
-     "titulo": "MPRJ denuncia Doca, Gardenal e mais nove pela morte de policial civil na megaoperação; Justiça decreta prisões",
-     "link": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxPam90ZmdFeEswWFEyTC10NlVpMmFReTNtbEZaaHhTQ0hLM3A1UkRsRDYxbDlJRWpHcndqVkpQX2o5Rnk2ci05OTdnaElyaEwyR0paYV9fZGd0VVR1SkFtWXRXcDVvUzRUWk41cVhJUGFlRXB2ZWpyQzhoNkVJQkxtekk5MExRVVJkdmo1anV2TGRWS2VCbWVlWi1NOXRnSDNZQm54VXlIYjBJakFKRmRqUVdrV1UyQWVlTHp0UmIyRVJaVVM3dVlQeDk4N1FFOEFid2ZiU2lRXzNaREVFRXlDQVJZbkpQNXZBdGt2U3pMMUx4WVJm0gGDAkFVX3lxTFAzR2YwWFZJUTFITHlURDNhWlNFSmJZekJEaFREUzlZM2p3c0dOMXNJQ2kwOWVtRzF6SWpzNHR4QU1UcEZZaHZkQWQxXzFrUU1yY1ozbHAzY3hZOXVtd1JtajFTWDU5VXFxckU3WUVOZzNGR2pDeVpOX2c1ODZIdTZzYVl1NmFRN29kT0phem1nSm1QUFpMc3l2SmhELXk5WUJMbWdjYmsyQVVrSDFnSU5XMkFhY3dmRWtEUjd1NXB6U1pkUGVRME0yVkVDc0pqSXRxWWRKMXQ5R1NPb2RNUHg0SUJzZjBDZ0hyUEdPa2pYUmRtMlMza1VQclZoQnZ0Rk5HeDQ?oc=5",
-     "veiculo": "O GLOBO"
+     "titulo": "MP denuncia Doca, Gardenal, Pedro Bala e mais 8 pela morte de policial civil durante megaoperação no Rio; Justiça decreta prisões",
+     "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPbUctVk9fVXpXYmNxUFoxNTJURDlwZ0tHSEJUblBrSUNsdFpleXhhVnMwRWlCamhsSmpjVFFobElyQWZyU2ZZclA0LVhBcExpeGhzVUh3a3F5a04zdTZ0U2pQR1ZnU2NLMkJXTFdYNG1YNHhZd2hNZFhCVUtEV3luTkpiMHRkbXozUXg0ZzZOSTZ0dk9KZXZiaER5SVpudk1uMGtycWVaZ0FjUHBLWGNjbmhWRXJiNVRfOVhURXNzTnJYUEV4XzVN0gHWAUFVX3lxTFBFTWhQdlVtelRXUDRqOGl4bDFDSVNJMjNVTzNUX2Z1Y19GbFpxV1dtR2d3WmRaS3dLODVYV2JEcm9jSURpdUxmX2I5YXB6SmpadlJvcWpEb2dRTUhlTXhIZ3ZITVFIS3o0a3ExNzRUOHJnMEwxbWpuLUt4al9kMFh1dWxaZ2VNbDcxMGxkZzFmOTlPUTQ5a3BNYWpRVV92Z3FxRFFyVlNOT3ExZWRKS1R5QzBOSVZNel9QeVNYNHNaMGlsamlpZ1A3cUl1TGx3aGJZeFR1VlE?oc=5",
+     "veiculo": "G1"
     }
    ],
    "em_alta": [],
@@ -693,7 +686,7 @@
    "faixa": "alto",
    "metodo": "Triagem automática por palavras-chave; não substitui a análise da matriz da seção 8.",
    "primeira_vez_em": "2026-12-17T19:46:32+00:00",
-   "visto_em": "2026-12-18T15:51:15+00:00"
+   "visto_em": "2026-12-18T19:48:24+00:00"
   },
   {
    "id": "51a294d333ce",
@@ -833,19 +826,12 @@
    "link": "https://g1.globo.com/rj/rio-de-janeiro/noticia/2026/12/17/alunos-da-uerj-denunciam-racismo-em-grupo-de-whatsapp-de-estudantes-de-direito.ghtml",
    "veiculo": "G1 Rio",
    "resumo": "Alunos da Uerj denunciam caso de racimos num grupo de Whatsapp Alunos da Universidade do Estado do Rio de Janeiro (Uerj) denunciaram um caso de racismo em um grupo de WhatsApp criado para acolher calouros da Faculdade de Direito. Um estudante negro foi alvo de comentários racistas que associavam a cor de sua pele à criminalidade. Entre as mensagens enviadas por alguns integrantes do grupo estavam ",
-   "publicado_em": "2026-12-17T16:51:02+00:00",
+   "publicado_em": "2026-12-17T11:18:56+00:00",
    "veiculos": [
-    "G1 Rio",
-    "Jornal Correio do Brasil"
+    "G1 Rio"
    ],
    "n_veiculos": 2,
-   "outras_materias": [
-    {
-     "titulo": "Alunos da Uerj são acusados de racismo em grupo de mensagens",
-     "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQMVdyQmNkaDZwTmxoemhVN2FqZDB2b1hITVBYMnBZZi1remdSMHcyYnFxdXNaSnJ1cFpZcjRNamdCampIU21xMEtsb0JBczdac3NycWk5QnBoamZpdGNQZU8teHZFUDFmZDltUU5xX2MtSlpROHZGbWIwYmY3dzNmX2VXUVp1RWIx?oc=5",
-     "veiculo": "Jornal Correio do Brasil"
-    }
-   ],
+   "outras_materias": [],
    "em_alta": [],
    "rj": true,
    "referencias_rj": [
@@ -875,7 +861,7 @@
    "faixa": "alto",
    "metodo": "Triagem automática por palavras-chave; não substitui a análise da matriz da seção 8.",
    "primeira_vez_em": "2026-12-17T15:53:25+00:00",
-   "visto_em": "2026-12-18T15:51:15+00:00"
+   "visto_em": "2026-12-18T19:48:24+00:00"
   },
   {
    "id": "0191f5ca1b60",
@@ -996,7 +982,7 @@
    "faixa": "alto",
    "metodo": "Triagem automática por palavras-chave; não substitui a análise da matriz da seção 8.",
    "primeira_vez_em": "2026-12-17T15:53:25+00:00",
-   "visto_em": "2026-12-18T15:51:15+00:00"
+   "visto_em": "2026-12-18T19:48:24+00:00"
   },
   {
    "id": "9e10cd20876f",
@@ -1230,7 +1216,7 @@
    "faixa": "alto",
    "metodo": "Triagem automática por palavras-chave; não substitui a análise da matriz da seção 8.",
    "primeira_vez_em": "2026-12-17T15:53:25+00:00",
-   "visto_em": "2026-12-18T15:51:15+00:00"
+   "visto_em": "2026-12-18T19:48:24+00:00"
   },
   {
    "id": "b2abab43822e",
@@ -1453,22 +1439,17 @@
   {
    "id": "0798be34a884",
    "titulo": "Procon-RJ encontra irregularidades na venda de bacalhau",
-   "link": "https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/procon-rj-encontra-irregularidades-na-venda-de-bacalhau",
+   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQNzRDTk9zeWtjMHdwSEo4WHVDLW5OUUt2ajJMc2NkQ0NFa2FlYkoxV3Jvd2lkSTZFLThzQlZJbHVKLUh1MDNSQkFXVUdSOGdDS2c0RVBkeU1QUm8zYVZHUVd4bWszd21SaGdDbmxDRWdfaF9UbWcwcXB2c1FRNUxFR2h2UHJJYzZPRVVqUlZ6NWhZRWVRdTBMSjJYMnRPQjJ2dUZ3ZE1oSmVBRzZTSk5F?oc=5",
    "veiculo": "Agência Brasil",
-   "resumo": "Várias irregularidades na venda de bacalhau e de outros produtos comercializados com prazo de validade vencido foram encontradas pelo Programa de Proteção e Defesa do Consumidor (Procon-RJ) nessa quinta-feira (17), durante operação de fiscalização no Mercado Municipal (Cadeg), em Benfica, na zona norte da cidade. O Cadeg é conhecido pela venda de produtos de Natal e os restaurantes que fazem prato",
+   "resumo": "",
    "publicado_em": "2026-12-18T13:17:51+00:00",
    "veiculos": [
     "Agência Brasil",
     "O GLOBO",
-    "www.oreporter.com"
+    "OREPORTER.COM"
    ],
    "n_veiculos": 3,
    "outras_materias": [
-    {
-     "titulo": "Procon-RJ encontra irregularidades na venda de bacalhau",
-     "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQNzRDTk9zeWtjMHdwSEo4WHVDLW5OUUt2ajJMc2NkQ0NFa2FlYkoxV3Jvd2lkSTZFLThzQlZJbHVKLUh1MDNSQkFXVUdSOGdDS2c0RVBkeU1QUm8zYVZHUVd4bWszd21SaGdDbmxDRWdfaF9UbWcwcXB2c1FRNUxFR2h2UHJJYzZPRVVqUlZ6NWhZRWVRdTBMSjJYMnRPQjJ2dUZ3ZE1oSmVBRzZTSk5F?oc=5",
-     "veiculo": "Agência Brasil"
-    },
     {
      "titulo": "Procon-RJ encontra 'bacalhau fake' à venda em lojas do Cadeg",
      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQR0VEdVdVVlBxSEhfdDV0WlhCbzdaOHl3cHktSjlYaEU1UXZIckJsZC1JWm1XSjdzVTNxUlY4VHQwLWs2czJVM2hkM0ZpbURYbWlqU3FoMEduOUNUdWpOa05ZdW9iX3EzYlRjU3VCaExfWGJPcVpPTHJ2RWg4QlA1LWRJR1Y5QlVZQkNZYy1KVTRfS21YZWFMVDdzWDU0WXJPSVR6eFlWUTBKeHJoQjhCYlln0gHAAUFVX3lxTE9kRUJ0dndOU1NXNF9wNGxMOHVmcTdneVNjbVN5cHZrZHNGcmZUbVh1dk9xUWFUM2duWGFleDI1czNCaWlTc2dpT0FzMU01SXlBdU1hNEJiWThPUU9pNUctVmIycTBrWjJ5UkF3czgydkZScFZSS2J4b1dFQmFxVHJvV0JKVXNEVjFYTmw1MXhTaV9yaGlaTkIyYUxTcVY2aFJMMlJmb29BWFFmZGpENTRMb2ZXMlowSHpfR2ZIZUpSMA?oc=5",
@@ -1476,25 +1457,22 @@
     },
     {
      "titulo": "Procon-RJ encontra bacalhau vendido com identificação irregular e produtos vencidos no Cadeg",
-     "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNTXBwdVRvdTJ0d2RYdmJVM05OeWQ5Q01LWm81aFM5V0tPQzgxQkhMLXZKZ3hOdEN5X3hTXy1mZndXM3hmeEd2WTdZVWFjLXNZVE9vN2ljdEdpNjViNVN3MmVZWkdKZ1BUemx4aUZvb196QldnNmVGcU5MTWJkbTB5NEtNeF9SZ2txaFE?oc=5",
-     "veiculo": "www.oreporter.com"
+     "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPcVJlcE8xbS0xUDc5NjBlakNuSl9YVFpscllKRXNXbS1hWU85RjBDbmptYWtjRVdCOEc1cUlBSkNXYkpHV0RQaklXZ3kwSjd3U3pUWGZoYUdzaDM1YmxLcUIwZ3lRVlpYT2tlZm1ueG1rU243T3NRRG4wcEZwOEw2N0NsOWY?oc=5",
+     "veiculo": "OREPORTER.COM"
     }
    ],
    "em_alta": [],
    "rj": true,
    "referencias_rj": [
-    "Zona Norte",
     "RJ"
    ],
    "area": "Consumidor",
    "outras_areas": [],
    "palavras_da_area": [
-    "consumidor",
     "procon"
    ],
    "sinais_de_problema": [
-    "irregular",
-    "fiscalização"
+    "irregular"
    ],
    "competencia_provavel": {
     "tipo": "Concorrente",
@@ -1506,7 +1484,7 @@
    "faixa": "alto",
    "metodo": "Triagem automática por palavras-chave; não substitui a análise da matriz da seção 8.",
    "primeira_vez_em": "2026-12-18T15:51:15+00:00",
-   "visto_em": "2026-12-18T15:51:15+00:00"
+   "visto_em": "2026-12-18T19:48:24+00:00"
   },
   {
    "id": "56c22579d768",
@@ -1526,6 +1504,11 @@
      "titulo": "Temporal deixa uma pessoa morta em Barra do Piraí, provoca alagamentos e coloca 21 cidades do RJ em alerta",
      "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNd1RRbV9xQl9Jd2Vid2VVelZSYXgyUEVNYXJFRjV1NllVWEw2M0RPRHZHdGZyVHl2RDJBSjJpdlBzUzlDS2ZSVHV2NGh5cTBGc3FSRWkzaUs1Q1FqeTRHXzR0YWdqVXhydFh5aVA0QWgzbHV3RWx4Sl9EZ2tacjNaNWY2cXUwME9PaXFPdlQ2Ty1IRDcyVGh6YkxxZVhTRHBMV1JUc24zNDRLX1ZQekFFTnpXbGRnT2PSAcYBQVVfeXFMTjE3dWplMWxaeFg0bVJQUzVTZllfdW8yS3dQU3JmNHMzTFlmbXUxdUdmY0t6YmE3TkFRc3lmOFA3VjNLaUF3TXNCUXUySG1TOVRtTmxSb2htQUVhemptbTFPeGFEcjk3bUFuVkhGWFBZZWotNHM3SGEzYWFteUh1SHZzMnBFbEljU2pmcElxX1JkckZBNS13enRnY1pkaFotODVMSmJqb1JoWXllNjFQNGdhRndRYndINGlrTnBSaDZxMF9kZ1hB?oc=5",
      "veiculo": "G1"
+    },
+    {
+     "titulo": "Casa desaba em Barra do Piraí, no Rio, e deixa uma pessoa morta",
+     "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNeHY1ZmQ1TmZGa0x4VDZKX0Z2c2h0T0lOdDJrTmMyRzFvaXpaZ1VFeGI2OXZMVERJRE5Zc1ZlZjJHRWxGR0RXZ1lsdUhMb2RYZzZ3amIxaEhwSlFxZEpBWHQzaDhlRGJDd3pnN3lWdzJ5U0puaG4wUEpEMlFQU2JzOUV1OC1DLTdyNWd3ZW81bW8wNVk4b0JMWjFJSkZsS1J2ZEh4aDhBX3FROGZZQmpTWjFvMlptYmFJU2dIMUM3RXlPUQ?oc=5",
+     "veiculo": "Agência Brasil"
     },
     {
      "titulo": "Casa desaba em Barra do Piraí, no Rio, e deixa uma pessoa morta",
@@ -1563,7 +1546,7 @@
    "faixa": "alto",
    "metodo": "Triagem automática por palavras-chave; não substitui a análise da matriz da seção 8.",
    "primeira_vez_em": "2026-12-17T15:53:25+00:00",
-   "visto_em": "2026-12-18T15:51:15+00:00"
+   "visto_em": "2026-12-18T19:48:24+00:00"
   },
   {
    "id": "d4c84b942994",
@@ -2113,7 +2096,7 @@
    "faixa": "alto",
    "metodo": "Triagem automática por palavras-chave; não substitui a análise da matriz da seção 8.",
    "primeira_vez_em": "2026-12-18T15:51:15+00:00",
-   "visto_em": "2026-12-18T15:51:15+00:00"
+   "visto_em": "2026-12-18T19:48:24+00:00"
   },
   {
    "id": "3a5022aeb962",
@@ -2353,6 +2336,69 @@
    "visto_em": "2026-12-13T09:09:06+00:00"
   },
   {
+   "id": "64a7f8112ac8",
+   "titulo": "Policial civil é preso por vazar informações sigilosas para milícia de Zinho no Rio",
+   "link": "https://g1.globo.com/rj/rio-de-janeiro/noticia/2026/12/18/operacao-policial-civil.ghtml",
+   "veiculo": "G1 Rio",
+   "resumo": "Policial civil é preso por vazar informações sigilosas para milícia de Zinho no Rio Um policial civil foi preso, na manhã desta sexta-feira (18), por atuar como informante da milícia de Luís Antônio da Silva Braga, o Zinho, que atua na Zona Oeste do Rio. O inspetor foi capturado enquanto estava de plantão na 36ª DP (Santa Cruz), onde é lotado. Segundo as investigações, Leonardo dos Santos Bittenco",
+   "publicado_em": "2026-12-18T19:09:00+00:00",
+   "veiculos": [
+    "Agência Brasil",
+    "CBN",
+    "Folha de S.Paulo",
+    "G1",
+    "G1 Rio"
+   ],
+   "n_veiculos": 5,
+   "outras_materias": [
+    {
+     "titulo": "Policial civil é preso acusado de passar informações para milícia",
+     "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNLS10VmlmdUY2WG1vUV9UbEVIUlFPZmRpeDU5MEVrZHVJNzN5NDQwbkgySDBNaWp5WlJnTTREU0ZtYV9lTHoweVpSNXpfUzR6RjNucGxFWnhhWXkwQWNfUHAxOGpfWmdPTko2aDVNYzY1cW1uU0Z2Z0VCTnVfZ3dOcXE2YVVwUGhwX19NTU95ZEVKVV9IMEVObm1GNF9zT3g1TXBwZXQwN3lHLUJJa3JSR2FVN09BVEhxUUhuZ0tuTDRCWWlLM0tmTXF5TkRmOWpCTkpuWjlwOW5FMV9D?oc=5",
+     "veiculo": "Agência Brasil"
+    },
+    {
+     "titulo": "Policial civil é preso dentro de delegacia no Rio sob acusação de vazar dados à milícia de Zinho",
+     "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxQSmJJMG5mLWZuNldSR3RaTzFfN0xBRjhuRmRHbi1oRWpTS0NHT0tGZGY1djgyM3ZTS2owTjdQbTUwWXo1ZEdMaTFlTkg1dk5iSExHZnMzS01EREoyVzh3OEhvdVpOS3lHbmNjTURyaHJhSWh6UUMzN0dTdGRDUHB0eVUzU1M1WlNzajZNUkxMMHFhbHJCSUczTXNZdTAzSXBPOEUtd2pfNnF3NUppLURsblAxaDI4ZUw5OXFkck1aeDlTNFBRdmQyc1RDQ0R3bVhON25XbXFNUmNzbUN0T28xNGwybEM?oc=5",
+     "veiculo": "Folha de S.Paulo"
+    },
+    {
+     "titulo": "Policial civil é preso suspeito de vazar informações para milícia no Rio",
+     "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPSWJSOEt6SXZLRU5NLWlJMGZKcXZub3FvWUlqWmctVl9Rc3ZVallNSXJFUTItenZxOTJvTG1wQ1BLa09NM014RXVweHd3VDd6VFZHajZLblFQYjJkVmZkdGh2QkRVNm1Tam1lSzVHNVo4SWU3Ml9vN2VMSG5SUkFDWjlqbkE4NmRIXzhuODFiMnY0Vi1TblJ4N0NvQXRtaXY1QXVqX3ZYamVGNEhldElNSWpQS080V1BaR2NLNExUaEd3bGFnYVN5a2RpRlZkbkXSAd4BQVVfeXFMTnhKZ3o3eTlEcHlWaXd6dXJ2VEZocnltNjN5UEtLU20yZWN0Mko2SnNxeDdadlg3ZmVpLTl5TE1TZ1E3WWtiNnVnYXAyRklidDlBR3NUX3duZDNYb1IyenVMNF9SWnotNmhTSGtPM3RoeGpSNy1IbFlxS0NhUzBNbHlDT1RYRXA5akVaRXFybldPQThwMXItVHg2UmJoTEFoZk0wLXlPUTVWek5sWnMzc0tfNDNBMDBhSFhsdHI5OExaVU90MkhKTTNTR241dHJvZWpsZXZEaVZ3TEhtVHFn?oc=5",
+     "veiculo": "CBN"
+    },
+    {
+     "titulo": "Policial civil é preso por vazar informações sigilosas para milícia de Zinho no Rio",
+     "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOSEczZDhyMzZoWEMxc0pEWE5TNHdEN2h2ZjJ2dGFuVUFuWHJSeW5hX2ZXRjQ1WlhoSl81bDZoaVJpeHJCUnY1Wk80X29wVGVkUHFDQWZlTjBDNDVwWkFPc0pzQlVpTDE4V3hMMkY2aVA2Q2Fzdzk2eVBtVzY4alN1ZTNsVzYtNVAxLU5HaFJzTnDSAZ8BQVVfeXFMUGUyZnZfemhhLXpyYzFnODBpS1ZsVkZWZU9hVDRDel9jRmFucGI3bzZKVnA2WDVyajBhV2hLTDZNRXBSalQyS3JuY053Q3pqMUVjbktlS010WGE2N0pZakMyNFQtUWFqR3dxY3l1T0dOMS1rOU1FQ2FpdTdQR2loOU5uOTl6VjJ3MzBGTFRTN1NDR01Gakh1UElHZElhVklB?oc=5",
+     "veiculo": "G1"
+    }
+   ],
+   "em_alta": [],
+   "rj": true,
+   "referencias_rj": [
+    "Zona Oeste",
+    "no Rio",
+    "do Rio"
+   ],
+   "area": "Segurança pública",
+   "outras_areas": [],
+   "palavras_da_area": [
+    "policial",
+    "milícia"
+   ],
+   "sinais_de_problema": [],
+   "competencia_provavel": {
+    "tipo": "Estadual (atuação) com limites",
+    "fundamento": "CF art. 144, §§ 5º e 6º (polícias subordinadas ao Governador) e art. 24, XVI",
+    "alerta": "Crimes e penas são da União (CF art. 22, I). Organização das polícias e da Seap é de iniciativa do Governador."
+   },
+   "alerj_semelhantes": [],
+   "potencial": 6.9,
+   "faixa": "médio",
+   "metodo": "Triagem automática por palavras-chave; não substitui a análise da matriz da seção 8.",
+   "primeira_vez_em": "2026-12-18T15:51:15+00:00",
+   "visto_em": "2026-12-18T19:48:24+00:00"
+  },
+  {
    "id": "1a4e44f9e5b5",
    "titulo": "Moraes concede prisão domiciliar a Bacellar e ex-presidente da Alerj deixa a cadeia com tornozeleira",
    "link": "https://g1.globo.com/rj/rio-de-janeiro/noticia/2026/12/17/moraes-domiciliar-bacellar.ghtml",
@@ -2378,14 +2424,14 @@
      "veiculo": "Agência Brasil"
     },
     {
+     "titulo": "Moraes autoriza prisão domiciliar para Rodrigo Bacellar",
+     "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOZ3hIMkZOUjhFc21zRVA4bkRNeklrbVB2Rzg3RF9tMl9TZ3c5RnlGRzhqVEY1amw0T2dVc3N1a0lyaGtiUjhpa0dOMHQwZjdCMUNUeDdFRGtqOTJQWW5wT3pTdDNYS3FRblp2d2pnWTU4dDU1c3M3QlR5V3J3ZzlRREtyNkZoelRXM3lnYXk0cXlwQ3RZYnhsM3d4SWFTakFLZjZpVjNpb1Y0bHRmWnVjS1JXdTRBUEt6b1VKM3pyWWZzdVpIT2VGLXFxMlg?oc=5",
+     "veiculo": "Agência Brasil"
+    },
+    {
      "titulo": "STF autoriza prisão domiciliar para Rodrigo Bacellar, ex-presidente da Alerj",
      "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNQ2ZlLWtDTkFvS2RpSGFpcmtHTHRUU3Fpb0h6RHdxb0ZSZVdpa2JNTzNhamVhWjFwd3dESVNmampQZzJreDBHM0V3V2J5ZGpwQ0hmUklzOHp2WUZXX0F1UWpVX2ZwWTRtNUowbFQxR3JMVlM0anFxQ0hCUzNuc2dBNzZFMFJPdC1mNE94bnpUZmhUNzVWblNCWjQyWllUV3Jna2tNSmREcDljdEV2dzktYUo2b2JCTVNYVlE?oc=5",
      "veiculo": "stf noticias"
-    },
-    {
-     "titulo": "Alexandre concede prisão domiciliar a Rodrigo Bacellar, ex-presidente da Alerj",
-     "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOMElKeG90TkU1VmlxS1R6R0lVbi01UllMWTlXWFN2SUdqTDN1UHdGWDZrdG9pbURZSGpHSTZqaFdQcWdYQlAwUTBkS0I3SUZMdGk1cWVlOUhjMU5JRUdJRE1aS3phV3dCRWN5TWZtUjBDcVZrbV9DSlBLWVVMN3ZmNUlhbEFUUDV0a2pKNGJQUDMtZWg3MnhtckZvSm5QRTBSQUE0aE5jQmhzYm04Vk1XNmdn?oc=5",
-     "veiculo": "Consultor Jurídico"
     },
     {
      "titulo": "Moraes concede prisão domiciliar a Bacellar e ex-presidente da Alerj deixa a cadeia com tornozeleira",
@@ -2393,12 +2439,18 @@
      "veiculo": "G1"
     },
     {
-     "titulo": "Moraes concede prisão domiciliar a Bacellar, ex-presidente da Alerj",
-     "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPSkpfT01DXzA3TXVNdnZzMEN1Ymw1Y29XV3FWWl9DQ2VBZ0ViY3h3ZllwWG1NdjhnY19xYUw0RkZzNnFXQjJ4eE1VaU5XRldLa3hWbzh0X3JoOWxwUDlVdlFGbVh0SExfUjhBRm9wR2swU2pzWTIydk9WZGJZczdrb3JsNTFMSFpVYUVVQ1ZabVJENEl3OWxjNkVsUHVXTXo2ZE5UWDZSVk0xSEg3YWgxTzljQ3dvOUU?oc=5",
-     "veiculo": "Congresso em Foco"
+     "titulo": "Alexandre concede prisão domiciliar a Rodrigo Bacellar, ex-presidente da Alerj",
+     "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOMElKeG90TkU1VmlxS1R6R0lVbi01UllMWTlXWFN2SUdqTDN1UHdGWDZrdG9pbURZSGpHSTZqaFdQcWdYQlAwUTBkS0I3SUZMdGk1cWVlOUhjMU5JRUdJRE1aS3phV3dCRWN5TWZtUjBDcVZrbV9DSlBLWVVMN3ZmNUlhbEFUUDV0a2pKNGJQUDMtZWg3MnhtckZvSm5QRTBSQUE0aE5jQmhzYm04Vk1XNmdn?oc=5",
+     "veiculo": "Consultor Jurídico"
     }
    ],
-   "em_alta": [],
+   "em_alta": [
+    {
+     "termo": "márcio canella",
+     "trafego": "200+",
+     "origem": "Google Trends · Brasil"
+    }
+   ],
    "rj": true,
    "referencias_rj": [
     "Rio de Janeiro",
@@ -2416,7 +2468,7 @@
    "faixa": "médio",
    "metodo": "Triagem automática por palavras-chave; não substitui a análise da matriz da seção 8.",
    "primeira_vez_em": "2026-12-18T00:44:09+00:00",
-   "visto_em": "2026-12-18T15:51:15+00:00"
+   "visto_em": "2026-12-18T19:48:24+00:00"
   },
   {
    "id": "e62c94969466",
@@ -2458,7 +2510,7 @@
    "titulo": "Previsão do tempo hoje para São Gonçalo (RJ): Sol com muitas nuvens e períodos de céu nublado; noite com pancadas de chuva",
    "link": "https://g1.globo.com/rj/rio-de-janeiro/previsao-do-tempo/noticia/2026/12/18/previsao-do-tempo-hoje-para-sao-goncalo-rj-sol-com-muitas-nuvens-e-periodos-de-ceu-nublado-noite-com-pancadas-de-chuva.ghtml",
    "veiculo": "G1 Rio",
-   "resumo": "Previsão do tempo hoje em São Gonçalo g1 A previsão do tempo para esta sexta-feira (18) para São Gonçalo (RJ) é de sol com muitas nuvens e períodos de céu nublado. Noite com pancadas de chuva. As máximas são de 33°C e as mínimas de 23°C. Clique aqui para ver a previsão em todo o Brasil. Durante a manhã, sol com muitas nuvens. No período da tarde, sol com muitas nuvens. À noite, pancadas de chuva. ",
+   "resumo": "Previsão do tempo hoje em São Gonçalo g1 A previsão do tempo para esta sexta-feira (18) para São Gonçalo (RJ) é de sol com muitas nuvens e períodos de céu nublado. Noite com pancadas de chuva. As máximas são de 30°C e as mínimas de 22°C. Clique aqui para ver a previsão em todo o Brasil. Durante a manhã, sol com muitas nuvens. No período da tarde, sol com muitas nuvens. À noite, pancadas de chuva e",
    "publicado_em": "2026-12-18T04:55:11+00:00",
    "veiculos": [
     "G1",
@@ -2466,11 +2518,6 @@
    ],
    "n_veiculos": 3,
    "outras_materias": [
-    {
-     "titulo": "Previsão do tempo hoje para Tanguá (RJ): Sol com muitas nuvens durante o dia e períodos de céu nublado; noite com muitas nuvens",
-     "link": "https://g1.globo.com/rj/rio-de-janeiro/previsao-do-tempo/noticia/2026/12/18/previsao-do-tempo-hoje-para-tangua-rj-sol-com-muitas-nuvens-durante-o-dia-e-periodos-de-ceu-nublado-noite-com-muitas-nuvens.ghtml",
-     "veiculo": "G1 Rio"
-    },
     {
      "titulo": "Previsão do tempo hoje para Mesquita (RJ): Sol com muitas nuvens e períodos de céu nublado; noite com pancadas de chuva",
      "link": "https://g1.globo.com/rj/rio-de-janeiro/previsao-do-tempo/noticia/2026/12/18/previsao-do-tempo-hoje-para-mesquita-rj-sol-com-muitas-nuvens-e-periodos-de-ceu-nublado-noite-com-pancadas-de-chuva.ghtml",
@@ -2490,6 +2537,11 @@
      "titulo": "Previsão do tempo hoje para Niterói (RJ): Sol com muitas nuvens e períodos de céu nublado; noite com pancadas de chuva",
      "link": "https://g1.globo.com/rj/rio-de-janeiro/previsao-do-tempo/noticia/2026/12/18/previsao-do-tempo-hoje-para-niteroi-rj-sol-com-muitas-nuvens-e-periodos-de-ceu-nublado-noite-com-pancadas-de-chuva.ghtml",
      "veiculo": "G1 Rio"
+    },
+    {
+     "titulo": "Previsão do tempo hoje para São João de Meriti (RJ): Sol com muitas nuvens e períodos de céu nublado; noite com pancadas de chuva",
+     "link": "https://g1.globo.com/rj/rio-de-janeiro/previsao-do-tempo/noticia/2026/12/18/previsao-do-tempo-hoje-para-sao-joao-de-meriti-rj-sol-com-muitas-nuvens-e-periodos-de-ceu-nublado-noite-com-pancadas-de-chuva.ghtml",
+     "veiculo": "G1 Rio"
     }
    ],
    "em_alta": [],
@@ -2500,12 +2552,13 @@
     "São Gonçalo",
     "Duque de Caxias",
     "Nova Iguaçu",
-    "Belford Roxo"
+    "São João de Meriti"
    ],
    "area": "Defesa civil e chuvas",
    "outras_areas": [],
    "palavras_da_area": [
-    "chuva"
+    "chuva",
+    "temporal"
    ],
    "sinais_de_problema": [],
    "competencia_provavel": {
@@ -2513,25 +2566,12 @@
     "fundamento": "CF art. 23, IX e XI e art. 144, § 5º (Corpo de Bombeiros)",
     "alerta": "Normas gerais de defesa civil são da União (CF art. 22, XXVIII); planos e obras dependem do Executivo."
    },
-   "alerj_semelhantes": [
-    {
-     "numero": "8678/2026",
-     "ementa": "DETERMINA A ELETRIFICAÇÃO DO TRECHO FERROVIÁRIO ENTRE AS ESTAÇÕES SARACURUNA, NO MUNICÍPIO DE DUQUE DE CAXIAS, E VILA INHOMIRIM, NO MUNICÍPIO DE MAGÉ.",
-     "autores": "ROSENVERG REIS",
-     "link": "https://www3.alerj.rj.gov.br/lotus_notes/default.asp?id=161&url=L3NjcHJvMjMyNy5uc2YvMThjMWRkNjhmOTZiZTNlNzgzMjU2NmVjMDAxOGQ4MzMvMGViMDg4MDc1NDllMzY1MzAzMjU4ZWQwMDA0ZjU5OTg/T3BlbkRvY3VtZW50",
-     "palavras_em_comum": [
-      "caxias",
-      "duque",
-      "mage"
-     ],
-     "similaridade": "Temática (triagem automática; confirmar)"
-    }
-   ],
+   "alerj_semelhantes": [],
    "potencial": 6.8,
    "faixa": "médio",
    "metodo": "Triagem automática por palavras-chave; não substitui a análise da matriz da seção 8.",
    "primeira_vez_em": "2026-12-10T09:46:06+00:00",
-   "visto_em": "2026-12-18T15:51:15+00:00"
+   "visto_em": "2026-12-18T19:48:24+00:00"
   },
   {
    "id": "7730f18027ee",
@@ -2767,6 +2807,65 @@
    "visto_em": "2026-12-13T09:09:06+00:00"
   },
   {
+   "id": "2fd82544da96",
+   "titulo": "Preso pela PF, Márcio Canella pode ser diplomado deputado estadual por procuração no RJ",
+   "link": "https://g1.globo.com/rj/rio-de-janeiro/noticia/2026/12/16/marcio-canella-pode-ser-diplomado-deputado-estadual-por-procuracao-no-rj.ghtml",
+   "veiculo": "G1 Rio",
+   "resumo": "Márcio Canella quer ser diplomado da cadeia O deputado estadual eleito Márcio Canella (União Brasil), preso preventivamente pela Polícia Federal (PF) em outubro, pode ser diplomado mesmo estando na cadeia. Segundo colocado entre os candidatos mais votados para a Assembleia Legislativa do Rio de Janeiro (Alerj) nas eleições deste ano, o ex-prefeito de Belford Roxo apresentou ao Tribunal Regional El",
+   "publicado_em": "2026-12-18T19:23:00+00:00",
+   "veiculos": [
+    "CNN Brasil",
+    "Folha de S.Paulo",
+    "G1 Rio"
+   ],
+   "n_veiculos": 3,
+   "outras_materias": [
+    {
+     "titulo": "Márcio Canella é diplomado como deputado por procuração no mesmo dia em que sai da prisão no RJ",
+     "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPVTlDbTF3Y1oxRmJmbjhqQnJjWkt2N2F0eDJZWFVXVjRMMjNiR21IdHV2MlhKRk9mYnF4aFJZdGtkSC1TNkU3aXFCeDlqOU41V0VDNUtZRnRYUnlCdWlYTm1EV29KaUpzNEFUTGVXbUh1OE5aRkhFWXlDS3NDR0l2TDk5d2xhZWE2VnlISG9XcG1QNHA2bzAtaTFZZlF2TDhFY2lva2ZkTlFpUTZ4SWJWUXRQTG1TcEpVSXNvZzdtaWN6T093OTc0RTN2NF9CWDlsanZ0eG9CU3c?oc=5",
+     "veiculo": "Folha de S.Paulo"
+    },
+    {
+     "titulo": "Preso em Bangu, Márcio Canella é diplomado por procuração no Rio",
+     "link": "https://www.cnnbrasil.com.br/blogs/cleber-rodrigues/politica/preso-em-bangu-marcio-canella-e-diplomado-por-procuracao-no-rio/",
+     "veiculo": "CNN Brasil"
+    }
+   ],
+   "em_alta": [
+    {
+     "termo": "márcio canella",
+     "trafego": "200+",
+     "origem": "Google Trends · Brasil"
+    }
+   ],
+   "rj": true,
+   "referencias_rj": [
+    "Rio de Janeiro",
+    "Belford Roxo",
+    "Alerj",
+    "no Rio",
+    "do Rio",
+    "RJ"
+   ],
+   "area": "Segurança pública",
+   "outras_areas": [],
+   "palavras_da_area": [
+    "polícia"
+   ],
+   "sinais_de_problema": [],
+   "competencia_provavel": {
+    "tipo": "Estadual (atuação) com limites",
+    "fundamento": "CF art. 144, §§ 5º e 6º (polícias subordinadas ao Governador) e art. 24, XVI",
+    "alerta": "Crimes e penas são da União (CF art. 22, I). Organização das polícias e da Seap é de iniciativa do Governador."
+   },
+   "alerj_semelhantes": [],
+   "potencial": 6.7,
+   "faixa": "médio",
+   "metodo": "Triagem automática por palavras-chave; não substitui a análise da matriz da seção 8.",
+   "primeira_vez_em": "2026-12-17T01:48:51+00:00",
+   "visto_em": "2026-12-18T19:48:24+00:00"
+  },
+  {
    "id": "7f7044f83ee7",
    "titulo": "Dona de clínica de bronzeamento artificial é presa no Rio de Janeiro",
    "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNRmUyRV81bko4SzNkWlZTOUd4dUQtRnJVcm9Jclo0WlpSTmVZeDFJdXdBdUtidC0zM05HRjdDeF9GQkF0M0V4V2gwaGExSDlGVUJXeENjYXBhYmhXUHFaYndYS0UydnRENEZfMk9SN3dRblVUX29fUUEwbW5Pek5wWlgwME9WdUdLMks2dHNPOC1kMU54MTIwX0oyWHRwaUozMERxMTRUbXMxTC14d2VhbTRJeWxHQ245WGc?oc=5",
@@ -2817,7 +2916,7 @@
    "faixa": "médio",
    "metodo": "Triagem automática por palavras-chave; não substitui a análise da matriz da seção 8.",
    "primeira_vez_em": "2026-12-18T00:44:09+00:00",
-   "visto_em": "2026-12-18T15:51:15+00:00"
+   "visto_em": "2026-12-18T19:48:24+00:00"
   },
   {
    "id": "c0fb31d4d6f3",
@@ -2827,23 +2926,10 @@
    "resumo": "",
    "publicado_em": "2026-12-17T19:13:00+00:00",
    "veiculos": [
-    "Política ao Vivo",
-    "Revista Fórum",
     "Tribuna do Planalto"
    ],
    "n_veiculos": 3,
-   "outras_materias": [
-    {
-     "titulo": "Flávio é alvo de denúncia na ONU por suposta proteção a milicianos; caso pode chegar a Haia",
-     "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE95cWlkX3I4V1NSdTNzY3VhN2tsX0xGME5mLWxiejFEOEZhZTBQNjVWeXd0aTdtOTZZTlQyZVNWTzNrcmRfek40QmVQSk5QWFA0dEJJd1I2OHpVc2FjSHpPbVlWcG9ocmV3eXFZX09Cb2dTQQ?oc=5",
-     "veiculo": "Revista Fórum"
-    },
-    {
-     "titulo": "ONU analisa denúncia que pode levar Flávio e Jair Bolsonaro ao Tribunal de Haia, diz site",
-     "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQd3ZCMHppS05BVG56a1h4c3padmhaYUNzdFNGYmNnSTY1c1ZIY2hlMUNLekQ4VTFTQXJmSnQ3QXo4OElwRTdmM1hTTk1RQkdLb3hteGJDU0J2UWF0WDdSUmV0MVowaC1FdmEtcHUyQW9nLUViZ2NZdVFYaE9SaUdpQ2ZyQXU4WGQtYjVYWWlUMUU1TWRMYjEtcWNMdHQxUkhLREZDWGdSZkJxblRONDk5bVpTc3BMeDg?oc=5",
-     "veiculo": "Política ao Vivo"
-    }
-   ],
+   "outras_materias": [],
    "em_alta": [],
    "rj": true,
    "referencias_rj": [
@@ -2868,7 +2954,7 @@
    "faixa": "médio",
    "metodo": "Triagem automática por palavras-chave; não substitui a análise da matriz da seção 8.",
    "primeira_vez_em": "2026-12-17T19:46:32+00:00",
-   "visto_em": "2026-12-18T15:51:15+00:00"
+   "visto_em": "2026-12-18T19:48:24+00:00"
   },
   {
    "id": "666e414f338a",
@@ -2938,7 +3024,7 @@
    "faixa": "médio",
    "metodo": "Triagem automática por palavras-chave; não substitui a análise da matriz da seção 8.",
    "primeira_vez_em": "2026-12-17T19:46:32+00:00",
-   "visto_em": "2026-12-18T15:51:15+00:00"
+   "visto_em": "2026-12-18T19:48:24+00:00"
   },
   {
    "id": "0eb69f7ac5a7",
@@ -3064,11 +3150,6 @@
    "n_veiculos": 3,
    "outras_materias": [
     {
-     "titulo": "Professor espancado ao defender mulher vai se mudar do Centro do Rio por medo de novos ataques",
-     "link": "https://g1.globo.com/rj/rio-de-janeiro/noticia/2026/12/16/professor-espancado-ao-defender-mulher-se-muda-do-centro-do-rio-por-medo-de-novos-ataques.ghtml",
-     "veiculo": "G1 Rio"
-    },
-    {
      "titulo": "Professor espancado ao defender mulher é indicado para ganhar Medalha Tiradentes na Alerj",
      "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOMC1VUUh0dWhBTUk3RXdZSEpZYWxrdXhlOW1JeHJ6aDBEUEMzVmlnZUV1enFMUDhtNEJFTW95RWxOYWtXajg2c3hxMU9YQl9IR1J5dEpBQ2llU2QzcDQtVVpJeVh1bDhHcG5pbTdEZG0tZk51dTRUX2oyaDNUYXZUcTI4UGZtQmhTQTdhLVRtZW8xOUp6OTFpQUJOb25mMmpnNkZsaTZLaXpyQWljTVlrbnkzdnc5aWdWek5SbXpKQkVtdmhXRERpVnFZQ0_SAdsBQVVfeXFMUDJqQS1DR3BoSGdaZm1tZFZfNVM4elJDSW1pRzQ3TEVSREhnVmY5ckpjRmZZaGw3dHMwcEhNb0Zhb0wtWW55cU5paUlLM0h3bWQ0NURueGViRjhsbklRNXZBNTVLVHFZTE5FQW1HRGFYUGJBbFh0dU9RZkVqZzJ3TzFUajFWdkFuQ0pfWElQV3FYNVVjektLWjFyc0o4bFc2Mjc0UXBMSXAwQzdLNUZ3SHlySTM2amk4bDlEZF9uNkQtd1NRSEJuUjdaQ2JSUFNmX0RPZnJjajU3R2lr?oc=5",
      "veiculo": "G1"
@@ -3102,7 +3183,7 @@
    "faixa": "médio",
    "metodo": "Triagem automática por palavras-chave; não substitui a análise da matriz da seção 8.",
    "primeira_vez_em": "2026-12-16T22:39:19+00:00",
-   "visto_em": "2026-12-18T15:51:15+00:00"
+   "visto_em": "2026-12-18T19:48:24+00:00"
   },
   {
    "id": "81cfdeb11380",
@@ -3252,16 +3333,6 @@
      "titulo": "Estudantes da UFRRJ denunciam falta de luz em alojamentos e suspensão do bandejão",
      "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxPSUF6MEN4dlNCTHZCOGtacllrMFVTaHUxYzFDWDMxNEtvN2I3ZVU3a3NoMGl6SU1KZFJrOG55SFRaSDJyTGxuYUl5UWhrQ1d2SGExU0c2bDF2bDJfdFFNUldaRjR4WEw3ckdURllob0d6M003YjliWkpTdnotYUVyQXNVX0lqSHpOTVhrb3U1T0RRVW9UdTB3WE5JeFk5dko5ejNSeV80WGFDakNJeXZMLTgxWmMyUmNMMU94VVdZV3RiRUljTXlKVGp2Z0hhN1paeTMtbExVbV9FbUZOMDlOYlBqU0RyR21v0gH3AUFVX3lxTE9LSV9NbW41akFwc1M3UE04aV9lay1CM2dtWHlfVWI4cnFzOHFDZU5IbC1BWHNoeXhjWGdwWmVaUmtTUGlqTF95bHB5eUN4ZGJwVmhOUWx0akl6Sk5heHdIcWpLLXNBd2tNc3FiZHBMaUZrdldkMC02dWExd3BNcHVuNzhNZW9HSjI1ZktpdFgtd1ZBOHlxNXZEa0RUYWR3QjF2ejVWc25vN3pPblAyLXo5WUJtLVNZSGY5bHpEWlRyZ1dmaHE2TjFsQ2hSZkh4TFR2ZjRKdTFFUTc5UXk1REdnbEpuZzY4Nm1RS3JoOWV6QnVGdGw5c2M?oc=5",
      "veiculo": "G1"
-    },
-    {
-     "titulo": "Estudantes da UFRRJ denunciam falta de luz em alojamentos e suspensão do bandejão",
-     "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxPSUF6MEN4dlNCTHZCOGtacllrMFVTaHUxYzFDWDMxNEtvN2I3ZVU3a3NoMGl6SU1KZFJrOG55SFRaSDJyTGxuYUl5UWhrQ1d2SGExU0c2bDF2bDJfdFFNUldaRjR4WEw3ckdURllob0d6M003YjliWkpTdnotYUVyQXNVX0lqSHpOTVhrb3U1T0RRVW9UdTB3WE5JeFk5dko5ejNSeV80WGFDakNJeXZMLTgxWmMyUmNMMU94VVdZV3RiRUljTXlKVGp2Z0hhN1paeTMtbExVbV9FbUZOMDlOYlBqU0RyR21v0gH3AUFVX3lxTE9LSV9NbW41akFwc1M3UE04aV9lay1CM2dtWHlfVWI4cnFzOHFDZU5IbC1BWHNoeXhjWGdwWmVaUmtTUGlqTF95bHB5eUN4ZGJwVmhOUWx0akl6Sk5heHdIcWpLLXNBd2tNc3FiZHBMaUZrdldkMC02dWExd3BNcHVuNzhNZW9HSjI1ZktpdFgtd1ZBOHlxNXZEa0RUYWR3QjF2ejVWc25vN3pPblAyLXo5WUJtLVNZSGY5bHpEWlRyZ1dmaHE2TjFsQ2hSZkh4TFR2ZjRKdTFFUTc5UXk1REdnbEpuZzY4Nm1RS3JoOWV6QnVGdGw5c2M?oc=5",
-     "veiculo": "G1"
-    },
-    {
-     "titulo": "Estudantes da UFRRJ denunciam falta de luz em alojamentos e suspensão do bandejão",
-     "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPX2V1dDJRRmQ4ak1JX095Yk1oTHhIYVo1RF85Tjdsei1LY2hpaFRZSFBueUFSeER2b1VuY3NGUWFKQTB2YzFyS1Rxb3JCbHpVbkFCTzZBMHh5cTZnekE5RDU4ZEsyVVNOcTdQY2NHMkdrQ3Q1UmpLZzhxZGJtU3MxdTFFVUpoVHBuOHBCMWJIU09BTUY1NlpFdVFqNFN1eGRnM3hBYXF30gG0AUFVX3lxTE5sdGNzblU1T05NQXk5b2lObkJpRHVrOFpTeEIzM3A2MGFXcG9aVWx1bUtkVWlnSmtibXgxZkVwWnhVemJObjBJUlY5Ullodld1VkgxS0t6d1VWaDdXRWI1ZmI0dkdOQ2Q3QnNQdzc5VHNXb1VWakpKZURSQ3NwX0JUWklJLTlOVG1zSDRrbTFqcElXXzJuVXZxak1YdzhaVjRKUFJYcm1UOEpqSUduRnhmUGJsYQ?oc=5",
-     "veiculo": "G1"
     }
    ],
    "em_alta": [],
@@ -3293,7 +3364,7 @@
    "faixa": "médio",
    "metodo": "Triagem automática por palavras-chave; não substitui a análise da matriz da seção 8.",
    "primeira_vez_em": "2026-12-18T15:51:15+00:00",
-   "visto_em": "2026-12-18T15:51:15+00:00"
+   "visto_em": "2026-12-18T19:48:24+00:00"
   },
   {
    "id": "32860c6d9e6a",
@@ -3573,7 +3644,7 @@
    "faixa": "médio",
    "metodo": "Triagem automática por palavras-chave; não substitui a análise da matriz da seção 8.",
    "primeira_vez_em": "2026-12-16T22:39:19+00:00",
-   "visto_em": "2026-12-18T15:51:15+00:00"
+   "visto_em": "2026-12-18T19:48:24+00:00"
   },
   {
    "id": "4eb9af1d675d",
@@ -3671,7 +3742,7 @@
    "faixa": "médio",
    "metodo": "Triagem automática por palavras-chave; não substitui a análise da matriz da seção 8.",
    "primeira_vez_em": "2026-12-17T15:53:25+00:00",
-   "visto_em": "2026-12-18T00:44:09+00:00"
+   "visto_em": "2026-12-18T19:48:24+00:00"
   },
   {
    "id": "9427b277836a",
@@ -4189,56 +4260,6 @@
    "visto_em": "2026-12-17T19:46:32+00:00"
   },
   {
-   "id": "6c72b02f30e6",
-   "titulo": "ALERJ APROVA ORÇAMENTO DE 2027 COM DÉFICIT ESTIMADO EM R$ 12,29 BILHÕES",
-   "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBUN2tyMzJFM2d4ckZZOTJvWW5GZXdfN1BXaTFWNjNpUTNBdExQUWFzWDdkQ2VwQUFFSXBfcEV2S3hlSFhUQmhxdlFiSWYxSFJMUk8wSnVoNUozV0l0b2Z5eGlR?oc=5",
-   "veiculo": "Alerj",
-   "resumo": "",
-   "publicado_em": "2026-12-17T14:50:00+00:00",
-   "veiculos": [
-    "Alerj",
-    "G1",
-    "O GLOBO"
-   ],
-   "n_veiculos": 5,
-   "outras_materias": [
-    {
-     "titulo": "Alerj aprova orçamento do Rio com déficit de R$ 12 bilhões no primeiro ano de governo de Douglas Ruas",
-     "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxNTVhUUW9iYkg0TnoxcktJVElXVy1NMUxaRTdjejJiVkk0TkVmZzc1R29qQ0VDWGI2SkM4eEoyMnlKbnhxSkVDU0R0SG10OEdlNmxqTENIajVkZU05SnVkaWdpWEI4bkQyWHVnVWFjVE1yb1A1VDdqM0laUW1MU1JiaGgwb2NtNXdjM1JnSUl3ekxVdFFfNVhsNXR4M2o3b09NdXNXUm1tNWdXX0ZoQk5EN3p0eWVFQ0tPdFBVYThBN1hwd3NZS2VsRUJzN0ZTR2VuTEx6Rkx5Zm5SR290U2EyY3A3MUVZQnJoZ3fSAfgBQVVfeXFMTXZwVkttRkhWR1hWelc5TUNDLVdfRGZBaUlHNEt6SVI3cUlhTm41OXVONWxqSi1pN2RFdElaWTVTc19aeTJfRG82UjEyUEQwOG1ZX04zSDBVT1dhLXhSaWFqc0JjZnZNSUlTbHY0WHNEbE1NZ09OWEdGclRNNzFhbFFxaFJhVm51S2RFSDYtTWp3V0VHS3J2cHNpNjE1RmFmRlZoTDZ6dksyanRPbjl0MDZ0TmhkdWxGWW9NbTUzNnB2YWY1R1pZNm9pakRRUDdQWHF0X19KZ3NaakdLZ29YUXFyN1ZfWHl4bnZJWWt5RUlVYUZjS1FwMjk?oc=5",
-     "veiculo": "O GLOBO"
-    },
-    {
-     "titulo": "Alerj aprova orçamento de 2027 do RJ e reduz previsão de déficit para R$ 12,29 bilhões",
-     "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPSEE4M0w3cWhTTndwT1p0ZUQzZlJ3N3BURjNWTllzRmVTUEJzX2E5V1c4R3d0SE1kN2dKSXBKMC05eGUyS0ZPX25WZ1ZBcGVQWDRZeHBQU1J5MHJHNEkwc0VtbmpPY1JYeHhPd3l5XzNZTlRQUk5IZ1hHRGluZVVMWnFWY1NPVVAzdGM3R19WeEdCUHE4YXhSbjBwY3VGR3pWc0HSAbABQVVfeXFMTXNRa3BiM1RjVXh3ZEZ3QzA5R29ua3hPYjlKWWs1Q3NtZDQtcERzMWY1U1NocmRpVS1ZU0NLcHAwYXpHRTVIRUUtazR2QmtaTFNsWkZqQVowUzVqaWJnQVhyRG9aTVIyb0JCeXFZcjM4N1RtYXVRdHZjZ3F0a1FvelQ2Z01EZjF1d0hBQmNnbDR0QVJkRjhibFhfclNtWmRCYkZ1U285UzNvaDFwSmxCQU8?oc=5",
-     "veiculo": "G1"
-    }
-   ],
-   "em_alta": [],
-   "rj": true,
-   "referencias_rj": [
-    "Alerj",
-    "do Rio",
-    "RJ"
-   ],
-   "area": "Tributos e finanças",
-   "outras_areas": [],
-   "palavras_da_area": [
-    "orçamento"
-   ],
-   "sinais_de_problema": [],
-   "competencia_provavel": {
-    "tipo": "Estadual",
-    "fundamento": "CF art. 155 e art. 24, I",
-    "alerta": "Benefício de ICMS exige convênio no CONFAZ (CF art. 155, § 2º, XII, g); renúncia de receita exige estimativa de impacto (LRF art. 14; ADCT art. 113)."
-   },
-   "alerj_semelhantes": [],
-   "potencial": 6.4,
-   "faixa": "médio",
-   "metodo": "Triagem automática por palavras-chave; não substitui a análise da matriz da seção 8.",
-   "primeira_vez_em": "2026-12-17T19:46:32+00:00",
-   "visto_em": "2026-12-18T15:51:15+00:00"
-  },
-  {
    "id": "c228388c5c3e",
    "titulo": "Salário do governador do Rio de Janeiro sobe para R$ 36 mil após aprovação da Alerj",
    "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOUW45YXdZS2Rrdjh1NnhySTdYQlM2UEhrS2toMS1rU0xYWl9nYnpSZkNZSjdfMFljWGFXbGx6b1JWTnVYdkRZcGFsSWhwd2NFSTh5VkU5ODFGeVRDVTBUUHN1ZU5IaXQtN0pvanVCNnVxMTlZNm40T1pLcm5LOEE2N21xQ0xLSHF0VnhHa3FQZ0xVVEJBQzFIcUY5WkIzR0hOTzhEd2ZBSVNaa1p4Z2hITEFneTA1dTVQbERHNQ?oc=5",
@@ -4299,6 +4320,56 @@
    "metodo": "Triagem automática por palavras-chave; não substitui a análise da matriz da seção 8.",
    "primeira_vez_em": "2026-12-17T15:53:25+00:00",
    "visto_em": "2026-12-17T15:53:25+00:00"
+  },
+  {
+   "id": "6c72b02f30e6",
+   "titulo": "ALERJ APROVA ORÇAMENTO DE 2027 COM DÉFICIT ESTIMADO EM R$ 12,29 BILHÕES",
+   "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1wSEFCMGxhS2RLeHA0OTNHcVNSZVcwQjk2UnJwOWgwRzdXQWhGdEozYU1DX2xRZnZqYTE1ZVNmU0lkcWtKVWdCT2xweXZEQndnUzV5OVBwQkFDUm43SEdRVW1B?oc=5",
+   "veiculo": "Alerj",
+   "resumo": "",
+   "publicado_em": "2026-12-15T21:38:52+00:00",
+   "veiculos": [
+    "Alerj",
+    "G1",
+    "O GLOBO"
+   ],
+   "n_veiculos": 5,
+   "outras_materias": [
+    {
+     "titulo": "Alerj aprova orçamento do Rio com déficit de R$ 12 bilhões no primeiro ano de governo de Douglas Ruas",
+     "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxNTVhUUW9iYkg0TnoxcktJVElXVy1NMUxaRTdjejJiVkk0TkVmZzc1R29qQ0VDWGI2SkM4eEoyMnlKbnhxSkVDU0R0SG10OEdlNmxqTENIajVkZU05SnVkaWdpWEI4bkQyWHVnVWFjVE1yb1A1VDdqM0laUW1MU1JiaGgwb2NtNXdjM1JnSUl3ekxVdFFfNVhsNXR4M2o3b09NdXNXUm1tNWdXX0ZoQk5EN3p0eWVFQ0tPdFBVYThBN1hwd3NZS2VsRUJzN0ZTR2VuTEx6Rkx5Zm5SR290U2EyY3A3MUVZQnJoZ3fSAfgBQVVfeXFMTXZwVkttRkhWR1hWelc5TUNDLVdfRGZBaUlHNEt6SVI3cUlhTm41OXVONWxqSi1pN2RFdElaWTVTc19aeTJfRG82UjEyUEQwOG1ZX04zSDBVT1dhLXhSaWFqc0JjZnZNSUlTbHY0WHNEbE1NZ09OWEdGclRNNzFhbFFxaFJhVm51S2RFSDYtTWp3V0VHS3J2cHNpNjE1RmFmRlZoTDZ6dksyanRPbjl0MDZ0TmhkdWxGWW9NbTUzNnB2YWY1R1pZNm9pakRRUDdQWHF0X19KZ3NaakdLZ29YUXFyN1ZfWHl4bnZJWWt5RUlVYUZjS1FwMjk?oc=5",
+     "veiculo": "O GLOBO"
+    },
+    {
+     "titulo": "Alerj aprova orçamento de 2027 do RJ e reduz previsão de déficit para R$ 12,29 bilhões",
+     "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPSEE4M0w3cWhTTndwT1p0ZUQzZlJ3N3BURjNWTllzRmVTUEJzX2E5V1c4R3d0SE1kN2dKSXBKMC05eGUyS0ZPX25WZ1ZBcGVQWDRZeHBQU1J5MHJHNEkwc0VtbmpPY1JYeHhPd3l5XzNZTlRQUk5IZ1hHRGluZVVMWnFWY1NPVVAzdGM3R19WeEdCUHE4YXhSbjBwY3VGR3pWc0HSAbABQVVfeXFMTXNRa3BiM1RjVXh3ZEZ3QzA5R29ua3hPYjlKWWs1Q3NtZDQtcERzMWY1U1NocmRpVS1ZU0NLcHAwYXpHRTVIRUUtazR2QmtaTFNsWkZqQVowUzVqaWJnQVhyRG9aTVIyb0JCeXFZcjM4N1RtYXVRdHZjZ3F0a1FvelQ2Z01EZjF1d0hBQmNnbDR0QVJkRjhibFhfclNtWmRCYkZ1U285UzNvaDFwSmxCQU8?oc=5",
+     "veiculo": "G1"
+    }
+   ],
+   "em_alta": [],
+   "rj": true,
+   "referencias_rj": [
+    "Alerj",
+    "do Rio",
+    "RJ"
+   ],
+   "area": "Tributos e finanças",
+   "outras_areas": [],
+   "palavras_da_area": [
+    "orçamento"
+   ],
+   "sinais_de_problema": [],
+   "competencia_provavel": {
+    "tipo": "Estadual",
+    "fundamento": "CF art. 155 e art. 24, I",
+    "alerta": "Benefício de ICMS exige convênio no CONFAZ (CF art. 155, § 2º, XII, g); renúncia de receita exige estimativa de impacto (LRF art. 14; ADCT art. 113)."
+   },
+   "alerj_semelhantes": [],
+   "potencial": 6.4,
+   "faixa": "médio",
+   "metodo": "Triagem automática por palavras-chave; não substitui a análise da matriz da seção 8.",
+   "primeira_vez_em": "2026-12-17T19:46:32+00:00",
+   "visto_em": "2026-12-18T19:48:24+00:00"
   },
   {
    "id": "6e8c85326dce",
@@ -4760,7 +4831,7 @@
    "n_veiculos": 2,
    "outras_materias": [
     {
-     "titulo": "‘Passa tudo’: policial preso nesta sexta ganhou apelido por repassar informações à milícia 29 vezes",
+     "titulo": "‘Passa Tudo’: policial preso nesta sexta ganhou apelido por repassar informações à milícia 29 vezes",
      "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOZWlab005MnRoVEptelFfLWVtYVJiOUtFSXFuZE9FeU41VHM2Snk4RDBtNnNHbTMta3FiekdSTHpmWlFWZWVDc2JjQlRpSWRPMTZlRVp6Z1V4TGs2Z19vSVFRbm9TcDlmNXYxaTZTcUdzakF6Vjdic1pBbHZ1QVByWXNuaFRvVF82Zm5qU0dhQXR3ekNhRDh2dHBGdHnSAasBQVVfeXFMT1Zpd0NEZ3Z5S3M2ZVRQNllHaUQwdnJmQVFadnFwaEZNdG95ZHBPTjA3cU9jd0l5cDJGWm9FeVg1TFFBTHN5SVlia0FPeU9vVXhwR0tWdXBVWlRTRzBaQXRrV25aU1dMYnFRMGJSamZJRmFVdkRQX1Z6WU10aGJtQ00xNUR2SUZkbkhSdEVxUmx1Y0pQZ1U5blZXcHRiMkllWEJ4YUVxZWdXbzZR?oc=5",
      "veiculo": "G1"
     }
@@ -4792,64 +4863,7 @@
    "faixa": "médio",
    "metodo": "Triagem automática por palavras-chave; não substitui a análise da matriz da seção 8.",
    "primeira_vez_em": "2026-12-18T15:51:15+00:00",
-   "visto_em": "2026-12-18T15:51:15+00:00"
-  },
-  {
-   "id": "64a7f8112ac8",
-   "titulo": "Policial civil é preso por vazar informações sigilosas para milícia de Zinho no Rio",
-   "link": "https://g1.globo.com/rj/rio-de-janeiro/noticia/2026/12/18/operacao-policial-civil.ghtml",
-   "veiculo": "G1 Rio",
-   "resumo": "Policial civil é preso por vazar informações sigilosas para milícia de Zinho no Rio Um policial civil foi preso, na manhã desta sexta-feira (18), por atuar como informante da milícia de Luís Antônio da Silva Braga, o Zinho, que atua na Zona Oeste do Rio. O inspetor foi capturado enquanto estava de plantão na 36ª DP (Santa Cruz), onde é lotado. Segundo as investigações, Leonardo dos Santos Bittenco",
-   "publicado_em": "2026-12-18T13:30:23+00:00",
-   "veiculos": [
-    "CBN",
-    "G1",
-    "G1 Rio",
-    "R7"
-   ],
-   "n_veiculos": 4,
-   "outras_materias": [
-    {
-     "titulo": "Policial civil é preso por suspeita de vazar informações para milícia em Santa Cruz, no Rio",
-     "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOMkxFamNrNEt0a2cwOE9RWlFicjhZVDRwRTdjNGJCYVcwV0RUWVVBWVowN1VKYW1ndjVSQWlMQWZ6ZXJOM1B0NFNHamc4aDh0QTBkZjZjek5UTkhjTTVYY2FXZUxIcUVIOUF5c2Q3azZGOXBwYkNXMjhnWUpUN2RXQzRfTTZLakVLZ0Z1TWd3dDh1SjU0NmJzT2lIX0NVU2xTRGhZMDNKT2I2ZE5UYmQ1NklHNEZjblBGTmFhUXF4ZXVIcU55R3QydnN1NVVUdTNuWnMwS2Rn?oc=5",
-     "veiculo": "R7"
-    },
-    {
-     "titulo": "Policial civil é preso suspeito de vazar informações para milícia no Rio",
-     "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPSWJSOEt6SXZLRU5NLWlJMGZKcXZub3FvWUlqWmctVl9Rc3ZVallNSXJFUTItenZxOTJvTG1wQ1BLa09NM014RXVweHd3VDd6VFZHajZLblFQYjJkVmZkdGh2QkRVNm1Tam1lSzVHNVo4SWU3Ml9vN2VMSG5SUkFDWjlqbkE4NmRIXzhuODFiMnY0Vi1TblJ4N0NvQXRtaXY1QXVqX3ZYamVGNEhldElNSWpQS080V1BaR2NLNExUaEd3bGFnYVN5a2RpRlZkbkXSAd4BQVVfeXFMTnhKZ3o3eTlEcHlWaXd6dXJ2VEZocnltNjN5UEtLU20yZWN0Mko2SnNxeDdadlg3ZmVpLTl5TE1TZ1E3WWtiNnVnYXAyRklidDlBR3NUX3duZDNYb1IyenVMNF9SWnotNmhTSGtPM3RoeGpSNy1IbFlxS0NhUzBNbHlDT1RYRXA5akVaRXFybldPQThwMXItVHg2UmJoTEFoZk0wLXlPUTVWek5sWnMzc0tfNDNBMDBhSFhsdHI5OExaVU90MkhKTTNTR241dHJvZWpsZXZEaVZ3TEhtVHFn?oc=5",
-     "veiculo": "CBN"
-    },
-    {
-     "titulo": "Policial civil é preso por vazar informações sigilosas para milícia de Zinho no Rio",
-     "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNelM2QWZiZmNBeHNpLVhIdHFIMkhSc3cyZUl3Y3ZuV2ZudVRYMm1NT0RaNTVLRV9lMnpkNml2VHZSbEduakowejF6TjJyb0hNQ3dOalNzcFhJRUk3U3FfZS1FM0tfWldmalBLVTEydk9jV2Y0OXl6czVaNTJYNmNvaXNEMjlsUmFUaXdPU1lYTDIzRlVqTU80b1NheGEwMUxheWo3aGM5QUNTcUtEbmdmb2NROE1WSUFIcjFJNlJ6T1lMRVdmUnQtNkdweG5tY1hHdVJ0VEFIZGRyd1VhSUc0atIB7wFBVV95cUxPTGJOa01mR1BTWGZibEkyVFRNNms3R2ZORk1jaXBFcUxWd3dKQng4TXk5LXh5U3hxUFk0ZjhvSU5MaU5RTF9FT0xGNGlKM3FzNGtaS1RkblhfbS1PeEUtWHZST3RBVE1jYmdHQ3RZWWFwNE5JX25DRWt0aGh5aGM5Q2VId211elZSUVlMdjh6aFRFZnJ3WlZxUThkLWk0cHVSY0xpLVVnRHZQMU5STDhwOUV6NGNzQ0R1R0lRZjhvY1hzeDNOVWVLaTZCMGtIbFRjVmYwTWdoV1ZZSmp2VTVQa21oZGxqdklHd3h6UmFocw?oc=5",
-     "veiculo": "G1"
-    }
-   ],
-   "em_alta": [],
-   "rj": true,
-   "referencias_rj": [
-    "Zona Oeste",
-    "no Rio",
-    "do Rio"
-   ],
-   "area": "Segurança pública",
-   "outras_areas": [],
-   "palavras_da_area": [
-    "policial",
-    "milícia"
-   ],
-   "sinais_de_problema": [],
-   "competencia_provavel": {
-    "tipo": "Estadual (atuação) com limites",
-    "fundamento": "CF art. 144, §§ 5º e 6º (polícias subordinadas ao Governador) e art. 24, XVI",
-    "alerta": "Crimes e penas são da União (CF art. 22, I). Organização das polícias e da Seap é de iniciativa do Governador."
-   },
-   "alerj_semelhantes": [],
-   "potencial": 6.3,
-   "faixa": "médio",
-   "metodo": "Triagem automática por palavras-chave; não substitui a análise da matriz da seção 8.",
-   "primeira_vez_em": "2026-12-18T15:51:15+00:00",
-   "visto_em": "2026-12-18T15:51:15+00:00"
+   "visto_em": "2026-12-18T19:48:24+00:00"
   },
   {
    "id": "ddd2c0df8fc0",
@@ -5100,7 +5114,7 @@
    "faixa": "médio",
    "metodo": "Triagem automática por palavras-chave; não substitui a análise da matriz da seção 8.",
    "primeira_vez_em": "2026-12-17T19:46:32+00:00",
-   "visto_em": "2026-12-18T00:44:09+00:00"
+   "visto_em": "2026-12-18T19:48:24+00:00"
   },
   {
    "id": "6371745dc202",
@@ -5359,6 +5373,48 @@
    "visto_em": "2026-12-14T09:33:38+00:00"
   },
   {
+   "id": "80437668dbfe",
+   "titulo": "Márcio Canella deixa prisão em Bangu após decisão do STF",
+   "link": "https://g1.globo.com/rj/rio-de-janeiro/noticia/2026/12/18/marcio-canella-deixa-prisao-em-bangu-apos-decisao-do-stf.ghtml",
+   "veiculo": "G1 Rio",
+   "resumo": "Márcio Canella deixando unidade prisional Reprodução/TV Globo O deputado estadual eleito Márcio Canella (União Brasil), que estava preso preventivamente há mais de 2 meses, deixou o presídio Pedrolino Werling, no Complexo Penitenciário de Bangu, na Zona Oeste, na tarde de sexta-feira (18). \"Confio na Justiça\", disse ao deixar o Complexo penitenciário. Por volta das 16h15, ele entrou em um carro e ",
+   "publicado_em": "2026-12-18T19:00:00+00:00",
+   "veiculos": [
+    "G1",
+    "G1 Rio"
+   ],
+   "n_veiculos": 2,
+   "outras_materias": [],
+   "em_alta": [
+    {
+     "termo": "márcio canella",
+     "trafego": "200+",
+     "origem": "Google Trends · Brasil"
+    }
+   ],
+   "rj": true,
+   "referencias_rj": [
+    "Zona Oeste"
+   ],
+   "area": "Segurança pública",
+   "outras_areas": [],
+   "palavras_da_area": [
+    "presídio"
+   ],
+   "sinais_de_problema": [],
+   "competencia_provavel": {
+    "tipo": "Estadual (atuação) com limites",
+    "fundamento": "CF art. 144, §§ 5º e 6º (polícias subordinadas ao Governador) e art. 24, XVI",
+    "alerta": "Crimes e penas são da União (CF art. 22, I). Organização das polícias e da Seap é de iniciativa do Governador."
+   },
+   "alerj_semelhantes": [],
+   "potencial": 6.1,
+   "faixa": "médio",
+   "metodo": "Triagem automática por palavras-chave; não substitui a análise da matriz da seção 8.",
+   "primeira_vez_em": "2026-12-18T19:48:24+00:00",
+   "visto_em": "2026-12-18T19:48:24+00:00"
+  },
+  {
    "id": "0fafb8be32f4",
    "titulo": "Procon flagra falso bacalhau à venda para o Natal no Rio",
    "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE81VzYxbnZTMUxkMHVhMXAtdjg5VC1aQ3lSNjQ5V1N5WFI2cE91WU54MXZKZHRBNU96OFJ0clZNenNKOFFzSl9YMlVNTEVFczZXakQ0Y0VITWlQQnJaWUstdmtGWTRNcjJVTUU1YkF4Q3VMelhEQmpqaA?oc=5",
@@ -5366,21 +5422,13 @@
    "resumo": "",
    "publicado_em": "2026-12-18T14:42:09+00:00",
    "veiculos": [
-    "ISTOÉ Independente",
-    "Jornal Destaque Baixada"
+    "ISTOÉ Independente"
    ],
    "n_veiculos": 2,
-   "outras_materias": [
-    {
-     "titulo": "A poucos dias do Natal, fiscalização flagra venda de outros peixes como bacalhau no Rio de Janeiro",
-     "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPd3lSanlGRW9IaUhmWGhVall4eUhSVUNtZE1acFdLY296VUlHbHp2NFh1d2xjNjdFWkM3dG9UZXFlLTNsWk8zNl9kaFI2Z2JOWEF0X3ZHOGNsTTA3a3d2eFFNOVhPMkFRSEdkd3RveVVJOFdUdHh0ci1uQUFuZXRWdlhPR01ieWF2N0R4VWxwaw?oc=5",
-     "veiculo": "Jornal Destaque Baixada"
-    }
-   ],
+   "outras_materias": [],
    "em_alta": [],
    "rj": true,
    "referencias_rj": [
-    "Rio de Janeiro",
     "no Rio"
    ],
    "area": "Consumidor",
@@ -5389,7 +5437,6 @@
     "procon"
    ],
    "sinais_de_problema": [
-    "fiscalização",
     "flagra"
    ],
    "competencia_provavel": {
@@ -5402,7 +5449,7 @@
    "faixa": "médio",
    "metodo": "Triagem automática por palavras-chave; não substitui a análise da matriz da seção 8.",
    "primeira_vez_em": "2026-12-18T15:51:15+00:00",
-   "visto_em": "2026-12-18T15:51:15+00:00"
+   "visto_em": "2026-12-18T19:48:24+00:00"
   },
   {
    "id": "e80ecb7c5cef",
@@ -5440,7 +5487,7 @@
    "faixa": "médio",
    "metodo": "Triagem automática por palavras-chave; não substitui a análise da matriz da seção 8.",
    "primeira_vez_em": "2026-12-17T15:53:25+00:00",
-   "visto_em": "2026-12-18T15:51:15+00:00"
+   "visto_em": "2026-12-18T19:48:24+00:00"
   },
   {
    "id": "8e55a2e4f3f3",
@@ -5479,7 +5526,7 @@
    "faixa": "médio",
    "metodo": "Triagem automática por palavras-chave; não substitui a análise da matriz da seção 8.",
    "primeira_vez_em": "2026-12-17T15:53:25+00:00",
-   "visto_em": "2026-12-18T15:51:15+00:00"
+   "visto_em": "2026-12-18T19:48:24+00:00"
   },
   {
    "id": "2fb6483ce400",
@@ -5517,7 +5564,7 @@
    "faixa": "médio",
    "metodo": "Triagem automática por palavras-chave; não substitui a análise da matriz da seção 8.",
    "primeira_vez_em": "2026-12-17T15:53:25+00:00",
-   "visto_em": "2026-12-18T15:51:15+00:00"
+   "visto_em": "2026-12-18T19:48:24+00:00"
   },
   {
    "id": "dc4f760b67ac",
@@ -5568,7 +5615,7 @@
    "faixa": "médio",
    "metodo": "Triagem automática por palavras-chave; não substitui a análise da matriz da seção 8.",
    "primeira_vez_em": "2026-12-16T22:39:19+00:00",
-   "visto_em": "2026-12-18T15:51:15+00:00"
+   "visto_em": "2026-12-18T19:48:24+00:00"
   },
   {
    "id": "7a911e07aac1",
@@ -5989,14 +6036,14 @@
    "veiculos": [
     "Diário do Rio",
     "O Gonçalense",
-    "Rádio Manchete Rio"
+    "Rede MRio"
    ],
    "n_veiculos": 3,
    "outras_materias": [
     {
      "titulo": "Alerj lança novo Portal da Transparência para facilitar fiscalização dos gastos públicos",
-     "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQaldWZXV6SUlYaHcwZU95dC03VUwyc1I0NkZ2RkVseFBsa2x3ZXM3WEZrUW9Idm1CaVZROXFocHV1b0haOW1VSWlucVFnampjaVRfTG9hMElHTUV1Y3lIZnQ1c1AxUDFmaGZuZVM2VDVhbE9VdHVkNmxLYjNCWF9TbU1BNmhPUVliR21uNGpzVlp2WnljYjVvRXVFbS13T01scW02UVVRWEE2Ukl3cXcwdFNhNmdnMDA?oc=5",
-     "veiculo": "Rádio Manchete Rio"
+     "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOZzFDUmZHMTM4OGdyczZrbDl0eG9xbENuaGE1MjNZRDgyeFNSVHdIcG1nRXdhVkk5S3FLZm51dGRqdVFvRzlrby1pN281UGU0TGQtMmhIcE5uWFU0TWM0eGZ1TlpDbGRWb3ZxNXBMTHEyX2NRSXVKc2JuWmY0WjYxenlFRFp3X0RNZUxSX2pHbWtlNy13RnJSSmpSVHZLVVV6SXJqZG5UT0RPS2ZUTTdscENMUQ?oc=5",
+     "veiculo": "Rede MRio"
     },
     {
      "titulo": "Alerj lança novo Portal da Transparência com salários, benefícios e presença dos deputados",
@@ -6027,7 +6074,7 @@
    "faixa": "médio",
    "metodo": "Triagem automática por palavras-chave; não substitui a análise da matriz da seção 8.",
    "primeira_vez_em": "2026-12-18T15:51:15+00:00",
-   "visto_em": "2026-12-18T15:51:15+00:00"
+   "visto_em": "2026-12-18T19:48:24+00:00"
   },
   {
    "id": "c84f79eadc91",
@@ -6081,17 +6128,10 @@
    "resumo": "Professor espancado no Centro do Rio recebe após O professor André Luís de Oliveira, de 42 anos, espancado após tentar defender uma mulher que estava sendo agredida no Centro do Rio, sonha em voltar a fazer coisas simples, como ir à praia, reunir os amigos para um churrasco e reencontrar seus dois cachorros. Após passar quase três semanas desacordado, ele apresenta melhoras e recebeu alta médica n",
    "publicado_em": "2026-12-17T09:16:51+00:00",
    "veiculos": [
-    "G1",
     "G1 Rio"
    ],
    "n_veiculos": 3,
-   "outras_materias": [
-    {
-     "titulo": "Professor espancado após defender mulher no Rio sonha em reencontro com cães, ir à praia e retomar planos",
-     "link": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxQUXY3dFZkWWotdmxRS2tsYmNjQjlmZ2J5Qm4xbXVTUWV4d1R4TFc5SldtM09XcU00bHJBd3lJQmUyeTUzbVN1QnJ6QjlCd1YtNE1Hc2h0UU1XWFAxaENpbGRWeUFsbTY1c29NZS14M3Nfbm9VWmpXUC1kNUtuMFJ3LUJkVGlnMzY4bjZRX24tSXVqbFUtbzZwcXo5Xy1SYzl0V0xRUzFwbEhzVTlER1EtQXVFdFljdTAwc1NiTUd2Y2dnTEJfbHc2Y09jblZtY0g3V2lhQ0l5bW42cV9sOGx3T2VZdnZTZ1liVEZoNUI1OUJUSnU4UGxRN1Q3UETSAYsCQVVfeXFMUERMUnhXRHItVF9LNWppVGNLbWpaZVc2WXJ0ZTRFQ3VUYUpUQ29uRDZGenVaekc5dDZhQmR1R2dXM3c1dEZSd0ZtVjRIb0VXQXRqaU93WHJkTGVwdmFUcGtUNXM2Qno3QmZ2M2RxUmtCaExJRGN0UXI4c1FSbDZDNEJXRDRwaEpvejZiVnZmNklMMDZjbEl3QTlYVjZnaEljQXNTLTVqWnhVbXIxNlJUYlgxOU91MUlCWVlBOUs2dERLUUZLNXE5Z1BwY2VFS3pmUF9Wb0NWQkhKTVhaQU5SNzZ5S1gzTU85X25Mb3hjMlNCbGw3RW5fRnlyMDRvX0VVM0tsVlVTRnVzcnRZ?oc=5",
-     "veiculo": "G1"
-    }
-   ],
+   "outras_materias": [],
    "em_alta": [],
    "rj": true,
    "referencias_rj": [
@@ -6117,7 +6157,7 @@
    "faixa": "médio",
    "metodo": "Triagem automática por palavras-chave; não substitui a análise da matriz da seção 8.",
    "primeira_vez_em": "2026-12-17T15:53:25+00:00",
-   "visto_em": "2026-12-18T15:51:15+00:00"
+   "visto_em": "2026-12-18T19:48:24+00:00"
   },
   {
    "id": "c491d733e97b",
@@ -6649,6 +6689,52 @@
    "visto_em": "2026-12-12T11:13:15+00:00"
   },
   {
+   "id": "241e59a121b6",
+   "titulo": "DEFESA CIVIL DE DUQUE DE CAXIAS EMITE AVISO DE CHUVA INTENSA PARA ESTA SEXTA-FEIRA (18)",
+   "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPQktBdjc5dVlXZ1F1NFo2WjVHeHhYMC0wZlI3LURjQ0s2VGNaMFFydGhSSEZkNTdKTHRKTzh6MTBmWDVKMWhVV2t1dG5HbzdJUjVKYUl1RDZzOThfWlJXT3dkeXBoVTdnTDZ0NTNuQUh0T2pKOUc1UFJDTmNLNUZXOF9vYUVUNk9HMnpXaEhMMlRLNy1aai0zQVplQUw2cUtQMHhrSXB4NzlTV3NaVFZEWTlFVXZHWEZ3VXJ3MlVIQkd3RjN6eVR0QkVxR1ViX1lLczhZ?oc=5",
+   "veiculo": "Prefeitura Municipal de Duque de Caxias",
+   "resumo": "",
+   "publicado_em": "2026-12-18T17:51:08+00:00",
+   "veiculos": [
+    "Prefeitura Municipal de Duque de Caxias",
+    "Prefeitura Municipal de Niterói"
+   ],
+   "n_veiculos": 2,
+   "outras_materias": [
+    {
+     "titulo": "Defesa Civil de Niterói emite alerta de chuva severa",
+     "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOQW1DMlAxSnJuOHJLWklMb1g0RDljeXUwMG1BYlZjeWxubVBlc2hRaktDM0I3S2RndWc3c1Y3eU1HckQtTU5SN1k4bm5fMy1pMnhJMWpjaXF6UlBuaGxtdFNLM3JMcmJTRkNnZTNVeHhDaVhvMGF3NWxtUkZZektDSXd6UWhOZw?oc=5",
+     "veiculo": "Prefeitura Municipal de Niterói"
+    }
+   ],
+   "em_alta": [],
+   "rj": true,
+   "referencias_rj": [
+    "Niterói",
+    "Duque de Caxias"
+   ],
+   "area": "Defesa civil e chuvas",
+   "outras_areas": [],
+   "palavras_da_area": [
+    "chuva",
+    "Defesa Civil"
+   ],
+   "sinais_de_problema": [
+    "alerta"
+   ],
+   "competencia_provavel": {
+    "tipo": "Comum",
+    "fundamento": "CF art. 23, IX e XI e art. 144, § 5º (Corpo de Bombeiros)",
+    "alerta": "Normas gerais de defesa civil são da União (CF art. 22, XXVIII); planos e obras dependem do Executivo."
+   },
+   "alerj_semelhantes": [],
+   "potencial": 5.8,
+   "faixa": "médio",
+   "metodo": "Triagem automática por palavras-chave; não substitui a análise da matriz da seção 8.",
+   "primeira_vez_em": "2026-12-18T19:48:24+00:00",
+   "visto_em": "2026-12-18T19:48:24+00:00"
+  },
+  {
    "id": "2c8edf5152d0",
    "titulo": "Justiça nega acesso a provas de processos envolvendo o Escritório do Crime de Caxias para investigar morte de Macalé",
    "link": "https://g1.globo.com/rj/rio-de-janeiro/noticia/2026/12/18/justica-nega-provas-processos-escritorio-crime-caxias.ghtml",
@@ -6656,17 +6742,10 @@
    "resumo": "Matadores ligado a Adilsinho são investigados por 31 crimes em 7 anos em diversas regiões do RJ A Justiça do Rio negou um pedido de compartilhamento de provas de dois assassinatos investigados por suspeita de participação do Escritório do Crime de Caxias, grupo de matadores ligado ao bicheiro Adilsinho. O objetivo era buscar informações que pudessem ajudar a esclarecer a morte do policial militar ",
    "publicado_em": "2026-12-18T08:00:00+00:00",
    "veiculos": [
-    "G1",
     "G1 Rio"
    ],
    "n_veiculos": 2,
-   "outras_materias": [
-    {
-     "titulo": "Justiça nega acesso a provas de processos envolvendo o Escritório do Crime de Caxias para investigar morte de Macalé",
-     "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPLVNQTGRmN1Z0azdENmVJOU5vWkZ3Q2tSNWpuMk5LSWl3TU84V25oRWctMU1tZ0pCc2toOHk4T1Naa0tPSjhVSTR2RlEzQzNGVnBnT05FNnZOeXJocVRwOHlVWmVlS1BUaG9Sb2ZsSGRyMWRpeUJQVFFsOWpVanBGNU5iSlJpLThBNHFpeUFraHNSTGk2RmpjaVQwN0dpazl1S0pnU05HOVpJU19HeDdwbnVwZFQ5d2xZ0gHHAUFVX3lxTE5CcGdDNlBoTGJjaFRhVWF2cTF5M05BZEJnQlJlcVN6V09sSkFiaTBNOUxvRWxQaGZnYkdnWkJfTGp0TXhocHZ5eE9GeHBvOVliUjk3bWVCMVJJeEdkcmNhN1lya3F3RTIzNmFOXzlWR3BkNUhBR0kxWTNQQncyZUlWd1BxVUdCeHlacURGZEE4RU1OMG5pOVhncVBpNVN1WTFrY1VoM2JTUTIwZGMybnltdlowc256d21USjdMVUVrUm1MakRyRU0?oc=5",
-     "veiculo": "G1"
-    }
-   ],
+   "outras_materias": [],
    "em_alta": [],
    "rj": true,
    "referencias_rj": [
@@ -6692,7 +6771,7 @@
    "faixa": "médio",
    "metodo": "Triagem automática por palavras-chave; não substitui a análise da matriz da seção 8.",
    "primeira_vez_em": "2026-12-18T15:51:15+00:00",
-   "visto_em": "2026-12-18T15:51:15+00:00"
+   "visto_em": "2026-12-18T19:48:24+00:00"
   },
   {
    "id": "cb16290658de",
@@ -6775,7 +6854,7 @@
    "faixa": "médio",
    "metodo": "Triagem automática por palavras-chave; não substitui a análise da matriz da seção 8.",
    "primeira_vez_em": "2026-12-18T00:44:09+00:00",
-   "visto_em": "2026-12-18T15:51:15+00:00"
+   "visto_em": "2026-12-18T19:48:24+00:00"
   },
   {
    "id": "671cf38bb9f2",
@@ -6824,7 +6903,7 @@
    "faixa": "médio",
    "metodo": "Triagem automática por palavras-chave; não substitui a análise da matriz da seção 8.",
    "primeira_vez_em": "2026-12-17T15:53:25+00:00",
-   "visto_em": "2026-12-18T15:51:15+00:00"
+   "visto_em": "2026-12-18T19:48:24+00:00"
   },
   {
    "id": "7b7f3b736f8f",
@@ -6872,7 +6951,7 @@
    "faixa": "médio",
    "metodo": "Triagem automática por palavras-chave; não substitui a análise da matriz da seção 8.",
    "primeira_vez_em": "2026-12-17T15:53:25+00:00",
-   "visto_em": "2026-12-18T15:51:15+00:00"
+   "visto_em": "2026-12-18T19:48:24+00:00"
   },
   {
    "id": "352524459199",
@@ -6914,7 +6993,7 @@
    "faixa": "médio",
    "metodo": "Triagem automática por palavras-chave; não substitui a análise da matriz da seção 8.",
    "primeira_vez_em": "2026-12-17T15:53:25+00:00",
-   "visto_em": "2026-12-18T15:51:15+00:00"
+   "visto_em": "2026-12-18T19:48:24+00:00"
   },
   {
    "id": "cc55852b0a70",
@@ -7347,7 +7426,7 @@
    "faixa": "médio",
    "metodo": "Triagem automática por palavras-chave; não substitui a análise da matriz da seção 8.",
    "primeira_vez_em": "2026-12-09T18:36:10+00:00",
-   "visto_em": "2026-12-18T15:51:15+00:00"
+   "visto_em": "2026-12-18T19:48:24+00:00"
   },
   {
    "id": "d0c6ef3c1eb6",
@@ -8186,7 +8265,7 @@
    "faixa": "médio",
    "metodo": "Triagem automática por palavras-chave; não substitui a análise da matriz da seção 8.",
    "primeira_vez_em": "2026-12-18T00:44:09+00:00",
-   "visto_em": "2026-12-18T15:51:15+00:00"
+   "visto_em": "2026-12-18T19:48:24+00:00"
   },
   {
    "id": "64b83c8df9eb",
@@ -8489,7 +8568,7 @@
    "faixa": "médio",
    "metodo": "Triagem automática por palavras-chave; não substitui a análise da matriz da seção 8.",
    "primeira_vez_em": "2026-12-17T15:53:25+00:00",
-   "visto_em": "2026-12-18T15:51:15+00:00"
+   "visto_em": "2026-12-18T19:48:24+00:00"
   },
   {
    "id": "54e028c3536d",
@@ -8554,7 +8633,7 @@
    "faixa": "médio",
    "metodo": "Triagem automática por palavras-chave; não substitui a análise da matriz da seção 8.",
    "primeira_vez_em": "2026-12-17T15:53:25+00:00",
-   "visto_em": "2026-12-18T15:51:15+00:00"
+   "visto_em": "2026-12-18T19:48:24+00:00"
   },
   {
    "id": "2c6094bbcb9a",
@@ -8978,7 +9057,7 @@
    "faixa": "médio",
    "metodo": "Triagem automática por palavras-chave; não substitui a análise da matriz da seção 8.",
    "primeira_vez_em": "2026-12-17T01:48:51+00:00",
-   "visto_em": "2026-12-18T15:51:15+00:00"
+   "visto_em": "2026-12-18T19:48:24+00:00"
   },
   {
    "id": "2bf6ed34ec8a",
@@ -9774,6 +9853,50 @@
    "visto_em": "2026-12-12T11:13:15+00:00"
   },
   {
+   "id": "767929279552",
+   "titulo": "Governo do estado rebate críticas de Douglas Ruas, nega falta de 300 remédios e diz que Fundação Saúde negocia restabelecimento das UPAs",
+   "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQSE1YN2VXRVplM2lEMFF0UjdfMEU5T04yeHFEZkI1c2pFeWlNMHU1WmQ1Ui05d0ZQajhhVjlrajNPVnllNE9pMU42Uk5WUlFXbEVyVm0yU1dsTURiQTZkanBUaTNjUUhMY0Q4RGRDYVpwSEs4ODlaWVhfUldYclVNag?oc=5",
+   "veiculo": "Tempo Real",
+   "resumo": "",
+   "publicado_em": "2026-12-17T18:18:11+00:00",
+   "veiculos": [
+    "Nova Iguassu Online",
+    "Tempo Real"
+   ],
+   "n_veiculos": 2,
+   "outras_materias": [
+    {
+     "titulo": "Governo do estado rebate críticas de Douglas Ruas, nega falta de 300 remédios e diz que Fundação Saúde negocia restabelecimento das UPAs",
+     "link": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxPNl9WREJTaUlmWnFtTThiSzFNVVJkWHVZRW1EQjh5RVB2LWFSanFmdHdPMlNQZldtemNSTnNyRXphZ2pwMVdIbmV1eUhWTGlyeXZrUzBWZ2VYY2hLY194QkEtZUlNdDIzVWI1NWFIcEF6dmJGdl9vVjNfbHYwemY3TW84NmZINU9XWTdWcmtiRW9KbFZIMXhfVG1waGY4Sll2MFdWQWZicjBCdTRfaXNUcldQNUJqZFVKbXdadGdicU9saXpGRUgtczJpakxicXUtQi1JQ1ctQ1FFTTI4Unk3NUFGYWxUTFBqYjZGNDB1amsxbmJOVVFnb1UxUTVJUdIBgwJBVV95cUxQZTE2TW1FcmZuOGtfWGlfQWVadnBSbU1FZDR3a01VUTMwSDBQOHJtY1lIOHhHZjZ6TU5wSW53YUZ5TXd2QlJRak4yaDMtcXRJakk1TF9IejBUeDBQbHc1ZXVONXl4REhRRUFld0J5eENmaEZXNEpEMkdNdVQ0aUJKS0ZZck1haHotQkJMb0pjaTV5TFppbnJMaC1ObG8yU2o3OER0eDIxZkhGUEV5bVoyd0w1ck1UVm04WXpoRllKTXlrNjdjRzdLYmdqT2hfUDcyRmtZak9Ba1hFcmhKZWFBZE10dDhTWS1YS2J4bnpjOTBhY0ZCSVBBYVZyMWh1VW9HZUVv?oc=5",
+     "veiculo": "Nova Iguassu Online"
+    }
+   ],
+   "em_alta": [],
+   "rj": true,
+   "referencias_rj": [
+    "Governo do Estado"
+   ],
+   "area": "Saúde",
+   "outras_areas": [],
+   "palavras_da_area": [
+    "saúde"
+   ],
+   "sinais_de_problema": [
+    "falta de"
+   ],
+   "competencia_provavel": {
+    "tipo": "Concorrente e comum",
+    "fundamento": "CF art. 24, XII (defesa da saúde) e art. 23, II",
+    "alerta": "Criar atribuição ou estrutura na Secretaria de Saúde esbarra na iniciativa do Governador (CF art. 61, § 1º, II, por simetria); o Tema 917 do STF admite lei parlamentar que gere despesa sem mexer na estrutura dos órgãos."
+   },
+   "alerj_semelhantes": [],
+   "potencial": 5.3,
+   "faixa": "médio",
+   "metodo": "Triagem automática por palavras-chave; não substitui a análise da matriz da seção 8.",
+   "primeira_vez_em": "2026-12-17T19:46:32+00:00",
+   "visto_em": "2026-12-18T19:48:24+00:00"
+  },
+  {
    "id": "10f92084b07a",
    "titulo": "Imagens mostram execução de vereador de Tanguá dentro de comitê; testemunhas correram",
    "link": "https://g1.globo.com/rj/rio-de-janeiro/noticia/2026/12/17/imagens-mostram-execucao-de-vereador-de-tangua.ghtml",
@@ -9808,7 +9931,7 @@
    "faixa": "médio",
    "metodo": "Triagem automática por palavras-chave; não substitui a análise da matriz da seção 8.",
    "primeira_vez_em": "2026-12-17T19:46:32+00:00",
-   "visto_em": "2026-12-18T15:51:15+00:00"
+   "visto_em": "2026-12-18T19:48:24+00:00"
   },
   {
    "id": "54bafaac032c",
@@ -10926,7 +11049,7 @@
    "faixa": "médio",
    "metodo": "Triagem automática por palavras-chave; não substitui a análise da matriz da seção 8.",
    "primeira_vez_em": "2026-12-18T15:51:15+00:00",
-   "visto_em": "2026-12-18T15:51:15+00:00"
+   "visto_em": "2026-12-18T19:48:24+00:00"
   },
   {
    "id": "88f12aa95feb",
@@ -10967,6 +11090,126 @@
    "visto_em": "2026-12-18T15:51:15+00:00"
   },
   {
+   "id": "3369ccbf6b81",
+   "titulo": "Namorado e motoristas de carros de luxo são indiciados por racha que matou universitária no ES",
+   "link": "https://g1.globo.com/es/espirito-santo/noticia/2026/12/18/namorado-e-motoristas-de-carros-de-luxo-sao-indiciados-por-morte-de-universitaria-durante-racha-no-es.ghtml",
+   "veiculo": "G1 Rio",
+   "resumo": "Polícia divulga vídeo que mostra carros disputando racha antes de acidente em Cariacica Três pessoas foram indiciadas pela Polícia Civil pelo racha que causou a morte de uma universitária na Rodovia Leste Oeste, em Cariacica, na Grande Vitória. O acidente aconteceu em abril deste ano após a disputa que, conforme o inquérito, teve velocidade que chegou aos 159 km/h. Além do namorado Ramon Mapelli d",
+   "publicado_em": "2026-12-18T12:28:48+00:00",
+   "veiculos": [
+    "G1 Rio"
+   ],
+   "n_veiculos": 1,
+   "outras_materias": [],
+   "em_alta": [],
+   "rj": true,
+   "referencias_rj": [],
+   "area": "Segurança pública",
+   "outras_areas": [
+    "Trânsito"
+   ],
+   "palavras_da_area": [
+    "polícia",
+    "Polícia Civil"
+   ],
+   "sinais_de_problema": [
+    "morte"
+   ],
+   "competencia_provavel": {
+    "tipo": "Estadual (atuação) com limites",
+    "fundamento": "CF art. 144, §§ 5º e 6º (polícias subordinadas ao Governador) e art. 24, XVI",
+    "alerta": "Crimes e penas são da União (CF art. 22, I). Organização das polícias e da Seap é de iniciativa do Governador."
+   },
+   "alerj_semelhantes": [],
+   "potencial": 5.2,
+   "faixa": "médio",
+   "metodo": "Triagem automática por palavras-chave; não substitui a análise da matriz da seção 8.",
+   "primeira_vez_em": "2026-12-18T19:48:24+00:00",
+   "visto_em": "2026-12-18T19:48:24+00:00"
+  },
+  {
+   "id": "c094dcbed43b",
+   "titulo": "Previsão do tempo hoje para Tanguá (RJ): Sol o dia todo; pancadas de chuva de manhã e à noite",
+   "link": "https://g1.globo.com/rj/rio-de-janeiro/previsao-do-tempo/noticia/2026/12/18/previsao-do-tempo-hoje-para-tangua-rj-sol-com-muitas-nuvens-durante-o-dia-e-periodos-de-ceu-nublado-noite-com-muitas-nuvens.ghtml",
+   "veiculo": "G1 Rio",
+   "resumo": "Previsão do tempo hoje em Tanguá g1 A previsão do tempo para esta sexta-feira (18) para Tanguá (RJ) é de sol o dia todo. Pancadas de chuva de manhã e à noite. As máximas são de 30°C e as mínimas de 21°C. Clique aqui para ver a previsão em todo o Brasil. Durante a manhã, sol e chuva. No período da tarde, sol com muitas nuvens. À noite, pancadas de chuva e trovoadas. Previsão do tempo de hoje Previs",
+   "publicado_em": "2026-12-18T04:55:00+00:00",
+   "veiculos": [
+    "G1 Rio"
+   ],
+   "n_veiculos": 1,
+   "outras_materias": [
+    {
+     "titulo": "Previsão do tempo hoje para Mangaratiba (RJ): Sol com muitas nuvens e períodos de céu nublado; noite com pancadas de chuva",
+     "link": "https://g1.globo.com/rj/rio-de-janeiro/previsao-do-tempo/noticia/2026/12/18/previsao-do-tempo-hoje-para-mangaratiba-rj-sol-com-muitas-nuvens-pancadas-de-chuva-a-tarde-e-a-noite.ghtml",
+     "veiculo": "G1 Rio"
+    },
+    {
+     "titulo": "Previsão do tempo hoje para Queimados (RJ): Sol com muitas nuvens e períodos de céu nublado; noite com pancadas de chuva",
+     "link": "https://g1.globo.com/rj/rio-de-janeiro/previsao-do-tempo/noticia/2026/12/18/previsao-do-tempo-hoje-para-queimados-rj-sol-com-muitas-nuvens-e-periodos-de-ceu-nublado-noite-com-pancadas-de-chuva.ghtml",
+     "veiculo": "G1 Rio"
+    },
+    {
+     "titulo": "Previsão do tempo hoje para Magé (RJ): Sol com muitas nuvens e períodos de céu nublado; noite com pancadas de chuva",
+     "link": "https://g1.globo.com/rj/rio-de-janeiro/previsao-do-tempo/noticia/2026/12/18/previsao-do-tempo-hoje-para-mage-rj-sol-com-muitas-nuvens-e-periodos-de-ceu-nublado-noite-com-pancadas-de-chuva.ghtml",
+     "veiculo": "G1 Rio"
+    },
+    {
+     "titulo": "Previsão do tempo hoje para Nilópolis (RJ): Sol com muitas nuvens e períodos de céu nublado; noite com pancadas de chuva",
+     "link": "https://g1.globo.com/rj/rio-de-janeiro/previsao-do-tempo/noticia/2026/12/18/previsao-do-tempo-hoje-para-nilopolis-rj-sol-com-muitas-nuvens-e-periodos-de-ceu-nublado-noite-com-pancadas-de-chuva.ghtml",
+     "veiculo": "G1 Rio"
+    },
+    {
+     "titulo": "Previsão do tempo hoje para Itaguaí (RJ): Sol com muitas nuvens e períodos de céu nublado; noite com pancadas de chuva",
+     "link": "https://g1.globo.com/rj/rio-de-janeiro/previsao-do-tempo/noticia/2026/12/18/previsao-do-tempo-hoje-para-itaguai-rj-sol-com-muitas-nuvens-e-periodos-de-ceu-nublado-noite-com-pancadas-de-chuva.ghtml",
+     "veiculo": "G1 Rio"
+    }
+   ],
+   "em_alta": [],
+   "rj": true,
+   "referencias_rj": [
+    "Duque de Caxias",
+    "Belford Roxo",
+    "Nilópolis",
+    "Queimados",
+    "Japeri",
+    "Itaguaí"
+   ],
+   "area": "Defesa civil e chuvas",
+   "outras_areas": [],
+   "palavras_da_area": [
+    "chuva",
+    "temporal"
+   ],
+   "sinais_de_problema": [
+    "aumento"
+   ],
+   "competencia_provavel": {
+    "tipo": "Comum",
+    "fundamento": "CF art. 23, IX e XI e art. 144, § 5º (Corpo de Bombeiros)",
+    "alerta": "Normas gerais de defesa civil são da União (CF art. 22, XXVIII); planos e obras dependem do Executivo."
+   },
+   "alerj_semelhantes": [
+    {
+     "numero": "8678/2026",
+     "ementa": "DETERMINA A ELETRIFICAÇÃO DO TRECHO FERROVIÁRIO ENTRE AS ESTAÇÕES SARACURUNA, NO MUNICÍPIO DE DUQUE DE CAXIAS, E VILA INHOMIRIM, NO MUNICÍPIO DE MAGÉ.",
+     "autores": "ROSENVERG REIS",
+     "link": "https://www3.alerj.rj.gov.br/lotus_notes/default.asp?id=161&url=L3NjcHJvMjMyNy5uc2YvMThjMWRkNjhmOTZiZTNlNzgzMjU2NmVjMDAxOGQ4MzMvMGViMDg4MDc1NDllMzY1MzAzMjU4ZWQwMDA0ZjU5OTg/T3BlbkRvY3VtZW50",
+     "palavras_em_comum": [
+      "caxias",
+      "duque",
+      "mage"
+     ],
+     "similaridade": "Temática (triagem automática; confirmar)"
+    }
+   ],
+   "potencial": 5.2,
+   "faixa": "médio",
+   "metodo": "Triagem automática por palavras-chave; não substitui a análise da matriz da seção 8.",
+   "primeira_vez_em": "2026-12-18T19:48:24+00:00",
+   "visto_em": "2026-12-18T19:48:24+00:00"
+  },
+  {
    "id": "c4191e2a0c8c",
    "titulo": "Matadores ligados a Adilsinho são investigados por 31 crimes em 7 anos em diversas regiões do RJ",
    "link": "https://g1.globo.com/rj/rio-de-janeiro/noticia/2026/12/17/mapa-crimes-adilsinho-matadores.ghtml",
@@ -11004,7 +11247,58 @@
    "faixa": "médio",
    "metodo": "Triagem automática por palavras-chave; não substitui a análise da matriz da seção 8.",
    "primeira_vez_em": "2026-12-18T15:51:15+00:00",
-   "visto_em": "2026-12-18T15:51:15+00:00"
+   "visto_em": "2026-12-18T19:48:24+00:00"
+  },
+  {
+   "id": "5e5f0ee53a4c",
+   "titulo": "Quem são os 23 secretários escolhidos por Douglas Ruas para o governo do RJ",
+   "link": "https://g1.globo.com/rj/rio-de-janeiro/noticia/2026/12/17/quem-sao-os-23-secretarios-escolhidos-por-douglas-ruas-para-o-governo-do-rj.ghtml",
+   "veiculo": "G1 Rio",
+   "resumo": "Ruas anuncia mais três secretários de governo O governador eleito do Rio de Janeiro, Douglas Ruas (PL), concluiu nesta quinta-feira (17) a formação de seu secretariado, com o anúncio dos dois últimos nomes que vão integrar o primeiro escalão do governo a partir de janeiro de 2027. Ao todo, foram escolhidos 23 secretários, entre aliados políticos, servidores públicos de carreira, pesquisadores e pr",
+   "publicado_em": "2026-12-17T22:00:23+00:00",
+   "veiculos": [
+    "G1 Rio",
+    "R7"
+   ],
+   "n_veiculos": 3,
+   "outras_materias": [
+    {
+     "titulo": "Douglas Ruas anuncia últimos dois secretários e completa equipe de governo no RJ",
+     "link": "https://g1.globo.com/rj/rio-de-janeiro/noticia/2026/12/17/douglas-ruas-anuncia-ultimos-dois-secretarios-e-completa-equipe-de-governo-no-rj.ghtml",
+     "veiculo": "G1 Rio"
+    },
+    {
+     "titulo": "Douglas Ruas anuncia últimos secretários e define equipe do novo governo do RJ",
+     "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNUl94RUNaUWZ5REpGZFZ4d29nOHhFRUJLT0NHMHV0ODNaaUZXZ09sVmRJclRHTnNoUm1na2hObXF0a3U5NEV3QmhQeUc4Ujk0Y1dRdWs2T1Z1dVhVMFBqZXVSdmR6Q1lDWm9UaGdTaTdYb1kySDdEVUZ5a3JGOHZDb2FqcXlrVjVJU0FtVXhDLWcySGFJNGhvYURoODRuMzVkb3RCaUxxZXV2Y2N1Q1hZU2tqcl91VWVLeG1FRHlqSUhkYm1lTnc?oc=5",
+     "veiculo": "R7"
+    }
+   ],
+   "em_alta": [],
+   "rj": true,
+   "referencias_rj": [
+    "Rio de Janeiro",
+    "estado do Rio",
+    "Governo do Estado",
+    "do Rio",
+    "RJ"
+   ],
+   "area": "Gestão pública e transparência",
+   "outras_areas": [],
+   "palavras_da_area": [
+    "servidores"
+   ],
+   "sinais_de_problema": [],
+   "competencia_provavel": {
+    "tipo": "Estadual (autonomia)",
+    "fundamento": "CF art. 25 e art. 37",
+    "alerta": "Regime e remuneração de servidores e estrutura de órgãos são de iniciativa do Governador (CF art. 61, § 1º, II, por simetria). Normas gerais de licitação são da União (CF art. 22, XXVII)."
+   },
+   "alerj_semelhantes": [],
+   "potencial": 5.2,
+   "faixa": "médio",
+   "metodo": "Triagem automática por palavras-chave; não substitui a análise da matriz da seção 8.",
+   "primeira_vez_em": "2026-12-17T19:46:32+00:00",
+   "visto_em": "2026-12-18T19:48:24+00:00"
   },
   {
    "id": "17664cef5953",
@@ -11044,57 +11338,6 @@
    "metodo": "Triagem automática por palavras-chave; não substitui a análise da matriz da seção 8.",
    "primeira_vez_em": "2026-12-18T00:44:09+00:00",
    "visto_em": "2026-12-18T00:44:09+00:00"
-  },
-  {
-   "id": "5e5f0ee53a4c",
-   "titulo": "Quem são os 23 secretários escolhidos por Douglas Ruas para o governo do RJ",
-   "link": "https://g1.globo.com/rj/rio-de-janeiro/noticia/2026/12/17/quem-sao-os-23-secretarios-escolhidos-por-douglas-ruas-para-o-governo-do-rj.ghtml",
-   "veiculo": "G1 Rio",
-   "resumo": "Ruas anuncia mais três secretários de governo O governador eleito do Rio de Janeiro, Douglas Ruas (PL), concluiu nesta quinta-feira (17) a formação de seu secretariado, com o anúncio dos dois últimos nomes que vão integrar o primeiro escalão do governo a partir de janeiro de 2027. Ao todo, foram escolhidos 23 secretários, entre aliados políticos, servidores públicos de carreira, pesquisadores e pr",
-   "publicado_em": "2026-12-17T19:10:53+00:00",
-   "veiculos": [
-    "G1",
-    "G1 Rio"
-   ],
-   "n_veiculos": 3,
-   "outras_materias": [
-    {
-     "titulo": "Douglas Ruas anuncia últimos dois secretários e completa equipe de governo no RJ",
-     "link": "https://g1.globo.com/rj/rio-de-janeiro/noticia/2026/12/17/douglas-ruas-anuncia-ultimos-dois-secretarios-e-completa-equipe-de-governo-no-rj.ghtml",
-     "veiculo": "G1 Rio"
-    },
-    {
-     "titulo": "Quem são os 23 secretários escolhidos por Douglas Ruas para o governo do RJ",
-     "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxONGhSbFN5ZC1sUjVBWDZzbDdFRTAwOXFHQWc4YkQxUE5aRzhxLXkwcUJLS3FXWGlCVnpTa0dfT0FDRFlsZWJhX3RvWU9UQ1lKSElYZlB5YTQ0RGx1NVQ2RURKZVJIaFNYNlhOa0plWHd1LXd1OS1rQjJOOENNMXlQM282RExFTmI0Nm5TYnJpN00wa0VEaU9oNmZTazFGOFR5dEt2YTFCUUZrTGd1aEZwMG1zREQ2YWJoQjI1RkY3XzBTN0IwWlZNT0p1UFptQWJBY1FMUFhn0gHkAUFVX3lxTFAxZWFRcG1CRndxT193WF9oRWhHY0VpdWNKMGpaVHF6aWphN1ZveXBmcTBnOGRRMGVPT3FOWjJTTnJHczZNR0luMGQ0N1NCcWRWRFhkekpETVRaaWZXUVRNcVRPZFozOVBXaWRhR1laNWw3S3Y2bGNKcTU2Z0J0VXdmOW1pRXhpQTZlVjJOcVpucmlpYlY4UkFTakFJUGdMM3IxUm83dVVrNFFMcXNWbkxvaVZtaDVRVTExMmJuci1wM3FYUEx6Q1p6M19sSjUzNjFLY18wMTlrSTlfUXNTMUFUU1ItRQ?oc=5",
-     "veiculo": "G1"
-    }
-   ],
-   "em_alta": [],
-   "rj": true,
-   "referencias_rj": [
-    "Rio de Janeiro",
-    "estado do Rio",
-    "Governo do Estado",
-    "do Rio",
-    "RJ"
-   ],
-   "area": "Gestão pública e transparência",
-   "outras_areas": [],
-   "palavras_da_area": [
-    "servidores"
-   ],
-   "sinais_de_problema": [],
-   "competencia_provavel": {
-    "tipo": "Estadual (autonomia)",
-    "fundamento": "CF art. 25 e art. 37",
-    "alerta": "Regime e remuneração de servidores e estrutura de órgãos são de iniciativa do Governador (CF art. 61, § 1º, II, por simetria). Normas gerais de licitação são da União (CF art. 22, XXVII)."
-   },
-   "alerj_semelhantes": [],
-   "potencial": 5.2,
-   "faixa": "médio",
-   "metodo": "Triagem automática por palavras-chave; não substitui a análise da matriz da seção 8.",
-   "primeira_vez_em": "2026-12-17T19:46:32+00:00",
-   "visto_em": "2026-12-18T15:51:15+00:00"
   },
   {
    "id": "8491a42aedc3",
@@ -11178,7 +11421,7 @@
    "faixa": "médio",
    "metodo": "Triagem automática por palavras-chave; não substitui a análise da matriz da seção 8.",
    "primeira_vez_em": "2026-12-18T15:51:15+00:00",
-   "visto_em": "2026-12-18T15:51:15+00:00"
+   "visto_em": "2026-12-18T19:48:24+00:00"
   },
   {
    "id": "5017156ce63a",
@@ -11255,7 +11498,7 @@
    "faixa": "médio",
    "metodo": "Triagem automática por palavras-chave; não substitui a análise da matriz da seção 8.",
    "primeira_vez_em": "2026-12-17T15:53:25+00:00",
-   "visto_em": "2026-12-18T15:51:15+00:00"
+   "visto_em": "2026-12-18T19:48:24+00:00"
   },
   {
    "id": "a45e98c852c3",
@@ -11298,7 +11541,7 @@
    "faixa": "médio",
    "metodo": "Triagem automática por palavras-chave; não substitui a análise da matriz da seção 8.",
    "primeira_vez_em": "2026-12-17T15:53:25+00:00",
-   "visto_em": "2026-12-18T15:51:15+00:00"
+   "visto_em": "2026-12-18T19:48:24+00:00"
   },
   {
    "id": "54e131650b8b",
@@ -11340,7 +11583,7 @@
    "faixa": "médio",
    "metodo": "Triagem automática por palavras-chave; não substitui a análise da matriz da seção 8.",
    "primeira_vez_em": "2026-12-17T15:53:25+00:00",
-   "visto_em": "2026-12-18T15:51:15+00:00"
+   "visto_em": "2026-12-18T19:48:24+00:00"
   },
   {
    "id": "ef6a7d8ce558",
@@ -12801,6 +13044,51 @@
    "visto_em": "2026-12-12T11:13:15+00:00"
   },
   {
+   "id": "c90f276f87e2",
+   "titulo": "Rio elege Corte LGBT+ do Carnaval 2027 na Cidade do Samba",
+   "link": "https://g1.globo.com/rj/rio-de-janeiro/carnaval/2027/noticia/2026/12/18/rio-elege-corte-lgbt-do-carnaval-2027-na-cidade-do-samba.ghtml",
+   "veiculo": "G1 Rio",
+   "resumo": "Rio elege Corte LGBT+ do Carnaval 2027 na Cidade do Samba Alexandre Macieira/Riotur O Rio de Janeiro conheceu, nesta quinta-feira (17), os novos integrantes da Corte LGBT+ do Carnaval 2027. Promovida pela Riotur, a final do concurso reuniu candidatos e torcedores na Cidade do Samba, na Gamboa, em uma noite de celebração do samba e da diversidade. Tomaz, Júlia Rocha e Lucas Corassa conquistaram os ",
+   "publicado_em": "2026-12-18T18:53:10+00:00",
+   "veiculos": [
+    "G1",
+    "G1 Rio"
+   ],
+   "n_veiculos": 2,
+   "outras_materias": [
+    {
+     "titulo": "Rio elege Corte LGBT+ do Carnaval 2027 na Cidade do Samba",
+     "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNQkdaT09hVWlxNTZXc2lmVV9heHNTSTRwdUhlSHk0MlEyRDVDRHlHZjFhMU1FR0N0d0VqQVhCNFNHUGtiNFY0Zy1OWTk0eE9fUnVUZlR2R0E5MURnYllQRjB4YWtoYmpqWDdpVGcxWkZReDB3WEdyOWZ2MjlwTWo3Tnl3d2w2M3h2QlZvMm1fX1JRT2pSS0dkSnJBb095aWxTejVYN3RyTmtabXhsUENzR2tlNzFCZFh4d0p1WC01S01pQVdYd1R2SEFDNkZCaDjSAd4BQVVfeXFMTmVJak9jYnd1alJZRGtpR1ZSQTRvLWUwd2lpd29aUUNOejFwRG1KOWdsQjNWcFNKNDNzeHBMUjEtNzJkLWtTZ1ljTlFjZXdyZ1U3S0I2WllmRk5tb3hOOHlPdFZqaDhqSFFuU0JRZHVpRTczY1FQd285NTZXaDQxSzFHZU1xZ3o4M1BycndRcGxGVlZNWjVwdmxYUlhzVWwya2pXM3lfRFZQMVJxSWFGYTBXTW5mZk1oTWNPYlBuNG5iNlA4RmwwZ0o5em0zOVF3TUNmZEtpaXFzZzM1RmNn?oc=5",
+     "veiculo": "G1"
+    }
+   ],
+   "em_alta": [],
+   "rj": true,
+   "referencias_rj": [
+    "Rio de Janeiro"
+   ],
+   "area": "Cultura, esporte e turismo",
+   "outras_areas": [
+    "Gestão pública e transparência"
+   ],
+   "palavras_da_area": [
+    "carnaval",
+    "torcedores"
+   ],
+   "sinais_de_problema": [],
+   "competencia_provavel": {
+    "tipo": "Concorrente",
+    "fundamento": "CF art. 24, VII e IX e art. 215 a 217",
+    "alerta": "Datas comemorativas e títulos têm baixo impacto; prefira medidas de acesso, segurança e fomento."
+   },
+   "alerj_semelhantes": [],
+   "potencial": 5.1,
+   "faixa": "médio",
+   "metodo": "Triagem automática por palavras-chave; não substitui a análise da matriz da seção 8.",
+   "primeira_vez_em": "2026-12-18T19:48:24+00:00",
+   "visto_em": "2026-12-18T19:48:24+00:00"
+  },
+  {
    "id": "6e56b1446912",
    "titulo": "Problema técnico em trem provoca atrasos na Linha 2 do metrô do Rio",
    "link": "https://g1.globo.com/rj/rio-de-janeiro/noticia/2026/12/17/problema-tecnico-em-trem-provoca-atrasos-na-linha-2-do-metro-do-rio.ghtml",
@@ -12835,7 +13123,7 @@
    "faixa": "médio",
    "metodo": "Triagem automática por palavras-chave; não substitui a análise da matriz da seção 8.",
    "primeira_vez_em": "2026-12-17T15:53:25+00:00",
-   "visto_em": "2026-12-18T15:51:15+00:00"
+   "visto_em": "2026-12-18T19:48:24+00:00"
   },
   {
    "id": "77c492b6dcb5",
@@ -13436,7 +13724,7 @@
    "faixa": "médio",
    "metodo": "Triagem automática por palavras-chave; não substitui a análise da matriz da seção 8.",
    "primeira_vez_em": "2026-12-17T15:53:25+00:00",
-   "visto_em": "2026-12-18T15:51:15+00:00"
+   "visto_em": "2026-12-18T19:48:24+00:00"
   },
   {
    "id": "581b63fcada7",
