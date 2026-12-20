@@ -1,5 +1,5 @@
 {
- "atualizado_em": "2026-12-20T15:20:10+00:00",
+ "atualizado_em": "2026-12-20T19:22:30+00:00",
  "janela_dias": 7,
  "fontes": [
   {
@@ -15,12 +15,12 @@
   {
    "nome": "Google Notícias · problemas no RJ",
    "url": "https://news.google.com/rss/search?q=%22Rio%20de%20Janeiro%22%20%28den%C3%BAncia%20OR%20golpe%20OR%20v%C3%ADtimas%20OR%20%22falta%20de%22%20OR%20abuso%20OR%20irregular%20OR%20fiscaliza%C3%A7%C3%A3o%20OR%20protesto%29%20when%3A2d&hl=pt-BR&gl=BR&ceid=BR:pt-419",
-   "itens_lidos": 74
+   "itens_lidos": 63
   },
   {
    "nome": "Google Notícias · Alerj e leis",
    "url": "https://news.google.com/rss/search?q=%28Alerj%20OR%20%22lei%20estadual%22%20OR%20%22projeto%20de%20lei%22%29%20Rio%20when%3A3d&hl=pt-BR&gl=BR&ceid=BR:pt-419",
-   "itens_lidos": 100
+   "itens_lidos": 77
   },
   {
    "nome": "Google Notícias · Rio (seção)",
@@ -59,7 +59,7 @@
   }
  ],
  "aviso": "Triagem automática. Competência e semelhança na ALERJ são indicações preliminares; confirme antes de protocolar.",
- "total": 302,
+ "total": 310,
  "noticias": [
   {
    "id": "5ee21f57cd31",
@@ -67,25 +67,12 @@
    "link": "https://g1.globo.com/rj/rio-de-janeiro/noticia/2026/12/18/policia-investiga-caso-de-racismo-uerj.ghtml",
    "veiculo": "G1 Rio",
    "resumo": "Alunos da Uerj denunciam caso de racimos num grupo de Whatsapp A Polícia Civil do Rio de Janeiro investiga um caso de racismo em um grupo de WhatsApp criado para acolher calouros da Faculdade de Direito da Universidade do Estado do Rio de Janeiro (Uerj). Um estudante negro foi alvo de comentários racistas que associavam a cor de sua pele à criminalidade. O caso foi denunciado ao Ministério Público",
-   "publicado_em": "2026-12-20T06:05:19+00:00",
+   "publicado_em": "2026-12-18T20:14:06+00:00",
    "veiculos": [
-    "Alma Preta Jornalismo",
-    "G1 Rio",
-    "Rádio Itatiaia"
+    "G1 Rio"
    ],
    "n_veiculos": 4,
-   "outras_materias": [
-    {
-     "titulo": "Polícia investiga denúncia de racismo em grupo de alunos da Uerj",
-     "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTFAySTBPT1JqeWJweUdSbEV3YU9MQWN4UG5Hajdwek5fLUlBWTZqME8xN2hvUXVESmNObVRkM1BUWHBXazBQcXVRRXl3M0R1VG5yWEJGY1FMWW9QQVZONDE5TnYxZlk4RnlfUVRyX0c0YWZ5VHNhX0dEVQ?oc=5",
-     "veiculo": "Alma Preta Jornalismo"
-    },
-    {
-     "titulo": "Após denúncia de alunos, Uerj abre apuração sobre mensagens racistas em grupo de calouros",
-     "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxORWZSRWstY3gtLUdRbmIwMWlMR3RnOFh1dVd0eFVVVDQza2pxcGp4NlR0dTI4ZzZvX0xKcURUNUpLWWRkaWhNQm5lWTlXUjdHNlNUY2VIR2dXWnJjZF8yZk5Oa3RVMG1raEdvQnhrQzFzc1U1ZzZ1Mk1hdjJVSDUxelk2aHpxZEdyM3lmeXlFYkVUV3pKRUFvSFBtR1lHOG5ySTh6eVhKb0xsZUZCc1Z2ejVxVFljX1BMZTB4eTB4cVNoQQ?oc=5",
-     "veiculo": "Rádio Itatiaia"
-    }
-   ],
+   "outras_materias": [],
    "em_alta": [],
    "rj": true,
    "referencias_rj": [
@@ -104,8 +91,6 @@
     "Uerj"
    ],
    "sinais_de_problema": [
-    "denúncia",
-    "denuncia",
     "denunciam",
     "racismo"
    ],
@@ -119,23 +104,23 @@
    "faixa": "alto",
    "metodo": "Triagem automática por palavras-chave; não substitui a análise da matriz da seção 8.",
    "primeira_vez_em": "2026-12-19T00:38:12+00:00",
-   "visto_em": "2026-12-20T15:20:10+00:00"
+   "visto_em": "2026-12-20T19:22:30+00:00"
   },
   {
    "id": "6e485fb2d0ef",
    "titulo": "Morre Milton Perácio, fundador e presidente da Acadêmicos do Grande Rio",
    "link": "https://g1.globo.com/rj/rio-de-janeiro/noticia/2026/12/19/morre-milton-peracio-fundador-e-presidente-de-honra-da-grande-rio.ghtml",
    "veiculo": "G1 Rio",
-   "resumo": "Milton Perácio, da Grande Rio Reprodução Milton Abreu do Nascimento, conhecido como Perácio, fundador e presidente da Acadêmicos do Grande Rio, morreu neste sábado (19). A morte foi anunciada pela escola de samba de Duque de Caxias, na Baixada Fluminense. Segundo o gshow, Perácio enfrentava problemas de saúde e chegou a passar por uma cirurgia. Após receber alta, ele precisou voltar ao hospital ne",
-   "publicado_em": "2026-12-20T13:52:51+00:00",
+   "resumo": "Morre Milton Perácio, fundador da Grande Rio Milton Abreu do Nascimento, conhecido como Perácio, fundador e presidente da Acadêmicos do Grande Rio, morreu neste sábado (19). A morte foi anunciada pela escola de samba de Duque de Caxias, na Baixada Fluminense. Segundo o gshow, Perácio enfrentava problemas de saúde e chegou a passar por uma cirurgia. Após receber alta, ele precisou voltar ao hospita",
+   "publicado_em": "2026-12-20T16:27:00+00:00",
    "veiculos": [
+    "A Tribuna RJ",
     "CN1 Brasil",
-    "Estadão",
     "G1",
     "G1 Rio",
     "O Dia",
     "O GLOBO",
-    "SBT News"
+    "UOL"
    ],
    "n_veiculos": 7,
    "outras_materias": [
@@ -145,24 +130,24 @@
      "veiculo": "O Dia"
     },
     {
-     "titulo": "Morre Milton Perácio, fundador e presidente da Acadêmicos do Grande Rio",
-     "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNTWN4OFhyVG1Ua3VsdFUyUFJkNjE3LTk4c2JnWmlSNzNra09XcWNBRXIyNUI2elFZOEc3YjF3dUxlVndxa3BxaTJ3aDR0VXB3MkVBNkNuczhkenlKNFRScnV3WVYxeGRCOXNaeHhUNldqMHotRUptczczdDhKTC1wQVFDdEJwZnJMUk1vdVRwV0Jia2pBWEpGSi1DZFVPR29ncEhiQVlrN2dXb1c2ai1KQnFISHE3d2tqTE52ZUJlOER0eTJYSjJPdNIB1wFBVV95cUxNazBPOG9kTWZTU1p6WHNVZm1rY0loS2tYTVE5emQ2cTJQYkdSNVVSR2Zoby1vZzdpV2Q0NDk5dWFwdFlsV1NwbTUtS3VfTGVkZzQwSS1IR3ZFT3ExSXlNN0FvSTU3QWpTQzA4Z2h4MWliUmc1Z2JfdTlndTlMaTlmVGo4SjhkUEJnT0hPVmpNQ0YyQ2EwMmlFV054a1N0ZHJ1WDRza0xDMVpfTUhLRTd3d21CdnYzN1M1bWhnYmNZakt0ZVBtdjBXRVNOQ1NjbExvcmQ3ZE90TQ?oc=5",
-     "veiculo": "G1"
-    },
-    {
      "titulo": "Luto no carnaval: Milton Perácio, fundador e presidente da Acadêmicos do Grande Rio, morre aos 77 anos",
      "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxNTXFoalBtTkNrNHkxVWItdDdTeGZMbjdwZlQ4ODVRd3IyLUMwWW0wYTBJU2otT2w5eWRHV1NadkplZGdHTzhDeHpzWFVFTEZua1hnNE0zZGZtNmVtYUF0VWRjWmNaaHpjSlFndEhyZVl2THpOTV9BWm8tQ2FEN2k3cFJoc2M3eC1LNUppSnBsYWhlMG5DOGVzSTNSUTZGR1FycUo0MDZXVUgwRm56WTdwV0FBMFBrTk4yR2xjRnVQR2ZQdXB6Wlp3bWwxYUlMczBwRDR0WTltcjlsOUZBV1F2TUx1alQ2T1NV0gH3AUFVX3lxTFAyQWNKN3VDbzJxU3lpWlNiVWtZZ3o4MjZ4OHRsV0tNRFhkZnpydXhodFFXdXhDaVJuMGRhZkxfZDBmbk00TjRKUnRrWDBtWjdqckhUNUN5aHA3TmNKd3JXMHFDUFc3NllBZzZoS3RKSlhMQWtqcS11SlJoTENzYktrc2pBSXJGQzNfakhDaGh2dktkNEdCSUl3Q3haQy1xVndDQS1PeE93bU9qam5vY3hMMzNzWkRjdFVXeHBYcllTMk90QzBUWTZHTkFyUzV4QWcyRFF1SVpidFR1VDl4QUR3QVNaXzAwdGYzTGRCZi1JOUNVRGJ6U0E?oc=5",
      "veiculo": "O GLOBO"
     },
     {
-     "titulo": "Presidente e fundador da Grande Rio, Milton Perácio morre aos 77 anos",
-     "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxORTVhdVQ1R25EcjFqbURvTXF0b3BVMXFycUxPQWQ0Q0RFX3JkNGFkeVoyZW4tUUR0bU9SRENkWC1KQ05iN0VINzh4d2VEaDhCVEVTcFdFLU9FR0laTDBySGg5WUJxeV8wUm5zUV90RGM4aXp1QXNhMVZ6SGVoLXJzcC1xUGtuNkVsX0dRcUZ0T2lKY2VtbUhuWEJhazNBRGtlUTdjOHBsWmZ4U1BYQ3RZ?oc=5",
-     "veiculo": "SBT News"
+     "titulo": "Morre Milton Perácio, fundador e presidente da Acadêmicos do Grande Rio",
+     "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNTWN4OFhyVG1Ua3VsdFUyUFJkNjE3LTk4c2JnWmlSNzNra09XcWNBRXIyNUI2elFZOEc3YjF3dUxlVndxa3BxaTJ3aDR0VXB3MkVBNkNuczhkenlKNFRScnV3WVYxeGRCOXNaeHhUNldqMHotRUptczczdDhKTC1wQVFDdEJwZnJMUk1vdVRwV0Jia2pBWEpGSi1DZFVPR29ncEhiQVlrN2dXb1c2ai1KQnFISHE3d2tqTE52ZUJlOER0eTJYSjJPdNIB1wFBVV95cUxNazBPOG9kTWZTU1p6WHNVZm1rY0loS2tYTVE5emQ2cTJQYkdSNVVSR2Zoby1vZzdpV2Q0NDk5dWFwdFlsV1NwbTUtS3VfTGVkZzQwSS1IR3ZFT3ExSXlNN0FvSTU3QWpTQzA4Z2h4MWliUmc1Z2JfdTlndTlMaTlmVGo4SjhkUEJnT0hPVmpNQ0YyQ2EwMmlFV054a1N0ZHJ1WDRza0xDMVpfTUhLRTd3d21CdnYzN1M1bWhnYmNZakt0ZVBtdjBXRVNOQ1NjbExvcmQ3ZE90TQ?oc=5",
+     "veiculo": "G1"
     },
     {
-     "titulo": "Morre Milton Perácio, presidente e fundador da escola de samba Grande Rio",
-     "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQQTM2T3lhLTJiVTdiUjhXdTFjem85c2p3MmNqbDFYZ3BvUEdqMXdQNHFEUTJjazhiRkVOcHNqZjBDV2daT0JvRGlsRWNrSkFQS2xud1FMTHNBdFRXN1E0SGU1Y0k4c3BGLW10LTdkN084bnh6Yjd6Rmo1QjVta0cyNWwwZjNkV2RkemYwLVNXM0MybUE0eFN6a3BZbHo3S01RVGxOUldlLS1rVUnSAbABQVVfeXFMT2VGWl9fSmZGODFXeW1OOHc5Z0h4YkNGM0VRdXFOT0VzcXBHOW56dVZZZzZRWTFMaHNpaTZnYjZxem9JLTFBRzBBSEllRmlHV2VCU2JLaC00UG9VSjNKd0V6NzNzNUdKemM3bUktV25BYW1ZdVB4TC1jdU9Yd0F1X3RubWd2VEU1QlVmVERrMjAyNEpnRTVnTU5mSUNzTXJ1c0xwLUR2Q1RhLVRIbi1ERkw?oc=5",
-     "veiculo": "Estadão"
+     "titulo": "Morre Milton Perácio, presidente e fundador da Grande Rio",
+     "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPQ1ZMV0szcmlzWkxTbW1Oc3hBM3V4dnNBS3JGeUlTZ1U2eURmOXYwZVNrOXZqbVFZbUZ6RTMtRUdVQ1g1Z0oxYUd3cTF2bi1mcHdmNnpGSHVOWXljLWV6dnpBY0hweGdOR3V1RVlUZjY1S05wUWRpZHp0WGJ3WkpVWG5LNl82ZXg1QktFeFkwb1dwRGkxZTNqblR3?oc=5",
+     "veiculo": "A Tribuna RJ"
+    },
+    {
+     "titulo": "Luto em Duque de Caxias marca a morte de Milton Perácio, presidente da Grande Rio",
+     "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOZjZpSE5OQjNFVzZWZWxnN1gtRzRya2tSV3RERTRhaXhSTWtKVlZBXzRrTWFJSFZJd19GZXo2eTFocGVMRXVWNDBwZWNnQl9oS055dzd3bms2aWMzWnUxQ2hzQTFUODFqU3lEeTlqMmZzWlZOTjhuaHFMWWp3Z1drdm1fQTQ4S016ODFpejMzVEExOVBCX0tkMzl0Z3JnaXU1dE5ZcHB5eHphQQ?oc=5",
+     "veiculo": "CN1 Brasil"
     }
    ],
    "em_alta": [],
@@ -178,7 +163,6 @@
     "Cultura, esporte e turismo"
    ],
    "palavras_da_area": [
-    "hospital",
     "saúde",
     "cirurgia"
    ],
@@ -197,7 +181,7 @@
    "faixa": "alto",
    "metodo": "Triagem automática por palavras-chave; não substitui a análise da matriz da seção 8.",
    "primeira_vez_em": "2026-12-20T15:20:10+00:00",
-   "visto_em": "2026-12-20T15:20:10+00:00"
+   "visto_em": "2026-12-20T19:22:30+00:00"
   },
   {
    "id": "a91928ed9d1e",
@@ -654,9 +638,9 @@
    "n_veiculos": 3,
    "outras_materias": [
     {
-     "titulo": "Defesa Civil do Rio alerta para possível chuva forte na capital",
-     "link": "https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-12/defesa-civil-do-rio-alerta-para-possivel-chuva-forte-na-capital",
-     "veiculo": "Agência Brasil"
+     "titulo": "Após sábado de calorão com 38°C, Rio tem pancadas de chuva forte e Defesa Civil envia alerta severo",
+     "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPb2pZVkthcHhiMTRNdy1zTkVLVmdubnI1RXB2RnYwZ2RfNUFxY2ZOajhfLUtpM3BKS0Joc0dlckJ3ZTJXejY5UWdXajZiYUN5NzkyOWtGeEhWX0lmR0p4WGpsS01La2FpczNFdzRmREctdm0zVHBna25yQmFNVER6M2hfUDJfeXZobVlpUlppSk7SAZ8BQVVfeXFMT29RLWpJWlQ2eVVfMWd2VGoydEc3T09UdHlNQ3VMTWZGOWhpLUFKa1A1WDI5Y1lmdzlBYk9IekZpXzlPNldENjgtekZvdkJyWlhOcXRaZUJLb0w0cTB1V3NKNlp2ODFXTl96X3R1ckJHb0pYeVp3QlU2Zk1WeHVsYnRMcUMxQ2tvSTdRclY4ZnJYYktQa01VSWtBdmJXa0Mw?oc=5",
+     "veiculo": "G1"
     },
     {
      "titulo": "Defesa Civil do Rio alerta para possível chuva forte na capital",
@@ -672,15 +656,10 @@
    "em_alta": [],
    "rj": true,
    "referencias_rj": [
-    "Rio de Janeiro",
-    "fluminense",
-    "do Rio",
-    "RJ"
+    "do Rio"
    ],
    "area": "Defesa civil e chuvas",
-   "outras_areas": [
-    "Tecnologia e dados"
-   ],
+   "outras_areas": [],
    "palavras_da_area": [
     "chuva",
     "chuvas",
@@ -700,7 +679,7 @@
    "faixa": "alto",
    "metodo": "Triagem automática por palavras-chave; não substitui a análise da matriz da seção 8.",
    "primeira_vez_em": "2026-12-19T23:55:05+00:00",
-   "visto_em": "2026-12-20T15:20:10+00:00"
+   "visto_em": "2026-12-20T19:22:30+00:00"
   },
   {
    "id": "2854b1ca98db",
@@ -1290,6 +1269,11 @@
      "veiculo": "G1"
     },
     {
+     "titulo": "Operação Lei Seca inicia esquema especial de Verão na próxima segunda-feira (21) com auxílio de drones",
+     "link": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxNaUxISExxazNLeFBacUYyX05OTmg3UTdtWXJfQURINXBjb3I1SmUwYURfVHBWY3QyLWF1cFRWME5iN1NLUlZYdDhNbEx3b2hJWHctdWZ2R0taeW1tc0o1aEJScXRVZnE4MjJ6dWJIc1ZseUZrWDY5WUJ1NXJGeHlVc19oZV82WHNMMF83MUpYTFUtZmZxSW1tN3RiRC1DVDBtOHF2TzRmY0JqV1dhQ3hOOHUxNTM5TnV4aC1qaDRDdlhybTN4b21abEJNb2lBUkNYN3p1dGp3SW95c1BzRHIwMWhVLUJTa0dBUzI0WUgwZTVzQ0kxMlJv0gGGAkFVX3lxTE93VG5uTm5HZTFXZkc4bi1jTnd6U0tMbC1WeHM2TXlhbmxxTFpoa0RuN0psLWJvbGVhZGEzTHpobjhtSHg5QVhNbkVhXzFVUHFKYXhTdm1uYnpueUxkWkZxYzdVNElkOHE4aXRUSHF1TVVIVk5jSnUxN0dueFEzMURMeThweW8tWFc1aE1pQlZJZ2QyNUdEOU44bFJZNGZtUW03aVBnWm40MFhJSy1lZjN3NEc1SHpoalBfWV9paTZCalRzQU5nUVRhblI0T0FMc2hYQjJHM3duRzNhZ1pNUUx6cVV5OGI0b1ZLeG1QbmNZWF9PSUpWdkJlcjhKTzYxSHNKR2ZNY0E?oc=5",
+     "veiculo": "G1"
+    },
+    {
      "titulo": "Operação Verão da Lei Seca terá pistolas de choque e drones",
      "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPNE9aUFl0djYxa1RQOUJ1eXMyNXlwX1dmVDloa2laVm82QjRXSDh1UzFjRFlUVTU3ckhCSGpXdGJRVlYwTU16a19vS3hFVnlyZ0Q1cWwwbmQwMEZKZWhSOTZOMnpXbmo0RC15S0RoMTY5YUVUUWhVeG0xN3JsV1lTX2RzSGpJWTNwak4xTDNWbkdlTHBoMXNPYy1EY3Zpd0kyRWlnbDd0NUUzcTAyQlhISnpKZ0dSMXBsdXfSAb8BQVVfeXFMTnNrRFdweGFERGR3MUx5emU0LTJVQzVQendabVlDNnRVczZjaGxfcUI0V0E0WkNaNndCVHJWZ1JDYXlEQ0U1OFZWSUQyZmI5U19Gd2RLR0hqY3piVmlaOEs5WW5oZHgwQVRVd0xmWlpoRXI3Y1ZNWUlLMkRFZG51c3FwQlF5R0RtaXhkYUdlM3FmQ0VNQzVHMmFMeVJCTU9GVnhvamJ6dFZHcUI1WkM0RFVMSU1BVU4wMXdMc0ZNVHc?oc=5",
      "veiculo": "O Dia"
@@ -1334,7 +1318,7 @@
    "faixa": "alto",
    "metodo": "Triagem automática por palavras-chave; não substitui a análise da matriz da seção 8.",
    "primeira_vez_em": "2026-12-20T15:20:10+00:00",
-   "visto_em": "2026-12-20T15:20:10+00:00"
+   "visto_em": "2026-12-20T19:22:30+00:00"
   },
   {
    "id": "a38bfb022260",
@@ -1610,9 +1594,8 @@
    "link": "https://g1.globo.com/rj/rio-de-janeiro/noticia/2026/12/19/show-da-xuxa-no-maracana.ghtml",
    "veiculo": "G1 Rio",
    "resumo": "Xuxa na turnê do \"Último Voo da Nave\" Tomzé Fonseca/ Agnews O show “O Último Voo da Nave”, da Xuxa, vai provocar alterações no trânsito no entorno do Maracanã, na Zona Norte do Rio, neste domingo (20). As primeiras interdições começam às 7h, e as restrições à circulação de veículos e ao estacionamento seguem até as 2h de segunda-feira (21). A CET-Rio vai montar uma operação especial de trânsito a ",
-   "publicado_em": "2026-12-20T11:01:46+00:00",
+   "publicado_em": "2026-12-19T13:35:40+00:00",
    "veiculos": [
-    "ABIH-RJ",
     "G1",
     "G1 Rio"
    ],
@@ -1622,20 +1605,9 @@
      "titulo": "Show da Xuxa no Maracanã terá interdições no trânsito neste domingo; veja mudanças e rotas alternativas",
      "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPbDhYaDBBRVU4QlVSQlpnZWZUVHk1MG9zb3haUWJoeVY2TjJENktWRW9Ha2x3d0Jfb3JveHBCZUctY2MwS2JUMVNucGp4QmRSQlZ4UFBaUWhGZkxJTTNNU2lJWWpKSjZ3VFNreEFaOXdjRlZMTmRvUHBuQXlTa0xhNC1xV0NSdEVXSTNwYTI2ZW9lZ9IBoAFBVV95cUxQUkxUNUhqM19ISzRSSWVUZkdvcXBpNl9CMTBMQ1ozcEQzdDZNczNZdXNGZEN5Rm5pV2NfUk1HdzZKeXRoRm04NldFdjdnUDVMRUQ1RXJKZDNaRFRTcjdLcWx0YXhDZC04aHBLYW5wLXRCSm0wcGFCSkZld0Z4Smo4OEp0enFlV0pocVFGb3BXTWpFbDY1Qm1ncmxfZnlzOUJ1?oc=5",
      "veiculo": "G1"
-    },
-    {
-     "titulo": "Show da Xuxa no Maracanã hoje (20/12): veja interdições de trânsito, horários e rotas alternativas",
-     "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQMGFhaTJvbnlHblFFU0hHRXMyNkJZRTA2MWxhNzFwQm5LTzBEVzQyUGtKVEtCWExsN0tIS0dfRENTUG1WT1dzcUJDYncxQ2NkRk5JSENpVWNWUHptWGUwYjdZaWI4T2I3c0FGN0FVUlQ5c0pNRmIySUZLQ05idDlzb2JzZ2JzZzhGY1hFVEt0R1Q?oc=5",
-     "veiculo": "ABIH-RJ"
     }
    ],
-   "em_alta": [
-    {
-     "termo": "Xuxa",
-     "trafego": null,
-     "origem": "X (Twitter) · Rio"
-    }
-   ],
+   "em_alta": [],
    "rj": true,
    "referencias_rj": [
     "Zona Norte",
@@ -1661,7 +1633,54 @@
    "faixa": "alto",
    "metodo": "Triagem automática por palavras-chave; não substitui a análise da matriz da seção 8.",
    "primeira_vez_em": "2026-12-19T15:04:28+00:00",
-   "visto_em": "2026-12-20T15:20:10+00:00"
+   "visto_em": "2026-12-20T19:22:30+00:00"
+  },
+  {
+   "id": "4587a3969932",
+   "titulo": "‘Passa Tudo’: policial preso nesta sexta ganhou apelido por repassar informações à milícia 29 vezes",
+   "link": "https://g1.globo.com/rj/rio-de-janeiro/noticia/2026/12/18/prisao-policial-civil-informante.ghtml",
+   "veiculo": "G1 Rio",
+   "resumo": "Policial civil é preso por vazar informações sigilosas para milícia de Zinho no Rio O policial civil preso nesta sexta-feira (18) investigado como informante da milícia foi apelidado de \"Passa Tudo\" por criminosos, de acordo com a investigação do Ministério Público. Leonardo dos Santos Bittencourt é inspetor há apenas 1 ano e os investigadores encontraram pelo menos 29 repasses de informações no p",
+   "publicado_em": "2026-12-18T15:15:38+00:00",
+   "veiculos": [
+    "G1 Rio"
+   ],
+   "n_veiculos": 2,
+   "outras_materias": [],
+   "em_alta": [
+    {
+     "termo": "milícia",
+     "trafego": "200+",
+     "origem": "Google Trends · Brasil"
+    }
+   ],
+   "rj": true,
+   "referencias_rj": [
+    "no Rio"
+   ],
+   "area": "Segurança pública",
+   "outras_areas": [
+    "Gestão pública e transparência"
+   ],
+   "palavras_da_area": [
+    "policial",
+    "milícia",
+    "criminosos"
+   ],
+   "sinais_de_problema": [
+    "investigação"
+   ],
+   "competencia_provavel": {
+    "tipo": "Estadual (atuação) com limites",
+    "fundamento": "CF art. 144, §§ 5º e 6º (polícias subordinadas ao Governador) e art. 24, XVI",
+    "alerta": "Crimes e penas são da União (CF art. 22, I). Organização das polícias e da Seap é de iniciativa do Governador."
+   },
+   "alerj_semelhantes": [],
+   "potencial": 7.2,
+   "faixa": "alto",
+   "metodo": "Triagem automática por palavras-chave; não substitui a análise da matriz da seção 8.",
+   "primeira_vez_em": "2026-12-18T15:51:15+00:00",
+   "visto_em": "2026-12-20T19:22:30+00:00"
   },
   {
    "id": "0798be34a884",
@@ -2323,7 +2342,7 @@
    "faixa": "alto",
    "metodo": "Triagem automática por palavras-chave; não substitui a análise da matriz da seção 8.",
    "primeira_vez_em": "2026-12-18T15:51:15+00:00",
-   "visto_em": "2026-12-20T15:20:10+00:00"
+   "visto_em": "2026-12-20T19:22:30+00:00"
   },
   {
    "id": "3a5022aeb962",
@@ -2458,14 +2477,66 @@
    "visto_em": "2026-12-14T09:33:38+00:00"
   },
   {
+   "id": "64a7f8112ac8",
+   "titulo": "Policial civil é preso por vazar informações sigilosas para milícia de Zinho no Rio",
+   "link": "https://g1.globo.com/rj/rio-de-janeiro/noticia/2026/12/18/operacao-policial-civil.ghtml",
+   "veiculo": "G1 Rio",
+   "resumo": "Policial civil é preso por vazar informações sigilosas para milícia de Zinho no Rio Um policial civil foi preso, na manhã desta sexta-feira (18), por atuar como informante da milícia de Luís Antônio da Silva Braga, o Zinho, que atua na Zona Oeste do Rio. O inspetor foi capturado enquanto estava de plantão na 36ª DP (Santa Cruz), onde é lotado. Segundo as investigações, Leonardo dos Santos Bittenco",
+   "publicado_em": "2026-12-20T19:00:00+00:00",
+   "veiculos": [
+    "G1 Rio",
+    "R7"
+   ],
+   "n_veiculos": 5,
+   "outras_materias": [
+    {
+     "titulo": "Policial civil preso por vazar informações era chamado de 'Passa Tudo' pela milícia",
+     "link": "https://record.r7.com/balanco-geral-rj/video/policial-civil-preso-por-vazar-informacoes-era-chamado-de-passa-tudo-pela-milicia-18122026/",
+     "veiculo": "R7"
+    }
+   ],
+   "em_alta": [
+    {
+     "termo": "milícia",
+     "trafego": "200+",
+     "origem": "Google Trends · Brasil"
+    }
+   ],
+   "rj": true,
+   "referencias_rj": [
+    "Zona Oeste",
+    "no Rio",
+    "do Rio"
+   ],
+   "area": "Segurança pública",
+   "outras_areas": [],
+   "palavras_da_area": [
+    "policial",
+    "milícia"
+   ],
+   "sinais_de_problema": [],
+   "competencia_provavel": {
+    "tipo": "Estadual (atuação) com limites",
+    "fundamento": "CF art. 144, §§ 5º e 6º (polícias subordinadas ao Governador) e art. 24, XVI",
+    "alerta": "Crimes e penas são da União (CF art. 22, I). Organização das polícias e da Seap é de iniciativa do Governador."
+   },
+   "alerj_semelhantes": [],
+   "potencial": 6.9,
+   "faixa": "médio",
+   "metodo": "Triagem automática por palavras-chave; não substitui a análise da matriz da seção 8.",
+   "primeira_vez_em": "2026-12-18T15:51:15+00:00",
+   "visto_em": "2026-12-20T19:22:30+00:00"
+  },
+  {
    "id": "ae0f44f30f08",
    "titulo": "Avião de propaganda cai no mar em Ipanema; vídeo mostra queda",
    "link": "https://g1.globo.com/rj/rio-de-janeiro/noticia/2026/12/19/aviao-de-propaganda-cai-no-mar.ghtml",
    "veiculo": "G1 Rio",
    "resumo": "Avião de propaganda cai em praia do Rio de Janeiro Um vídeo mostra o momento da queda de um avião de propaganda aérea neste sábado (19). O monomotor caiu no mar por volta das 12h entre a Praia do Diabo e o Forte de Copacabana, na Zona Sul do Rio. De acordo com as primeiras informações, o piloto conseguiu nadar até a faixa de areia. Uma equipe do jornal O Globo presenciou a queda. Segundo o informa",
-   "publicado_em": "2026-12-19T21:06:00+00:00",
+   "publicado_em": "2026-12-20T11:53:00+00:00",
    "veiculos": [
     "Agência Brasil",
+    "CidadeVerde.com",
     "G1",
     "G1 Rio"
    ],
@@ -2478,18 +2549,13 @@
     },
     {
      "titulo": "Avião monomotor com propaganda cai no mar e piloto se salva no Rio",
-     "link": "https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/aviao-monomotor-com-propaganda-cai-no-mar-e-piloto-se-salva-no-rio",
-     "veiculo": "Agência Brasil"
-    },
-    {
-     "titulo": "Avião monomotor com propaganda cai no mar e piloto se salva no Rio",
      "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPOUUxbXVCX0kzbmpBY2FvYVhUck9iY0tJSDhSMGRrLTJkV1Vsd21PZmkybUp6bkRPczczbWRDNXNKZk1kaXJlTjBld1RoSEtRSDVoMktrOG82b0p2TVBXYmNHamdtQTFTS3draEJjOUoycm00R2V0d0RLREVFckZLck0tMnl2bW1WMEk5dVVIM3JOYm54SXA3SHFwR01WckdJSk9VTkt3eENwM0VYSUNGVUZrTENTamZTamZSZWdB?oc=5",
      "veiculo": "Agência Brasil"
     },
     {
-     "titulo": "Avião de propaganda cai no mar em Ipanema; vídeo mostra queda",
-     "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPbTl1T20yVlExMWpQd3dSak8zYTBJay1DQ1NzQW1uOEZEZFpCNEdsY04zRjhRSy1Oc3ZtaHZ4Z2NxOFVabU9ZcHpCU0pTcmttazRWNFlVZEJpSksxb2NzWnRkZFlzWGZULVRFUGJfRW5Sem1sUWtXTEh2S3hsa2hIVjZ3ZUNuYzUzeS10eUZ0ZWJ0RTJTdmpHSGN30gGoAUFVX3lxTE1vTnE3eTdKNmRVd3JpUzM5ekk2ajRuVEJCNUJWNl9DTnZZSk9pQ3ZpMEw1dVIzemI3QzBLbTNmaUt3b21HRy1NMkREYmU5eXQwWGJsZlp4XzIwZXJNbEJJdFc1SThyX09MVUZrVlFZb0dab0NDUXBsYzgxZkJwek1abElzWjhGUzFtektRSmJma2Q2Yjk5NnVNWWF0bloyNU81eGtyVEVwYQ?oc=5",
-     "veiculo": "G1"
+     "titulo": "Avião no mar e piloto se salva no Rio de Janeiro",
+     "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNRzJLYnpIQWNxRmtsUjlQd0RRb2hSMmwtS0ZCSFVrcHJBcWgteWFFT1dQLUp1ZDh4M053T2hVVVJUQmZXTEh2Y0JXZ0RyTFk0RVEtWmVkU3kwSWxqODV0UUZzaTQ0Y0x4d1Q2ZzIyNllOSHpZcnBtYktVSFpUWWRqclg5eEFBbkpldHYxa1Z3d1FBUQ?oc=5",
+     "veiculo": "CidadeVerde.com"
     }
    ],
    "em_alta": [],
@@ -2504,8 +2570,7 @@
    "area": "Meio ambiente e animais",
    "outras_areas": [],
    "palavras_da_area": [
-    "praia",
-    "praias"
+    "praia"
    ],
    "sinais_de_problema": [],
    "competencia_provavel": {
@@ -2518,7 +2583,7 @@
    "faixa": "médio",
    "metodo": "Triagem automática por palavras-chave; não substitui a análise da matriz da seção 8.",
    "primeira_vez_em": "2026-12-19T19:08:24+00:00",
-   "visto_em": "2026-12-20T15:20:10+00:00"
+   "visto_em": "2026-12-20T19:22:30+00:00"
   },
   {
    "id": "1a4e44f9e5b5",
@@ -2587,44 +2652,6 @@
    "metodo": "Triagem automática por palavras-chave; não substitui a análise da matriz da seção 8.",
    "primeira_vez_em": "2026-12-18T00:44:09+00:00",
    "visto_em": "2026-12-19T23:55:05+00:00"
-  },
-  {
-   "id": "64a7f8112ac8",
-   "titulo": "Policial civil é preso por vazar informações sigilosas para milícia de Zinho no Rio",
-   "link": "https://g1.globo.com/rj/rio-de-janeiro/noticia/2026/12/18/operacao-policial-civil.ghtml",
-   "veiculo": "G1 Rio",
-   "resumo": "Policial civil é preso por vazar informações sigilosas para milícia de Zinho no Rio Um policial civil foi preso, na manhã desta sexta-feira (18), por atuar como informante da milícia de Luís Antônio da Silva Braga, o Zinho, que atua na Zona Oeste do Rio. O inspetor foi capturado enquanto estava de plantão na 36ª DP (Santa Cruz), onde é lotado. Segundo as investigações, Leonardo dos Santos Bittenco",
-   "publicado_em": "2026-12-18T09:22:48+00:00",
-   "veiculos": [
-    "G1 Rio"
-   ],
-   "n_veiculos": 5,
-   "outras_materias": [],
-   "em_alta": [],
-   "rj": true,
-   "referencias_rj": [
-    "Zona Oeste",
-    "no Rio",
-    "do Rio"
-   ],
-   "area": "Segurança pública",
-   "outras_areas": [],
-   "palavras_da_area": [
-    "policial",
-    "milícia"
-   ],
-   "sinais_de_problema": [],
-   "competencia_provavel": {
-    "tipo": "Estadual (atuação) com limites",
-    "fundamento": "CF art. 144, §§ 5º e 6º (polícias subordinadas ao Governador) e art. 24, XVI",
-    "alerta": "Crimes e penas são da União (CF art. 22, I). Organização das polícias e da Seap é de iniciativa do Governador."
-   },
-   "alerj_semelhantes": [],
-   "potencial": 6.9,
-   "faixa": "médio",
-   "metodo": "Triagem automática por palavras-chave; não substitui a análise da matriz da seção 8.",
-   "primeira_vez_em": "2026-12-18T15:51:15+00:00",
-   "visto_em": "2026-12-20T15:20:10+00:00"
   },
   {
    "id": "e62c94969466",
@@ -2706,7 +2733,7 @@
    "faixa": "médio",
    "metodo": "Triagem automática por palavras-chave; não substitui a análise da matriz da seção 8.",
    "primeira_vez_em": "2026-12-19T15:04:28+00:00",
-   "visto_em": "2026-12-20T15:20:10+00:00"
+   "visto_em": "2026-12-20T19:22:30+00:00"
   },
   {
    "id": "805bf3c1f1b6",
@@ -3025,7 +3052,7 @@
    "faixa": "médio",
    "metodo": "Triagem automática por palavras-chave; não substitui a análise da matriz da seção 8.",
    "primeira_vez_em": "2026-12-18T00:44:09+00:00",
-   "visto_em": "2026-12-20T15:20:10+00:00"
+   "visto_em": "2026-12-20T19:22:30+00:00"
   },
   {
    "id": "c0fb31d4d6f3",
@@ -3380,7 +3407,7 @@
    "faixa": "médio",
    "metodo": "Triagem automática por palavras-chave; não substitui a análise da matriz da seção 8.",
    "primeira_vez_em": "2026-12-19T00:38:12+00:00",
-   "visto_em": "2026-12-20T15:20:10+00:00"
+   "visto_em": "2026-12-20T19:22:30+00:00"
   },
   {
    "id": "43dbb5ffb1e7",
@@ -3390,15 +3417,15 @@
    "resumo": "",
    "publicado_em": "2026-12-18T13:20:00+00:00",
    "veiculos": [
-    "Diário do Vale",
+    "A Cidade Costa Verde",
     "Portal Cidade24h"
    ],
    "n_veiculos": 2,
    "outras_materias": [
     {
-     "titulo": "Alerj aprova isenção de IPVA para motocicletas de até 180 cilindradas",
-     "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOampFR1hka3lpSDRzcFNJTzd0dVFiUVNZMFhVX1VSbmhpdmdqQmVsZnZJWnl4d0p1N3RKTjI0U1RCc2lIUnVBU2VUdGQzQm9FTEtrUXhyUDNBX2t2VW5INE5RVEltRXpuelpaUUNOMm9ZdG5ZWUdLV1dyLXVaeVY5OS15ZlA2RW50MXpnNlpCaVFvbWE0bXJhUFV6bC1XNHRGNlhzTEYyYTBndnM?oc=5",
-     "veiculo": "Diário do Vale"
+     "titulo": "Aprovado o projeto de lei que isenta IPVA para motocicletas de até 180 cilindradas",
+     "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNbzB4QmVfbU8wY3lqeGc2X3pTcTUtNUxrWjRpRWg5TWNSSmdUVzZwRmRJUVdqTGVWdDk1UFdVRnBhTDhubFFjSno3RlM0eWVZRHZCelhfNHVPOE5yR0JxMjhwSk9ianFPUlE2cHUxX1BzTkxBT1lXZXJOZmtxWE5WTFZnRDVUWVlfQk5wLUVxUC03ZDRjajVRVlo5RE9EWVpJYmFTM0k3eWY3Ry1VeURDOWNHWVVvTUllVUUtVWpHaUs?oc=5",
+     "veiculo": "A Cidade Costa Verde"
     }
    ],
    "em_alta": [],
@@ -3426,7 +3453,7 @@
    "faixa": "médio",
    "metodo": "Triagem automática por palavras-chave; não substitui a análise da matriz da seção 8.",
    "primeira_vez_em": "2026-12-19T23:55:05+00:00",
-   "visto_em": "2026-12-20T15:20:10+00:00"
+   "visto_em": "2026-12-20T19:22:30+00:00"
   },
   {
    "id": "024f5b8222a8",
@@ -3469,7 +3496,7 @@
    "faixa": "médio",
    "metodo": "Triagem automática por palavras-chave; não substitui a análise da matriz da seção 8.",
    "primeira_vez_em": "2026-12-18T15:51:15+00:00",
-   "visto_em": "2026-12-20T15:20:10+00:00"
+   "visto_em": "2026-12-20T19:22:30+00:00"
   },
   {
    "id": "32860c6d9e6a",
@@ -3629,6 +3656,57 @@
    "visto_em": "2026-12-14T09:33:38+00:00"
   },
   {
+   "id": "79549f2cd9b4",
+   "titulo": "Após estragos de sábado, Rio tem previsão de mais pancadas de chuvas",
+   "link": "https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-12/apos-estragos-de-sabado-rio-tem-previsao-de-mais-pancadas-de-chuvas",
+   "veiculo": "Agência Brasil",
+   "resumo": "O estado do Rio de Janeiro tem previsão de ocorrência de mais pancadas de chuva neste domingo (20), dia seguinte ao temporal que deixou diversas regiões com árvores derrubadas, pontos de desabamento e risco de alagamentos. Desde às 17h de sábado (19), a capital fluminense opera em estágio 2 de vigilância, em uma escala que vai até 5. Notícias relacionadas: Defesa Civil do Rio alerta para possível ",
+   "publicado_em": "2026-12-20T15:10:00+00:00",
+   "veiculos": [
+    "Agência Brasil"
+   ],
+   "n_veiculos": 1,
+   "outras_materias": [
+    {
+     "titulo": "Após estragos de sábado, Rio tem previsão de mais pancadas de chuvas",
+     "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNYnZQY1VoMDh6SW1ERWNfWkZLWTdRMXRfQmZSbnNfZHNjY0hRZGxPMFpHWFJlNHhMdjhZQ3N4aEM3SlZsZnc1cm03S09sTWVkZmZuelZsaDg1aUg5dmV1QmpKOEJCem5rQWl3bklkVUhsam1CTGYyRE50VE11R1FWb0xWZ1pxdGJQZmg2YWp4V0RFZUVZMkNUZHJFVm15czhTNzlhT3R2T1ZGQk9iaXFQdHRESEJDV1ZyMEFtTmxfZG0zUkJ4SjdWWkZn?oc=5",
+     "veiculo": "Agência Brasil"
+    }
+   ],
+   "em_alta": [],
+   "rj": true,
+   "referencias_rj": [
+    "Rio de Janeiro",
+    "estado do Rio",
+    "fluminense",
+    "do Rio"
+   ],
+   "area": "Defesa civil e chuvas",
+   "outras_areas": [],
+   "palavras_da_area": [
+    "chuva",
+    "chuvas",
+    "temporal",
+    "desabamento",
+    "Defesa Civil"
+   ],
+   "sinais_de_problema": [
+    "alerta",
+    "risco"
+   ],
+   "competencia_provavel": {
+    "tipo": "Comum",
+    "fundamento": "CF art. 23, IX e XI e art. 144, § 5º (Corpo de Bombeiros)",
+    "alerta": "Normas gerais de defesa civil são da União (CF art. 22, XXVIII); planos e obras dependem do Executivo."
+   },
+   "alerj_semelhantes": [],
+   "potencial": 6.5,
+   "faixa": "médio",
+   "metodo": "Triagem automática por palavras-chave; não substitui a análise da matriz da seção 8.",
+   "primeira_vez_em": "2026-12-20T15:20:10+00:00",
+   "visto_em": "2026-12-20T19:22:30+00:00"
+  },
+  {
    "id": "3859349937de",
    "titulo": "Rio alerta para mudança na circulação do vírus da Influenza A",
    "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPZ2ZqQjJQUUR1Q3c2bWhTVEFKdVBnUFAtTjNjOTg5VFNubk4zLUVlc1NOU3AzMThXNW5KYU4zcmc3ZktTZE5wM1BEaWZLaE94QjB2ODduSDlyWFB0Q0pzV05PWDlTSm5jOFZQWG15VVo5bEtXYl9SakJTQ0VndS1aTWJMWC1FV0x4eGFEOWhWcGc4bVVKY3RodmV6VjNaRWFHQjllWTJYTUVjcEszSXk2RnF2WXd0RUE?oc=5",
@@ -3664,7 +3742,7 @@
    "faixa": "médio",
    "metodo": "Triagem automática por palavras-chave; não substitui a análise da matriz da seção 8.",
    "primeira_vez_em": "2026-12-19T15:04:28+00:00",
-   "visto_em": "2026-12-20T15:20:10+00:00"
+   "visto_em": "2026-12-20T19:22:30+00:00"
   },
   {
    "id": "dcb7ed886487",
@@ -3691,14 +3769,14 @@
      "veiculo": "G1"
     },
     {
-     "titulo": "Repórter do SBT tem celular furtado durante entrada ao vivo no Rio de Janeiro",
-     "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPZmpLekY0ejZzaVNqSndHTXFQbV94cGltWlJ0X3cySkpmUkpuY25EcThteTliV1l2eEoteDJyU1RScGZSTnJkUHRwWkItYzZydEZBeFMwVVN4bGpsb2U4ZHpIakp5YWw5dTU0cUs5dDV0ZDBFRHBoUDV1amxVWlNmSl9TcFN2SjRqUENzeWZrODh1a3hXZVpJZXRQV3RQR25vcHdCY1FFbTZrXzkxaXg2M1UxTlJ6NzlXTjJsZ0ZrWmpWb2lDLWc?oc=5",
-     "veiculo": "UOL"
-    },
-    {
      "titulo": "Repórter do SBT furtada durante entrada ao vivo estava na calçada do MP e OAB-RJ",
      "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQN1RDOEltQlFTRGJtcVZYV0dhMTNsZFNxbmlSajQ1ZTFWQ3Zqbl92cWkzNDJaaF9xckNONDNCUU4yaktwUXFpOTRvcXZZY0FKSUFXMWxpRVV4WWd5X1JlNEpFYlR3Q3AzdDJrMVdvcjNFR2Uxb2Y5ZXR5TGZOYWNFd1F3UU5pS1EwTmxMRVh4ZlBiNnlGMWYtdk9zcEJyRVdNbVRkSWpydWViMWw5QnQtSnl5c2dYbFNkLU9tYy15U1hheWxscndUWdIB1wFBVV95cUxQaklqUnlEV1J3SUd4OWRyVEZZaHh0U3hSeEhRUGctY1ptV0Y3S1c3cjg5a0p5MmoyX1BLSmRyd1dzZHNZaXI2d0RJNl9QTWl5OGhxWnNEamoxOWdzTm0yR1d0SF9zVTdtX2kwUEdCMkVZaGpYZ2JUUXZaNWNSY1pYNHA4MFhHaDM4OWE3QTdfX2J1dFFTMmJPVWREdWg3MTdxSVczTno1X1NXMWFRTS04VWhOalk2dmN4ODVmamFxeURKRHc4OU5oSWx6RktOWEUtNzJfdjNtTQ?oc=5",
      "veiculo": "G1"
+    },
+    {
+     "titulo": "Repórter do SBT tem celular furtado durante entrada ao vivo no Rio de Janeiro",
+     "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPZmpLekY0ejZzaVNqSndHTXFQbV94cGltWlJ0X3cySkpmUkpuY25EcThteTliV1l2eEoteDJyU1RScGZSTnJkUHRwWkItYzZydEZBeFMwVVN4bGpsb2U4ZHpIakp5YWw5dTU0cUs5dDV0ZDBFRHBoUDV1amxVWlNmSl9TcFN2SjRqUENzeWZrODh1a3hXZVpJZXRQV3RQR25vcHdCY1FFbTZrXzkxaXg2M1UxTlJ6NzlXTjJsZ0ZrWmpWb2lDLWc?oc=5",
+     "veiculo": "UOL"
     },
     {
      "titulo": "Repórter do SBT é furtada ao fazer entrada ao vivo no RJ: VÍDEO",
@@ -3738,7 +3816,7 @@
    "faixa": "médio",
    "metodo": "Triagem automática por palavras-chave; não substitui a análise da matriz da seção 8.",
    "primeira_vez_em": "2026-12-20T15:20:10+00:00",
-   "visto_em": "2026-12-20T15:20:10+00:00"
+   "visto_em": "2026-12-20T19:22:30+00:00"
   },
   {
    "id": "db6366fba633",
@@ -3778,7 +3856,7 @@
    "faixa": "médio",
    "metodo": "Triagem automática por palavras-chave; não substitui a análise da matriz da seção 8.",
    "primeira_vez_em": "2026-12-20T15:20:10+00:00",
-   "visto_em": "2026-12-20T15:20:10+00:00"
+   "visto_em": "2026-12-20T19:22:30+00:00"
   },
   {
    "id": "e29079e61b58",
@@ -4700,47 +4778,6 @@
    "visto_em": "2026-12-14T09:33:38+00:00"
   },
   {
-   "id": "4587a3969932",
-   "titulo": "‘Passa Tudo’: policial preso nesta sexta ganhou apelido por repassar informações à milícia 29 vezes",
-   "link": "https://g1.globo.com/rj/rio-de-janeiro/noticia/2026/12/18/prisao-policial-civil-informante.ghtml",
-   "veiculo": "G1 Rio",
-   "resumo": "Policial civil é preso por vazar informações sigilosas para milícia de Zinho no Rio O policial civil preso nesta sexta-feira (18) investigado como informante da milícia foi apelidado de \"Passa Tudo\" por criminosos, de acordo com a investigação do Ministério Público. Leonardo dos Santos Bittencourt é inspetor há apenas 1 ano e os investigadores encontraram pelo menos 29 repasses de informações no p",
-   "publicado_em": "2026-12-18T15:15:38+00:00",
-   "veiculos": [
-    "G1 Rio"
-   ],
-   "n_veiculos": 2,
-   "outras_materias": [],
-   "em_alta": [],
-   "rj": true,
-   "referencias_rj": [
-    "no Rio"
-   ],
-   "area": "Segurança pública",
-   "outras_areas": [
-    "Gestão pública e transparência"
-   ],
-   "palavras_da_area": [
-    "policial",
-    "milícia",
-    "criminosos"
-   ],
-   "sinais_de_problema": [
-    "investigação"
-   ],
-   "competencia_provavel": {
-    "tipo": "Estadual (atuação) com limites",
-    "fundamento": "CF art. 144, §§ 5º e 6º (polícias subordinadas ao Governador) e art. 24, XVI",
-    "alerta": "Crimes e penas são da União (CF art. 22, I). Organização das polícias e da Seap é de iniciativa do Governador."
-   },
-   "alerj_semelhantes": [],
-   "potencial": 6.3,
-   "faixa": "médio",
-   "metodo": "Triagem automática por palavras-chave; não substitui a análise da matriz da seção 8.",
-   "primeira_vez_em": "2026-12-18T15:51:15+00:00",
-   "visto_em": "2026-12-20T15:20:10+00:00"
-  },
-  {
    "id": "ddd2c0df8fc0",
    "titulo": "PM faz operação na Zona Sudoeste do Rio após criminosos lançarem granada contra viatura com drone",
    "link": "https://g1.globo.com/rj/rio-de-janeiro/noticia/2026/12/14/ataque-acao-da-pm-na-zona-sudoeste-do-rio.ghtml",
@@ -4819,7 +4856,7 @@
    "faixa": "médio",
    "metodo": "Triagem automática por palavras-chave; não substitui a análise da matriz da seção 8.",
    "primeira_vez_em": "2026-12-20T15:20:10+00:00",
-   "visto_em": "2026-12-20T15:20:10+00:00"
+   "visto_em": "2026-12-20T19:22:30+00:00"
   },
   {
    "id": "513c05e81d34",
@@ -5239,7 +5276,7 @@
    "faixa": "médio",
    "metodo": "Triagem automática por palavras-chave; não substitui a análise da matriz da seção 8.",
    "primeira_vez_em": "2026-12-18T19:48:24+00:00",
-   "visto_em": "2026-12-20T15:20:10+00:00"
+   "visto_em": "2026-12-20T19:22:30+00:00"
   },
   {
    "id": "62e8eaf8d2cf",
@@ -5804,6 +5841,65 @@
    "metodo": "Triagem automática por palavras-chave; não substitui a análise da matriz da seção 8.",
    "primeira_vez_em": "2026-12-11T02:45:20+00:00",
    "visto_em": "2026-12-14T09:33:38+00:00"
+  },
+  {
+   "id": "1a34048d75b6",
+   "titulo": "Corpo de Perácio, presidente da Grande Rio, é velado na quadra da escola em Duque de Caxias",
+   "link": "https://g1.globo.com/rj/rio-de-janeiro/noticia/2026/12/20/enterro-presidente-da-grande-rio.ghtml",
+   "veiculo": "G1 Rio",
+   "resumo": "Milton Perácio, da Grande Rio Reprodução O corpo de Milton Abreu do Nascimento, conhecido como Perácio, fundador e presidente da Acadêmicos do Grande Rio, começou a ser velado na tarde deste domingo (20), na quadra da escola de samba, no Centro de Duque de Caxias, na Baixada Fluminense. A cerimônia de despedida teve início às 14h. Perácio morreu no sábado (19), após enfrentar problemas de saúde. 📱",
+   "publicado_em": "2026-12-20T18:50:07+00:00",
+   "veiculos": [
+    "G1",
+    "G1 Rio",
+    "Gshow"
+   ],
+   "n_veiculos": 3,
+   "outras_materias": [
+    {
+     "titulo": "Corpo de Perácio, presidente da Grande Rio, é velado na quadra da escola em Duque de Caxias",
+     "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPVVNQT1lrNmUzYjdocDVVV0Qzejl4ZlZZeGluSXZUWXd2M2ZTQmVHMDNVRExOeFZGVTYzWFo5aF9lMDlBN0U3UG40ZUwzdVNaSlBDdnJpdXJzT01neVc2Y2NWR29PcExwQmotRVFKMVVxOURfdHZ0ZGpxc1NYcHE0NzRvZl92WEZFMHI2N3dTZkowb2JkX1lkQXF0NjTSAasBQVVfeXFMTUI3OUZWdXVmWU9yaG5vRGR1bEpKcWx2SkhEc2xITXVkaS1LLWp2WmFVUGRlRVpYaXd6YmR6NnlSVTBIX1N1d1NJaXc1V0VYYW9GQXlDMkZidUF4aVJDR2M3ZHJ6b1Bfd3J4akhWb2NjU19ZTTBKaW40ZmZyS3V4Q2ZzUVYzd2lOc0xQUk1ZN0pSMGtKUTdaLXpzeHU1OE1qbHpHQUtnbVN2R0Fj?oc=5",
+     "veiculo": "G1"
+    },
+    {
+     "titulo": "Famosos se despedem de Milton Perácio, presidente da Grande Rio, em velório na quadra",
+     "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQWmNrM3VLQzFvNTRLd25rYkpHQ3BaNDZ4d3hhckVvTHFxZ2VxSGhUU1BxRlQ4U2QzUXA3M2xqQVQ3TVc2WXZDTG05OHEtdmxlc1I3X2J4TUVldERlX212blM2U2hUeVphVXVvTExweTBfRjZVWGV6RUhldVBwZnEwU1luVEhub210RlA3Wm5yVWlidFRzd2Y2cnpLWmZtN0w4VXczbl9VTFNQX3Nnd3VRMGR4UTZzcE92MXl1WFg5ZGR5dEFyUDdiQlFKREVfSWhM0gHfAUFVX3lxTFB0cVRkNjl5c0pFblFHUXIybDhEN1poZUpMWDFVbnE2WmNkQ2N3d0RyTXdFR2prdHRfVDJXY0I1clU3SDFEOFF4OEE2M0w1Yi1sWW80UUE4TDlpaDFTbnR6VHQwZUhOWWdzUlhwSWVPWVByV0dIWmoyeGRzV2lVZVJrQWNiX053V3g3MUx1UE9mLVgzeDlvcGZMdHFMczkyMkRpVi1NVDFuMmtmOW5GLUVMSmhLZmRZQTUzVHEyQ2hFVkhKUllxZUk1RGxyaEdDQ1lFWEdTUHd4aHRaNjJsOWM?oc=5",
+     "veiculo": "Gshow"
+    },
+    {
+     "titulo": "Corpo de Perácio, presidente da Grande Rio, é velado na quadra da escola em Duque de Caxias",
+     "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPVVNQT1lrNmUzYjdocDVVV0Qzejl4ZlZZeGluSXZUWXd2M2ZTQmVHMDNVRExOeFZGVTYzWFo5aF9lMDlBN0U3UG40ZUwzdVNaSlBDdnJpdXJzT01neVc2Y2NWR29PcExwQmotRVFKMVVxOURfdHZ0ZGpxc1NYcHE0NzRvZl92WEZFMHI2N3dTZkowb2JkX1lkQXF0NjTSAasBQVVfeXFMTUI3OUZWdXVmWU9yaG5vRGR1bEpKcWx2SkhEc2xITXVkaS1LLWp2WmFVUGRlRVpYaXd6YmR6NnlSVTBIX1N1d1NJaXc1V0VYYW9GQXlDMkZidUF4aVJDR2M3ZHJ6b1Bfd3J4akhWb2NjU19ZTTBKaW40ZmZyS3V4Q2ZzUVYzd2lOc0xQUk1ZN0pSMGtKUTdaLXpzeHU1OE1qbHpHQUtnbVN2R0Fj?oc=5",
+     "veiculo": "G1"
+    }
+   ],
+   "em_alta": [],
+   "rj": true,
+   "referencias_rj": [
+    "Duque de Caxias",
+    "Baixada Fluminense",
+    "fluminense"
+   ],
+   "area": "Saúde",
+   "outras_areas": [
+    "Educação"
+   ],
+   "palavras_da_area": [
+    "saúde"
+   ],
+   "sinais_de_problema": [
+    "morreu"
+   ],
+   "competencia_provavel": {
+    "tipo": "Concorrente e comum",
+    "fundamento": "CF art. 24, XII (defesa da saúde) e art. 23, II",
+    "alerta": "Criar atribuição ou estrutura na Secretaria de Saúde esbarra na iniciativa do Governador (CF art. 61, § 1º, II, por simetria); o Tema 917 do STF admite lei parlamentar que gere despesa sem mexer na estrutura dos órgãos."
+   },
+   "alerj_semelhantes": [],
+   "potencial": 6.0,
+   "faixa": "médio",
+   "metodo": "Triagem automática por palavras-chave; não substitui a análise da matriz da seção 8.",
+   "primeira_vez_em": "2026-12-20T19:22:30+00:00",
+   "visto_em": "2026-12-20T19:22:30+00:00"
   },
   {
    "id": "498f882c2d40",
@@ -6550,6 +6646,64 @@
    "visto_em": "2026-12-15T15:28:26+00:00"
   },
   {
+   "id": "b7a83dd50f46",
+   "titulo": "Líder do tráfico na Grota é preso em Niterói",
+   "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPVDh6UFlXM2g0Sm1COEpvSG12WHZBY3ZvUUFXcFZONHBQeF91UkVkYlA2akE4YkFKS1Z6Q3BNUzUxUUFlTWxHckNIVlNDOWRxQWlDWkdtcFVlUkJnaDNmOE02Qk11NWlJVDRCNHVxUHFjQ09wTkM0dUhZMThUNEk5bG1UR2JEV0N3YmE0?oc=5",
+   "veiculo": "A Tribuna RJ",
+   "resumo": "",
+   "publicado_em": "2026-12-20T15:33:03+00:00",
+   "veiculos": [
+    "A Tribuna RJ",
+    "O Dia",
+    "UOL Notícias",
+    "tmc.com.br"
+   ],
+   "n_veiculos": 4,
+   "outras_materias": [
+    {
+     "titulo": "Líder do tráfico é preso em Niterói (RJ) após fraude para retirar mandado do sistema",
+     "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNOGpiN3BjeFlKOVI2RmJsVVFHVnFIUDlldGRpSV92UnM1SktPZHBUR1FxZEVkREN6dlBRRzdRZ0JDbXBZRE5pMG5jRWI5WVpyXzNOeHRXRGc1LURZeWJFTlAybzNUcmhNY2xuNUNob2FxVTJGSTB1WXB6QTM5TG5LQk9YOUxxNWNGdGt0TDlYUm1SS2RBSmJ2MHFxVjJtWjlyU1dyVlZxbEZCVGVpbHBRNjF2aUljaFduSHkzbGdXNHRhZy1WeFVzSg?oc=5",
+     "veiculo": "UOL Notícias"
+    },
+    {
+     "titulo": "Chefe do tráfico da comunidade da Grota, em Niterói, é preso",
+     "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNNDdsT0V6Z2xBZFJPUFg0c1JQOWRpMnJWNWt5SFZPeVMyZUpyUThpWVYzbGJsS0ExVXJtSDRmLU5Fcy1lX2ZndVFldk5RdXhneWJPaWU3Y2RES1RhZmJHVGhWR2lJc1U4THR1dEhfNU83T3pXdDIxUjNEMW1qWExQUGNkWmxhYVdlbTZGbExOZkpmNTJQMnJvQko5bFFDYm9BS1hmLWh1RjNwdFI3Q2FrZFhxaVhwZ0Vi0gG-AUFVX3lxTE9LT3F4d1lHMFZ6YkRqNlBETWpNRkg1M25faWVSWFN3WWxOdHRKVWRrSlRQSDFBNHcxVG9mVkswY3UtbjZ6SkJZSnZpeXlRRlhzUkN5dVhMdDZuOE5Cc1Y2UjQwZGdWMEN4RC1hQzlTQmtTaVNqaFpkamJKTldCVDRjX2loMnQzdnZuUlZxeHdJTk0xMVhqc1A4LW41V2E1WG9QV0JmT2R1TVZxTUxvM2lCczVCaFpmWHdfblJGcmc?oc=5",
+     "veiculo": "O Dia"
+    },
+    {
+     "titulo": "Líder do tráfico em Niterói é preso após pagar hacker para apagar mandado",
+     "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNZzQyZEpudkExNDFYT2xST2wwU2p1ZGdmNW1aZVJVVHc5Ry1qUkd1cFU3WXV2Uy03VkdDenFrQUswb2k1X09Eb29ZRUcwWWNDWlVJc3ZBU2VGa0RLVlVjY2pDQkJ1M2I5Z19QZGJPUTVoVHdZY2VTVnFsaFZPWGRvTTNIM3V6T2E3TjctMXgwUkJUcGJhNkFDQ0c2M05QbTU5Q3c?oc=5",
+     "veiculo": "tmc.com.br"
+    }
+   ],
+   "em_alta": [],
+   "rj": true,
+   "referencias_rj": [
+    "Niterói",
+    "RJ"
+   ],
+   "area": "Consumidor",
+   "outras_areas": [
+    "Segurança pública",
+    "Habitação e urbanismo"
+   ],
+   "palavras_da_area": [
+    "fraude"
+   ],
+   "sinais_de_problema": [],
+   "competencia_provavel": {
+    "tipo": "Concorrente",
+    "fundamento": "CF art. 24, V e VIII (consumo e responsabilidade por dano ao consumidor)",
+    "alerta": "Regras de contrato, crédito, seguros e telecomunicações são da União (CF art. 22, I, IV e VII). Mire em informação, atendimento e fiscalização pelo PROCON-RJ."
+   },
+   "alerj_semelhantes": [],
+   "potencial": 5.8,
+   "faixa": "médio",
+   "metodo": "Triagem automática por palavras-chave; não substitui a análise da matriz da seção 8.",
+   "primeira_vez_em": "2026-12-20T19:22:30+00:00",
+   "visto_em": "2026-12-20T19:22:30+00:00"
+  },
+  {
    "id": "d51b1a484b01",
    "titulo": "Anitta, Paolla e outras personalidades lamentam a morte de Milton Perácio, fundador e presidente da Grande Rio; veja a repercussão",
    "link": "https://g1.globo.com/rj/rio-de-janeiro/carnaval/2027/noticia/2026/12/20/personalidades-lamentam-a-morte-de-milton-peracio-fundador-e-presidente-da-grande-rio-veja-a-repercussao.ghtml",
@@ -6586,7 +6740,7 @@
    "faixa": "médio",
    "metodo": "Triagem automática por palavras-chave; não substitui a análise da matriz da seção 8.",
    "primeira_vez_em": "2026-12-20T15:20:10+00:00",
-   "visto_em": "2026-12-20T15:20:10+00:00"
+   "visto_em": "2026-12-20T19:22:30+00:00"
   },
   {
    "id": "77b77814a730",
@@ -6623,7 +6777,7 @@
    "faixa": "médio",
    "metodo": "Triagem automática por palavras-chave; não substitui a análise da matriz da seção 8.",
    "primeira_vez_em": "2026-12-19T19:08:24+00:00",
-   "visto_em": "2026-12-20T15:20:10+00:00"
+   "visto_em": "2026-12-20T19:22:30+00:00"
   },
   {
    "id": "bc37a7cf3a35",
@@ -6662,7 +6816,7 @@
    "faixa": "médio",
    "metodo": "Triagem automática por palavras-chave; não substitui a análise da matriz da seção 8.",
    "primeira_vez_em": "2026-12-19T15:04:28+00:00",
-   "visto_em": "2026-12-20T15:20:10+00:00"
+   "visto_em": "2026-12-20T19:22:30+00:00"
   },
   {
    "id": "b7c5702d9540",
@@ -6699,7 +6853,7 @@
    "faixa": "médio",
    "metodo": "Triagem automática por palavras-chave; não substitui a análise da matriz da seção 8.",
    "primeira_vez_em": "2026-12-19T15:04:28+00:00",
-   "visto_em": "2026-12-20T15:20:10+00:00"
+   "visto_em": "2026-12-20T19:22:30+00:00"
   },
   {
    "id": "2c34c8c72c24",
@@ -6740,7 +6894,7 @@
    "faixa": "médio",
    "metodo": "Triagem automática por palavras-chave; não substitui a análise da matriz da seção 8.",
    "primeira_vez_em": "2026-12-19T00:38:12+00:00",
-   "visto_em": "2026-12-20T15:20:10+00:00"
+   "visto_em": "2026-12-20T19:22:30+00:00"
   },
   {
    "id": "fc39a4ba82f0",
@@ -6785,7 +6939,7 @@
    "faixa": "médio",
    "metodo": "Triagem automática por palavras-chave; não substitui a análise da matriz da seção 8.",
    "primeira_vez_em": "2026-12-19T00:38:12+00:00",
-   "visto_em": "2026-12-20T15:20:10+00:00"
+   "visto_em": "2026-12-20T19:22:30+00:00"
   },
   {
    "id": "2c8edf5152d0",
@@ -6824,7 +6978,7 @@
    "faixa": "médio",
    "metodo": "Triagem automática por palavras-chave; não substitui a análise da matriz da seção 8.",
    "primeira_vez_em": "2026-12-18T15:51:15+00:00",
-   "visto_em": "2026-12-20T15:20:10+00:00"
+   "visto_em": "2026-12-20T19:22:30+00:00"
   },
   {
    "id": "cb16290658de",
@@ -8183,6 +8337,64 @@
    "visto_em": "2026-12-19T23:55:05+00:00"
   },
   {
+   "id": "94805b719d85",
+   "titulo": "Rio elege Rei Momo e Rainha do Carnaval 2027; conheça a nova Corte Real",
+   "link": "https://g1.globo.com/rj/rio-de-janeiro/carnaval/2027/noticia/2026/12/19/rei-momo-e-rainha-do-carnaval-2027.ghtml",
+   "veiculo": "G1 Rio",
+   "resumo": "Rio elege Rei Momo e Rainha do Carnaval 2027; conheça a nova Corte Real O Rio de Janeiro já tem a Corte Real do Carnaval 2027. Kaio Mackenzie foi eleito Rei Momo, e Caroline Xavier conquistou o título de Rainha do Carnaval carioca. A final do concurso aconteceu na noite desta sexta-feira (18), na Cidade do Samba, na Gamboa, na Zona Portuária do Rio. Os vencedores terão a missão de representar ofic",
+   "publicado_em": "2026-12-19T21:43:21+00:00",
+   "veiculos": [
+    "G1",
+    "G1 Rio",
+    "JB FM"
+   ],
+   "n_veiculos": 3,
+   "outras_materias": [
+    {
+     "titulo": "Rio elege Corte LGBT+ do Carnaval 2027 na Cidade do Samba",
+     "link": "https://g1.globo.com/rj/rio-de-janeiro/carnaval/2027/noticia/2026/12/18/rio-elege-corte-lgbt-do-carnaval-2027-na-cidade-do-samba.ghtml",
+     "veiculo": "G1 Rio"
+    },
+    {
+     "titulo": "Rio elege Rei Momo e Rainha do Carnaval 2027; conheça a nova Corte Real",
+     "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNR2JOOVFlb3h1TDhRTUJQV0RscllFMDFwamZ4ZzY0a0lvQjM3WHhoWFJ0X05MV05vSFFhS3lwVDdRWEstZVVQV25Gd0MwbE9lY1VGNDF0YTNqRFhacjNtVGU4VElRV1VocXlQQ01jbGdfcmpwMFRaTWN2NjhTRndIRlpHZXBWUkMwdmxXbnc2RW50dzZoZ3ZCNFpDNGlwUkI0Und5Tkh3WnVVaEJLYXR3cEtR0gHAAUFVX3lxTE1OZHBfb1UyUndDTzlhSFl1V2lQbnlVZUlOVUtfRE5NRFAwVkdKQUxEWEg3d1JHMXpZaWdkRFRoRHBvVG9OLTA1QkxRZlhkUlJpYXdIRjQwX1dFdko0d3ItMEh4cmFUQnFRRkpjVEQzSkNOam40VGlhZDNTel9UcTNqdUpxbFBJTThsMTBCMVRlTjBLdzVzdlctb0hwVlhMU0xYclpPSC1lNTRkeUI1UEtpQjRPNUpWcnhIUTM3TDRYdA?oc=5",
+     "veiculo": "G1"
+    },
+    {
+     "titulo": "Rio define Corte Real do Carnaval 2027",
+     "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBRR3FDNy1tbUl6aWFwRi0wWG5jNTlKZjRQbV9sT3haMllfZlVFN3BWZzNxb2VFMTRsY2t1V0lDSmFCR2RhbGlTN1lsQnd4RDAyQlNRcjVBaU1KSWkxQlkyZjc3aXFZOHdpLWdfTQ?oc=5",
+     "veiculo": "JB FM"
+    }
+   ],
+   "em_alta": [],
+   "rj": true,
+   "referencias_rj": [
+    "Rio de Janeiro",
+    "do Rio",
+    "carioca"
+   ],
+   "area": "Cultura, esporte e turismo",
+   "outras_areas": [
+    "Gestão pública e transparência"
+   ],
+   "palavras_da_area": [
+    "carnaval",
+    "torcedores"
+   ],
+   "sinais_de_problema": [],
+   "competencia_provavel": {
+    "tipo": "Concorrente",
+    "fundamento": "CF art. 24, VII e IX e art. 215 a 217",
+    "alerta": "Datas comemorativas e títulos têm baixo impacto; prefira medidas de acesso, segurança e fomento."
+   },
+   "alerj_semelhantes": [],
+   "potencial": 5.7,
+   "faixa": "médio",
+   "metodo": "Triagem automática por palavras-chave; não substitui a análise da matriz da seção 8.",
+   "primeira_vez_em": "2026-12-19T19:08:24+00:00",
+   "visto_em": "2026-12-20T19:22:30+00:00"
+  },
+  {
    "id": "64b83c8df9eb",
    "titulo": "Alerj aprova promessa de campanha de Ruas pela isenção de IPVA para motos de até 180 cilindradas no estado do Rio",
    "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5PbHFfaE1PNmEwM3pVVGE5V3NacjhncUtHWHFjbl9hQVJtRkRCWDFhQ1M4SW0tRS10ODVVWk9ZY2NIUWJaTnFfX2lOZzhpR2tKOU5yTkNyU2wzQy16WUhIeVRGRC1fMk5tUU9uckRveUh1eG5maGZheVpzNTdiLU0?oc=5",
@@ -8688,6 +8900,47 @@
    "visto_em": "2026-12-15T15:28:26+00:00"
   },
   {
+   "id": "8a1d7f66f300",
+   "titulo": "Agente infiltrado na milícia com aval da Justiça é preso no RJ acusado de integrar o grupo",
+   "link": "https://www1.folha.uol.com.br/cotidiano/2026/12/agente-infiltrado-na-milicia-com-aval-da-justica-e-preso-no-rj-acusado-de-integrar-o-grupo.shtml",
+   "veiculo": "Folha de S.Paulo",
+   "resumo": "",
+   "publicado_em": "2026-12-20T19:00:00+00:00",
+   "veiculos": [
+    "Folha de S.Paulo"
+   ],
+   "n_veiculos": 1,
+   "outras_materias": [],
+   "em_alta": [
+    {
+     "termo": "milícia",
+     "trafego": "200+",
+     "origem": "Google Trends · Brasil"
+    }
+   ],
+   "rj": true,
+   "referencias_rj": [
+    "RJ"
+   ],
+   "area": "Segurança pública",
+   "outras_areas": [],
+   "palavras_da_area": [
+    "milícia"
+   ],
+   "sinais_de_problema": [],
+   "competencia_provavel": {
+    "tipo": "Estadual (atuação) com limites",
+    "fundamento": "CF art. 144, §§ 5º e 6º (polícias subordinadas ao Governador) e art. 24, XVI",
+    "alerta": "Crimes e penas são da União (CF art. 22, I). Organização das polícias e da Seap é de iniciativa do Governador."
+   },
+   "alerj_semelhantes": [],
+   "potencial": 5.5,
+   "faixa": "médio",
+   "metodo": "Triagem automática por palavras-chave; não substitui a análise da matriz da seção 8.",
+   "primeira_vez_em": "2026-12-20T19:22:30+00:00",
+   "visto_em": "2026-12-20T19:22:30+00:00"
+  },
+  {
    "id": "8be43bf7e179",
    "titulo": "Katy Perry ensaia no RJ para show particular no sábado",
    "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9paHlCZmd6cUo5cC1lV01GLTM0Ykh1WFcxMGNHWUlNOTVpbWlSOUxRZ0NQV3JTZnh0VXlTdnRtbWZpbkt5SVNaX3J6Sm41cDhINUFHWGJWMTF2OHp1VTZCcTF0R29SZk0?oc=5",
@@ -8764,7 +9017,7 @@
    "faixa": "médio",
    "metodo": "Triagem automática por palavras-chave; não substitui a análise da matriz da seção 8.",
    "primeira_vez_em": "2026-12-19T00:38:12+00:00",
-   "visto_em": "2026-12-20T15:20:10+00:00"
+   "visto_em": "2026-12-20T19:22:30+00:00"
   },
   {
    "id": "896a03dadb93",
@@ -9571,6 +9824,96 @@
    "visto_em": "2026-12-14T09:33:38+00:00"
   },
   {
+   "id": "e29805240a6b",
+   "titulo": "Brasil: Protesto do MLB por cestas básicas em Botafogo termina em confronto com a PM e duas lideranças detidas",
+   "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNU2dJZThTaFgtaGFkVGhNd2hPUGQxYnFaeG5QMTFEZFM2RHRFUVBrV0JoeWU1eEdROGZYN0hxazFfeDZhUjVTNUlaMktfWFByRm9iUTZwWE5aUWJmY3U1eFliSTU5SHlKd0tLSkNaZ1dZNjZEcGh1cGtTcE9CYWdSYUczeFFaSWowendIQThZTExHWm9oZHhRT3NieTV4MGZkVGRjcE5waldKUFI1MDg1Slc4d0RKei1yM3loUHdtWlNXMXliZ3RQNGk5clU5Mm5zQ1hTRk9URUdrWWFlWDVIdW1n?oc=5",
+   "veiculo": "Prensa Mercosur",
+   "resumo": "",
+   "publicado_em": "2026-12-20T18:31:08+00:00",
+   "veiculos": [
+    "Plantão Brasil",
+    "Prensa Mercosur"
+   ],
+   "n_veiculos": 2,
+   "outras_materias": [
+    {
+     "titulo": "Lideranças do MLB seguem presas no Rio após protesto por cestas básicas",
+     "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQQllsaGo4R1lGMkRCbTM1MTQxdldoa0ZONTNsSmdjTm16dlpFWUYxbmZaM2VGUUNrTkQxT1RkV3EtclA5SVNoT2ZYdW9XTlZHMjE2S052Nmo5bXhmSkpEeFl5Nm42TEJ6cmZHTGJYc0otaU1JOXRXVVpNdXhnaEd1VFFsTGwyeEszRlZhT04xNlNCdmQ3eGR1eW94empONkJ4ZG1OTXRxYlBsZzZwckRiT2VzbmxsVF85?oc=5",
+     "veiculo": "Plantão Brasil"
+    }
+   ],
+   "em_alta": [],
+   "rj": true,
+   "referencias_rj": [
+    "no Rio"
+   ],
+   "area": "Segurança pública",
+   "outras_areas": [],
+   "palavras_da_area": [
+    "PM"
+   ],
+   "sinais_de_problema": [
+    "protesto"
+   ],
+   "competencia_provavel": {
+    "tipo": "Estadual (atuação) com limites",
+    "fundamento": "CF art. 144, §§ 5º e 6º (polícias subordinadas ao Governador) e art. 24, XVI",
+    "alerta": "Crimes e penas são da União (CF art. 22, I). Organização das polícias e da Seap é de iniciativa do Governador."
+   },
+   "alerj_semelhantes": [],
+   "potencial": 5.3,
+   "faixa": "médio",
+   "metodo": "Triagem automática por palavras-chave; não substitui a análise da matriz da seção 8.",
+   "primeira_vez_em": "2026-12-20T15:20:10+00:00",
+   "visto_em": "2026-12-20T19:22:30+00:00"
+  },
+  {
+   "id": "f7e77b7a2861",
+   "titulo": "Suspeito morre e PM é baleado em confronto no Corte Oito",
+   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOaGd6eTNaa3owd3BURFhwOUJrYmhmRzNIWUJ0UmZ5SEphLUN4enMxZ2NMX2xJQlI5V2s0WUprV0syYmhIZUlaYm5CaHJZSjQ0ZldpdDg4YWFEUHNac1J1ODN1NTZyaGRrbW9Rdy1ZWERUZXhYanlLY0dNem1ZT2JGamR6U1JVRnZ6R0FlVF90TlA2TUl0RkRFUTVVWkpBcDdFT1ZOSU1UenhoNUZmRjJrS2h1eXJFd9IBuwFBVV95cUxPWGZ0cGsyM2FYaHMxUE15elFLazlJNVVYMU1wT0VldmpkVm93czBKT3NBTDVpNHdnRVRsbTZkUlhfQ3RVbU4xTWZobUxJSFBwQ1F4Y1pLcFo3RkZ1UU5FMEFaeS16OExtZ3VqUDl4bW0zcTFhanVTek9kNFphYVF0QWJJdGNEQzBMOWVCR1h4ZXRHNVdkZDkxdkdqZkJSaFlTWVBDSmRRU3RvbDFLLVRvWDlJRjF0eFJUUms4?oc=5",
+   "veiculo": "O Dia",
+   "resumo": "",
+   "publicado_em": "2026-12-20T17:23:10+00:00",
+   "veiculos": [
+    "O Dia",
+    "R7"
+   ],
+   "n_veiculos": 2,
+   "outras_materias": [
+    {
+     "titulo": "Suspeito morre e PM é baleado em confronto na comunidade Corte Oito, em Duque de Caxias",
+     "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNQ1E4dHBsdWZjUXZ4VnBTOE9ucWlCVGYwTXdwUGVyYkR6TGpyNDQ0U3N5UmJJM1pUWHNoMEw0VXNqS19mMlpfQVNXSTVsdVhqbW9WV3lTV3JDUU9zT2pWLWJfVTZPSVVuNXFKcjJaZy0yZWU4WldhbS1fVkpZeFBZYmlVSGpnTUptclBfTUowWVNYcW9iUzBSWWFCYzBkZ0FDZVVTRzdyQ0xCU1VSZXdWeDVDdlkyVEZRZXhPYjljamZQVXdudWlkampEYnZHLXVw?oc=5",
+     "veiculo": "R7"
+    }
+   ],
+   "em_alta": [],
+   "rj": true,
+   "referencias_rj": [
+    "Duque de Caxias"
+   ],
+   "area": "Segurança pública",
+   "outras_areas": [
+    "Habitação e urbanismo"
+   ],
+   "palavras_da_area": [
+    "PM"
+   ],
+   "sinais_de_problema": [
+    "morre"
+   ],
+   "competencia_provavel": {
+    "tipo": "Estadual (atuação) com limites",
+    "fundamento": "CF art. 144, §§ 5º e 6º (polícias subordinadas ao Governador) e art. 24, XVI",
+    "alerta": "Crimes e penas são da União (CF art. 22, I). Organização das polícias e da Seap é de iniciativa do Governador."
+   },
+   "alerj_semelhantes": [],
+   "potencial": 5.3,
+   "faixa": "médio",
+   "metodo": "Triagem automática por palavras-chave; não substitui a análise da matriz da seção 8.",
+   "primeira_vez_em": "2026-12-20T19:22:30+00:00",
+   "visto_em": "2026-12-20T19:22:30+00:00"
+  },
+  {
    "id": "03f7fb702f11",
    "titulo": "Alerj aprova placas contra abandono de animais em rodovias estaduais",
    "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPSExuY2djUFI3SWNkMmw0bmRDNFVLRXpSSGZKMzA4cXNUTjFtT0VjREVOcV9vTDAzU0VuX0g1d2lwUEpLa3ZTcWItdm1ISENmOEJyZzdnU0k5VXppRjNGbXBrSGxraUQyT3M4c0p5NUQxWkZQbTQwakR1T0VOSGlEN0ZkSF9iVm1IQV96ZTVRTktZYjNz?oc=5",
@@ -9624,17 +9967,10 @@
    "resumo": "Hoje é o primeiro sábado da operação Tolerância Zero nas praias A Operação Tolerância Zero, criada pela Prefeitura do Rio para reforçar a segurança nas praias durante o verão, teve mais um dia de revistas em bolsas e mochilas de banhistas neste sábado (19). Policiais militares, guardas municipais e vigilantes contratados pelo município montaram pontos de fiscalização nos acessos às praias de Copac",
    "publicado_em": "2026-12-19T16:04:40+00:00",
    "veiculos": [
-    "G1",
     "G1 Rio"
    ],
    "n_veiculos": 2,
-   "outras_materias": [
-    {
-     "titulo": "Operação Tolerância Zero tem primeiro sábado de revistas nas praias do Rio",
-     "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPblRDSWtBVGM0SV9jV3dNcVpnRDFFb0VGQzZuaGVXUk40M0hxSml6MDMzSEU5LUxybXV1aHZnSXVGd2VnMUFzQm5RbmtMUmstTkVnTlUtMnJuVmVxSnJMbkhaRVRRaktqWU54TEtHX2pISFc0T09tdndZNnpsZGNIa3VWbzkzOUJhYnhZcU1KX1JkTlFEaThERnZaWEdpblRrbm9OaTBDZ09NZjjSAboBQVVfeXFMT1BYTDNmbk5DZEJsbnd3eFdScUhOcnNDbnE5R3hBNXMtdFItZFhwemNTZ0VzekVnSkRaZXZrQU1ZLVBkM1UxZno5UEFmX3BsdzJfc3VDNzlranhuYWcxMjRPMk9Ma200bkhIdklJSjk3UXFTTzRZYlNPSGxLVWNHblV2elZZbnMtanJhbmlBemduRnVPSWxIVExQWTJJZHVSbXl0WEVyUjRsbzV3Ul8wMkJoSnVTZ2tOQkJ3?oc=5",
-     "veiculo": "G1"
-    }
-   ],
+   "outras_materias": [],
    "em_alta": [],
    "rj": true,
    "referencias_rj": [
@@ -9658,7 +9994,7 @@
    "faixa": "médio",
    "metodo": "Triagem automática por palavras-chave; não substitui a análise da matriz da seção 8.",
    "primeira_vez_em": "2026-12-19T19:08:24+00:00",
-   "visto_em": "2026-12-20T15:20:10+00:00"
+   "visto_em": "2026-12-20T19:22:30+00:00"
   },
   {
    "id": "3b550443650d",
@@ -10678,7 +11014,7 @@
    "faixa": "médio",
    "metodo": "Triagem automática por palavras-chave; não substitui a análise da matriz da seção 8.",
    "primeira_vez_em": "2026-12-20T15:20:10+00:00",
-   "visto_em": "2026-12-20T15:20:10+00:00"
+   "visto_em": "2026-12-20T19:22:30+00:00"
   },
   {
    "id": "5017156ce63a",
@@ -10708,7 +11044,7 @@
    "faixa": "médio",
    "metodo": "Triagem automática por palavras-chave; não substitui a análise da matriz da seção 8.",
    "primeira_vez_em": "2026-12-17T19:46:32+00:00",
-   "visto_em": "2026-12-20T15:20:10+00:00"
+   "visto_em": "2026-12-20T19:22:30+00:00"
   },
   {
    "id": "0851f690345f",
@@ -10747,7 +11083,7 @@
    "faixa": "médio",
    "metodo": "Triagem automática por palavras-chave; não substitui a análise da matriz da seção 8.",
    "primeira_vez_em": "2026-12-20T15:20:10+00:00",
-   "visto_em": "2026-12-20T15:20:10+00:00"
+   "visto_em": "2026-12-20T19:22:30+00:00"
   },
   {
    "id": "f37f401723c8",
@@ -10783,7 +11119,7 @@
    "faixa": "médio",
    "metodo": "Triagem automática por palavras-chave; não substitui a análise da matriz da seção 8.",
    "primeira_vez_em": "2026-12-19T23:55:05+00:00",
-   "visto_em": "2026-12-20T15:20:10+00:00"
+   "visto_em": "2026-12-20T19:22:30+00:00"
   },
   {
    "id": "63b88b21e3e0",
@@ -10825,7 +11161,7 @@
    "faixa": "médio",
    "metodo": "Triagem automática por palavras-chave; não substitui a análise da matriz da seção 8.",
    "primeira_vez_em": "2026-12-19T15:04:28+00:00",
-   "visto_em": "2026-12-20T15:20:10+00:00"
+   "visto_em": "2026-12-20T19:22:30+00:00"
   },
   {
    "id": "781c0e09182f",
@@ -10940,7 +11276,7 @@
    "faixa": "médio",
    "metodo": "Triagem automática por palavras-chave; não substitui a análise da matriz da seção 8.",
    "primeira_vez_em": "2026-12-18T19:48:24+00:00",
-   "visto_em": "2026-12-20T15:20:10+00:00"
+   "visto_em": "2026-12-20T19:22:30+00:00"
   },
   {
    "id": "c094dcbed43b",
@@ -10958,30 +11294,12 @@
      "titulo": "Previsão do tempo hoje para o Rio de Janeiro (RJ): Céu nublado com possibilidade de garoa de manhã; à tarde o sol aparece, pancadas de chuva à tarde e à noite",
      "link": "https://g1.globo.com/rj/rio-de-janeiro/previsao-do-tempo/noticia/2026/12/18/previsao-do-tempo-hoje-para-o-rio-de-janeiro-rj-ceu-nublado-com-possibilidade-de-garoa-de-manha-a-tarde-o-sol-aparece-pancadas-de-chuva-a-tarde-e-a-noite.ghtml",
      "veiculo": "G1 Rio"
-    },
-    {
-     "titulo": "Previsão do tempo hoje para Seropédica (RJ): Sol com muitas nuvens e períodos de céu nublado; noite com pancadas de chuva",
-     "link": "https://g1.globo.com/rj/rio-de-janeiro/previsao-do-tempo/noticia/2026/12/18/previsao-do-tempo-hoje-para-seropedica-rj-sol-com-muitas-nuvens-e-periodos-de-ceu-nublado-noite-com-pancadas-de-chuva.ghtml",
-     "veiculo": "G1 Rio"
-    },
-    {
-     "titulo": "Previsão do tempo hoje para Niterói (RJ): Sol com muitas nuvens e períodos de céu nublado; noite com pancadas de chuva",
-     "link": "https://g1.globo.com/rj/rio-de-janeiro/previsao-do-tempo/noticia/2026/12/18/previsao-do-tempo-hoje-para-niteroi-rj-sol-com-muitas-nuvens-e-periodos-de-ceu-nublado-noite-com-pancadas-de-chuva.ghtml",
-     "veiculo": "G1 Rio"
-    },
-    {
-     "titulo": "Previsão do tempo hoje para São João de Meriti (RJ): Sol com muitas nuvens e períodos de céu nublado; noite com pancadas de chuva",
-     "link": "https://g1.globo.com/rj/rio-de-janeiro/previsao-do-tempo/noticia/2026/12/18/previsao-do-tempo-hoje-para-sao-joao-de-meriti-rj-sol-com-muitas-nuvens-e-periodos-de-ceu-nublado-noite-com-pancadas-de-chuva.ghtml",
-     "veiculo": "G1 Rio"
     }
    ],
    "em_alta": [],
    "rj": true,
    "referencias_rj": [
     "Rio de Janeiro",
-    "Niterói",
-    "São João de Meriti",
-    "Seropédica",
     "Tanguá",
     "RJ"
    ],
@@ -11001,7 +11319,7 @@
    "faixa": "médio",
    "metodo": "Triagem automática por palavras-chave; não substitui a análise da matriz da seção 8.",
    "primeira_vez_em": "2026-12-18T19:48:24+00:00",
-   "visto_em": "2026-12-20T15:20:10+00:00"
+   "visto_em": "2026-12-20T19:22:30+00:00"
   },
   {
    "id": "caca4d4e3a35",
@@ -11086,7 +11404,7 @@
    "faixa": "médio",
    "metodo": "Triagem automática por palavras-chave; não substitui a análise da matriz da seção 8.",
    "primeira_vez_em": "2026-12-19T00:38:12+00:00",
-   "visto_em": "2026-12-20T15:20:10+00:00"
+   "visto_em": "2026-12-20T19:22:30+00:00"
   },
   {
    "id": "c4191e2a0c8c",
@@ -12444,6 +12762,60 @@
    "visto_em": "2026-12-14T09:33:38+00:00"
   },
   {
+   "id": "a2d0d93b4a6b",
+   "titulo": "Vídeo: ventania tomba caminhão na Linha Vermelha durante tempestade de sábado no Rio",
+   "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxORGM0NFpCbDVDNDdEUlRDVVhidDQ5SVdyNk52aDF3akJCUkEyVkRmX3NhOHUybWY1R1RhMVVlWWlEb0pKLXhGM3BlOGdCVkxjTkhKbG9VX0ZKRExob19BRmdqaDR5QXhwdktyTEVZSEotX2VjcnNRSm9xSUZVeWlEUWEwR3lGTVoyMjdvVmxZUTU2d1pMUEczVjVHZ0V4OEdLTEd3STNQSHpUTzBBNTYyX0dqWnZZWF9xVVJRZ1RjWFhkNUt4ZHMwd3BmMlc3ZkJXbmJj0gHiAUFVX3lxTE5mTTFUZGwzWlpnQnhOOWNDWWhaTm5iRU1EdU5lUjBUWEI1TTh1YWZKVF9velJTeGpoNnZ0MklRWGNtamFtMWpMV21PVkVURS1uZVRYRnFNaHZyT05GN19WN1l4ZVhCeWZyTko3V2EyUmppdjJpaUZuVnVPUGF4OWdFZDdQdGMxSTcxR211V0hDekJXX1dnelY2dUlZbElCLW9KSWFCSTFQblB0V3cwRnVIZUh3LVloRkE0dHk4MDE0Zm9TSVpaMEdQS0pJT2huazc0VjdMeDdGOW9pZ2tQbGFBc1E?oc=5",
+   "veiculo": "O GLOBO",
+   "resumo": "",
+   "publicado_em": "2026-12-20T17:48:20+00:00",
+   "veiculos": [
+    "O GLOBO",
+    "Rádio Itatiaia"
+   ],
+   "n_veiculos": 2,
+   "outras_materias": [
+    {
+     "titulo": "Caminhão tomba na Linha Vermelha durante ventania de sábado no Rio",
+     "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNVHJlLUtMRE9ESzBNUnFvVlJsYTlVR2Mzc0VQdlJ3QW5ZbVB2a3FlZG5RWmwtNVBmSVpnYTd3YnZuS1QwQWhlTHB3ZEVySER4a21hYVF6U2x3T2I1MzBJSkpQWFd2MGhnQU4tdnNhLWlmUWRkc2F1R3NMUXlwcnhWckZwV0EzS252QkpTaTdRZVdWYkx0WDhicGx6RE0yc2NZQUUycXlKaWVNcWNhZzhXVzhna2ZOYmfSAcYBQVVfeXFMUDd0aW1QTVhVTmRHeEwwRnVJY3BIcnl2RFJxU01hLVFDOFpkR2RtRTQxZEwyTlBzUklQN2pza0J2TVY1VGpaQVRsRFVmaDROdFhnS0w4d1F1VDY0bjI0eksxUi16NGFRZ1NNV2FPM3VPWTNxZkd5YUFpXzhvUDJfS3BacnFlNXU1MkJUTnVoT1Z0c3FqZnp4RGlSYXc3U0NNVGhYbXRTWlNzQUVUNi1nYzgxeWM5a29nb3BUZG15bEljNDFHYWx3?oc=5",
+     "veiculo": "O GLOBO"
+    },
+    {
+     "titulo": "Vídeo: ventania derruba caminhão na Linha Vermelha durante temporal no Rio de Janeiro",
+     "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOZnlsMEtwWUJCQUV3S1RJWXdHcFVhTWtaX0pOYS1JZEQ3eW0tTkQ1a1JDZ3lmWnd4bm9NeGx1VFNXNWxkY1ZFX3NYdWlhVll5aEhJMmxZSDBlSUFsSXBwQUJDNGxtdzdpMnhnUERianBlMVdiV05ZRElzTTdGbkhKaWxXMktTMmgzdGdiTHNnN2FGU0lzSlNORGV4VlJrUjBRYXNDanpDQkdXVExGOHdvQVlvZkFCTlg0SHliYlkyWTBpOWlMR2xyaEN3NA?oc=5",
+     "veiculo": "Rádio Itatiaia"
+    },
+    {
+     "titulo": "Vídeo: ventania tomba caminhão na Linha Vermelha durante tempestade de sábado no Rio",
+     "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxORGM0NFpCbDVDNDdEUlRDVVhidDQ5SVdyNk52aDF3akJCUkEyVkRmX3NhOHUybWY1R1RhMVVlWWlEb0pKLXhGM3BlOGdCVkxjTkhKbG9VX0ZKRExob19BRmdqaDR5QXhwdktyTEVZSEotX2VjcnNRSm9xSUZVeWlEUWEwR3lGTVoyMjdvVmxZUTU2d1pMUEczVjVHZ0V4OEdLTEd3STNQSHpUTzBBNTYyX0dqWnZZWF9xVVJRZ1RjWFhkNUt4ZHMwd3BmMlc3ZkJXbmJj?oc=5",
+     "veiculo": "O GLOBO"
+    }
+   ],
+   "em_alta": [],
+   "rj": true,
+   "referencias_rj": [
+    "Rio de Janeiro",
+    "no Rio"
+   ],
+   "area": "Defesa civil e chuvas",
+   "outras_areas": [],
+   "palavras_da_area": [
+    "temporal",
+    "ventania"
+   ],
+   "sinais_de_problema": [],
+   "competencia_provavel": {
+    "tipo": "Comum",
+    "fundamento": "CF art. 23, IX e XI e art. 144, § 5º (Corpo de Bombeiros)",
+    "alerta": "Normas gerais de defesa civil são da União (CF art. 22, XXVIII); planos e obras dependem do Executivo."
+   },
+   "alerj_semelhantes": [],
+   "potencial": 5.1,
+   "faixa": "médio",
+   "metodo": "Triagem automática por palavras-chave; não substitui a análise da matriz da seção 8.",
+   "primeira_vez_em": "2026-12-20T19:22:30+00:00",
+   "visto_em": "2026-12-20T19:22:30+00:00"
+  },
+  {
    "id": "e8c546ef8f50",
    "titulo": "São Gonçalo entrega chaves de 520 apartamentos aos contemplados do Minha Casa Minha Vida",
    "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQOUIwSzVKLWl4NTBBUmttU3hEYjFLX2VIZk5DSUFISkk1QVl5SDY5RkdZTUpJY092MTJLZFkyamJlU3VnVG9LNXB2TmM0TmJ6M2E3VmtoSHBXdUlzWFJacXpuS210YUd3akljS3RaczQ4NTlIZk45NWhEYjBCaE05TjVhWjZlWWJiNTJvYWtUbnY1SkNIR1N5R0Y1Tm9QcXYtYTlXV2VxM2JCX3lfY21uVWhlb24wMjQ?oc=5",
@@ -12531,6 +12903,50 @@
    "visto_em": "2026-12-20T15:20:10+00:00"
   },
   {
+   "id": "7967ed6579b3",
+   "titulo": "Chuva e ventania provocam alagamentos e estragos no Rio de Janeiro",
+   "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPZmZXVU1pOC03YlRScndqVGFnNGNWaHR4dm5XWHdxMWZnZ3BrN3p5QU5peWcyVHI2Nmo1VFlCVGs3NFMwSzdNRVR4Z2lJaENNYVJOZGhja0tmVW9VVjNiVWhQb1dMQUpiLTFDQXZ3RG9HZDZBbVZ1MTk1WC0zNmh4RVNreGx6M1pXbzdhMmpyMFVRVUxwVjZqYWZXYWMxbE9aT0FjZW5sbXBhM1FrLVJMMGlBMHh1aFI5UUQyRVR4dld6cUlEOW9Z0gHWAUFVX3lxTE9vcDlXUG5tekZReFJVQXY1RmVXY2dtN1IzNWdMZGJDaWJkVmFMdUVFR2xNZVZWNEdTU2ZucXZBV2kyeXd2YTZRRzFPbzhjNG1XU1g5UWxuc09EdjNZdmZtUEpibldGU3FSUkh3YThGVHZFSVhxTTBUX0ZhdWpiQnYtTU8wXzVxZkROa1NpcnhBQi1sWVRXMVM0MVA2Q3lkUGdTS3BON0pWV1BjaE14T2pPM2l4T1o2NW5SUFRsNGZ0ME82VGJyTHExQ3ZrYVZYamNSbWVWa0E?oc=5",
+   "veiculo": "G1",
+   "resumo": "",
+   "publicado_em": "2026-12-20T01:40:13+00:00",
+   "veiculos": [
+    "G1",
+    "SBT News"
+   ],
+   "n_veiculos": 2,
+   "outras_materias": [
+    {
+     "titulo": "Chuva forte e ventania provocam estragos no Rio de Janeiro | #SBTBrasil",
+     "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBrUERvdWtoV19vSldxWHJXM1o2NkN5TUtrSEZMc1dsMkVOazZkWGVlRVFBeGo5YWluSXNPdkNvYjh6ZWpDbDlwanlqMkFrTFFJMU41cklXS3I?oc=5",
+     "veiculo": "SBT News"
+    }
+   ],
+   "em_alta": [],
+   "rj": true,
+   "referencias_rj": [
+    "Rio de Janeiro",
+    "no Rio"
+   ],
+   "area": "Defesa civil e chuvas",
+   "outras_areas": [],
+   "palavras_da_area": [
+    "chuva",
+    "ventania"
+   ],
+   "sinais_de_problema": [],
+   "competencia_provavel": {
+    "tipo": "Comum",
+    "fundamento": "CF art. 23, IX e XI e art. 144, § 5º (Corpo de Bombeiros)",
+    "alerta": "Normas gerais de defesa civil são da União (CF art. 22, XXVIII); planos e obras dependem do Executivo."
+   },
+   "alerj_semelhantes": [],
+   "potencial": 5.1,
+   "faixa": "médio",
+   "metodo": "Triagem automática por palavras-chave; não substitui a análise da matriz da seção 8.",
+   "primeira_vez_em": "2026-12-20T19:22:30+00:00",
+   "visto_em": "2026-12-20T19:22:30+00:00"
+  },
+  {
    "id": "edbf54035477",
    "titulo": "Temporal e ventania provocam caos no Rio; torre de São Januário desaba",
    "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOaHF2S2FEZjJ0dzdMTGhSWXBGVVU2NVo4NUpNa1ZERkxLQnlJM01Sa3hWcnVCTGt2ZEN2NlRuM0ticy1ZODctN0Q1OEI5SnEyVjdtbXZkTzJEblJyZEJINUdhX2VoTjFxdDRDMnBudHZvN1ljaXNDeE5RTEJMLXl2VEx3dENQcnYtdkZuTWFlZ3FQTXBQTzVhYlNYeXE4aktHVTBmYjh6Z2FaUm13cVJuQlpOVnZlYWxUaGl6Y0VCT0laVDZqQ1U00gHMAUFVX3lxTE5qbVNLRlJoR3c4YVY4b0FWLXh1bUl0ZnhsZnplS3BDTkdsRkhlRmZLcVQ3bEdTQWo5OGp0dENqYmp5dmJfS0Mxa2MyZElNZGtfRTRNZ2NPbVN0a1UtTzJjT1I1VTUtcUNGR213ZzN5ak1TY2pHZWQ1TG4zVFMyTW5lbW5PamlZZFpLLXAxSHZQN3dJTXUzdGszU0l5M3Y2d3BsVk4xYUlpaG1ZTzNkdGdCLXIxeWVrbjFDLUFrNVRMWlBVMGx2UmdURWw4bA?oc=5",
@@ -12571,58 +12987,6 @@
    "faixa": "médio",
    "metodo": "Triagem automática por palavras-chave; não substitui a análise da matriz da seção 8.",
    "primeira_vez_em": "2026-12-20T15:20:10+00:00",
-   "visto_em": "2026-12-20T15:20:10+00:00"
-  },
-  {
-   "id": "94805b719d85",
-   "titulo": "Rio elege Rei Momo e Rainha do Carnaval 2027; conheça a nova Corte Real",
-   "link": "https://g1.globo.com/rj/rio-de-janeiro/carnaval/2027/noticia/2026/12/19/rei-momo-e-rainha-do-carnaval-2027.ghtml",
-   "veiculo": "G1 Rio",
-   "resumo": "Rio elege Rei Momo e Rainha do Carnaval 2027; conheça a nova Corte Real O Rio de Janeiro já tem a Corte Real do Carnaval 2027. Kaio Mackenzie foi eleito Rei Momo, e Caroline Xavier conquistou o título de Rainha do Carnaval carioca. A final do concurso aconteceu na noite desta sexta-feira (18), na Cidade do Samba, na Gamboa, na Zona Portuária do Rio. Os vencedores terão a missão de representar ofic",
-   "publicado_em": "2026-12-19T21:43:21+00:00",
-   "veiculos": [
-    "G1 Rio",
-    "JB FM"
-   ],
-   "n_veiculos": 2,
-   "outras_materias": [
-    {
-     "titulo": "Rio elege Corte LGBT+ do Carnaval 2027 na Cidade do Samba",
-     "link": "https://g1.globo.com/rj/rio-de-janeiro/carnaval/2027/noticia/2026/12/18/rio-elege-corte-lgbt-do-carnaval-2027-na-cidade-do-samba.ghtml",
-     "veiculo": "G1 Rio"
-    },
-    {
-     "titulo": "Rio define Corte Real do Carnaval 2027",
-     "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBRR3FDNy1tbUl6aWFwRi0wWG5jNTlKZjRQbV9sT3haMllfZlVFN3BWZzNxb2VFMTRsY2t1V0lDSmFCR2RhbGlTN1lsQnd4RDAyQlNRcjVBaU1KSWkxQlkyZjc3aXFZOHdpLWdfTQ?oc=5",
-     "veiculo": "JB FM"
-    }
-   ],
-   "em_alta": [],
-   "rj": true,
-   "referencias_rj": [
-    "Rio de Janeiro",
-    "do Rio",
-    "carioca"
-   ],
-   "area": "Cultura, esporte e turismo",
-   "outras_areas": [
-    "Gestão pública e transparência"
-   ],
-   "palavras_da_area": [
-    "carnaval",
-    "torcedores"
-   ],
-   "sinais_de_problema": [],
-   "competencia_provavel": {
-    "tipo": "Concorrente",
-    "fundamento": "CF art. 24, VII e IX e art. 215 a 217",
-    "alerta": "Datas comemorativas e títulos têm baixo impacto; prefira medidas de acesso, segurança e fomento."
-   },
-   "alerj_semelhantes": [],
-   "potencial": 5.1,
-   "faixa": "médio",
-   "metodo": "Triagem automática por palavras-chave; não substitui a análise da matriz da seção 8.",
-   "primeira_vez_em": "2026-12-19T19:08:24+00:00",
    "visto_em": "2026-12-20T15:20:10+00:00"
   },
   {
@@ -12792,7 +13156,7 @@
    "faixa": "médio",
    "metodo": "Triagem automática por palavras-chave; não substitui a análise da matriz da seção 8.",
    "primeira_vez_em": "2026-12-19T00:38:12+00:00",
-   "visto_em": "2026-12-20T15:20:10+00:00"
+   "visto_em": "2026-12-20T19:22:30+00:00"
   },
   {
    "id": "6e56b1446912",
