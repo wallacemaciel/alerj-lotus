@@ -1,5 +1,5 @@
 {
- "atualizado_em": "2026-12-24T20:41:31+00:00",
+ "atualizado_em": "2026-12-25T01:25:07+00:00",
  "janela_dias": 7,
  "fontes": [
   {
@@ -20,7 +20,7 @@
   {
    "nome": "Google Notícias · Alerj e leis",
    "url": "https://news.google.com/rss/search?q=%28Alerj%20OR%20%22lei%20estadual%22%20OR%20%22projeto%20de%20lei%22%29%20Rio%20when%3A3d&hl=pt-BR&gl=BR&ceid=BR:pt-419",
-   "itens_lidos": 45
+   "itens_lidos": 44
   },
   {
    "nome": "Google Notícias · Rio (seção)",
@@ -59,7 +59,7 @@
   }
  ],
  "aviso": "Triagem automática. Competência e semelhança na ALERJ são indicações preliminares; confirme antes de protocolar.",
- "total": 308,
+ "total": 296,
  "noticias": [
   {
    "id": "4da5ab1c0d17",
@@ -354,17 +354,20 @@
    "link": "https://g1.globo.com/rj/rio-de-janeiro/noticia/2026/12/24/rio-tem-temperatura-alta-nesta-vespera-de-natal.ghtml",
    "veiculo": "G1 Rio",
    "resumo": "Rio deve passar dos 40°C nesta véspera de Natal O Rio de Janeiro enfrenta uma véspera de Natal de calor extremo nesta quinta-feira (24), com previsão de temperatura máxima de 40°C e sensação de calor de 44°C. Na quarta-feira (23), os termômetros chegaram perto dos 39°C na Marambaia, mas, devido à umidade do ar, a sensação de calor atingiu os 45°C, segundo a Climatempo. A cidade continua no nível 5",
-   "publicado_em": "2026-12-24T19:30:00+00:00",
+   "publicado_em": "2026-12-24T19:10:12+00:00",
    "veiculos": [
     "A Tribuna RJ",
-    "ABIH-RJ",
     "CNN Brasil",
-    "ErreJota Notícias",
     "G1",
     "G1 Rio"
    ],
    "n_veiculos": 6,
    "outras_materias": [
+    {
+     "titulo": "Rio tem previsão de 40°C e sensação térmica chega a 44°C nesta véspera de Natal; cidade segue no nível 5 de calor",
+     "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNeWRxM0RLWlFSZWdCd0RyQUVJQ1FmdTFrZVczYTNDRWdTUW80VG9YZWd5QjZLMVFCRHc4WFl0ZF9GLUxqa1hvVTk2Wl9jVVZ1NU5XeFR6bjgzMFdvWVpKNE5vZURGWWpsc09tWjBncUs4WjRFa1lYWmh1OVdnZERQcmlpZjFSaFUtb0pDSXQxcUN1RURwRWRsdlhaemtFek92SzJlb283bjdIekRRUnJuR9IBvwFBVV95cUxNeUd1RUNmbGNPSFJCNEdhNTctaGJ1SnFZNTNiMm9mY0o3TW4xQWJHSFpCdFB6MWRnbkoyTW0zMFlRS29adFYxRE9OeG5jMm50aTNQa2xvWGpmY0JVclNodC1fVlJmSlV6MVlOTEc4VGhSQUpneEhxWlYtN0tZOWstSkVBb0tDQ0RrajN5YWxBdVItSGM5bjhySVBPQU1lUmd6S2JfcTJTa01oQnpWLXRMQnZTaUplU0lVeVM4RkZiNA?oc=5",
+     "veiculo": "G1"
+    },
     {
      "titulo": "Rio tem previsão de 40°C e sensação térmica chega a 44°C nesta véspera de Natal; cidade segue no nível 5 de calor",
      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNeWRxM0RLWlFSZWdCd0RyQUVJQ1FmdTFrZVczYTNDRWdTUW80VG9YZWd5QjZLMVFCRHc4WFl0ZF9GLUxqa1hvVTk2Wl9jVVZ1NU5XeFR6bjgzMFdvWVpKNE5vZURGWWpsc09tWjBncUs4WjRFa1lYWmh1OVdnZERQcmlpZjFSaFUtb0pDSXQxcUN1RURwRWRsdlhaemtFek92SzJlb283bjdIekRRUnJuR9IBvwFBVV95cUxNeUd1RUNmbGNPSFJCNEdhNTctaGJ1SnFZNTNiMm9mY0o3TW4xQWJHSFpCdFB6MWRnbkoyTW0zMFlRS29adFYxRE9OeG5jMm50aTNQa2xvWGpmY0JVclNodC1fVlJmSlV6MVlOTEc4VGhSQUpneEhxWlYtN0tZOWstSkVBb0tDQ0RrajN5YWxBdVItSGM5bjhySVBPQU1lUmd6S2JfcTJTa01oQnpWLXRMQnZTaUplU0lVeVM4RkZiNA?oc=5",
@@ -379,25 +382,9 @@
      "titulo": "Niterói segue em Nível 3 de Calor na véspera de Natal",
      "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPX0RndWRmV1d4WVZ1VW1nem5JZktOT3F6ODdBRmxYOVhyd25pSnMyQ1RkQmVRZ2xSQk1hcGlaVEFnelU5OXpKQmxyUDEwVnNSSzludUhpN0dfNV9VWXlyeEI1THFUWGZ6NEU5SkN4RnlEa2ZISnpjVWxFMzJDcFdjS0F0cVVZZVI1a3Z5cDdTeC1idXpZb0E?oc=5",
      "veiculo": "A Tribuna RJ"
-    },
-    {
-     "titulo": "Niterói em alerta máximo: calor no Nível 4",
-     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1DSTRpRDBQOUFqYlVFOUtqQXZRa0ZjZW1PbnZ1ZzJ2S3JaTGJPa3JCV3hOZEZoREJSNno0YnJvN05KNEhZRnF1YTNPbVVwZXVDemNzZ2ZJSE9XUkxwMzQ0N1hGb3AwOGc2N0JZbU10MF9jNU90eEhMZUhrOTlLYzA?oc=5",
-     "veiculo": "ErreJota Notícias"
-    },
-    {
-     "titulo": "Niterói chega ao nível 4 de calor, o máximo da cidade, e prevê até 40°C; veja pontos de hidratação",
-     "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPV1BmeXVxekVWRFcxX1l2UFozVHNqY0FJc2VlWHFodTFZTjJuOUVZb3NReXJrcERyZ09kWm5mSHFsSTkyMHlIV1BQWHhxYkxVWEt4UXQ4UVp4cU82Zzg4djFUanJCLVZvdlF3Nm9ES0xlRGNHVkJremhCXzQ4X1JtamMyVmZTWExLUWs1ZXNJQ2hSWUVNM3B1YjVMc3N4cElpU1RUMGhR?oc=5",
-     "veiculo": "ABIH-RJ"
     }
    ],
-   "em_alta": [
-    {
-     "termo": "previsão do tempo joinville",
-     "trafego": "100+",
-     "origem": "Google Trends · Brasil"
-    }
-   ],
+   "em_alta": [],
    "rj": true,
    "referencias_rj": [
     "Rio de Janeiro",
@@ -422,7 +409,7 @@
    "faixa": "alto",
    "metodo": "Triagem automática por palavras-chave; não substitui a análise da matriz da seção 8.",
    "primeira_vez_em": "2026-12-24T16:38:31+00:00",
-   "visto_em": "2026-12-24T20:41:31+00:00"
+   "visto_em": "2026-12-25T01:25:07+00:00"
   },
   {
    "id": "08f177fec18a",
@@ -502,27 +489,15 @@
    "resumo": "Rio atinge nível 5 de calor pela primeira vez José Raphael Berredo/g1 A cidade do Rio de Janeiro atingiu pela primeira vez o Nível de Calor 5, o mais alto da escala usada pela Prefeitura, às 17h35 desta quarta-feira (23), informou o município. A cidade tinha atingido na terça-feira o nível 4 de calor pela segunda vez na história, quase 2 anos após o primeiro registro, em fevereiro de 2025. A Defes",
    "publicado_em": "2026-12-24T15:03:00+00:00",
    "veiculos": [
-    "Folha de S.Paulo",
-    "G1",
     "G1 Rio",
     "R7"
    ],
    "n_veiculos": 13,
    "outras_materias": [
     {
-     "titulo": "Rio entra no nível de calor 5, o mais alto da escala, pela primeira vez",
-     "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQWklOcS1aMHZHZlNCaHVlVnhUazBJb2pjMlBBODMzT0s2M0NIQVhWWHJtTDJyanQ1NFU3LVA1MEcwcHp6OWZhcDNLalcxMkI4VnByNmJpSUIxZUNiazIzeEFwNnctRHpvNG1tbjdiTWtOTG1tbXVlNWs2REIxRkVyUm9WZlBxS1NqclFCVjl1akpGRUJ1SkpzONIBpwFBVV95cUxQWE9Kc19tUGQ4TmxWbmk3eWkxcWVRdk8xNXVscEFLZV9ERjBMMTRFUk9lZE9uTkF1Z0pqTkU4eTU3cnVyMG4zRUxsT002aXh0ZlBmQlh0Z3hDOUcwOTZGd3VmRnBYMUFGTHlQaFUtRmd5elBpQjhyTE9vWE1kT0lnakNLS0tpMUNnUXZBa1lBUy1xNkU1X3BUd01HdHlWRzQ3RGZSMUhmaw?oc=5",
-     "veiculo": "G1"
-    },
-    {
      "titulo": "Rio de Janeiro registra nível mais alto da escala de calor #FalaBrasil #shorts",
      "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQWjhWWUZ0WEllLVlQaU1Ba2lScHlYdkJUQVRwb0hMUjFWejY5YXJlYm9FYzlJTEdHamhaMWhTRTl5dVFUelhfTVpsTk9veDRfNXZYZHVhUWd2X3JIbGg5dEpPd2tKVnluYXdQOFhQbkJNdHNUdGRUc1UzVW5ZS1gwbUdYUlRfdXM5NHlMbnpTS1pwN052S3VSeExQWEo5ZXBaWUlFSHdWWGNMZE1uTHM4Ml9teFFxWGdET1lCUA?oc=5",
      "veiculo": "R7"
-    },
-    {
-     "titulo": "Rio de Janeiro registra nível 5 de calor, o mais alto na escala da cidade, pela 1ª vez",
-     "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNaXNZcS1hZVl1cWFlNzRvQ0NvbG5GRE43RGJYRWNCU1VKR29yeFY5UGJWc1M5aEU2cHY2d1JWU0F0X2dhOXJBTmt5VmF0NzVibFBXYk5hOTFxSFR6MVhqTjFfX0JDTWN2RGNaUjJvd2RGLXcxRHFWOEJobElJNXRVS3laWHM4bGdFcjNzdXRSdXpTcmotT05LZVgzS1htXzA4OGxaQ0VYZ2JpbVhEVE5PbWMxUEVORHMtV1RxY25jRHh1eXhYTmFLWjUtdGVMYzZaUWdOVw?oc=5",
-     "veiculo": "Folha de S.Paulo"
     }
    ],
    "em_alta": [],
@@ -543,7 +518,7 @@
    "faixa": "alto",
    "metodo": "Triagem automática por palavras-chave; não substitui a análise da matriz da seção 8.",
    "primeira_vez_em": "2026-12-24T01:32:09+00:00",
-   "visto_em": "2026-12-24T20:41:31+00:00"
+   "visto_em": "2026-12-25T01:25:07+00:00"
   },
   {
    "id": "5d38543d266a",
@@ -643,6 +618,66 @@
    "metodo": "Triagem automática por palavras-chave; não substitui a análise da matriz da seção 8.",
    "primeira_vez_em": "2026-12-20T15:20:10+00:00",
    "visto_em": "2026-12-22T16:58:16+00:00"
+  },
+  {
+   "id": "6fa6a83cc153",
+   "titulo": "Polícia investiga morte de cachorro após tosa em pet shop de São Gonçalo",
+   "link": "https://g1.globo.com/rj/rio-de-janeiro/noticia/2026/12/24/policia-investiga-morte-de-cachorro.ghtml",
+   "veiculo": "G1 Rio",
+   "resumo": "Polícia investiga morte de cachorro após atendimento em pet shop de São Gonçalo Um cachorro da raça chow-chow, de quatro anos, morreu na quarta-feira (16) depois de passar por uma tosa higiênica em um pet shop no bairro Rio do Ouro, em São Gonçalo, na Região Metropolitana do Rio. A Polícia Civil investiga o caso como suspeita de maus-tratos contra animais. A família denuncia que Castiel foi submet",
+   "publicado_em": "2026-12-24T20:32:00+00:00",
+   "veiculos": [
+    "G1",
+    "G1 Rio",
+    "O Dia"
+   ],
+   "n_veiculos": 3,
+   "outras_materias": [
+    {
+     "titulo": "Polícia investiga morte de cachorro após tosa em pet shop de São Gonçalo",
+     "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQdUhWTUY0dlpOaWxQOVZ4TWVuZzVFRFVGMklSLWh6Q0YtV1VPamh4RDJ3Z25YYy1xOXNDcklDR0pMaVkyVzlrTjZ0VjcxNGxHeVU5eVY1TXhMcTc2dmxlTHJLS2VKLXV6aWFpNmVhYzBkak9HWmdnWF9URWtraTFQRFdvNkNxQ0ZMM2tWck1EQUQzYnBPLUZTN1JSbjd2Y1cy0gGvAUFVX3lxTFA0RlNuSHByUktya2NNeWlxQ3Jzc2ZYbWw2Q2ZtZU5hcEdXeUhfbnZfNTVWQnRRYzIwOU14NVExWnZaYUxEY3F1eVdlYXFKWXVvcWhLSC1KM3R4VDZTWnFfRzZSRTJRWF80NGRRd3cwallwQU9LWEY5UG1vak11ck91dlNOOVNRZnRWU2pmNkdSSFVGclJ5aTY0XzBpVEdWVnhoN3h4aUo5X19mcGtOV0E?oc=5",
+     "veiculo": "G1"
+    },
+    {
+     "titulo": "Polícia investiga morte de cão em pet shop de São Gonçalo",
+     "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQN0w1X1VSZjA3d2tWaXpxdlZlRUFYWTlWU2h6bFNWZnRfVG1pemw3b2RsUnpRcXpRMW9zMk9SMWRoUkxRUndDM3RHSlc0dlBmUzYwLTZULXAzWnBtc3Y5R0VNYUJyT2dVQjRFM0xrTE0wOFZva0ZxT2oySlFJRk1QUzNIMGJUSHNRNV81UndDeEx1aUZINWdNY3pkR3Z6Mlh3eFdQYy1XYWZSVFpkb0duSVh0MUM5LXPSAbwBQVVfeXFMT05ZQnVXeWllbC1QWmhYLWcyLWxIbVV1Q3ZEaUZpOExWbFppNks4SE8tdk9sWnBPYVZyNmpnSE9YUDZJSGpMT1U2ei1WOHdhMlcydTlsQXRRdnlBYUNES0ZWcU9vQzQzTGRSWVh1bGxnWFk0anNPTGl3ZHlhUTJEeWlHR0lVeVJLemFoTDJTRTQ2SFRYY1J0azRPTkRJazNZZTRNUjdHcG9xNXpLbDg3NFc5SGtyTWdWRHRJckw?oc=5",
+     "veiculo": "O Dia"
+    }
+   ],
+   "em_alta": [],
+   "rj": true,
+   "referencias_rj": [
+    "São Gonçalo",
+    "do Rio"
+   ],
+   "area": "Meio ambiente e animais",
+   "outras_areas": [
+    "Segurança pública",
+    "Consumidor"
+   ],
+   "palavras_da_area": [
+    "maus-tratos",
+    "animais",
+    "cachorro",
+    "cão"
+   ],
+   "sinais_de_problema": [
+    "denúncia",
+    "denuncia",
+    "morte",
+    "morreu"
+   ],
+   "competencia_provavel": {
+    "tipo": "Concorrente",
+    "fundamento": "CF art. 24, VI e VIII e art. 225",
+    "alerta": "Licenciamento e fiscalização pelo Inea dependem do Executivo; normas gerais são federais."
+   },
+   "alerj_semelhantes": [],
+   "potencial": 9.2,
+   "faixa": "alto",
+   "metodo": "Triagem automática por palavras-chave; não substitui a análise da matriz da seção 8.",
+   "primeira_vez_em": "2026-12-24T16:38:31+00:00",
+   "visto_em": "2026-12-25T01:25:07+00:00"
   },
   {
    "id": "5b77f8d0661b",
@@ -751,28 +786,24 @@
    "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPZTRiVGJaaFlVTTFPY3hoYXc3dHNTaE16V2JuRy1MbS1JNEExOEI1QW1kbzQ3eVRVWWM3WlJxeXdnc2o4dTVtSGJDeFc3MFdhcmZhdUEwTTI4OTFVY3ktWERhRXRpLTZubVJCU2ZkdmlWMXVVaVd0c2c3bnpqZkpLMDdMcjk4NnAzY1o4LTdzVW9xRjE2MGhoYTc2ZFg0TFJiRHpxYzJhZi1fS1JZVTh5LU1XMVJUbnVxNkExMDY1MGlRQmFxUXp1aHVmNGVHNW5PNnZ6U0ln?oc=5",
    "veiculo": "Prefeitura Municipal de Duque de Caxias",
    "resumo": "",
-   "publicado_em": "2026-12-24T20:20:00+00:00",
+   "publicado_em": "2026-12-24T18:12:53+00:00",
    "veiculos": [
-    "Aconteceu em Joinville",
+    "O São Gonçalo",
     "Prefeitura Municipal de Duque de Caxias"
    ],
    "n_veiculos": 2,
    "outras_materias": [
     {
-     "titulo": "Defesa Civil de Joinville alerta para onda de calor intenso até o próximo sábado",
-     "link": "https://aconteceuemjoinville.com.br/defesa-civil-de-joinville-alerta-para-onda-de-calor-intenso-ate-o-proximo-sabado/",
-     "veiculo": "Aconteceu em Joinville"
+     "titulo": "Defesa Civil de Niterói emite alerta máximo de calor - O São Gonçalo",
+     "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPTmRZWHlKX3lzYk1BV3l1V0p4ZXJFb2dEdVoxeTJVTW1DQW5sdXZOclJiNjBscURudF9nZ00tcXVjaXJNVkh2UllocFhhWloyQVJmM0lFamZfcWN5QjhQT3IxdDhDVG5pb1RIVFhtNkNVUXBIckdDRlhILXpxeWFzUVI2aDk2MXEzd1JvLW83QnF5ZG04NTFGbm5wM2t6ZHPSAacBQVVfeXFMTnJ5cWN3QnEwZ0pMZjY3ZVdjeTYxek9ReDBrZWtPeDhNYWNsN1lYblRYMGJVMU5DLWNXenZRM05LMHo4RktRajBlaEFkTHpPUktudWxNMGJ3bWtFdDB5R3RzYllURnJQMDk5cVAtWVVOSXowNkJxbXJGOXdiQzNUTjlPZVJ3cHB0cTNmbl9nakJjRnJNSXo2d0NMa29aSHBiWVJ2aDBhaVE?oc=5",
+     "veiculo": "O São Gonçalo"
     }
    ],
-   "em_alta": [
-    {
-     "termo": "previsão do tempo joinville",
-     "trafego": "100+",
-     "origem": "Google Trends · Brasil"
-    }
-   ],
+   "em_alta": [],
    "rj": true,
    "referencias_rj": [
+    "Niterói",
+    "São Gonçalo",
     "Duque de Caxias"
    ],
    "area": "Defesa civil e chuvas",
@@ -795,7 +826,7 @@
    "faixa": "alto",
    "metodo": "Triagem automática por palavras-chave; não substitui a análise da matriz da seção 8.",
    "primeira_vez_em": "2026-12-23T16:44:38+00:00",
-   "visto_em": "2026-12-24T20:41:31+00:00"
+   "visto_em": "2026-12-25T01:25:07+00:00"
   },
   {
    "id": "a334021ac5d5",
@@ -863,55 +894,18 @@
   {
    "id": "f3fee5976025",
    "titulo": "Prefeito do Rio sanciona taxa do turismo na cidade",
-   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOdW9aR1ZsYS1saUdhekxZaFZ2WW5wTEJzSEkyRTdoU1dYVkhoVVZpZmZXRTBLSU51ZzFPX0wxTVZZUEJnNEVqYkRCZENnT3gtcDBfbFNweEtWY3dOa2I1UnNYUFFFVktIZGFSU2xpOUhUT2c1UFFYWGoxd0VWSW1fT0FDZ2wyUkpDbkJFVzhvb1VNNmRCdUU0bWkwTVZjeEpPLVZHRXpkTXBwQXRYWVRJ?oc=5",
-   "veiculo": "Agência Brasil",
+   "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOQTU2alJMNFd0QU9nMUcycGtOcEJqVDJrUzZON01QTWlZTE9GZ0ExVk5sOUl4blF5bVk2enR4M1o2QldKQnhCOGl2eTcwS1NBbDctbXYzZ0lRLWs5Zk9OSHNCZlJSQWhQVmRVZE5IRmFUdGhUUXhqX2d6SGQyWlRiUmg1Q25QdkRTajhV?oc=5",
+   "veiculo": "Monitor Mercantil",
    "resumo": "",
-   "publicado_em": "2026-12-23T18:22:27+00:00",
+   "publicado_em": "2026-12-23T15:00:22+00:00",
    "veiculos": [
-    "Agência Brasil",
-    "CNN Brasil",
-    "Folha de S.Paulo",
-    "Monitor Mercantil",
-    "Panrotas"
+    "Monitor Mercantil"
    ],
    "n_veiculos": 7,
-   "outras_materias": [
-    {
-     "titulo": "Prefeito do Rio sanciona lei que cria taxa de turismo de até R$ 20",
-     "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNbmtGRjZENnB1MmFlb0M3cEtybnNJSGFwU2VIem5TZkZjd2wteGxkOWhuT21tcXVwTWVqRUptLXN5cDE1YVFUWVRxdGhyQmU0WlYzYVlucnlWYWdLNEpHR3psbHBrUGFWNDZCLXEzUnZDWW9TWUlWVTU1dHdtOU5WNENtajFrX0VfaU5TbDI3WjBSUERNT3gta0tveEtYRlhKUlJOY1JlWkoyd29pT0diNEtoa2ZLQ1lFTDdOWFpaODV5Tl8zQVE?oc=5",
-     "veiculo": "CNN Brasil"
-    },
-    {
-     "titulo": "Prefeito do Rio sanciona lei que institui cobrança de taxa de turismo",
-     "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNcHdrRnpzQlp3ZloxYm5Ea1B4VERic3dkR241SkJxdXBlVWhHelVuX29mRXFLTVZ2VndQdnFYMUQ0aGZuaVhPdnhabmJmN3R6Tmd1SDVpeWpEeHhOamhONkdjQUhIWTVOd3l5NTBUMUVYYTRXaG94YmxZOEx3cmFLdndQUnY5Y0VfV0NzNVFXajU3a0UxdUZwTDcwa1RjR3FlVFlhRXI0THJVX2JiTnpmbFdGN2h5REEtWEhtaGNBdmJOdV9GOUVfV0RqY3ZxbGtxRnA2OWRFTDNsYWlp?oc=5",
-     "veiculo": "Agência Brasil"
-    },
-    {
-     "titulo": "Rio de Janeiro sanciona lei que institui taxa de turismo de até R$ 20 por dia",
-     "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPdGZ0dS12SEdJWWdNUmhqRHM5WUlBdWM5a3NvTEVWWEw4eE1fSjhxMzZSQTNxZGRJTjRtbEFqMmMwNmhrRFhKZ1ctUWh2WEtCR3JZcTZTcndTd0pEWVFDVkc4WlczQWVYX1VKVXJLaERwOUpSY080bWNoQVlNX0JJSVZXMXFWM19Xa3lLSnkzdUw5Qm1QQVh3ajFjS2ROQnlNa3NFbTZyZUxzaVBxVUs3bWtFS1A4V0hCWjE2ZGNsMmpZOVpKX1VmRUtLLW9tcEpwVDRGeFFNYjg?oc=5",
-     "veiculo": "Panrotas"
-    },
-    {
-     "titulo": "Prefeito do Rio sanciona lei que institui taxa de turismo a partir de 2027",
-     "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNVGRpbndZV0o4NnN4N1p6N0lpeUdneDA0WW1BYnB5RDRYbU5JNk1NNE9Pd2h0Q3VXU1JIQnR5ZndIbHhQMGFNcTNQVHBPUUV6bmNkZFdZSEhFZXV3TExhWHFKSS1IVnpNcmdOOS1UWWJYbXEzSWdwYWl5endINHIteFQ2SmV1MEZ6UU5WYWNqSkt1ajd6QVdPU0RUMm1hakJmbnZON3REcFZIbHBMeUMwdW54aVdpbDFzVktkc01ja0hXdkZOVHNz?oc=5",
-     "veiculo": "Folha de S.Paulo"
-    },
-    {
-     "titulo": "Prefeito do Rio sanciona taxa do turismo na cidade",
-     "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOQTU2alJMNFd0QU9nMUcycGtOcEJqVDJrUzZON01QTWlZTE9GZ0ExVk5sOUl4blF5bVk2enR4M1o2QldKQnhCOGl2eTcwS1NBbDctbXYzZ0lRLWs5Zk9OSHNCZlJSQWhQVmRVZE5IRmFUdGhUUXhqX2d6SGQyWlRiUmg1Q25QdkRTajhV?oc=5",
-     "veiculo": "Monitor Mercantil"
-    }
-   ],
-   "em_alta": [
-    {
-     "termo": "Rio de Janeiro",
-     "trafego": "46992",
-     "origem": "X (Twitter) · Rio"
-    }
-   ],
+   "outras_materias": [],
+   "em_alta": [],
    "rj": true,
    "referencias_rj": [
-    "Rio de Janeiro",
     "do Rio"
    ],
    "area": "Cultura, esporte e turismo",
@@ -919,45 +913,18 @@
    "palavras_da_area": [
     "turismo"
    ],
-   "sinais_de_problema": [
-    "lei"
-   ],
+   "sinais_de_problema": [],
    "competencia_provavel": {
     "tipo": "Concorrente",
     "fundamento": "CF art. 24, VII e IX e art. 215 a 217",
     "alerta": "Datas comemorativas e títulos têm baixo impacto; prefira medidas de acesso, segurança e fomento."
    },
-   "alerj_semelhantes": [
-    {
-     "numero": "8608/2026",
-     "ementa": "ALTERA A LEI Nº 8.057, DE 19 DE JULHO DE 2018, PARA DISCIPLINAR A VEDAÇÃO À COBRANÇA DE TAXA DE ADOÇÃO DE CÃES E GATOS, COIBIR A COMERCIALIZAÇÃO DISFARÇADA DE ADOÇÃO, E DÁ OUTRAS PROVIDÊNCIAS.",
-     "autores": "ROSENVERG REIS",
-     "link": "https://www3.alerj.rj.gov.br/lotus_notes/default.asp?id=161&url=L3NjcHJvMjMyNy5uc2YvMThjMWRkNjhmOTZiZTNlNzgzMjU2NmVjMDAxOGQ4MzMvNzMyYTI1ZWY2YzBlMmY4YTAzMjU4ZWM3MDA1ZmYyNGE/T3BlbkRvY3VtZW50",
-     "palavras_em_comum": [
-      "cobranca",
-      "lei",
-      "taxa"
-     ],
-     "similaridade": "Temática (triagem automática; confirmar)"
-    },
-    {
-     "numero": "8592/2026",
-     "ementa": "ALTERA A LEI Nº 9.811, DE 24 DE AGOSTO DE 2022, QUE “INSTITUI A POLÍTICA ESTADUAL DE TURISMO DO RIO DE JANEIRO E DÁ OUTRAS PROVIDÊNCIAS”, PARA PROMOVER A INTEGRAÇÃO ENTRE AS ATIVIDADES TURÍSTICAS, A GASTRONOMIA REGIONAL E AS CADEIAS PRODUTIVAS LOCAIS.",
-     "autores": "INDIA ARMELAU, Gustavo Tutuca",
-     "link": "https://www3.alerj.rj.gov.br/lotus_notes/default.asp?id=161&url=L3NjcHJvMjMyNy5uc2YvMThjMWRkNjhmOTZiZTNlNzgzMjU2NmVjMDAxOGQ4MzMvNmVhOTI2NzdlMDRmMTU2YzAzMjU4ZWI0MDA1MGE3Nzc/T3BlbkRvY3VtZW50",
-     "palavras_em_comum": [
-      "institui",
-      "lei",
-      "turismo"
-     ],
-     "similaridade": "Temática (triagem automática; confirmar)"
-    }
-   ],
+   "alerj_semelhantes": [],
    "potencial": 8.7,
    "faixa": "alto",
    "metodo": "Triagem automática por palavras-chave; não substitui a análise da matriz da seção 8.",
    "primeira_vez_em": "2026-12-23T20:44:44+00:00",
-   "visto_em": "2026-12-24T01:32:09+00:00"
+   "visto_em": "2026-12-25T01:25:07+00:00"
   },
   {
    "id": "f325e9985a86",
@@ -1087,64 +1054,6 @@
    "visto_em": "2026-12-19T00:38:12+00:00"
   },
   {
-   "id": "6fa6a83cc153",
-   "titulo": "Polícia investiga morte de cachorro após tosa em pet shop de São Gonçalo",
-   "link": "https://g1.globo.com/rj/rio-de-janeiro/noticia/2026/12/24/policia-investiga-morte-de-cachorro.ghtml",
-   "veiculo": "G1 Rio",
-   "resumo": "Polícia investiga morte de cachorro após atendimento em pet shop de São Gonçalo Um cachorro da raça chow-chow, de quatro anos, morreu na quarta-feira (16) depois de passar por uma tosa higiênica em um pet shop no bairro Rio do Ouro, em São Gonçalo, na Região Metropolitana do Rio. A Polícia Civil investiga o caso como suspeita de maus-tratos contra animais. A família denuncia que Castiel foi submet",
-   "publicado_em": "2026-12-24T12:41:33+00:00",
-   "veiculos": [
-    "G1",
-    "G1 Rio"
-   ],
-   "n_veiculos": 2,
-   "outras_materias": [
-    {
-     "titulo": "Polícia investiga morte de cachorro após tosa em pet shop de São Gonçalo",
-     "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQdUhWTUY0dlpOaWxQOVZ4TWVuZzVFRFVGMklSLWh6Q0YtV1VPamh4RDJ3Z25YYy1xOXNDcklDR0pMaVkyVzlrTjZ0VjcxNGxHeVU5eVY1TXhMcTc2dmxlTHJLS2VKLXV6aWFpNmVhYzBkak9HWmdnWF9URWtraTFQRFdvNkNxQ0ZMM2tWck1EQUQzYnBPLUZTN1JSbjd2Y1cy0gGvAUFVX3lxTFA0RlNuSHByUktya2NNeWlxQ3Jzc2ZYbWw2Q2ZtZU5hcEdXeUhfbnZfNTVWQnRRYzIwOU14NVExWnZaYUxEY3F1eVdlYXFKWXVvcWhLSC1KM3R4VDZTWnFfRzZSRTJRWF80NGRRd3cwallwQU9LWEY5UG1vak11ck91dlNOOVNRZnRWU2pmNkdSSFVGclJ5aTY0XzBpVEdWVnhoN3h4aUo5X19mcGtOV0E?oc=5",
-     "veiculo": "G1"
-    },
-    {
-     "titulo": "Polícia investiga morte de cachorro após atendimento em pet shop de São Gonçalo",
-     "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxOY2NXUkxKTmU1bDhabWMyTmhyRVhDenNsLW5STWdYNl90S3Fna05ZYXFzRHBLYldYeVhBRWJ6RmxfV2hGazZlMjV0RXdMbEJhSWo1TGRvc09YTEpwSmtvR2U0T25LcjFXbTdtdUxXYjJpQ0VDNjNGVDBiVE1UM2hrdUpabGVSNXg2S05oVG1XOWk3RE8zU19jS1E3aHpyNTZYSTU1TUZYeHZCZFBIM0hYVnh0d0p2cFV0dU5lTmdxQXZ1Sk1Yak8xMERCMHBXMDI0ekJFQzhUaVltWUQyV19NUlBIYUdaUdIB9AFBVV95cUxOUFdWbTloSk5rLTJVeUtFUXFieXpuSXdSOEk2cExBQkRzUHJLdWM2VlNGbzdIWU5SOXZnU01qUkJ3ejFEWUhUZGRnbnBaNFRtUU91LWtfSmNoSEJoMUhvTG1CTEFCcUoyVEJfXy1OR2p1d2NXcFZvTk1URkxKaGw3a291OWpKQ3puY1BmTFpDdEI1OUJXQThQX2d5YUdKVHhlWW9JM0hBeG5yVTItZ3dmdV81VS16NVlhTTQ0SzBLT3gwcy1XUkRpX3FMZDJXVG96V3RUcm1XZHNYOFFDbVN3UlU1ZXpPT0hRRTF2U3Q1dHdmQTB4?oc=5",
-     "veiculo": "G1"
-    }
-   ],
-   "em_alta": [],
-   "rj": true,
-   "referencias_rj": [
-    "São Gonçalo",
-    "do Rio"
-   ],
-   "area": "Meio ambiente e animais",
-   "outras_areas": [
-    "Segurança pública",
-    "Consumidor"
-   ],
-   "palavras_da_area": [
-    "maus-tratos",
-    "animais",
-    "cachorro"
-   ],
-   "sinais_de_problema": [
-    "denúncia",
-    "denuncia",
-    "morte",
-    "morreu"
-   ],
-   "competencia_provavel": {
-    "tipo": "Concorrente",
-    "fundamento": "CF art. 24, VI e VIII e art. 225",
-    "alerta": "Licenciamento e fiscalização pelo Inea dependem do Executivo; normas gerais são federais."
-   },
-   "alerj_semelhantes": [],
-   "potencial": 8.6,
-   "faixa": "alto",
-   "metodo": "Triagem automática por palavras-chave; não substitui a análise da matriz da seção 8.",
-   "primeira_vez_em": "2026-12-24T16:38:31+00:00",
-   "visto_em": "2026-12-24T20:41:31+00:00"
-  },
-  {
    "id": "7919c31318bd",
    "titulo": "Defesa Civil envia alerta severo de calor no Rio de Janeiro",
    "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNOFJZc1k2eXlaZ2tKSEctbWQybHVlRUN6NHQzUGhDSWJSckVXMC1kUks2dzdKVTBqYXZVSWViUXNEQkc0M1paTHM5QVNqbkt2aVFUSGFRSkdweV95YnJfT3VmWDRKSzIya0E3SzllWHNaV1o5OGxWcFhUc2JMNl94b1NpLTVYMzlwZUtRRm9hYUQ4ZUVucUJfc3B4T2tIOVlES3BQekh30gG0AUFVX3lxTFBZeG5MTUFGamF0V3ktcWxiMnZacnJiMDJkZUFCQk12ekRjdDh5dWE3RDB2b1V6Tmk4UE41aWl5cFVCZDZnZTB4aUtwZWtiVmlyVU4tZkJ4c2ktaGdja09pbEU4aVdSM3U1UTVFX0FRTUJ6TldObnd2SjNndjdFRkx0OWYzdVJMSUZ2bW9vRzNkbllwNFNuU0tQNnd6RjROTVVvNGFfQjR6NjB2SFhXMERzbTFnaQ?oc=5",
@@ -1243,7 +1152,7 @@
    "faixa": "alto",
    "metodo": "Triagem automática por palavras-chave; não substitui a análise da matriz da seção 8.",
    "primeira_vez_em": "2026-12-22T16:58:16+00:00",
-   "visto_em": "2026-12-24T20:41:31+00:00"
+   "visto_em": "2026-12-25T01:25:07+00:00"
   },
   {
    "id": "c762f9d11d8e",
@@ -1442,7 +1351,7 @@
    "faixa": "alto",
    "metodo": "Triagem automática por palavras-chave; não substitui a análise da matriz da seção 8.",
    "primeira_vez_em": "2026-12-22T20:52:50+00:00",
-   "visto_em": "2026-12-24T20:41:31+00:00"
+   "visto_em": "2026-12-25T01:25:07+00:00"
   },
   {
    "id": "9308ef07530c",
@@ -1764,11 +1673,9 @@
    "publicado_em": "2026-12-24T16:34:06+00:00",
    "veiculos": [
     "Agência Brasil",
-    "Entre-Rios Jornal",
-    "G1",
+    "Amazonas1",
+    "ErreJota Notícias",
     "Gazeta News Guarulhos",
-    "Jornal Atual",
-    "Metrô News Jornal",
     "Portal News",
     "estadomaior.com.br",
     "portalfluminense.com.br"
@@ -1776,14 +1683,9 @@
    "n_veiculos": 9,
    "outras_materias": [
     {
-     "titulo": "PRF Intensifica Fiscalização nas Rodovias do Rio Durante o Natal",
-     "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxONThjdjhjNWNBR1hfRTVKZGdyWVZ5LW9qbkZRdkNpYWY4UG40dFdrMlV5YzJ1YWZQX2lWQUxKSUdWRDZsMUpmbUJaNm1PSUwxc0dlN21CMFRPRWhUVkNyZ2o0NU03Q09JY296b1BJbzhqRVNJdW5SNFJ4QVVSWlY0VFJIRklrUF9pWi1hRFRYR05TZUNa?oc=5",
-     "veiculo": "Metrô News Jornal"
-    },
-    {
-     "titulo": "PRF reforça fiscalização nas rodovias durante o Natal em Teresópolis",
-     "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQa3hpS0o5Tmdoc19JbTJVdC1zQnFfY0xHQmF6N1dlaWNnckxHSFozaU92Y0pXV1ZpNjVpUUNaSVY0WGh4bUZOX0tlelhDbHhGQVp5bDBTQV9aU1ZHaHRrQ0tOZFNKTm1ENFRqckRZYVIydjV0NURLUjR1ZVczdGowWkhnQi0xTjVyd3VoOXBIWkdnVU4tY1RkUEpiVW05TnNHTEhSWVBFUmNJQU5Tb0lqTDE0WHhTTWFZbmN1TVpELWNsYnE2bDdMV1l1bDHSAdsBQVVfeXFMTWctdEo1UTZnSDMtNlZFNlM5d1lSQ19KU0N2RWJ1M1Bya3dBcWxCZ0xtNTZhS3puWi1BYTRSVGpvdms3MUpya3Y2a2IxcENuaVU2WnE0WXlJT1BpdmlnTE00MW5qalAwb1Rnc1hCNWJSZ3luWFA4b0FGbHo5MUN2QlF0N2cxSVdwT205UzhRWUNfN1gyQjdvdkVyNVpQSEZwa0hWWTJRYW1HTTRuSjR2R3BBSVdTZ0w5R3RSVXMzY3ZxUnY5MzdYcWx3T1NDM3pJb3NjYWw5RXY0Sy1n?oc=5",
-     "veiculo": "G1"
+     "titulo": "PRF amplia fiscalização nas estradas durante feriado de Natal",
+     "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOYTltbS1aY21OT0FBbWhtc05RNG14dkpPVjhOcS0yUFJ4Zm5vTFJScHlmSG9YNERveUticlVGMGs5ZGNWYWhVamhRQUxQbV9meDFFdlgzMElMd2dUYXNDMkI4TVY5U1k2Rk85eEs3eDB2U1hnRi1mZnV3SmpEWkREbHBNc0RlYkJfRlk3Mlh2ajE?oc=5",
+     "veiculo": "Amazonas1"
     },
     {
      "titulo": "PRF intensifica fiscalização em rodovias do Rio durante o feriado de Natal",
@@ -1794,28 +1696,43 @@
      "titulo": "PRF intensifica fiscalização nas rodovias que cortam o Rio",
      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNbi1nN29XdnVNcUFnR05xdXktMGpDaWZRRE5PbC14Y19udlhCNVZGbTUxOHBLUlppdkxqdEV6VnJma2hsT1dqdi1HellROHdMckFGN1kxV0hwU0QxWTNtX3NUeEVvSFgxN21fTDhNZE4tN2h5V3pTYUJndVJpZ2dPZmhlT2s0dGQzVXZpUUozN21xUzI2cWhsUW1Id0ZLaHFYRFJ2RnhBS040N0k?oc=5",
      "veiculo": "Portal News"
+    },
+    {
+     "titulo": "PRF intensifica fiscalização nas rodovias que cortam o Rio",
+     "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQQkhRN0tCZUliMXBuOHhacUllRVQxaXh0U0htdzRIYnR0T1QxeHRCUjRQcnZMeEJLeFNYb0N4dGxvWG42ZzJmZzFxMHM2MlhfdzZOWENIWjdUeDJXTEpISEsxZW1lYkVNUC1iTUpuMnhRazlsZGlRb1Y0WU1jV0tFb2c2X21rY2dFMGpyOXBQOWRuSzJLcVpoRFlsOThUU3pWTXc?oc=5",
+     "veiculo": "estadomaior.com.br"
+    },
+    {
+     "titulo": "PRF amplia fiscalização em rodovias de Teresópolis no Natal",
+     "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPRHJvRzgtRlRIMXBxbkM2ejlpbkRCMHdZV3RvaGdqcWJSM0N6R2NISmx1UGZad296ZTQ4N0Zsd3JjU29FR1lYaEZnZ0pnZmdvT2htV05PVlZZbDlpQmktWE1FR0V4cS1YNDBnTFM5X0h1WFYwSTByYktqYnBaVS1rdF9oMzZONW9mWXRqenBiUlRZNmRzMkk4MDExTzhlN2c1NkJFQzg1VFRsM2xyRjY2MDh3?oc=5",
+     "veiculo": "portalfluminense.com.br"
     }
    ],
    "em_alta": [],
    "rj": true,
    "referencias_rj": [
     "Teresópolis",
-    "do Rio",
-    "RJ"
+    "do Rio"
    ],
-   "area": null,
+   "area": "Cultura, esporte e turismo",
    "outras_areas": [],
-   "palavras_da_area": [],
+   "palavras_da_area": [
+    "réveillon"
+   ],
    "sinais_de_problema": [
     "fiscalização"
    ],
-   "competencia_provavel": null,
+   "competencia_provavel": {
+    "tipo": "Concorrente",
+    "fundamento": "CF art. 24, VII e IX e art. 215 a 217",
+    "alerta": "Datas comemorativas e títulos têm baixo impacto; prefira medidas de acesso, segurança e fomento."
+   },
    "alerj_semelhantes": [],
    "potencial": 7.9,
    "faixa": "alto",
    "metodo": "Triagem automática por palavras-chave; não substitui a análise da matriz da seção 8.",
    "primeira_vez_em": "2026-12-24T16:38:31+00:00",
-   "visto_em": "2026-12-24T20:41:31+00:00"
+   "visto_em": "2026-12-25T01:25:07+00:00"
   },
   {
    "id": "01ff858d11f7",
@@ -1827,7 +1744,8 @@
    "veiculos": [
     "Agência Brasil",
     "Diário Goianiense",
-    "Fato Paulista"
+    "Fato Paulista",
+    "Portal Sertão da Paraíba"
    ],
    "n_veiculos": 5,
    "outras_materias": [
@@ -1835,6 +1753,11 @@
      "titulo": "Plantão Judiciário no RJ atende mulheres vítimas de violência neste Natal",
      "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNVmdGUHhkc1BwT1FidERCVUNhV2V2WTJ6YnZkTTE4SUNXZE14Q1BQSFc2UFNsWDQ2RVVGX0l5OWdCemg4V3hiRmlnVm5qQ1lRXzA1UHBDSzROOE5KcEk2cERrOUJiUXRoT3d6MUtWV2lFQ0dfQjc5aTNzaGE5SHpDQ1FmT3lYNVNOYkhIeHFrbE5BSnRQRGVJeFgxVnBOWVUwMHlWYnloVW1PTTZ1bEZDVG85RkdCU21E?oc=5",
      "veiculo": "Diário Goianiense"
+    },
+    {
+     "titulo": "Plantão Judiciário no RJ atenderá mulheres vítimas de violência neste Natal",
+     "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQQUVQdU5mM0JjZDJvZG9uRnUzWW5Fek40UWpLVHlIVF8yM09aNlUwTW0xSkVwUGtCOEM3R2Fma3dlRDRtV0lLanFPQ1hCVUNHLXNoWURDVVZUSmdoanNPMUlFRDZTeGF4RGlFWUw2X0VpNnp3VjVnVkxZMS1lSkM3ZWI5STNPeTUtRDl1M1VYcmF6R3ZHaWphMWg1NFZlRE5JRzBRb3J5Z3FjTVpkNDE3c195LUpqVDVVM1E?oc=5",
+     "veiculo": "Portal Sertão da Paraíba"
     },
     {
      "titulo": "Judiciário do Rio de Janeiro mantém Plantão para mulheres vítimas de violência no fim de ano",
@@ -1862,7 +1785,7 @@
    "faixa": "alto",
    "metodo": "Triagem automática por palavras-chave; não substitui a análise da matriz da seção 8.",
    "primeira_vez_em": "2026-12-23T20:44:44+00:00",
-   "visto_em": "2026-12-24T20:41:31+00:00"
+   "visto_em": "2026-12-25T01:25:07+00:00"
   },
   {
    "id": "cab2a4c1856f",
@@ -2149,68 +2072,6 @@
    "visto_em": "2026-12-18T19:48:24+00:00"
   },
   {
-   "id": "16f3395000f7",
-   "titulo": "Moradores do Rio estão há 4 dias sem luz em meio ao calor extremo; cidade atinge nível 4",
-   "link": "https://g1.globo.com/rj/rio-de-janeiro/noticia/2026/12/23/moradores-do-rio-estao-sem-luz-em-meio-ao-calor-extremo-cidade-atinge-nivel-4.ghtml",
-   "veiculo": "G1 Rio",
-   "resumo": "Moradores do Rio enfrentam falta de luz em meio ao calor extremo Moradores de diferentes bairros do Rio de Janeiro continuam enfrentando problemas no fornecimento de energia elétrica desde sábado (19), em meio às altas temperaturas. Nesta terça-feira (22), a cidade entrou no nível 4 de calor, um dos mais críticos da escala adotada pela prefeitura. Na manhã desta quarta-feira (23), moradores de Ben",
-   "publicado_em": "2026-12-24T18:10:00+00:00",
-   "veiculos": [
-    "Agenda do Poder",
-    "G1",
-    "G1 Rio"
-   ],
-   "n_veiculos": 3,
-   "outras_materias": [
-    {
-     "titulo": "Moradores do Rio estão há 4 dias sem luz em meio ao calor extremo; cidade atinge nível 4",
-     "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQQlVyM3lRVDFYeWN0WXJXVUJxcDVqOWhoenoxOVQzTlo2YjNJeEVUb0l5Mk5JSGNRMXlsN2NaOFc1cTlDOGQyUUQ5ckRyQUd6RzB0RDFKdWotY2xUdkF2ZVZkdU1SbkszSVkxYXBlVVREYm00MkI4VnlDTWRPN3E0bEpBNjJHN25ZLVlFTkM5MjVWTV9XYXBVcDhFZTFoWDRXYU1XblNCMDZ0MUxMdmsxUlpnVmdXSGNJREpPRzJFUl9BOEtrY010bFluZGtBNTFqSy1sWlNDSUnSAecBQVVfeXFMTzhGd29CaTVLeFE1U2UyTnNFbU1weURpXzJCNEVNdG02NjhISVdKeFpUVERUekt2c19RY3NWNG9IRUFfeTNoVF9rSGt1c1o3N2NVc2lQeHE2MVZaQ2RVbUJySm5sOVZrUDJQVzV5OUJ0cGNTUFFTQ1JmN0pOanRFakpjbmtQbW45aFU0NXRfcFpGSUtoOWhxMnRnc1VRYno5dTNhZ2ZBY3dEOVltck1RNXZjdVNENVQycE1reFkwN1l4bEdrSW1XSUZDNjlqZUdybTRSMkF0RDJHLTI1Zm94ZjlkNWszM3g4?oc=5",
-     "veiculo": "G1"
-    },
-    {
-     "titulo": "Moradores do Rio enfrentam falta de luz em meio ao calor extremo",
-     "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPdVl2ZHJuZEdZbUE3bmVVRVppZWZmNWVGUFE0aWt2WkJmRG1zakRUNC1fN1FnU2FiYkRRdHNiYndidEluVzRsbGR0bDhKR0NvR2tGWkxIaEV2ZGE1RUd6UDdkMHhMTXhmUVRvOFRNeHk4WlZjTDdUeVktMlg3d25xLWxBUm5nb3hfMElTVHZyTHdaV2NpdF9WSFBGVjlwOFd2NFZtRXNjTWZhbEt0UHJ1Zm14X3F5V19ITko1eFA4c0FWQTRSb1lRdEtETW5xTzJ3Z0HSAeABQVVfeXFMUHlYTk9mTHRBUE1LcllNN1lwdVpQX3B3OHJDdVFGUGRzcU1OTF9CcE93bk1ZYWJsT0JZLWJET1RrQWMyT0hiVGRZSThVZGVJVEdubEtnaWRGUS1VSVJNUFd5ZGRsT1RlcHItcWxWV1k1MlFYTWM2SXFPT2IzN1RMaGVNZW5jMGpaNks5NW5Yc0xKT1dnRWxLZmo0X2hrbUJRbUliUTRMTTVCbzRqUUt4aTktbzJ4Uko0Vm9nWW1IbnAzUU5iVlpJeGNaTXVTNUV0dlBxSUgwVFpuVkNjR0dHOXA?oc=5",
-     "veiculo": "G1"
-    },
-    {
-     "titulo": "Em meio ao calor extremo, deputada aciona MP contra concessionárias por falta de água e luz no Rio",
-     "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPVXBoRjAyMURYX19EZTRVZnNycjF6U09sSnRyRktjUjFIelhfQkhCWkxMVndLVHMzNkJ1QVNOdTVHT3N2U0FSZjZtZnZDeFY5aU9vMHhBcEExRk80SFh1bDJhcGtTamdqWnBMRUpLT3c1Y2dtZUMtbEljLVNaMFRVTjk5MU1QUHFGa3pDeEV4ckoteVo4XzNRYnhscmtZdVJHSTdLQkw5b1AtcFd2c0ZmSHNWSEtDSHNNR2F1bDJYZjhyMTZoTFE?oc=5",
-     "veiculo": "Agenda do Poder"
-    }
-   ],
-   "em_alta": [],
-   "rj": true,
-   "referencias_rj": [
-    "Rio de Janeiro",
-    "no Rio",
-    "do Rio"
-   ],
-   "area": "Serviços públicos (luz, água, gás)",
-   "outras_areas": [
-    "Defesa civil e chuvas"
-   ],
-   "palavras_da_area": [
-    "falta de luz",
-    "energia elétrica",
-    "falta de água"
-   ],
-   "sinais_de_problema": [
-    "calor",
-    "falta de"
-   ],
-   "competencia_provavel": {
-    "tipo": "Misto",
-    "fundamento": "Energia é da União (CF art. 22, IV); saneamento e gás canalizado têm titularidade estadual/municipal (CF art. 25, § 2º; art. 30, V)",
-    "alerta": "O STF costuma derrubar lei estadual que interfere em contratos de concessão federal (energia). Para água e gás, avalie o contrato estadual e a Agenersa."
-   },
-   "alerj_semelhantes": [],
-   "potencial": 7.7,
-   "faixa": "alto",
-   "metodo": "Triagem automática por palavras-chave; não substitui a análise da matriz da seção 8.",
-   "primeira_vez_em": "2026-12-23T16:44:38+00:00",
-   "visto_em": "2026-12-24T20:41:31+00:00"
-  },
-  {
    "id": "33667012aa62",
    "titulo": "Homem é preso por tentar matar ex-companheira atropelada com caminhão na Zona Norte do Rio",
    "link": "https://g1.globo.com/rj/rio-de-janeiro/noticia/2026/12/23/homem-e-preso-por-tentar-matar-ex-companheira-atropelada-com-caminhao-na-zona-norte-do-rio.ghtml",
@@ -2218,17 +2079,11 @@
    "resumo": "Um homem foi preso em flagrante, nesta terça-feira (22), por tentar matar a ex-companheira ao atropelá-la com um caminhão em Honório Gurgel, na Zona Norte do Rio. Segundo a Polícia Civil, a vítima estava na calçada quando foi atingida. O filho do casal, de apenas 3 anos, estava dentro do veículo no momento do crime. Policiais da 40ª DP (Honório Gurgel) começaram a investigar o caso após serem acio",
    "publicado_em": "2026-12-23T21:18:05+00:00",
    "veiculos": [
-    "G1",
     "G1 Rio",
     "O GLOBO"
    ],
    "n_veiculos": 3,
    "outras_materias": [
-    {
-     "titulo": "Homem é preso por tentar matar ex-companheira atropelada com caminhão na Zona Norte do Rio",
-     "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxNZlJwZExXX1ZfZWR5NGFmNjdtZWVHNHE5cFRmaDNMUzY2VWtXeU1ISndROHpYV0Jqb19wRE9kVzJxalhEd0JKdG1LYmdFN2hYSkUteTM2cWctbjhzaG1Xb3M4SGlFZmZ0ZVdyVmVDbG5rRHE1dDV4ZE1RTE5iS3hoSUxxWXpuRzk1bDVRamtJV1BBX3dUVkxCcHZoLW43R0dlZ3BwMGxLMUtkZTllUEt4blZhYUptSXoyMGl6bE44eUM3Ti1HN3FROVpfbFZBLTFxcUhub2F2UnNpVE5ldm4wVHU2Ql8wMTJyR0HSAfgBQVVfeXFMT2pxa2F3Z21saWpneGl0S2pCcllZSWJBcmlaemlOZG84S0tzZV83VF9tM3ViS0FObzBWcGhGMkh0U2FjMS1jbXpqREhVdTRRX0RHUThNcW1DS1BVcGZ3d1dDTWFWMk5OckdLdnpKb2pPY3lab3dnVTZ4VG5FcWtMcGktUnptQ1RPMWNNaE1XSFZxdXQ1UE1mVWljbl93b3BIMXRHUm1MN0JNalRDcVZfQkYydEVBdWhGZ2tkQ3J5Q3REc1E5TG1VbGk1R3JTdFVKaTlPMnlRZW83TmdRc2l1czZGVkNkSkMtUURZQXlYSjBPSldxcFpMZ3c?oc=5",
-     "veiculo": "G1"
-    },
     {
      "titulo": "Homem é preso por tentativa de feminicídio após atropelar ex-mulher com caminhão na Zona Norte",
      "link": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxON3pBUm4zTDVTZW0tWWF0U3Zsd25fUmFVXzVMT0w1bzhfem1SWFRRSjRGR1RGT1drQWZtNGpJRnk4ZmpUY1ZLWkM4d0RlcWItbUdlcXltdDJnMGdFQjFuc2JWMXNEZ0lmVE5aS2piZ3IyYW9mM0ZKcXVjZVB6aHVDVUllREVGNFczQmxCUGY0WW8wVVlRWFh6YnFobnJiWkpEOUFSTG4zR2c3RTU5Tlg2UTQwVlpTRVhPWEpuc1UzbGlCYjRjZ1lFWmNHcVJLZmNWbTZCWldmS2labXJZQmJyUmZIbVptRmlUbmNzVEJGc1nSAfABQVVfeXFMTjd6QVJuM0w1U2VtLVlhdFN2bHduX1JhVV81TE9MNW84X3ptUlhUUUo0RkdURk9Xa0FmbTRqSUZ5OGZqVGNWS1pDOHdEZXFiLW1HZXF5bXQyZzBnRUIxbnNiVjFzRGdJZlROWktqYmdyMmFvZjNGSnF1Y2VQemh1Q1VJZURFRjRXM0JsQlBmNFlvMFVZUVhYemJxaG5yYlpKRDlBUkxuM0dnN0U1OU5YNlE0MFZaU0VYT1hKbnNVM2xpQmI0Y2dZRVpjR3FSS2ZjVm02QlpXZktpWm1yWUJiclJmSG1abUZpVG5jc1RCRnNZ?oc=5",
@@ -2264,7 +2119,7 @@
    "faixa": "alto",
    "metodo": "Triagem automática por palavras-chave; não substitui a análise da matriz da seção 8.",
    "primeira_vez_em": "2026-12-23T16:44:38+00:00",
-   "visto_em": "2026-12-24T20:41:31+00:00"
+   "visto_em": "2026-12-25T01:25:07+00:00"
   },
   {
    "id": "839a84433db8",
@@ -2311,7 +2166,61 @@
    "faixa": "alto",
    "metodo": "Triagem automática por palavras-chave; não substitui a análise da matriz da seção 8.",
    "primeira_vez_em": "2026-12-23T16:44:38+00:00",
-   "visto_em": "2026-12-24T20:41:31+00:00"
+   "visto_em": "2026-12-25T01:25:07+00:00"
+  },
+  {
+   "id": "16f3395000f7",
+   "titulo": "Moradores do Rio estão há 4 dias sem luz em meio ao calor extremo; cidade atinge nível 4",
+   "link": "https://g1.globo.com/rj/rio-de-janeiro/noticia/2026/12/23/moradores-do-rio-estao-sem-luz-em-meio-ao-calor-extremo-cidade-atinge-nivel-4.ghtml",
+   "veiculo": "G1 Rio",
+   "resumo": "Moradores do Rio enfrentam falta de luz em meio ao calor extremo Moradores de diferentes bairros do Rio de Janeiro continuam enfrentando problemas no fornecimento de energia elétrica desde sábado (19), em meio às altas temperaturas. Nesta terça-feira (22), a cidade entrou no nível 4 de calor, um dos mais críticos da escala adotada pela prefeitura. Na manhã desta quarta-feira (23), moradores de Ben",
+   "publicado_em": "2026-12-23T10:28:09+00:00",
+   "veiculos": [
+    "G1",
+    "G1 Rio"
+   ],
+   "n_veiculos": 3,
+   "outras_materias": [
+    {
+     "titulo": "Moradores do Rio estão há 4 dias sem luz em meio ao calor extremo; cidade atinge nível 4",
+     "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQQlVyM3lRVDFYeWN0WXJXVUJxcDVqOWhoenoxOVQzTlo2YjNJeEVUb0l5Mk5JSGNRMXlsN2NaOFc1cTlDOGQyUUQ5ckRyQUd6RzB0RDFKdWotY2xUdkF2ZVZkdU1SbkszSVkxYXBlVVREYm00MkI4VnlDTWRPN3E0bEpBNjJHN25ZLVlFTkM5MjVWTV9XYXBVcDhFZTFoWDRXYU1XblNCMDZ0MUxMdmsxUlpnVmdXSGNJREpPRzJFUl9BOEtrY010bFluZGtBNTFqSy1sWlNDSUnSAecBQVVfeXFMTzhGd29CaTVLeFE1U2UyTnNFbU1weURpXzJCNEVNdG02NjhISVdKeFpUVERUekt2c19RY3NWNG9IRUFfeTNoVF9rSGt1c1o3N2NVc2lQeHE2MVZaQ2RVbUJySm5sOVZrUDJQVzV5OUJ0cGNTUFFTQ1JmN0pOanRFakpjbmtQbW45aFU0NXRfcFpGSUtoOWhxMnRnc1VRYno5dTNhZ2ZBY3dEOVltck1RNXZjdVNENVQycE1reFkwN1l4bEdrSW1XSUZDNjlqZUdybTRSMkF0RDJHLTI1Zm94ZjlkNWszM3g4?oc=5",
+     "veiculo": "G1"
+    },
+    {
+     "titulo": "Moradores do Rio enfrentam falta de luz em meio ao calor extremo",
+     "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPdVl2ZHJuZEdZbUE3bmVVRVppZWZmNWVGUFE0aWt2WkJmRG1zakRUNC1fN1FnU2FiYkRRdHNiYndidEluVzRsbGR0bDhKR0NvR2tGWkxIaEV2ZGE1RUd6UDdkMHhMTXhmUVRvOFRNeHk4WlZjTDdUeVktMlg3d25xLWxBUm5nb3hfMElTVHZyTHdaV2NpdF9WSFBGVjlwOFd2NFZtRXNjTWZhbEt0UHJ1Zm14X3F5V19ITko1eFA4c0FWQTRSb1lRdEtETW5xTzJ3Z0HSAeABQVVfeXFMUHlYTk9mTHRBUE1LcllNN1lwdVpQX3B3OHJDdVFGUGRzcU1OTF9CcE93bk1ZYWJsT0JZLWJET1RrQWMyT0hiVGRZSThVZGVJVEdubEtnaWRGUS1VSVJNUFd5ZGRsT1RlcHItcWxWV1k1MlFYTWM2SXFPT2IzN1RMaGVNZW5jMGpaNks5NW5Yc0xKT1dnRWxLZmo0X2hrbUJRbUliUTRMTTVCbzRqUUt4aTktbzJ4Uko0Vm9nWW1IbnAzUU5iVlpJeGNaTXVTNUV0dlBxSUgwVFpuVkNjR0dHOXA?oc=5",
+     "veiculo": "G1"
+    }
+   ],
+   "em_alta": [],
+   "rj": true,
+   "referencias_rj": [
+    "Rio de Janeiro",
+    "do Rio"
+   ],
+   "area": "Serviços públicos (luz, água, gás)",
+   "outras_areas": [
+    "Defesa civil e chuvas"
+   ],
+   "palavras_da_area": [
+    "falta de luz",
+    "energia elétrica"
+   ],
+   "sinais_de_problema": [
+    "calor",
+    "falta de"
+   ],
+   "competencia_provavel": {
+    "tipo": "Misto",
+    "fundamento": "Energia é da União (CF art. 22, IV); saneamento e gás canalizado têm titularidade estadual/municipal (CF art. 25, § 2º; art. 30, V)",
+    "alerta": "O STF costuma derrubar lei estadual que interfere em contratos de concessão federal (energia). Para água e gás, avalie o contrato estadual e a Agenersa."
+   },
+   "alerj_semelhantes": [],
+   "potencial": 7.7,
+   "faixa": "alto",
+   "metodo": "Triagem automática por palavras-chave; não substitui a análise da matriz da seção 8.",
+   "primeira_vez_em": "2026-12-23T16:44:38+00:00",
+   "visto_em": "2026-12-25T01:25:07+00:00"
   },
   {
    "id": "119036537d32",
@@ -2369,7 +2278,7 @@
    "faixa": "alto",
    "metodo": "Triagem automática por palavras-chave; não substitui a análise da matriz da seção 8.",
    "primeira_vez_em": "2026-12-24T16:38:31+00:00",
-   "visto_em": "2026-12-24T20:41:31+00:00"
+   "visto_em": "2026-12-25T01:25:07+00:00"
   },
   {
    "id": "7b9525714cab",
@@ -2413,7 +2322,7 @@
    "faixa": "alto",
    "metodo": "Triagem automática por palavras-chave; não substitui a análise da matriz da seção 8.",
    "primeira_vez_em": "2026-12-23T16:44:38+00:00",
-   "visto_em": "2026-12-24T20:41:31+00:00"
+   "visto_em": "2026-12-25T01:25:07+00:00"
   },
   {
    "id": "25066c9a2810",
@@ -2460,82 +2369,6 @@
    "metodo": "Triagem automática por palavras-chave; não substitui a análise da matriz da seção 8.",
    "primeira_vez_em": "2026-12-17T15:53:25+00:00",
    "visto_em": "2026-12-19T23:55:05+00:00"
-  },
-  {
-   "id": "9dcf2f36e673",
-   "titulo": "Previsão do tempo hoje para São João de Meriti (RJ): Sol o dia todo, com muitas nuvens de manhã; à noite, pancadas de chuva",
-   "link": "https://g1.globo.com/rj/rio-de-janeiro/previsao-do-tempo/noticia/2026/12/24/previsao-do-tempo-hoje-para-sao-joao-de-meriti-rj-sol-com-algumas-nuvens-nao-chove.ghtml",
-   "veiculo": "G1 Rio",
-   "resumo": "Previsão do tempo hoje em São João de Meriti g1 A previsão do tempo para esta quinta-feira (24) para São João de Meriti (RJ) é de sol o dia todo, com muitas nuvens de manhã. À noite, pancadas de chuva. As máximas são de 38°C e as mínimas de 26°C. Clique aqui para ver a previsão em todo o Brasil. Durante a manhã, sol com muitas nuvens. No período da tarde, sol com algumas nuvens. À noite, pancadas ",
-   "publicado_em": "2026-12-24T20:10:00+00:00",
-   "veiculos": [
-    "Brasil 61",
-    "G1",
-    "G1 Rio"
-   ],
-   "n_veiculos": 3,
-   "outras_materias": [
-    {
-     "titulo": "Previsão do tempo hoje para Seropédica (RJ): Sol o dia todo, com muitas nuvens de manhã; à noite, pancadas de chuva",
-     "link": "https://g1.globo.com/rj/rio-de-janeiro/previsao-do-tempo/noticia/2026/12/24/previsao-do-tempo-hoje-para-seropedica-rj-sol-com-algumas-nuvens-nao-chove.ghtml",
-     "veiculo": "G1 Rio"
-    },
-    {
-     "titulo": "Previsão do tempo hoje para Niterói (RJ): Sol com diminuição de nuvens de manhã; tarde ensolarada e noite com poucas nuvens",
-     "link": "https://g1.globo.com/rj/rio-de-janeiro/previsao-do-tempo/noticia/2026/12/24/previsao-do-tempo-hoje-para-niteroi-rj-sol-com-algumas-nuvens-ao-longo-do-dia-noite-de-ceu-limpo.ghtml",
-     "veiculo": "G1 Rio"
-    },
-    {
-     "titulo": "Previsão do tempo hoje para o Rio de Janeiro (RJ): Sol com aumento de nuvens e pancadas de chuva à tarde e à noite",
-     "link": "https://g1.globo.com/rj/rio-de-janeiro/previsao-do-tempo/noticia/2026/12/24/previsao-do-tempo-hoje-para-o-rio-de-janeiro-rj-sol-com-aumento-de-nuvens-e-pancadas-de-chuva-a-tarde-e-a-noite.ghtml",
-     "veiculo": "G1 Rio"
-    },
-    {
-     "titulo": "Previsão do tempo hoje para Nilópolis (RJ): Sol o dia todo, com muitas nuvens de manhã; à noite, pancadas de chuva",
-     "link": "https://g1.globo.com/rj/rio-de-janeiro/previsao-do-tempo/noticia/2026/12/24/previsao-do-tempo-hoje-para-nilopolis-rj-sol-com-algumas-nuvens-nao-chove.ghtml",
-     "veiculo": "G1 Rio"
-    },
-    {
-     "titulo": "Previsão do tempo hoje para Queimados (RJ): Sol o dia todo, com muitas nuvens de manhã; à noite, pancadas de chuva",
-     "link": "https://g1.globo.com/rj/rio-de-janeiro/previsao-do-tempo/noticia/2026/12/24/previsao-do-tempo-hoje-para-queimados-rj-sol-com-algumas-nuvens-nao-chove.ghtml",
-     "veiculo": "G1 Rio"
-    }
-   ],
-   "em_alta": [
-    {
-     "termo": "previsão do tempo guarulhos",
-     "trafego": "200+",
-     "origem": "Google Trends · Brasil"
-    }
-   ],
-   "rj": true,
-   "referencias_rj": [
-    "Rio de Janeiro",
-    "Niterói",
-    "Nova Iguaçu",
-    "São João de Meriti",
-    "Mesquita",
-    "Nilópolis"
-   ],
-   "area": "Defesa civil e chuvas",
-   "outras_areas": [],
-   "palavras_da_area": [
-    "chuva"
-   ],
-   "sinais_de_problema": [
-    "aumento"
-   ],
-   "competencia_provavel": {
-    "tipo": "Comum",
-    "fundamento": "CF art. 23, IX e XI e art. 144, § 5º (Corpo de Bombeiros)",
-    "alerta": "Normas gerais de defesa civil são da União (CF art. 22, XXVIII); planos e obras dependem do Executivo."
-   },
-   "alerj_semelhantes": [],
-   "potencial": 7.5,
-   "faixa": "alto",
-   "metodo": "Triagem automática por palavras-chave; não substitui a análise da matriz da seção 8.",
-   "primeira_vez_em": "2026-12-24T20:41:31+00:00",
-   "visto_em": "2026-12-24T20:41:31+00:00"
   },
   {
    "id": "3125ba01fe24",
@@ -2619,6 +2452,76 @@
    "visto_em": "2026-12-24T16:38:31+00:00"
   },
   {
+   "id": "9dcf2f36e673",
+   "titulo": "Previsão do tempo hoje para São João de Meriti (RJ): Sol o dia todo, com muitas nuvens de manhã; à noite, pancadas de chuva",
+   "link": "https://g1.globo.com/rj/rio-de-janeiro/previsao-do-tempo/noticia/2026/12/24/previsao-do-tempo-hoje-para-sao-joao-de-meriti-rj-sol-com-algumas-nuvens-nao-chove.ghtml",
+   "veiculo": "G1 Rio",
+   "resumo": "Previsão do tempo hoje em São João de Meriti g1 A previsão do tempo para esta quinta-feira (24) para São João de Meriti (RJ) é de sol o dia todo, com muitas nuvens de manhã. À noite, pancadas de chuva. As máximas são de 38°C e as mínimas de 26°C. Clique aqui para ver a previsão em todo o Brasil. Durante a manhã, sol com muitas nuvens. No período da tarde, sol com algumas nuvens. À noite, pancadas ",
+   "publicado_em": "2026-12-24T12:26:54+00:00",
+   "veiculos": [
+    "Brasil 61",
+    "G1",
+    "G1 Rio"
+   ],
+   "n_veiculos": 3,
+   "outras_materias": [
+    {
+     "titulo": "Previsão do tempo hoje para Seropédica (RJ): Sol o dia todo, com muitas nuvens de manhã; à noite, pancadas de chuva",
+     "link": "https://g1.globo.com/rj/rio-de-janeiro/previsao-do-tempo/noticia/2026/12/24/previsao-do-tempo-hoje-para-seropedica-rj-sol-com-algumas-nuvens-nao-chove.ghtml",
+     "veiculo": "G1 Rio"
+    },
+    {
+     "titulo": "Previsão do tempo hoje para Niterói (RJ): Sol com diminuição de nuvens de manhã; tarde ensolarada e noite com poucas nuvens",
+     "link": "https://g1.globo.com/rj/rio-de-janeiro/previsao-do-tempo/noticia/2026/12/24/previsao-do-tempo-hoje-para-niteroi-rj-sol-com-algumas-nuvens-ao-longo-do-dia-noite-de-ceu-limpo.ghtml",
+     "veiculo": "G1 Rio"
+    },
+    {
+     "titulo": "Previsão do tempo hoje para o Rio de Janeiro (RJ): Sol com aumento de nuvens e pancadas de chuva à tarde e à noite",
+     "link": "https://g1.globo.com/rj/rio-de-janeiro/previsao-do-tempo/noticia/2026/12/24/previsao-do-tempo-hoje-para-o-rio-de-janeiro-rj-sol-com-aumento-de-nuvens-e-pancadas-de-chuva-a-tarde-e-a-noite.ghtml",
+     "veiculo": "G1 Rio"
+    },
+    {
+     "titulo": "Previsão do tempo hoje para Nilópolis (RJ): Sol o dia todo, com muitas nuvens de manhã; à noite, pancadas de chuva",
+     "link": "https://g1.globo.com/rj/rio-de-janeiro/previsao-do-tempo/noticia/2026/12/24/previsao-do-tempo-hoje-para-nilopolis-rj-sol-com-algumas-nuvens-nao-chove.ghtml",
+     "veiculo": "G1 Rio"
+    },
+    {
+     "titulo": "Previsão do tempo hoje para Queimados (RJ): Sol o dia todo, com muitas nuvens de manhã; à noite, pancadas de chuva",
+     "link": "https://g1.globo.com/rj/rio-de-janeiro/previsao-do-tempo/noticia/2026/12/24/previsao-do-tempo-hoje-para-queimados-rj-sol-com-algumas-nuvens-nao-chove.ghtml",
+     "veiculo": "G1 Rio"
+    }
+   ],
+   "em_alta": [],
+   "rj": true,
+   "referencias_rj": [
+    "Rio de Janeiro",
+    "Niterói",
+    "Nova Iguaçu",
+    "São João de Meriti",
+    "Mesquita",
+    "Nilópolis"
+   ],
+   "area": "Defesa civil e chuvas",
+   "outras_areas": [],
+   "palavras_da_area": [
+    "chuva"
+   ],
+   "sinais_de_problema": [
+    "aumento"
+   ],
+   "competencia_provavel": {
+    "tipo": "Comum",
+    "fundamento": "CF art. 23, IX e XI e art. 144, § 5º (Corpo de Bombeiros)",
+    "alerta": "Normas gerais de defesa civil são da União (CF art. 22, XXVIII); planos e obras dependem do Executivo."
+   },
+   "alerj_semelhantes": [],
+   "potencial": 7.5,
+   "faixa": "alto",
+   "metodo": "Triagem automática por palavras-chave; não substitui a análise da matriz da seção 8.",
+   "primeira_vez_em": "2026-12-24T20:41:31+00:00",
+   "visto_em": "2026-12-25T01:25:07+00:00"
+  },
+  {
    "id": "0a90dc6cc940",
    "titulo": "Falta de coleta de lixo provoca acúmulo de resíduos em diferentes bairros do Rio às vésperas do Natal; VÍDEO",
    "link": "https://g1.globo.com/rj/rio-de-janeiro/noticia/2026/12/23/falta-de-coleta-de-lixo-provoca-acumulo-de-residuos-em-diferentes-bairros-do-rio.ghtml",
@@ -2649,13 +2552,13 @@
      "veiculo": "ICL Notícias"
     },
     {
-     "titulo": "Falta de coleta de lixo provoca acúmulo de resíduos em diferentes bairros do Rio às vésperas do Natal",
-     "link": "https://news.google.com/rss/articles/CBMigwJBVV95cUxPcndrM21EVktUQ0oyVDE4NHRSZXZsOUh2UjJyTzhnOVZmbTY0Tk1ZYmxVNFYzTjdoTlFKWkVaZTU5dFhGVGhzOUkxZjdrSjBHRXY5UWlxcU1ZaDhVbW1rR3M4Uk1QV2M5QlAzQlZNV1ZPeWN6ckJTYjRyREt2LWdReThuZ2hRTVVhMC1QajZXOHNEN2dnYkRfRlFuOWtLcjhFS05vaThuYTU1NHVZbGUyaFlRVTYweGUyV1Z6VWRsMTRvNUw1NDd2TmtFYXREbnN4cUpKeXFmcTVmckF3SGhaYWlNbGZmSlh0ZlhWdko2a3pqcnFxZEFuMEt3ZF9rWWZuR0Z30gGSAkFVX3lxTE5WckhvajA5NGQzdjRSa2dVWWczTGVvQjlUMl91LXRYMHpTNFd3SlRBamJkZnJKLVhsRmRWRlJJU0xtNnEwT1FuR01wOVB6X3BhbjREc1hTOGs0QXZQcjVLRkY0dGVKRFdNQ3dYMVhJWjJ0N3Jva3MzQTA4clJlOWM3c1ZSZ2Y5dXg3S3F4ZV9PYlRteDZLcXUtSUhSVWw5d0o0aXZPMF9waU5lZkRGdnZFRU1hcmwzd1hqNVJfZTlHbFV6Rk9ycmhJX1lwMGZlRDJKWVB5OE0wWnIybVo4RE94ZUowSFlYRVppU05oR2lFQ2lwMkVDS3NLRlVPR2JYQ0JVNWl3ZWFxdzdoMXp1YVFCbnc?oc=5",
+     "titulo": "Falta de coleta de lixo provoca acúmulo de resíduos em diferentes bairros do Rio às vésperas do Natal; VÍDEO",
+     "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNRm9vOEIwbFp2cjFscWRma3pIWGMyUGxMeEU2TUYzSkpNMERoN2pNYUY1Z1hhX1U3UzQyWmFrdHR3Zm9XcFc0NGFOX0U2UHJRenV1WmRsU29ucXNjWHowcnhnRU10LWtnN3NOVVlzSHRpaV9acThndURsYlBaYVpvLUdmSXk2U29Wdm1xVjNXbGJhcDkxcEFvQ3FaNGE2UGlfcmotbDZFbDVPV1VIZmptd0w3cXVDT0o5a2pRR2h3R0ZlQkdBb1RZVTREOGM4LWNJc3ZwT1ZJeHlvUkwz0gHrAUFVX3lxTE9YWGlXWTE2U2NzU0xVWnlvRUZuM2Ewdno3aGRybVFVVXFqNGdCb1BxQlFtT0RzZXlwVU05OHZLN19iQS1fS1JqTGxGTnRwdEpWaVowS19vZ2IyLUlSa1dQR1lSaWd6VmRZUWVCUmJfVUMyNV9MVFZkQmVfR0tNeWF4Nk96UXFWMjZ3cjZ5c1Fpa05MUzJWbTBWMUxlanI4WEZNOXJxRmN5NVRiUW13eFZTbkVlSGtyYVdUdVRpMDJTdHBGMkIzaFc1REt6YnJ6ZVlBVlA1WTBxTlJ2Q3pPbGxHdnpxSW9tZWJpaG8?oc=5",
      "veiculo": "G1"
     },
     {
-     "titulo": "Falta de coleta de lixo provoca acúmulo de resíduos em diferentes bairros do Rio às vésperas do Natal; VÍDEO",
-     "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNRm9vOEIwbFp2cjFscWRma3pIWGMyUGxMeEU2TUYzSkpNMERoN2pNYUY1Z1hhX1U3UzQyWmFrdHR3Zm9XcFc0NGFOX0U2UHJRenV1WmRsU29ucXNjWHowcnhnRU10LWtnN3NOVVlzSHRpaV9acThndURsYlBaYVpvLUdmSXk2U29Wdm1xVjNXbGJhcDkxcEFvQ3FaNGE2UGlfcmotbDZFbDVPV1VIZmptd0w3cXVDT0o5a2pRR2h3R0ZlQkdBb1RZVTREOGM4LWNJc3ZwT1ZJeHlvUkwz0gHrAUFVX3lxTE9YWGlXWTE2U2NzU0xVWnlvRUZuM2Ewdno3aGRybVFVVXFqNGdCb1BxQlFtT0RzZXlwVU05OHZLN19iQS1fS1JqTGxGTnRwdEpWaVowS19vZ2IyLUlSa1dQR1lSaWd6VmRZUWVCUmJfVUMyNV9MVFZkQmVfR0tNeWF4Nk96UXFWMjZ3cjZ5c1Fpa05MUzJWbTBWMUxlanI4WEZNOXJxRmN5NVRiUW13eFZTbkVlSGtyYVdUdVRpMDJTdHBGMkIzaFc1REt6YnJ6ZVlBVlA1WTBxTlJ2Q3pPbGxHdnpxSW9tZWJpaG8?oc=5",
+     "titulo": "Falta de coleta de lixo provoca acúmulo de resíduos em diferentes bairros do Rio às vésperas do Natal",
+     "link": "https://news.google.com/rss/articles/CBMigwJBVV95cUxPcndrM21EVktUQ0oyVDE4NHRSZXZsOUh2UjJyTzhnOVZmbTY0Tk1ZYmxVNFYzTjdoTlFKWkVaZTU5dFhGVGhzOUkxZjdrSjBHRXY5UWlxcU1ZaDhVbW1rR3M4Uk1QV2M5QlAzQlZNV1ZPeWN6ckJTYjRyREt2LWdReThuZ2hRTVVhMC1QajZXOHNEN2dnYkRfRlFuOWtLcjhFS05vaThuYTU1NHVZbGUyaFlRVTYweGUyV1Z6VWRsMTRvNUw1NDd2TmtFYXREbnN4cUpKeXFmcTVmckF3SGhaYWlNbGZmSlh0ZlhWdko2a3pqcnFxZEFuMEt3ZF9rWWZuR0Z30gGSAkFVX3lxTE5WckhvajA5NGQzdjRSa2dVWWczTGVvQjlUMl91LXRYMHpTNFd3SlRBamJkZnJKLVhsRmRWRlJJU0xtNnEwT1FuR01wOVB6X3BhbjREc1hTOGs0QXZQcjVLRkY0dGVKRFdNQ3dYMVhJWjJ0N3Jva3MzQTA4clJlOWM3c1ZSZ2Y5dXg3S3F4ZV9PYlRteDZLcXUtSUhSVWw5d0o0aXZPMF9waU5lZkRGdnZFRU1hcmwzd1hqNVJfZTlHbFV6Rk9ycmhJX1lwMGZlRDJKWVB5OE0wWnIybVo4RE94ZUowSFlYRVppU05oR2lFQ2lwMkVDS3NLRlVPR2JYQ0JVNWl3ZWFxdzdoMXp1YVFCbnc?oc=5",
      "veiculo": "G1"
     }
    ],
@@ -2687,7 +2590,7 @@
    "faixa": "alto",
    "metodo": "Triagem automática por palavras-chave; não substitui a análise da matriz da seção 8.",
    "primeira_vez_em": "2026-12-23T16:44:38+00:00",
-   "visto_em": "2026-12-24T20:41:31+00:00"
+   "visto_em": "2026-12-25T01:25:07+00:00"
   },
   {
    "id": "8b3c22bb4ff3",
@@ -2726,7 +2629,7 @@
    "faixa": "alto",
    "metodo": "Triagem automática por palavras-chave; não substitui a análise da matriz da seção 8.",
    "primeira_vez_em": "2026-12-23T20:44:44+00:00",
-   "visto_em": "2026-12-24T20:41:31+00:00"
+   "visto_em": "2026-12-25T01:25:07+00:00"
   },
   {
    "id": "fa031b5b34a7",
@@ -3099,7 +3002,7 @@
    "faixa": "alto",
    "metodo": "Triagem automática por palavras-chave; não substitui a análise da matriz da seção 8.",
    "primeira_vez_em": "2026-12-24T01:32:09+00:00",
-   "visto_em": "2026-12-24T20:41:31+00:00"
+   "visto_em": "2026-12-25T01:25:07+00:00"
   },
   {
    "id": "40156d07f94a",
@@ -3754,11 +3657,10 @@
    "link": "https://g1.globo.com/rj/rio-de-janeiro/noticia/2026/12/24/policia-prende-investigado-pela-execucao-do-prefeito-de-rio-bonito.ghtml",
    "veiculo": "G1 Rio",
    "resumo": "Polícia prende segundo investigado pela execução do prefeito de Rio Bonito A Polícia Civil prendeu o segundo homem investigado por participação no assassinato do prefeito de Rio Bonito, Marcos Abrahão, morto a tiros no dia 9 de dezembro. Leonardo Costa da Silva, conhecido como Léo Burunga, usou usou uma máscara de silicone para esconder o rosto durante o ataque. De acordo com a polícia, Leonardo t",
-   "publicado_em": "2026-12-24T17:19:13+00:00",
+   "publicado_em": "2026-12-24T09:24:11+00:00",
    "veiculos": [
     "G1",
-    "G1 Rio",
-    "Valor Econômico"
+    "G1 Rio"
    ],
    "n_veiculos": 3,
    "outras_materias": [
@@ -3771,18 +3673,12 @@
      "titulo": "Polícia prende segundo investigado pela execução do prefeito de Rio Bonito",
      "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPUlR1aF9hSHd4T0d2dmZkZEhKNnlWWEhkZDRrZm1KMUNRMWxkaEpQTFk3ZmdGNFpHRXJBVXkwYWVRc3Z0VndhYWhaMTl2aGlCZ0tfOVJUMDhSeEFTb2ZnTlZjWllhU1JVSHZjaWF1eWNBWFNpU2szVjFYMVVLTUJndFhEUFRkS1ZYZENvaWFnZ0RFTGNYc1dYaWhxempCcHBPUDZWOUFVTWxPX3RzcUxPV3N5eWlNMjFjaE1wdnNHc0FMR05KcnBVcE9R0gHYAUFVX3lxTE1ZNVlSS3VTM2d4SzE1MURXSXdITGM5Q2dvTFc1cVA3S1huU3ItQlVzSjNTRG1ZWklUQV9keVJRTFpQdkVHV1pUQzF2RzJiNTFiYkNySk9MME5GdU9TdjRqcEZUaXZYTlVEU09uRHg5ZEx6V0ZpOUx3dGJNTVUzNWxyc1lkLUVsd2NqUndJTXZEeDAtRGVBTExRUURzRkF2ZTBvckxKQncxUUJISE40Q2xvN1ctVFVNS00wZUM0T0J5bzdrY3VuQUxfSGtpWnVaS25Xb0ZUb01yUg?oc=5",
      "veiculo": "G1"
-    },
-    {
-     "titulo": "Polícia prende segundo suspeito de participar do assassinato do prefeito de Rio Bonito (RJ)",
-     "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPR0tmSU5OMkk2RmFlYUFMbXJ2VEQxc1owUTZFdW8tTmtpX3Q0SFJuYlMzX2FSSm1fQnBJMGpUWk5WTWZtSFYySkdTak5UcV9mT2x3b3pkeG5oSG0tYmVmS1BkQnJ3Vy0yZFlqSWZzd1FKbTFobnJsZUtNcmdHWmc3T2wxTDg0YVdjVUM5bE9FMnpIRl9WUjJScGxzcThqdzYyUkp0VkhHel9PanpFZG1RWHRrbENwdUxRWDFRZXpUNGtzVmJ5UGVhQ2VJcGt3X2JkU1pzSXdfNzhLdzhyME5n0gHuAUFVX3lxTE9MdnBiVFdBRHVxNURTNk5aMlFES0MwUXhDOExndjNoNHF2RGdFenZKRnMwTDkyV1VTeEJBY0tJd1dqekhLMGRaTDFKM3YwbnZoMnpSNDJGUktJMGgxbmtXZmtkM3hhaEJXeGNlbTZlSi1pczhELWt4dWo5X1ZBX1p2NjJHaUVhRFJHYVdVLVJOTThMMERnTTNyNXhaZjVySnZ5M05QSkxJaTI5c0dRUEE4Q2pldHYwbFZET3ZZYXVlWlhuYVpIcVFYYXJHemlJYWNoM0FFQWZGZlBoR2FJc2xRUFAxMnNjXzNUVU1nU0E?oc=5",
-     "veiculo": "Valor Econômico"
     }
    ],
    "em_alta": [],
    "rj": true,
    "referencias_rj": [
-    "Rio Bonito",
-    "RJ"
+    "Rio Bonito"
    ],
    "area": "Segurança pública",
    "outras_areas": [],
@@ -3804,7 +3700,7 @@
    "faixa": "alto",
    "metodo": "Triagem automática por palavras-chave; não substitui a análise da matriz da seção 8.",
    "primeira_vez_em": "2026-12-24T16:38:31+00:00",
-   "visto_em": "2026-12-24T20:41:31+00:00"
+   "visto_em": "2026-12-25T01:25:07+00:00"
   },
   {
    "id": "892aad735594",
@@ -3945,7 +3841,7 @@
    "faixa": "alto",
    "metodo": "Triagem automática por palavras-chave; não substitui a análise da matriz da seção 8.",
    "primeira_vez_em": "2026-12-23T16:44:38+00:00",
-   "visto_em": "2026-12-24T20:41:31+00:00"
+   "visto_em": "2026-12-25T01:25:07+00:00"
   },
   {
    "id": "af482ec7d5f4",
@@ -4310,57 +4206,6 @@
    "visto_em": "2026-12-24T16:38:31+00:00"
   },
   {
-   "id": "645ee91c3bae",
-   "titulo": "Onda de calor coloca 15 estados e DF sob aviso de grande perigo; Rio pode ter 40°C",
-   "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNVF9kTnNXWi1LSlh6RnBab3lVVUNWNHRrWTdhRFBOVzJVTkYzRV94X210Tmx3OFVwYjNEdDg4QUYwdVpkQ2FTWmJFanFzWVNBRUdCTEFaUWdzRG15Y3o5MWprV2Rkc0s0aHg2czA1TXdlTHYwX1hhZmdnOGpRYkxSM05IR2VqUmRRcGRkc3RGbG9mZlFHWTZab3ctT2N6MXo4TFZ1czBNaE9UQXdRWlRPMTZvQlRXcW9MV1JTSm5ZMUpHdw?oc=5",
-   "veiculo": "Brasil de Fato",
-   "resumo": "",
-   "publicado_em": "2026-12-24T14:27:00+00:00",
-   "veiculos": [
-    "Brasil de Fato",
-    "band.com.br"
-   ],
-   "n_veiculos": 2,
-   "outras_materias": [
-    {
-     "titulo": "Onda de calor coloca 15 estados em atenção e Rio de Janeiro entra em alerta",
-     "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQa2FoMFY0WlFzSXlzUEhMMll4bk5FS0Vfb21YM2Y2bFZTWmlKRy13S3Z4RERMRHhDX0I2SmNFQ0JFVFpfaFVUZFhMTzRpTF95R3RpMkFCXzc1M3BPWEhCZzBiY3RPNTBIQkNid3J0MVM4OFVtclVIQV9xeUFWM3BZb1Y2M1k0dU5fMzQzc1IwcUkyV2xieUx4eVRLOXZndWlsZGN4bmhTc2pSQTJPaGROZjlaRzM2dw?oc=5",
-     "veiculo": "band.com.br"
-    },
-    {
-     "titulo": "Onda de calor coloca 15 estados em atenção e Rio de Janeiro entra em alerta",
-     "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQa2FoMFY0WlFzSXlzUEhMMll4bk5FS0Vfb21YM2Y2bFZTWmlKRy13S3Z4RERMRHhDX0I2SmNFQ0JFVFpfaFVUZFhMTzRpTF95R3RpMkFCXzc1M3BPWEhCZzBiY3RPNTBIQkNid3J0MVM4OFVtclVIQV9xeUFWM3BZb1Y2M1k0dU5fMzQzc1IwcUkyV2xieUx4eVRLOXZndWlsZGN4bmhTc2pSQTJPaGROZjlaRzM2dw?oc=5",
-     "veiculo": "band.com.br"
-    }
-   ],
-   "em_alta": [],
-   "rj": true,
-   "referencias_rj": [
-    "Rio de Janeiro"
-   ],
-   "area": "Defesa civil e chuvas",
-   "outras_areas": [],
-   "palavras_da_area": [
-    "onda de calor"
-   ],
-   "sinais_de_problema": [
-    "calor",
-    "alerta",
-    "perigo"
-   ],
-   "competencia_provavel": {
-    "tipo": "Comum",
-    "fundamento": "CF art. 23, IX e XI e art. 144, § 5º (Corpo de Bombeiros)",
-    "alerta": "Normas gerais de defesa civil são da União (CF art. 22, XXVIII); planos e obras dependem do Executivo."
-   },
-   "alerj_semelhantes": [],
-   "potencial": 6.8,
-   "faixa": "médio",
-   "metodo": "Triagem automática por palavras-chave; não substitui a análise da matriz da seção 8.",
-   "primeira_vez_em": "2026-12-24T16:38:31+00:00",
-   "visto_em": "2026-12-24T20:41:31+00:00"
-  },
-  {
    "id": "04564758d711",
    "titulo": "Rio entra em nível de calor 5",
    "link": "https://g1.globo.com/rj/rio-de-janeiro/noticia/2026/12/23/rio-entra-em-nivel-de-calor-5.ghtml",
@@ -4519,7 +4364,7 @@
    "faixa": "médio",
    "metodo": "Triagem automática por palavras-chave; não substitui a análise da matriz da seção 8.",
    "primeira_vez_em": "2026-12-22T20:52:50+00:00",
-   "visto_em": "2026-12-24T20:41:31+00:00"
+   "visto_em": "2026-12-25T01:25:07+00:00"
   },
   {
    "id": "81ba1ca50467",
@@ -4620,7 +4465,7 @@
    "faixa": "médio",
    "metodo": "Triagem automática por palavras-chave; não substitui a análise da matriz da seção 8.",
    "primeira_vez_em": "2026-12-24T16:38:31+00:00",
-   "visto_em": "2026-12-24T20:41:31+00:00"
+   "visto_em": "2026-12-25T01:25:07+00:00"
   },
   {
    "id": "5634d2200c05",
@@ -5047,7 +4892,7 @@
    "faixa": "médio",
    "metodo": "Triagem automática por palavras-chave; não substitui a análise da matriz da seção 8.",
    "primeira_vez_em": "2026-12-24T16:38:31+00:00",
-   "visto_em": "2026-12-24T20:41:31+00:00"
+   "visto_em": "2026-12-25T01:25:07+00:00"
   },
   {
    "id": "5d1bce44d86c",
@@ -5319,6 +5164,60 @@
    "metodo": "Triagem automática por palavras-chave; não substitui a análise da matriz da seção 8.",
    "primeira_vez_em": "2026-12-16T22:39:19+00:00",
    "visto_em": "2026-12-18T15:51:15+00:00"
+  },
+  {
+   "id": "68d1aff69f01",
+   "titulo": "Rio tem mais de 38 mil clientes sem luz na véspera de Natal e enfrenta acúmulo de lixo em meio a calor extremo",
+   "link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxObm01UG9EZEs3V1NMOUdvR09GVUJOVVgxRlpHLWpHQ3A0MVpkUVY5M3ZWNUZfMFczMmFFV2FnRktFYkFNZURhdV85cWJVUlZpTEs5aVlsdmY1dVhTTm9PanRyanNTWm1OM3pIcGFXeWpGamZxRXo5UVZmcTdyZVNDaXMwUDN5NzliYkJJcFB5Q1hzaXVVR09rTS1MMklUWlVoZ29DbWpEcWJieWFxbWtCZ09WV04wZnZzZkpDQ3RMbGJraE0wMXhMXzVHU2RPMllCSWVVYktaQUFBMHFuWjVHM0pkNUtoYWdURDZBblRR?oc=5",
+   "veiculo": "Rádio Itatiaia",
+   "resumo": "",
+   "publicado_em": "2026-12-24T20:49:14+00:00",
+   "veiculos": [
+    "CNN Brasil",
+    "Rádio Itatiaia",
+    "UOL Notícias"
+   ],
+   "n_veiculos": 3,
+   "outras_materias": [
+    {
+     "titulo": "Rio tem 38.431 clientes sem luz na véspera de Natal e enfrenta acúmulo de lixo em meio à onda de calor",
+     "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxNMVh6bTRfbnVpNS1leHd1WlM1TkJrOFhFVHhYbm5CZlBPTkhUZ2lvTTA0aURYU21UQ0RJNEZBeWlpbDRkd2NRdk9DUEhPbldRdG5YMW9pUDdBbEJ0NUc2MDNycGNCRkpHQndvNVp4YjJTWV9zZXpyVGt3cUFoME9Gc01mR1ByYmQzUDBQc3FwUmlHNFBKekd1X1BQOHFSdXMzQlNpOHRXQl9TQ1pZVnNXeVBCd3AwS3VFczlOc29HZWFPQVRtRVpRQUwzWl90MV9MUVdjYkdXb0tWdHpGdmZFeHVsbEJnNmc?oc=5",
+     "veiculo": "CNN Brasil"
+    },
+    {
+     "titulo": "Estado do RJ tem 47 mil imóveis sem luz na véspera de Natal sob calor extremo",
+     "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQLU1adzA5dnlfUDN3UWJHRWdiUURHbkhVbnNyMjBPcTd4cTA4VEtFUW05MUZ1V2dtNDRCQXIyWHlfNlR2MzB3R0FMcENPQnlLbzAtUXhOM1FPTlpxSlNJeUtyWUJJQkZ3MnNITmJVQl9SdWJKVHZoSC1LOE50ZjBLeEwyUDFQSmFaOWFtUURYNDlqTnoxaldkOEg0cnFEUUhYSVlVZjZSSnZRUVpWcGhUc1o1OEFwaFVYZW9pVjI2REdnUmZxc0FWUllUTFRMYk1hU0tSOEFEWHc?oc=5",
+     "veiculo": "UOL Notícias"
+    }
+   ],
+   "em_alta": [],
+   "rj": true,
+   "referencias_rj": [
+    "RJ"
+   ],
+   "area": "Defesa civil e chuvas",
+   "outras_areas": [
+    "Meio ambiente e animais",
+    "Habitação e urbanismo"
+   ],
+   "palavras_da_area": [
+    "calor extremo",
+    "onda de calor"
+   ],
+   "sinais_de_problema": [
+    "calor"
+   ],
+   "competencia_provavel": {
+    "tipo": "Comum",
+    "fundamento": "CF art. 23, IX e XI e art. 144, § 5º (Corpo de Bombeiros)",
+    "alerta": "Normas gerais de defesa civil são da União (CF art. 22, XXVIII); planos e obras dependem do Executivo."
+   },
+   "alerj_semelhantes": [],
+   "potencial": 6.5,
+   "faixa": "médio",
+   "metodo": "Triagem automática por palavras-chave; não substitui a análise da matriz da seção 8.",
+   "primeira_vez_em": "2026-12-25T01:25:07+00:00",
+   "visto_em": "2026-12-25T01:25:07+00:00"
   },
   {
    "id": "dd6294fc6cd9",
@@ -6195,6 +6094,11 @@
      "titulo": "Briga entre vizinhos por causa de entulho na calçada termina em morte em Nova Iguaçu",
      "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPSkxDeGlyWXFsMXRhemZNc0o4d3BFQ1ZRMEladWMyODhRLVZCVDVsXzJqa3IxUXdsNWtpLXV6VWVacnhMd3huOHpTTWtidVdWMEhCQXlSaTJsVDFHOWNsTTBzWTAyc0RlbEhraDVfc01PRTJCTFV0NXV0WkZOb2FGam51amI2RzEzTVVxR3JfSjExZHpGbVhHUWpQVzR6ZDR0X05z0gGyAUFVX3lxTFBaSS1LWjVld3VZdlZ6Wm13d1MwVmllTnUyLTlCZE9ybXdWb210ckc5dkVPc2I5Y0F6ZGEtM2VFNWJwQVZzTk9BWjVGbTF3NmhIclZlai1MM25oZktRNG9pYzNscHZCeXlUMi1FZ2VYakFxR2RBbThUdkpvZS1DT0xmaW42NGRFNjdSaEtuYUFqU0c1Q0ZBUXZIQmhTdE12LW1UanQ3dGtTMGE0UUVmSHFGc1E?oc=5",
      "veiculo": "G1"
+    },
+    {
+     "titulo": "Briga entre vizinhos por causa de entulho na calçada termina em morte em Nova Iguaçu",
+     "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPSkxDeGlyWXFsMXRhemZNc0o4d3BFQ1ZRMEladWMyODhRLVZCVDVsXzJqa3IxUXdsNWtpLXV6VWVacnhMd3huOHpTTWtidVdWMEhCQXlSaTJsVDFHOWNsTTBzWTAyc0RlbEhraDVfc01PRTJCTFV0NXV0WkZOb2FGam51amI2RzEzTVVxR3JfSjExZHpGbVhHUWpQVzR6ZDR0X05z0gGyAUFVX3lxTFBaSS1LWjVld3VZdlZ6Wm13d1MwVmllTnUyLTlCZE9ybXdWb210ckc5dkVPc2I5Y0F6ZGEtM2VFNWJwQVZzTk9BWjVGbTF3NmhIclZlai1MM25oZktRNG9pYzNscHZCeXlUMi1FZ2VYakFxR2RBbThUdkpvZS1DT0xmaW42NGRFNjdSaEtuYUFqU0c1Q0ZBUXZIQmhTdE12LW1UanQ3dGtTMGE0UUVmSHFGc1E?oc=5",
+     "veiculo": "G1"
     }
    ],
    "em_alta": [],
@@ -6224,7 +6128,7 @@
    "faixa": "médio",
    "metodo": "Triagem automática por palavras-chave; não substitui a análise da matriz da seção 8.",
    "primeira_vez_em": "2026-12-24T16:38:31+00:00",
-   "visto_em": "2026-12-24T20:41:31+00:00"
+   "visto_em": "2026-12-25T01:25:07+00:00"
   },
   {
    "id": "112b76a43d1c",
@@ -6380,7 +6284,7 @@
    "faixa": "médio",
    "metodo": "Triagem automática por palavras-chave; não substitui a análise da matriz da seção 8.",
    "primeira_vez_em": "2026-12-23T20:44:44+00:00",
-   "visto_em": "2026-12-24T20:41:31+00:00"
+   "visto_em": "2026-12-25T01:25:07+00:00"
   },
   {
    "id": "499bfb973e74",
@@ -6653,74 +6557,34 @@
    "visto_em": "2026-12-19T15:04:28+00:00"
   },
   {
-   "id": "6bf60645f357",
-   "titulo": "Natal terá onda de calor em 15 estados e no DF; Rio pode chegar a sensação térmica de 45°C e SP deve bater recorde",
-   "link": "https://news.google.com/rss/articles/CBMiggJBVV95cUxQQ2JFYnJvWWZyS056dGh5OWFtMlgyVFJ5cTZ4OEY4cWZyZWMzR1RoeWhONHpYS0V6OUJtb3l3MGVwYmpHanliTEFzU1I0Z1BwQjR3X1FXbVdkQ3FqOHk2U2t6YXFPM2tVY19tOXBOaWd6REpoRUsxY2xiMkRaZUxMQnpENmdPcWM5YXJyMVB6LUZnYTBZYm10ZDVxQXNHT0dhbHpqQWlDdldubTFzOGdYT0diek5fLS02ZVlLWXNaMlRESlhxWFNnMFpmZWFHX1QzUlNkNm9kcndZYlFQXzVqRjNULTRVMEN2Ri1uTjBYN1dOR2o2cHBYQ2lUSFNPdjhDd1HSAZACQVVfeXFMTVRQNzQyMXNFc0tuUHIwX2szNXhHOWhGUEtsQjFGZVAxZ2tIQUc4eDU1QklmZ0xMUGN0ZEYxbmpMMzI4MnhHUUJCeW9qOWdUQzVCU2IzdnVHQmZnZFZVZzVtZHVmQzZxbFBJN2lQSkpaU0I3MVl1blpTUXd6WHhRbzJhTzZCZ25INVlfY2pjWUtaUUg1UkZUOWxkanpXOTUydjJIRWRiSjU2OEp6U2xHcTU2WEk1TkVrdXNOR0ZNcThsekQyQnduUHQ4R21FdF9LTkpVWURONEExSjNHYTJJZzBsT2JfSDVsS3ZlY3BYYnRQMHRuNVR0VFVCRzJONFVtMm9Ha3FMTmQ1QWp2dktBQ2g?oc=5",
-   "veiculo": "G1",
+   "id": "51745117007a",
+   "titulo": "Rio de Janeiro atinge nível máximo de alerta por calor extremo",
+   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNbmVTY0RiUkNzLUpVcFJNVFlCaEk0dkxOVEYzLVdlQkNIV0RFbEYzRE9lWjUwWXplM0lQc0p6SUZxeHlzaGRWZGpHa1V3ZElpX0tPSmpEel9WNGs0aEJmSnVGY25pakVWQWdxTGhqSWswRUZRUEF2S3pVbkYtVTJ4WG9YZjFoMEthUDdCckhRZS1JczdLcUJSajNXTWx2WUdvZ2k0?oc=5",
+   "veiculo": "Brasilturis",
    "resumo": "",
-   "publicado_em": "2026-12-24T16:07:30+00:00",
+   "publicado_em": "2026-12-24T19:30:00+00:00",
    "veiculos": [
-    "G1",
-    "O Liberal"
+    "Brasilturis",
+    "ErreJota Notícias"
    ],
    "n_veiculos": 2,
    "outras_materias": [
     {
-     "titulo": "Sensação térmica no Rio de Janeiro pode chegar a 44°C no Natal",
-     "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOQUN4MUx1UWVOZjhYVktVQ3B0bXRIWmUxSGJKcThhbEtQcEl3YnZlQWFqb2FqZlU4WHgxd3VQWDJWc0R1RmVqSk85eVFzZnRZWUw0SkVVRTk1Nk9TYUwxaC1tUGZUTnFiVkVRYUFzcEI3SVF6MnROLWxYaS14dHd6b1gzR1Q1LUlIOW0tTGV1REpxd2czY20xVWxPVFdFQ3Y4djB2UnhB?oc=5",
-     "veiculo": "O Liberal"
+     "titulo": "Niterói em alerta máximo: calor no Nível 4",
+     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1DSTRpRDBQOUFqYlVFOUtqQXZRa0ZjZW1PbnZ1ZzJ2S3JaTGJPa3JCV3hOZEZoREJSNno0YnJvN05KNEhZRnF1YTNPbVVwZXVDemNzZ2ZJSE9XUkxwMzQ0N1hGb3AwOGc2N0JZbU10MF9jNU90eEhMZUhrOTlLYzA?oc=5",
+     "veiculo": "ErreJota Notícias"
+    },
+    {
+     "titulo": "Rio chega ao nível máximo de calor e Niterói entra em estágio de alerta",
+     "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxORTA4ZWxQZ2xoU0pDbUlZeW9hbG1MX2djZUZ1MHpKWWhpQkQtdTk5aHhPOFl2Zm4zVWc4OFd5X0xJVjl5OWsxbDJCc1BFQ29rYjV2R1EtQ3JJZmdiUlhaWktvRkRuVkl0dHpueG9pVW9yWl9KWXIzR0pnZGY2OXBPR3IwSDdHTl9tY0lFc1h1WnpvdDF1d0FLNUZSQmlYcklNZUlBMWlZQQ?oc=5",
+     "veiculo": "ErreJota Notícias"
     }
    ],
    "em_alta": [],
    "rj": true,
    "referencias_rj": [
     "Rio de Janeiro",
-    "no Rio"
-   ],
-   "area": "Defesa civil e chuvas",
-   "outras_areas": [],
-   "palavras_da_area": [
-    "onda de calor"
-   ],
-   "sinais_de_problema": [
-    "calor",
-    "recorde"
-   ],
-   "competencia_provavel": {
-    "tipo": "Comum",
-    "fundamento": "CF art. 23, IX e XI e art. 144, § 5º (Corpo de Bombeiros)",
-    "alerta": "Normas gerais de defesa civil são da União (CF art. 22, XXVIII); planos e obras dependem do Executivo."
-   },
-   "alerj_semelhantes": [],
-   "potencial": 6.1,
-   "faixa": "médio",
-   "metodo": "Triagem automática por palavras-chave; não substitui a análise da matriz da seção 8.",
-   "primeira_vez_em": "2026-12-24T16:38:31+00:00",
-   "visto_em": "2026-12-24T20:41:31+00:00"
-  },
-  {
-   "id": "51745117007a",
-   "titulo": "Rio de Janeiro atinge nível máximo de alerta por calor extremo",
-   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNbmVTY0RiUkNzLUpVcFJNVFlCaEk0dkxOVEYzLVdlQkNIV0RFbEYzRE9lWjUwWXplM0lQc0p6SUZxeHlzaGRWZGpHa1V3ZElpX0tPSmpEel9WNGs0aEJmSnVGY25pakVWQWdxTGhqSWswRUZRUEF2S3pVbkYtVTJ4WG9YZjFoMEthUDdCckhRZS1JczdLcUJSajNXTWx2WUdvZ2k0?oc=5",
-   "veiculo": "Brasilturis",
-   "resumo": "",
-   "publicado_em": "2026-12-24T15:52:52+00:00",
-   "veiculos": [
-    "Brasilturis",
-    "Gazeta do Povo"
-   ],
-   "n_veiculos": 2,
-   "outras_materias": [
-    {
-     "titulo": "Rio de Janeiro registra calor extremo e atinge nível máximo de alerta pela primeira vez",
-     "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOWXhBbE1TUmExUXlDTzMzOVV1WTEzMFpMU0xER0VmRXBPdVRwdGNwam5JcG1DemhWM001WHFvS1JGVDM5djl3Qm01ZFZWbVlNYmIwUnM2YzluTDJGUlR6aERLRmZBMDNJNXhTcVFKNWdVS2lVbTNpeFRIUXZvODJjLW1COU0xTmw2cU9CcEhiSF9fUlFuTjlkX2pNZjhrUHFmSEtIN3N4N1Z2SnFoVWFONENpZEFzSktaUmpZRVF1elpTR29IaVE?oc=5",
-     "veiculo": "Gazeta do Povo"
-    }
-   ],
-   "em_alta": [],
-   "rj": true,
-   "referencias_rj": [
-    "Rio de Janeiro"
+    "Niterói"
    ],
    "area": "Defesa civil e chuvas",
    "outras_areas": [],
@@ -6741,7 +6605,7 @@
    "faixa": "médio",
    "metodo": "Triagem automática por palavras-chave; não substitui a análise da matriz da seção 8.",
    "primeira_vez_em": "2026-12-24T16:38:31+00:00",
-   "visto_em": "2026-12-24T16:38:31+00:00"
+   "visto_em": "2026-12-25T01:25:07+00:00"
   },
   {
    "id": "898cb0ee69e2",
@@ -6788,7 +6652,7 @@
    "faixa": "médio",
    "metodo": "Triagem automática por palavras-chave; não substitui a análise da matriz da seção 8.",
    "primeira_vez_em": "2026-12-24T16:38:31+00:00",
-   "visto_em": "2026-12-24T20:41:31+00:00"
+   "visto_em": "2026-12-25T01:25:07+00:00"
   },
   {
    "id": "dd49142d873d",
@@ -7055,7 +6919,7 @@
    "faixa": "médio",
    "metodo": "Triagem automática por palavras-chave; não substitui a análise da matriz da seção 8.",
    "primeira_vez_em": "2026-12-22T16:58:16+00:00",
-   "visto_em": "2026-12-24T16:38:31+00:00"
+   "visto_em": "2026-12-25T01:25:07+00:00"
   },
   {
    "id": "8cd72288cda3",
@@ -7464,7 +7328,7 @@
    "faixa": "médio",
    "metodo": "Triagem automática por palavras-chave; não substitui a análise da matriz da seção 8.",
    "primeira_vez_em": "2026-12-24T20:41:31+00:00",
-   "visto_em": "2026-12-24T20:41:31+00:00"
+   "visto_em": "2026-12-25T01:25:07+00:00"
   },
   {
    "id": "c456ccbebb84",
@@ -7474,29 +7338,38 @@
    "resumo": "",
    "publicado_em": "2026-12-24T14:20:32+00:00",
    "veiculos": [
-    "R7"
+    "NF Notícias",
+    "R7",
+    "band.com.br"
    ],
    "n_veiculos": 3,
    "outras_materias": [
     {
-     "titulo": "Casal é preso sob acusação de aplicar golpe conhecido como 'Boa Noite, Cinderela' no RJ",
-     "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPcklpT0R5S3ZWYWR3VE1EZEdqX0dtdlhtRjJHc3dyaFF5WWFhNEpfbFNaMVZxOEtpQi1pSW1PMnlhZV9ZT196ak9BVGducXF0VnJLbjdReUtHQVJNaXJiY1Z2aHdYaW1TUDV6ZUx0Tm9ZUnVTTGhBM1o4cEtlWFNRNFI4eW80V2J2ZUxIQmhTaVYzLUFCTWNLM2JhWnNQZUNHd2FFbU4zY0FkQlZlZnBONXFEbkJGdmVEQVhZcVdseExwaFpYUFhNUlJmWVVqM3M?oc=5",
-     "veiculo": "R7"
-    },
-    {
      "titulo": "Casal é preso por aplicar golpe 'Boa noite, Cinderela' no Rio; mulher atuava com a ajuda do marido",
      "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPeGFDWm5vWkRHMFN1LXFpb2dlaFozSmIzVnVjU0NoX1ZwcG9OVnhkM1V0U2hsekJrZnJXUVJUdGtDVHdGM3BORExGVTd5Mkw0UHd2NW1lUkktZ3ZsdDBuSEE1eFdIVDVtVHJVbUxmU1I5QXM0UEFPTzVwQTdlRUotVHhvMHFtN0xfaU0zVEw1VndTbDAyT1FTM3o4dUFRd2hFQ1dyRUhJMjdjMFRBeHM5dkZ3RnN4MmY1OUxDQ2QyYXFWbmdWZEpwNmQtcDVCRGd1bnpwNzFKRWJvb3FSTDZHZ1JSaw?oc=5",
      "veiculo": "R7"
+    },
+    {
+     "titulo": "Polícia prende casal suspeito de golpe \"Boa noite, Cinderela\" no Rio",
+     "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQYUo0eWZpcDBUTDRFQnFVQWRqQVRzZkxYYU84OTJpMzhLWHdJQlJKdW1Bdlpoak1seUY1TDVXQnJHMWlBZlAxQlJsbnVzaXZKaU8zRTdtR0t1dWJiNUZRM2RZVU53aDgwMExzSk44TDRodHlzU0hGSWlzb0N3elJVcmEydVBPR1lOc1BiZ2dqVnhKY2tiODg4NGw3Rk5LRGcyOTV3dXkzVzA?oc=5",
+     "veiculo": "band.com.br"
+    },
+    {
+     "titulo": "Polícia prende dupla suspeita de aplicar golpe do “Boa Noite, Cinderela” na Região dos Lagos",
+     "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxNTWdHWXVDRnBWdWtKZ3VXYlFldVFDbktNa3JacWFYOHJFOEVDd1dxeEJ3TzVKNWIzRGo5SndpQW5iSFZHRTRCSEdITmdwakRrUTY5VFFnOTEyY1VLaGxrb3dkVkFnUVpGbURlUHpqWFpNZE5qMXlJamQ4dkNJTnpoY3Q3b09LUzhlOEZUMTB1bkRPRUp0eDc3RURMY3NRWDQ4VWZTVF96dGRnemM1eV9Mb2ZxQVI5SWZ3NW1BT2QxbUNPNFFrRTRYVlJGVFFDdjhlZkdlZlFTWFJ1UHVCX1NMQkszZmRhdw?oc=5",
+     "veiculo": "NF Notícias"
     }
    ],
    "em_alta": [],
    "rj": true,
    "referencias_rj": [
-    "no Rio",
-    "RJ"
+    "Região dos Lagos",
+    "no Rio"
    ],
    "area": "Consumidor",
-   "outras_areas": [],
+   "outras_areas": [
+    "Segurança pública"
+   ],
    "palavras_da_area": [
     "golpe"
    ],
@@ -7513,7 +7386,7 @@
    "faixa": "médio",
    "metodo": "Triagem automática por palavras-chave; não substitui a análise da matriz da seção 8.",
    "primeira_vez_em": "2026-12-24T16:38:31+00:00",
-   "visto_em": "2026-12-24T20:41:31+00:00"
+   "visto_em": "2026-12-25T01:25:07+00:00"
   },
   {
    "id": "3c175819be5d",
@@ -7557,7 +7430,74 @@
    "faixa": "médio",
    "metodo": "Triagem automática por palavras-chave; não substitui a análise da matriz da seção 8.",
    "primeira_vez_em": "2026-12-23T20:44:44+00:00",
-   "visto_em": "2026-12-24T20:41:31+00:00"
+   "visto_em": "2026-12-25T01:25:07+00:00"
+  },
+  {
+   "id": "066d2fab9d43",
+   "titulo": "Previsão do tempo hoje para Seropédica (RJ): Sol com muitas nuvens e períodos de céu nublado; noite com pancadas de chuva",
+   "link": "https://g1.globo.com/rj/rio-de-janeiro/previsao-do-tempo/noticia/2026/12/23/previsao-do-tempo-hoje-para-seropedica-rj-sol-com-muitas-nuvens-e-periodos-de-ceu-nublado-noite-com-pancadas-de-chuva.ghtml",
+   "veiculo": "G1 Rio",
+   "resumo": "Previsão do tempo hoje em Seropédica g1 A previsão do tempo para esta quarta-feira (23) para Seropédica (RJ) é de sol com muitas nuvens e períodos de céu nublado. Noite com pancadas de chuva. As máximas são de 35°C e as mínimas de 23°C. Clique aqui para ver a previsão em todo o Brasil. Durante a manhã, sol com muitas nuvens. No período da tarde, sol com muitas nuvens. À noite, pancadas de chuva e ",
+   "publicado_em": "2026-12-24T10:50:37+00:00",
+   "veiculos": [
+    "G1",
+    "G1 Rio"
+   ],
+   "n_veiculos": 3,
+   "outras_materias": [
+    {
+     "titulo": "Previsão do tempo hoje para São João de Meriti (RJ): Sol com muitas nuvens e períodos de céu nublado; noite com pancadas de chuva",
+     "link": "https://g1.globo.com/rj/rio-de-janeiro/previsao-do-tempo/noticia/2026/12/23/previsao-do-tempo-hoje-para-sao-joao-de-meriti-rj-sol-com-muitas-nuvens-durante-o-dia-e-periodos-de-ceu-nublado-noite-com-muitas-nuvens.ghtml",
+     "veiculo": "G1 Rio"
+    },
+    {
+     "titulo": "Previsão do tempo hoje para Tanguá (RJ): Sol com muitas nuvens e períodos de céu nublado; noite com pancadas de chuva",
+     "link": "https://g1.globo.com/rj/rio-de-janeiro/previsao-do-tempo/noticia/2026/12/23/previsao-do-tempo-hoje-para-tangua-rj-sol-com-muitas-nuvens-durante-o-dia-e-periodos-de-ceu-nublado-noite-com-muitas-nuvens.ghtml",
+     "veiculo": "G1 Rio"
+    },
+    {
+     "titulo": "Previsão do tempo hoje para Niterói (RJ): Sol com muitas nuvens e períodos de céu nublado; noite com pancadas de chuva",
+     "link": "https://g1.globo.com/rj/rio-de-janeiro/previsao-do-tempo/noticia/2026/12/23/previsao-do-tempo-hoje-para-niteroi-rj-muitas-nuvens-o-dia-todo-com-aberturas-de-sol.ghtml",
+     "veiculo": "G1 Rio"
+    },
+    {
+     "titulo": "Previsão do tempo hoje para São Gonçalo (RJ): Sol com muitas nuvens e períodos de céu nublado; noite com pancadas de chuva",
+     "link": "https://g1.globo.com/rj/rio-de-janeiro/previsao-do-tempo/noticia/2026/12/23/previsao-do-tempo-hoje-para-sao-goncalo-rj-muitas-nuvens-o-dia-todo-com-aberturas-de-sol.ghtml",
+     "veiculo": "G1 Rio"
+    },
+    {
+     "titulo": "Previsão do tempo hoje para Queimados (RJ): Sol com muitas nuvens durante o dia e períodos de céu nublado; noite com muitas nuvens",
+     "link": "https://g1.globo.com/rj/rio-de-janeiro/previsao-do-tempo/noticia/2026/12/23/previsao-do-tempo-hoje-para-queimados-rj-sol-com-muitas-nuvens-e-periodos-de-ceu-nublado-noite-com-pancadas-de-chuva.ghtml",
+     "veiculo": "G1 Rio"
+    }
+   ],
+   "em_alta": [],
+   "rj": true,
+   "referencias_rj": [
+    "Niterói",
+    "São Gonçalo",
+    "Nova Iguaçu",
+    "São João de Meriti",
+    "Mesquita",
+    "Nilópolis"
+   ],
+   "area": "Defesa civil e chuvas",
+   "outras_areas": [],
+   "palavras_da_area": [
+    "chuva"
+   ],
+   "sinais_de_problema": [],
+   "competencia_provavel": {
+    "tipo": "Comum",
+    "fundamento": "CF art. 23, IX e XI e art. 144, § 5º (Corpo de Bombeiros)",
+    "alerta": "Normas gerais de defesa civil são da União (CF art. 22, XXVIII); planos e obras dependem do Executivo."
+   },
+   "alerj_semelhantes": [],
+   "potencial": 6.0,
+   "faixa": "médio",
+   "metodo": "Triagem automática por palavras-chave; não substitui a análise da matriz da seção 8.",
+   "primeira_vez_em": "2026-12-20T15:20:10+00:00",
+   "visto_em": "2026-12-25T01:25:07+00:00"
   },
   {
    "id": "a22db9857cc1",
@@ -7604,54 +7544,7 @@
    "faixa": "médio",
    "metodo": "Triagem automática por palavras-chave; não substitui a análise da matriz da seção 8.",
    "primeira_vez_em": "2026-12-22T16:58:16+00:00",
-   "visto_em": "2026-12-24T20:41:31+00:00"
-  },
-  {
-   "id": "7c34184f1e2b",
-   "titulo": "Baixada Fluminense registra chuva forte e granizo",
-   "link": "https://g1.globo.com/rj/rio-de-janeiro/noticia/2026/12/22/regiao-metropolitana-do-rj-registra-chuva-forte.ghtml",
-   "veiculo": "G1 Rio",
-   "resumo": "Chove granizo na Baixada Fluminense A Região Metropolitana do Rio registrou chuva forte e até granizo em alguns pontos no início da noite desta terça-feira (22). A queda de granizo foi registrada em Belford Roxo, na Baixada Fluminense. Na capital, não havia previsão de chuva, mas o Centro de Operações da prefeitura indicou a presença de núcleos de chuva perto do Maciço do Mendanha, na fronteira co",
-   "publicado_em": "2026-12-23T15:22:35+00:00",
-   "veiculos": [
-    "G1 Rio",
-    "UOL Notícias"
-   ],
-   "n_veiculos": 3,
-   "outras_materias": [
-    {
-     "titulo": "Em dia de calor intenso, Baixada Fluminense tem chuva de granizo",
-     "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxObmlENWNWQVRGQjNwU0RZMTNfWWJRWm9rd2VPRlo2M3hQWEl1LVN0S2JHWEhYSkhaNERSUzBRR0FGbHFCaERTenN0QWxxMDl3OFJ3ckZhRHZ3NzNiamNnUVVtaXJkTnkzR0UyZGxKbFRaaVFqN0pPS3V3aTJkODVuUTNnNXRfZzFfVGQ2d016ZGZfMGtZT0NicEZPSEZ6VFdvcWF3dXlRN1Ezdy1ibHNPcFZlcXJlVl9aVmYwMjZDRUE3NmNoQUQyOVI4ZFpLQUU?oc=5",
-     "veiculo": "UOL Notícias"
-    }
-   ],
-   "em_alta": [],
-   "rj": true,
-   "referencias_rj": [
-    "Belford Roxo",
-    "Baixada Fluminense",
-    "fluminense",
-    "do Rio"
-   ],
-   "area": "Defesa civil e chuvas",
-   "outras_areas": [],
-   "palavras_da_area": [
-    "chuva"
-   ],
-   "sinais_de_problema": [
-    "calor"
-   ],
-   "competencia_provavel": {
-    "tipo": "Comum",
-    "fundamento": "CF art. 23, IX e XI e art. 144, § 5º (Corpo de Bombeiros)",
-    "alerta": "Normas gerais de defesa civil são da União (CF art. 22, XXVIII); planos e obras dependem do Executivo."
-   },
-   "alerj_semelhantes": [],
-   "potencial": 6.0,
-   "faixa": "médio",
-   "metodo": "Triagem automática por palavras-chave; não substitui a análise da matriz da seção 8.",
-   "primeira_vez_em": "2026-12-23T01:27:52+00:00",
-   "visto_em": "2026-12-24T20:41:31+00:00"
+   "visto_em": "2026-12-25T01:25:07+00:00"
   },
   {
    "id": "8a1f680bc441",
@@ -7698,86 +7591,42 @@
    "visto_em": "2026-12-24T01:32:09+00:00"
   },
   {
-   "id": "066d2fab9d43",
-   "titulo": "Previsão do tempo hoje para Seropédica (RJ): Sol com muitas nuvens e períodos de céu nublado; noite com pancadas de chuva",
-   "link": "https://g1.globo.com/rj/rio-de-janeiro/previsao-do-tempo/noticia/2026/12/23/previsao-do-tempo-hoje-para-seropedica-rj-sol-com-muitas-nuvens-e-periodos-de-ceu-nublado-noite-com-pancadas-de-chuva.ghtml",
+   "id": "7c34184f1e2b",
+   "titulo": "Baixada Fluminense registra chuva forte e granizo",
+   "link": "https://g1.globo.com/rj/rio-de-janeiro/noticia/2026/12/22/regiao-metropolitana-do-rj-registra-chuva-forte.ghtml",
    "veiculo": "G1 Rio",
-   "resumo": "Previsão do tempo hoje em Seropédica g1 A previsão do tempo para esta quarta-feira (23) para Seropédica (RJ) é de sol com muitas nuvens e períodos de céu nublado. Noite com pancadas de chuva. As máximas são de 35°C e as mínimas de 23°C. Clique aqui para ver a previsão em todo o Brasil. Durante a manhã, sol com muitas nuvens. No período da tarde, sol com muitas nuvens. À noite, pancadas de chuva e ",
-   "publicado_em": "2026-12-23T05:33:01+00:00",
+   "resumo": "Chove granizo na Baixada Fluminense A Região Metropolitana do Rio registrou chuva forte e até granizo em alguns pontos no início da noite desta terça-feira (22). A queda de granizo foi registrada em Belford Roxo, na Baixada Fluminense. Na capital, não havia previsão de chuva, mas o Centro de Operações da prefeitura indicou a presença de núcleos de chuva perto do Maciço do Mendanha, na fronteira co",
+   "publicado_em": "2026-12-22T21:27:50+00:00",
    "veiculos": [
-    "G1",
     "G1 Rio"
    ],
    "n_veiculos": 3,
-   "outras_materias": [
-    {
-     "titulo": "Previsão do tempo hoje para São João de Meriti (RJ): Sol com muitas nuvens e períodos de céu nublado; noite com pancadas de chuva",
-     "link": "https://g1.globo.com/rj/rio-de-janeiro/previsao-do-tempo/noticia/2026/12/23/previsao-do-tempo-hoje-para-sao-joao-de-meriti-rj-sol-com-muitas-nuvens-durante-o-dia-e-periodos-de-ceu-nublado-noite-com-muitas-nuvens.ghtml",
-     "veiculo": "G1 Rio"
-    },
-    {
-     "titulo": "Previsão do tempo hoje para o Rio de Janeiro (RJ): Sol e aumento de nuvens de manhã; pancadas de chuva à tarde e à noite",
-     "link": "https://g1.globo.com/rj/rio-de-janeiro/previsao-do-tempo/noticia/2026/12/23/previsao-do-tempo-hoje-para-o-rio-de-janeiro-rj-sol-e-aumento-de-nuvens-de-manha-pancadas-de-chuva-a-tarde-e-a-noite.ghtml",
-     "veiculo": "G1 Rio"
-    },
-    {
-     "titulo": "Previsão do tempo hoje para Magé (RJ): Sol o dia todo, com muitas nuvens de manhã; à noite, pancadas de chuva",
-     "link": "https://g1.globo.com/rj/rio-de-janeiro/previsao-do-tempo/noticia/2026/12/23/previsao-do-tempo-hoje-para-mage-rj-sol-o-dia-todo-com-muitas-nuvens-de-manha-a-noite-pancadas-de-chuva.ghtml",
-     "veiculo": "G1 Rio"
-    },
-    {
-     "titulo": "Previsão do tempo hoje para Nova Iguaçu (RJ): Sol com muitas nuvens e períodos de céu nublado; noite com pancadas de chuva",
-     "link": "https://g1.globo.com/rj/rio-de-janeiro/previsao-do-tempo/noticia/2026/12/23/previsao-do-tempo-hoje-para-nova-iguacu-rj-sol-com-muitas-nuvens-e-periodos-de-ceu-nublado-noite-com-pancadas-de-chuva.ghtml",
-     "veiculo": "G1 Rio"
-    },
-    {
-     "titulo": "Previsão do tempo hoje para Itaguaí (RJ): Sol com muitas nuvens e períodos de céu nublado; noite com pancadas de chuva",
-     "link": "https://g1.globo.com/rj/rio-de-janeiro/previsao-do-tempo/noticia/2026/12/23/previsao-do-tempo-hoje-para-itaguai-rj-sol-com-muitas-nuvens-e-periodos-de-ceu-nublado-noite-com-pancadas-de-chuva.ghtml",
-     "veiculo": "G1 Rio"
-    }
-   ],
+   "outras_materias": [],
    "em_alta": [],
    "rj": true,
    "referencias_rj": [
-    "Rio de Janeiro",
-    "Niterói",
-    "São Gonçalo",
-    "Duque de Caxias",
-    "Nova Iguaçu",
-    "São João de Meriti"
+    "Belford Roxo",
+    "Baixada Fluminense",
+    "fluminense",
+    "do Rio"
    ],
    "area": "Defesa civil e chuvas",
    "outras_areas": [],
    "palavras_da_area": [
     "chuva"
    ],
-   "sinais_de_problema": [
-    "aumento"
-   ],
+   "sinais_de_problema": [],
    "competencia_provavel": {
     "tipo": "Comum",
     "fundamento": "CF art. 23, IX e XI e art. 144, § 5º (Corpo de Bombeiros)",
     "alerta": "Normas gerais de defesa civil são da União (CF art. 22, XXVIII); planos e obras dependem do Executivo."
    },
-   "alerj_semelhantes": [
-    {
-     "numero": "8678/2026",
-     "ementa": "DETERMINA A ELETRIFICAÇÃO DO TRECHO FERROVIÁRIO ENTRE AS ESTAÇÕES SARACURUNA, NO MUNICÍPIO DE DUQUE DE CAXIAS, E VILA INHOMIRIM, NO MUNICÍPIO DE MAGÉ.",
-     "autores": "ROSENVERG REIS",
-     "link": "https://www3.alerj.rj.gov.br/lotus_notes/default.asp?id=161&url=L3NjcHJvMjMyNy5uc2YvMThjMWRkNjhmOTZiZTNlNzgzMjU2NmVjMDAxOGQ4MzMvMGViMDg4MDc1NDllMzY1MzAzMjU4ZWQwMDA0ZjU5OTg/T3BlbkRvY3VtZW50",
-     "palavras_em_comum": [
-      "caxias",
-      "duque",
-      "mage"
-     ],
-     "similaridade": "Temática (triagem automática; confirmar)"
-    }
-   ],
+   "alerj_semelhantes": [],
    "potencial": 6.0,
    "faixa": "médio",
    "metodo": "Triagem automática por palavras-chave; não substitui a análise da matriz da seção 8.",
-   "primeira_vez_em": "2026-12-20T15:20:10+00:00",
-   "visto_em": "2026-12-24T01:32:09+00:00"
+   "primeira_vez_em": "2026-12-23T01:27:52+00:00",
+   "visto_em": "2026-12-25T01:25:07+00:00"
   },
   {
    "id": "703e0d9674b8",
@@ -7816,7 +7665,7 @@
    "faixa": "médio",
    "metodo": "Triagem automática por palavras-chave; não substitui a análise da matriz da seção 8.",
    "primeira_vez_em": "2026-12-22T16:58:16+00:00",
-   "visto_em": "2026-12-24T20:41:31+00:00"
+   "visto_em": "2026-12-25T01:25:07+00:00"
   },
   {
    "id": "e5a05e3821ef",
@@ -7970,7 +7819,7 @@
    "faixa": "médio",
    "metodo": "Triagem automática por palavras-chave; não substitui a análise da matriz da seção 8.",
    "primeira_vez_em": "2026-12-22T02:42:49+00:00",
-   "visto_em": "2026-12-24T20:41:31+00:00"
+   "visto_em": "2026-12-25T01:25:07+00:00"
   },
   {
    "id": "4bb68e7e95bc",
@@ -8460,24 +8309,12 @@
    "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNdEdQVzNnN2xlaVFJWFI1Zi1JaklDSkdSVVF2TjRoTWxLVWt5ZTA2ZEU2cXlIVk1HZVJLTVM0cGhRcWdCaTZyaGp3YlJoelF4NUgwTUl1VTBmU2hYaEJTTDd2dkMxSWpSZWh4dWxLNjdaU0hOWEdfcDVTa0FvbWtIdWloRU1TS3lVZVdnQkwwUzlvdmVCeUVMY0h5VQ?oc=5",
    "veiculo": "Diário PcD",
    "resumo": "",
-   "publicado_em": "2026-12-24T20:00:00+00:00",
+   "publicado_em": "2026-12-24T15:40:06+00:00",
    "veiculos": [
-    "Diário PcD",
-    "Guru dos Carros"
+    "Diário PcD"
    ],
    "n_veiculos": 2,
-   "outras_materias": [
-    {
-     "titulo": "Agora é lei: Rio de Janeiro amplia para R$ 124 mil o teto de isenção do IPVA para PcD",
-     "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPNDE5Qk53cHZTV3VoaDNLWG1SWTlBdWk2THBzeFNEQ2FiNGp3RGozZUc0ekktV0JSX3pMSHhtNFRqQzNuUXFUN3czU1djSEhsbDloN3R4ZVdKM1Z3SkpncWROZVdPOU5DNjFKNGlYc0tNdVg2a1ZyQjdtLV82aGdpREhZTGVaSGVMMk85b1RaNGRWZGpoQ0Z2YUpYMFQtRFhDMDVMeE5iVXR1T05CN3ZsUGZvR0R3VkVZa0Z2VERPNk5nUQ?oc=5",
-     "veiculo": "Guru dos Carros"
-    },
-    {
-     "titulo": "Agora é lei: Rio de Janeiro amplia para R$ 124 mil o teto de isenção do IPVA para PcD",
-     "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPNDE5Qk53cHZTV3VoaDNLWG1SWTlBdWk2THBzeFNEQ2FiNGp3RGozZUc0ekktV0JSX3pMSHhtNFRqQzNuUXFUN3czU1djSEhsbDloN3R4ZVdKM1Z3SkpncWROZVdPOU5DNjFKNGlYc0tNdVg2a1ZyQjdtLV82aGdpREhZTGVaSGVMMk85b1RaNGRWZGpoQ0Z2YUpYMFQtRFhDMDVMeE5iVXR1T05CN3ZsUGZvR0R3VkVZa0Z2VERPNk5nUQ?oc=5",
-     "veiculo": "Guru dos Carros"
-    }
-   ],
+   "outras_materias": [],
    "em_alta": [],
    "rj": true,
    "referencias_rj": [
@@ -8491,9 +8328,7 @@
     "IPVA",
     "isenção"
    ],
-   "sinais_de_problema": [
-    "lei"
-   ],
+   "sinais_de_problema": [],
    "competencia_provavel": {
     "tipo": "Estadual",
     "fundamento": "CF art. 155 e art. 24, I",
@@ -8504,7 +8339,7 @@
    "faixa": "médio",
    "metodo": "Triagem automática por palavras-chave; não substitui a análise da matriz da seção 8.",
    "primeira_vez_em": "2026-12-24T16:38:31+00:00",
-   "visto_em": "2026-12-24T20:41:31+00:00"
+   "visto_em": "2026-12-25T01:25:07+00:00"
   },
   {
    "id": "7067193577d9",
@@ -8553,7 +8388,7 @@
    "faixa": "médio",
    "metodo": "Triagem automática por palavras-chave; não substitui a análise da matriz da seção 8.",
    "primeira_vez_em": "2026-12-23T16:44:38+00:00",
-   "visto_em": "2026-12-24T20:41:31+00:00"
+   "visto_em": "2026-12-25T01:25:07+00:00"
   },
   {
    "id": "018581b4b711",
@@ -9018,53 +8853,6 @@
    "visto_em": "2026-12-21T00:27:38+00:00"
   },
   {
-   "id": "cb16290658de",
-   "titulo": "Matadores ligado a Adilsinho são investigados por 31 crimes em 7 anos em diversas regiões do RJ",
-   "link": "https://g1.globo.com/rj/rio-de-janeiro/noticia/2026/12/17/mapa-crimes-adilsinho-matadores.ghtml",
-   "veiculo": "G1 Rio",
-   "resumo": "Matadores ligado a Adilsinho são investigados por 31 crimes em 7 anos em diversas regiões do RJ O Ministério Público e a Polícia Civil investigam se o grupo de matadores ligado ao bicheiro Adilson Oliveira Coutinho Filho, o Adilsinho, matou ou tentou assassinar 31 vítimas em diversas regiões do estado entre 2018 e 2025. Diálogos interceptados revelam naturalidade ao falar de crimes e a certeza da ",
-   "publicado_em": "2026-12-17T22:38:56+00:00",
-   "veiculos": [
-    "G1",
-    "G1 Rio"
-   ],
-   "n_veiculos": 2,
-   "outras_materias": [
-    {
-     "titulo": "Matadores ligado a Adilsinho são investigados por 31 crimes em 7 anos em diversas regiões do RJ",
-     "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOZXN4MlB0aDZaYmVOMS1FLUx4TG5VaGtEb2Z1dzZEbnp1MHJsY1JFSmRZVjBFeVA1aDQwY3ZkRlVaZ0pFSW9MakUzak9WRHFrTlJZZy1YN09LZlJnbUdIM2RqTThoNVl0UTBMQW5pcGprZ3FlN1JWVm5rOWxoVTFFV1YwcFU0dWFESE13UElHcmdlSmxOYTBmd3FJQdIBqgFBVV95cUxNSDBPQWZXMV81UUcwN3YyVnpaczQxNHNQOXk5S3dVRzdDMGozc3VYc3BGMmxBOGZ4NkVlcGoxR1FVTkxuU2Rsb1hRVkljMFpIMU1YVGlIS0tLWEhtRjJ0TkFPYXQ0ak5BNXBwUWJfZkIzWVJkWWxWbTZHRFlKUVFLRldyNFcyWjZSNnVnUkhYM2lTZGxmckQ4Nkh0NGFndVY1Q2NOeGgxODE2QQ?oc=5",
-     "veiculo": "G1"
-    }
-   ],
-   "em_alta": [],
-   "rj": true,
-   "referencias_rj": [
-    "RJ"
-   ],
-   "area": "Segurança pública",
-   "outras_areas": [
-    "Gestão pública e transparência"
-   ],
-   "palavras_da_area": [
-    "polícia",
-    "Polícia Civil"
-   ],
-   "sinais_de_problema": [
-    "vítimas"
-   ],
-   "competencia_provavel": {
-    "tipo": "Estadual (atuação) com limites",
-    "fundamento": "CF art. 144, §§ 5º e 6º (polícias subordinadas ao Governador) e art. 24, XVI",
-    "alerta": "Crimes e penas são da União (CF art. 22, I). Organização das polícias e da Seap é de iniciativa do Governador."
-   },
-   "alerj_semelhantes": [],
-   "potencial": 5.8,
-   "faixa": "médio",
-   "metodo": "Triagem automática por palavras-chave; não substitui a análise da matriz da seção 8.",
-   "primeira_vez_em": "2026-12-18T00:44:09+00:00",
-   "visto_em": "2026-12-18T00:44:09+00:00"
-  },
-  {
    "id": "024f9bd6f312",
    "titulo": "Operação da PF e do MPRJ mira núcleo financeiro de milícia no Rio",
    "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQUlNiaE1UUkl3YldLQUFjZ3JXVXlESG5YQ0twTGVmVFpicWMtbDlWVHJ2WllFaUI2ZEhYMThxNE5Mdm5BS2RPbkRGQWlzc3ZOVnJZLUg4NTBoRm10ZDExaGpPbWUyWDU5a3p0MVdVSlF0czBvOG5hS2xyN2FBVkdtMjhoNUxuTHFaajdRU3R6Qlg5ZjJUSHgxdFJfNzloN2lLdkxNM05Gd3lIeXJ6Y2FCd3dxcWgxWEpCdU5aNFdTNA?oc=5",
@@ -9384,46 +9172,6 @@
    "visto_em": "2026-12-18T15:51:15+00:00"
   },
   {
-   "id": "627f7347412f",
-   "titulo": "'Barricadas de luxo', recarga sem risco e economia: por que o tráfico rouba carros elétricos no RJ",
-   "link": "https://g1.globo.com/rj/rio-de-janeiro/noticia/2026/12/16/barricadas-de-luxo-recarga-sem-risco-e-economia-por-que-o-trafico-rouba-carros-eletricos-no-rj.ghtml",
-   "veiculo": "G1 Rio",
-   "resumo": "RJ lidera 'mercado' de roubos de carros elétricos no país com quase 60% dos casos Carros modernos, silenciosos, espaçosos e que não precisam de gasolina. As características que atraem consumidores para os veículos elétricos também despertaram o interesse de criminosos no Rio de Janeiro. Segundo especialistas ouvidos pelo g1, esses automóveis passaram a ser cobiçados por integrantes do tráfico de d",
-   "publicado_em": "2026-12-16T06:43:51+00:00",
-   "veiculos": [
-    "G1 Rio"
-   ],
-   "n_veiculos": 2,
-   "outras_materias": [],
-   "em_alta": [],
-   "rj": true,
-   "referencias_rj": [
-    "Rio de Janeiro",
-    "no Rio",
-    "RJ"
-   ],
-   "area": "Segurança pública",
-   "outras_areas": [],
-   "palavras_da_area": [
-    "tráfico",
-    "criminosos"
-   ],
-   "sinais_de_problema": [
-    "risco"
-   ],
-   "competencia_provavel": {
-    "tipo": "Estadual (atuação) com limites",
-    "fundamento": "CF art. 144, §§ 5º e 6º (polícias subordinadas ao Governador) e art. 24, XVI",
-    "alerta": "Crimes e penas são da União (CF art. 22, I). Organização das polícias e da Seap é de iniciativa do Governador."
-   },
-   "alerj_semelhantes": [],
-   "potencial": 5.8,
-   "faixa": "médio",
-   "metodo": "Triagem automática por palavras-chave; não substitui a análise da matriz da seção 8.",
-   "primeira_vez_em": "2026-12-16T07:24:16+00:00",
-   "visto_em": "2026-12-18T00:44:09+00:00"
-  },
-  {
    "id": "1da85ccc2777",
    "titulo": "ESTADO DO RIO PODERÁ INSTITUIR CARTEIRA DE IDENTIFICAÇÃO PARA PACIENTES COM CÂNCER",
    "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5wUG1QYzJRQjVqVk1VVl9WQ3BCTmlaQjF4T3N0am05Q0pyRjNxaFNmSGVhOEs0c3R4blVFb3JnX1pkdndadVJUaG9QWUR1WjFSb0N5eGhMeTFOWTZVWk1RdTR3?oc=5",
@@ -9508,7 +9256,7 @@
    "faixa": "médio",
    "metodo": "Triagem automática por palavras-chave; não substitui a análise da matriz da seção 8.",
    "primeira_vez_em": "2026-12-23T16:44:38+00:00",
-   "visto_em": "2026-12-24T20:41:31+00:00"
+   "visto_em": "2026-12-25T01:25:07+00:00"
   },
   {
    "id": "019dea639dd8",
@@ -9730,86 +9478,6 @@
    "visto_em": "2026-12-22T02:42:49+00:00"
   },
   {
-   "id": "e42941e50a32",
-   "titulo": "Estudo aponta empobrecimento de favelas do Rio durante auge das UPPs",
-   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNQ2FTemVtYVlLVXVtTWstS3ZHQ3hWTkZ0bjNPbnVidXNWNFRYUUhwVjMxN1IyNmlWS1hzSVd4OEh6REFCMUdjYlYwTGgzbDlfZkRUTGlKR3BfUEIweldxR0RlQXhhR3B6WURFSk9MdjNpTzlYY1hmMk1oa0ZGT0JMOVNDVFZ2d3R5UldMRzBya0N2MTJVSmJ6MjQ0OVMyS0VRUk5UUlVEeGliTzFoTy1PMHJPa19hTWYx?oc=5",
-   "veiculo": "R7",
-   "resumo": "",
-   "publicado_em": "2026-12-16T13:30:59+00:00",
-   "veiculos": [
-    "R7"
-   ],
-   "n_veiculos": 3,
-   "outras_materias": [],
-   "em_alta": [],
-   "rj": true,
-   "referencias_rj": [
-    "do Rio"
-   ],
-   "area": null,
-   "outras_areas": [],
-   "palavras_da_area": [],
-   "sinais_de_problema": [],
-   "competencia_provavel": null,
-   "alerj_semelhantes": [],
-   "potencial": 5.7,
-   "faixa": "médio",
-   "metodo": "Triagem automática por palavras-chave; não substitui a análise da matriz da seção 8.",
-   "primeira_vez_em": "2026-12-16T04:27:03+00:00",
-   "visto_em": "2026-12-18T00:44:09+00:00"
-  },
-  {
-   "id": "88a8d1a10f5f",
-   "titulo": "Pastor é preso acusado de abusar sexualmente de crianças e adolescentes de igreja no Rio",
-   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOLW1seW5vTDJEa1BsSENIeUUtSzl2Rm1tNkdFeFVNNlhLQUJmcUxhQ2pwUk9EUF9SSzRHMG1tWnVZamZMaUtZVXF5OUlncmNDLS1FQ3BJU0diRnJRMTNsTG5feTBZdG5hTGZCbEZiTmlSeER2YThGRC1tcFp6Smk1cHlYRWtkYU90Njc3V2hjNWYyc29kRUZDbU82NmVWRVF6NEtjZXhlME5iNkJCTVJyZTNFUDFHNm1GTmtuOHZocw?oc=5",
-   "veiculo": "VEJA",
-   "resumo": "",
-   "publicado_em": "2026-12-16T12:46:34+00:00",
-   "veiculos": [
-    "G1",
-    "Metrópoles",
-    "VEJA"
-   ],
-   "n_veiculos": 3,
-   "outras_materias": [
-    {
-     "titulo": "Pastor é preso em operação contra rede de exploração sexual de crianças e adolescentes em Macaé",
-     "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxPZ0xWUllYUkVkQ0lYeUN3Qm03aWNFdGg1aXpRaTNXQ2s4ekZhMUFVX0JITzlScEVDSWstRDBYR3ZUaC1mYlB1NWtwQklDUWl5RklwODBjcVF4OWcweWJsWmJCUjlPWlMyTi1zalAwVkdZWGZ0RVREWHF1LWFJUWdoSUtKdWQzdk4xMWRHREVBdjYxb2pkdUxWT1RKRU9JMktXclY2ZUxxTVBoQ3hYM1NSa1JVWFdMNEo4VG9NcWZGQUVvZUhhOE9CckJ0TGFlOV9xUXdHZm9CemZGNnhKSW9XOGIzb1Q1bjRU0gH3AUFVX3lxTE9peWthR1lhVHlBUVlRT2pKdzBfWEtWc1V3QW5SdVlVaEdRMnVKWjI0QnpDbnBmRmU4TWxIU2hwaHpzTkgyWEZkRDZSc3haR2UtYnlkc1RHZHhZa1IycmM4S3FYR0g2a29qdE4tcFZWRXEta0JENGJmeXJiYzktT2JaUFlQOGphaHFsN2lockFXUXE4OTdsQmRSSzRiMWxBcjRpVldNRWFTWGZJV3Vjb1FxdkQ2a1pCUlhaZDd6VEx5S2pWOFlZdGZuVEtvNFRZYm13TWdXRjZVbWVSWEIwQ3dEOXY0X3lvemZQckVJT0pwTEgzb1JUVzg?oc=5",
-     "veiculo": "G1"
-    },
-    {
-     "titulo": "Pastor é preso no RJ em operação contra exploração sexual de crianças",
-     "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQdHFKY1gxVkROR3VsS214WmNpTzhzS2VQR281bHJ3WXhpSW92cmphcmtYMjhlbkN1XzFKYTE4cVlIZUhxcnJMRy1kNG5mbm5LZWdRc2dUQ1ZQSzFaQ28zRHZORGVjSUt5eEE3WEtsVnI2Vzg5Z2l4bkhieV9wb2pXTHV1QmNoNDlLUjFpMWNkV3BWdXozVmQyYm53M0xsb2t0YkNIZ3dkOHNTYlZKRUY4bU9tM0Q3aF9HMDNqRVln?oc=5",
-     "veiculo": "Metrópoles"
-    }
-   ],
-   "em_alta": [],
-   "rj": true,
-   "referencias_rj": [
-    "Macaé",
-    "no Rio",
-    "RJ"
-   ],
-   "area": "Criança e adolescente",
-   "outras_areas": [],
-   "palavras_da_area": [
-    "crianças",
-    "adolescentes"
-   ],
-   "sinais_de_problema": [],
-   "competencia_provavel": {
-    "tipo": "Concorrente",
-    "fundamento": "CF art. 24, XV (proteção à infância e à juventude) e art. 227",
-    "alerta": "Não pode alterar o ECA (lei federal); cabe suplementar com política estadual."
-   },
-   "alerj_semelhantes": [],
-   "potencial": 5.7,
-   "faixa": "médio",
-   "metodo": "Triagem automática por palavras-chave; não substitui a análise da matriz da seção 8.",
-   "primeira_vez_em": "2026-12-16T19:31:08+00:00",
-   "visto_em": "2026-12-18T00:44:09+00:00"
-  },
-  {
    "id": "7adb215a6692",
    "titulo": "Polícia identifica segundo suspeito da execução do prefeito de Rio Bonito",
    "link": "https://g1.globo.com/rj/rio-de-janeiro/noticia/2026/12/23/policia-identifica-suspeito-morte-prefeito-de-rio-bonito.ghtml",
@@ -9963,48 +9631,42 @@
    "visto_em": "2026-12-19T00:38:12+00:00"
   },
   {
-   "id": "5a073b7e91c5",
-   "titulo": "Escritório do Crime de Caxias: operação mira criminosos ligados ao contraventor Adilsinho; 23 PMs são denunciados",
-   "link": "https://g1.globo.com/rj/rio-de-janeiro/noticia/2026/12/16/policia-civil-e-mp-deflagram-operacao.ghtml",
-   "veiculo": "G1 Rio",
-   "resumo": "MP e Polícia Civil cumprem 43 mandados de prisão; 23 PMs foram denunciados A Polícia Civil do RJ e o Ministério Público do Rio de Janeiro (MPRJ) prenderam, na manhã desta quarta-feira (16), 14 pessoas em uma operação contra a organização criminosa chefiada pelo contraventor Adilson Oliveira Coutinho Filho, o Adilsinho, que está preso no presídio de segurança máxima de Brasília. Segundo as investig",
-   "publicado_em": "2026-12-16T09:20:03+00:00",
+   "id": "af73fa777c61",
+   "titulo": "Nova lei do Rio obriga concessionárias a instalar hidrômetros dentro dos imóveis",
+   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNS041MDkzR2p5c3JQUWFxRk51UXliVlZnMFk5LXB1R0tpbnBMaEpuS0pKRnRiV3dKZWw5aEZieFpjbUZ1SEhHQThzUVNuaXV0QWVDQVZ4b0syZFdidnVfSC1WWGZpU2xaRmVzQWZvZ3k4azZUUzVaUUk1M3loT0JnYkpXQ1Zwc241SHZlRFlTMS1jRFZRTWdVN05fMlRramk4aXBnUkNwWU8yZkRCRUxaNkVDQ3F5OS05?oc=5",
+   "veiculo": "Campos 24Horas | Seu jornal na internet!",
+   "resumo": "",
+   "publicado_em": "2026-12-24T21:35:34+00:00",
    "veiculos": [
-    "G1 Rio"
+    "Campos 24Horas | Seu jornal na internet!"
    ],
-   "n_veiculos": 2,
+   "n_veiculos": 1,
    "outras_materias": [],
    "em_alta": [],
    "rj": true,
    "referencias_rj": [
-    "Rio de Janeiro",
-    "do Rio",
-    "RJ",
-    "MPRJ"
+    "do Rio"
    ],
-   "area": "Segurança pública",
-   "outras_areas": [
-    "Gestão pública e transparência"
-   ],
+   "area": "Habitação e urbanismo",
+   "outras_areas": [],
    "palavras_da_area": [
-    "polícia",
-    "Polícia Civil",
-    "crime",
-    "criminosos",
-    "presídio"
+    "imóveis"
    ],
-   "sinais_de_problema": [],
+   "sinais_de_problema": [
+    "lei",
+    "obriga"
+   ],
    "competencia_provavel": {
-    "tipo": "Estadual (atuação) com limites",
-    "fundamento": "CF art. 144, §§ 5º e 6º (polícias subordinadas ao Governador) e art. 24, XVI",
-    "alerta": "Crimes e penas são da União (CF art. 22, I). Organização das polícias e da Seap é de iniciativa do Governador."
+    "tipo": "Comum e concorrente",
+    "fundamento": "CF art. 23, IX e art. 24, I",
+    "alerta": "Uso do solo urbano é municipal (CF art. 30, VIII); direito civil e locação são da União (CF art. 22, I)."
    },
    "alerj_semelhantes": [],
-   "potencial": 5.6,
+   "potencial": 5.5,
    "faixa": "médio",
    "metodo": "Triagem automática por palavras-chave; não substitui a análise da matriz da seção 8.",
-   "primeira_vez_em": "2026-12-16T19:31:08+00:00",
-   "visto_em": "2026-12-18T00:44:09+00:00"
+   "primeira_vez_em": "2026-12-25T01:25:07+00:00",
+   "visto_em": "2026-12-25T01:25:07+00:00"
   },
   {
    "id": "bbb5e5aa1ee8",
@@ -10080,7 +9742,7 @@
    "faixa": "médio",
    "metodo": "Triagem automática por palavras-chave; não substitui a análise da matriz da seção 8.",
    "primeira_vez_em": "2026-12-24T16:38:31+00:00",
-   "visto_em": "2026-12-24T20:41:31+00:00"
+   "visto_em": "2026-12-25T01:25:07+00:00"
   },
   {
    "id": "997715f7d7c5",
@@ -11230,6 +10892,56 @@
    "visto_em": "2026-12-18T19:48:24+00:00"
   },
   {
+   "id": "60e74e3e2be0",
+   "titulo": "Coleta de lixo continua irregular em 12 bairros da Zona Norte do Rio; veja lista",
+   "link": "https://g1.globo.com/rj/rio-de-janeiro/noticia/2026/12/24/coleta-de-lixo-continua-irregular-em-12-bairros-da-zona-norte-do-rio-veja-lista.ghtml",
+   "veiculo": "G1 Rio",
+   "resumo": "Coleta de lixo continua irregular em 12 bairros da Zona Norte do Rio; veja lista A coleta de lixo ainda está irregular em 12 bairros da Zona Norte do Rio, segundo a Companhia Municipal de Limpeza Urbana (Comlurb). Apesar da força-tarefa montada pela prefeitura para normalizar o serviço, moradores continuam enfrentando problemas com o acúmulo de resíduos nas ruas. No início da semana, 89 bairros da",
+   "publicado_em": "2026-12-24T22:34:38+00:00",
+   "veiculos": [
+    "G1",
+    "G1 Rio"
+   ],
+   "n_veiculos": 2,
+   "outras_materias": [
+    {
+     "titulo": "Coleta de lixo continua irregular em 12 bairros da Zona Norte do Rio; veja lista",
+     "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOU0lTRURpX0F4OEVYNHR4a05nRDJsdkZmeGZDbU4wdW43WlBiRExxMklWek9WM0xvNDZaWXlobWI2VTY4RVFPRzJZWXVzRjhPNkhEVjVsTmpoM21YaGxOc3k3dXZvUS0zSnBrRHlQUVFyMzAzLV9fOW5RbnhLQ0xYN0o1WHRSVU5Gb3d4Vy1NcGdxYVBaLWVFSzNXMWEzX1NubVB2ZmhzWDhISEhUUWVpTG1JYU9sbkdNZjVvSDJJa1hNaXBfdzFkUlNIZW1WTmFsaWdJY0tFLUdYRXfSAeoBQVVfeXFMTXc5NmVUVUhOdTdrdF9TWlV0X1UzUmRnSVlfMjBaczUtRllMM0k4LUFqVnBYYWJablBkRUJSNGtLLUVDTllGNkdHUUI1N2lvcUVNR0pTY3hZMUxFSjI4WThOQVRnMzJYV2EwaHRkRzBHZ3hGeDhsRFYwRmxTU3dOWjRKaUI2aXQyTjAwQkZfWk9wakZ2T0dlcllZaENaNUl6cFN1WnBUWjFuS1VwQ2hoUVV2TlV6cmFKZ2FCVkZ3SHFNTzdRRGV2OFVtVnZVdmpsSTlnSmpiZ3dZOEJVSkhsQ2pGcDN5ZHExWDJ3?oc=5",
+     "veiculo": "G1"
+    },
+    {
+     "titulo": "Coleta de lixo continua irregular em 12 bairros da Zona Norte do Rio; veja lista",
+     "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOU0lTRURpX0F4OEVYNHR4a05nRDJsdkZmeGZDbU4wdW43WlBiRExxMklWek9WM0xvNDZaWXlobWI2VTY4RVFPRzJZWXVzRjhPNkhEVjVsTmpoM21YaGxOc3k3dXZvUS0zSnBrRHlQUVFyMzAzLV9fOW5RbnhLQ0xYN0o1WHRSVU5Gb3d4Vy1NcGdxYVBaLWVFSzNXMWEzX1NubVB2ZmhzWDhISEhUUWVpTG1JYU9sbkdNZjVvSDJJa1hNaXBfdzFkUlNIZW1WTmFsaWdJY0tFLUdYRXfSAeoBQVVfeXFMTXc5NmVUVUhOdTdrdF9TWlV0X1UzUmRnSVlfMjBaczUtRllMM0k4LUFqVnBYYWJablBkRUJSNGtLLUVDTllGNkdHUUI1N2lvcUVNR0pTY3hZMUxFSjI4WThOQVRnMzJYV2EwaHRkRzBHZ3hGeDhsRFYwRmxTU3dOWjRKaUI2aXQyTjAwQkZfWk9wakZ2T0dlcllZaENaNUl6cFN1WnBUWjFuS1VwQ2hoUVV2TlV6cmFKZ2FCVkZ3SHFNTzdRRGV2OFVtVnZVdmpsSTlnSmpiZ3dZOEJVSkhsQ2pGcDN5ZHExWDJ3?oc=5",
+     "veiculo": "G1"
+    }
+   ],
+   "em_alta": [],
+   "rj": true,
+   "referencias_rj": [
+    "Zona Norte",
+    "do Rio"
+   ],
+   "area": "Meio ambiente e animais",
+   "outras_areas": [],
+   "palavras_da_area": [
+    "lixo"
+   ],
+   "sinais_de_problema": [
+    "irregular"
+   ],
+   "competencia_provavel": {
+    "tipo": "Concorrente",
+    "fundamento": "CF art. 24, VI e VIII e art. 225",
+    "alerta": "Licenciamento e fiscalização pelo Inea dependem do Executivo; normas gerais são federais."
+   },
+   "alerj_semelhantes": [],
+   "potencial": 5.3,
+   "faixa": "médio",
+   "metodo": "Triagem automática por palavras-chave; não substitui a análise da matriz da seção 8.",
+   "primeira_vez_em": "2026-12-25T01:25:07+00:00",
+   "visto_em": "2026-12-25T01:25:07+00:00"
+  },
+  {
    "id": "81784e5f986e",
    "titulo": "Previsão do tempo hoje para Tanguá (RJ): Sol com muitas nuvens e períodos de céu nublado; noite com pancadas de chuva",
    "link": "https://g1.globo.com/rj/rio-de-janeiro/previsao-do-tempo/noticia/2026/12/23/previsao-do-tempo-hoje-para-tangua-rj-sol-com-muitas-nuvens-durante-o-dia-e-periodos-de-ceu-nublado-noite-com-muitas-nuvens.ghtml",
@@ -11350,7 +11062,7 @@
    "faixa": "médio",
    "metodo": "Triagem automática por palavras-chave; não substitui a análise da matriz da seção 8.",
    "primeira_vez_em": "2026-12-24T16:38:31+00:00",
-   "visto_em": "2026-12-24T20:41:31+00:00"
+   "visto_em": "2026-12-25T01:25:07+00:00"
   },
   {
    "id": "de6776eb599e",
@@ -11407,17 +11119,10 @@
    "resumo": "Prefeito diz que show de Natal em Copacabana está mantido O prefeito do Rio, Eduardo Cavaliere disse em entrevista ao RJ2 desta quarta-feira (23) que o show de Alcione, Jorge Aragão e Zeca Pagodinho na Praia de Copacabana está mantido sábado (26), com pontos de hidratação para o público. O Rio entrou nesta quarta no nível de calor 5, o mais alto da escala, pela primeira vez. O protocolo para essa ",
    "publicado_em": "2026-12-23T22:28:47+00:00",
    "veiculos": [
-    "G1",
     "G1 Rio"
    ],
    "n_veiculos": 2,
-   "outras_materias": [
-    {
-     "titulo": "Cavaliere diz que show de Alcione, Aragão e Zeca Pagodinho está mantido sábado e terá pontos de hidratação e área de saúde",
-     "link": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxPcHE3YnQ2bl9TNjgyRnE1aXFmNGFkWmdXckpOTUMxMjg5TEFjZU9JeklQbzBJYkFPRHN3M1JEY09SS2JjX3pobWN0Zk9WQXV6Q3dtUHpzWW45RWN0bDFaUDVXZXUtZFZDQVU0QWdJUTVWX08xbDE0aF9nTHRxS202aHE5QUZpRXltaHFnalhiZGNxY1VkZFN5ZnJZWVY2eGRmUnhjeGF4eGxuS1RlcVgzMGY3WGIwZ1d5ejNGNUxCaW9HcWh5c2t0X1FaNHZ3YWRjTlF6c29fbmllMHNpM3Y1VEpXMHdCampyMmVsUTVDRWx6cEtXdHZQQlhXZm1Id9IBjAJBVV95cUxOZjh3QVFkMWQ3V19nUkNkQ2F0NFlXbkZMUmJjUVl6RmZNUGRET0Rwa096czRNaUEyYndLdGJBZHJfQ0VSQUpiUmxjRUY4U0tIMUFtT2JyTkYtWnl2OTZWOXJSUDMtMzRzTWN0T3IwdjZDcFRsczQ4cS1iTkU0S0JJV0VZd2J3WmJCa0NJMUpQVXpfVnlVaE9ZcmVwbFVEVzlnblFMeW9tNDVjWktVUmJMdG14UDZrbV9NTkVIZ3JYYlhnb2pGS096WnNKWFEwMTZ6T2JsYUVNUjh6d0xZTXFmaTdib2FjNHl3UVExc2xjWEhXRjdhTkx2bkJWVUNERF94bVMxQjRPN3pWZjJN?oc=5",
-     "veiculo": "G1"
-    }
-   ],
+   "outras_materias": [],
    "em_alta": [],
    "rj": true,
    "referencias_rj": [
@@ -11445,7 +11150,7 @@
    "faixa": "médio",
    "metodo": "Triagem automática por palavras-chave; não substitui a análise da matriz da seção 8.",
    "primeira_vez_em": "2026-12-24T01:32:09+00:00",
-   "visto_em": "2026-12-24T20:41:31+00:00"
+   "visto_em": "2026-12-25T01:25:07+00:00"
   },
   {
    "id": "fe0fdb7b132f",
@@ -11538,7 +11243,7 @@
    "faixa": "médio",
    "metodo": "Triagem automática por palavras-chave; não substitui a análise da matriz da seção 8.",
    "primeira_vez_em": "2026-12-23T16:44:38+00:00",
-   "visto_em": "2026-12-24T20:41:31+00:00"
+   "visto_em": "2026-12-25T01:25:07+00:00"
   },
   {
    "id": "a72edc347c1f",
@@ -11584,7 +11289,7 @@
    "faixa": "médio",
    "metodo": "Triagem automática por palavras-chave; não substitui a análise da matriz da seção 8.",
    "primeira_vez_em": "2026-12-23T16:44:38+00:00",
-   "visto_em": "2026-12-24T20:41:31+00:00"
+   "visto_em": "2026-12-25T01:25:07+00:00"
   },
   {
    "id": "e24fd39ddf3b",
@@ -11621,7 +11326,7 @@
    "faixa": "médio",
    "metodo": "Triagem automática por palavras-chave; não substitui a análise da matriz da seção 8.",
    "primeira_vez_em": "2026-12-22T20:52:50+00:00",
-   "visto_em": "2026-12-24T20:41:31+00:00"
+   "visto_em": "2026-12-25T01:25:07+00:00"
   },
   {
    "id": "7d9026abf42e",
@@ -12139,79 +11844,43 @@
    "visto_em": "2026-12-19T23:55:05+00:00"
   },
   {
-   "id": "54bafaac032c",
-   "titulo": "Concurso PC RJ tem comissão de fiscalização formada para delegado",
-   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQUVlyTmVWeGt2WU1xOE44MzRGV1NOTFo1dkR3ekQxdTJvZ3pRbTk2T19iajVNUy1xZUpiSEdqWFl6T055XzloWWVJZ1ZUTmxfM1lzMGJEd3VGQUNpajZHNG1WM25XWWdQUzcyY01uTWtqMHpXSmRDR24yU2hYMzRISjlKTFdkZDhxVzdWMg?oc=5",
-   "veiculo": "Qconcursos Folha Dirigida",
+   "id": "0e59772e0039",
+   "titulo": "O prefeito do Rio de Janeiro Eduardo Cavaliere (PSD) sancionou a taxa de turismo que institui cobrança de R$ 20 para turistas internacionais e R$ 10 para turistas domésticos. A lei foi publicada no Diário Oficial do município e passa a valer após 90 dias, a p",
+   "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE96Sy1xUDJiX1hMVEwtQ0RzaTB2N0RDZ3RYaDJaVU9pQ1MzVjIyUmdGRUVHSzhFV3drX19xdThsTGNKRVVqTjF4UFhXUGNBSGg2Zmc?oc=5",
+   "veiculo": "Instagram",
    "resumo": "",
-   "publicado_em": "2026-12-16T12:36:51+00:00",
+   "publicado_em": "2026-12-24T21:46:35+00:00",
    "veiculos": [
-    "Qconcursos Folha Dirigida"
+    "Instagram"
    ],
-   "n_veiculos": 2,
+   "n_veiculos": 1,
    "outras_materias": [],
    "em_alta": [],
    "rj": true,
    "referencias_rj": [
-    "RJ"
-   ],
-   "area": "Gestão pública e transparência",
-   "outras_areas": [],
-   "palavras_da_area": [
-    "concurso"
-   ],
-   "sinais_de_problema": [
-    "fiscalização"
-   ],
-   "competencia_provavel": {
-    "tipo": "Estadual (autonomia)",
-    "fundamento": "CF art. 25 e art. 37",
-    "alerta": "Regime e remuneração de servidores e estrutura de órgãos são de iniciativa do Governador (CF art. 61, § 1º, II, por simetria). Normas gerais de licitação são da União (CF art. 22, XXVII)."
-   },
-   "alerj_semelhantes": [],
-   "potencial": 5.3,
-   "faixa": "médio",
-   "metodo": "Triagem automática por palavras-chave; não substitui a análise da matriz da seção 8.",
-   "primeira_vez_em": "2026-12-16T19:31:08+00:00",
-   "visto_em": "2026-12-18T00:44:09+00:00"
-  },
-  {
-   "id": "cec0a7398cf6",
-   "titulo": "Três chinesas são presas com 6,5 kg de ouro no Galeão; grupo tentava embarcar para Dubai",
-   "link": "https://g1.globo.com/rj/rio-de-janeiro/noticia/2026/12/16/tres-chinesas-sao-presas-com-65-kg-de-ouro-no-galeao.ghtml",
-   "veiculo": "G1 Rio",
-   "resumo": "Três chinesas são presas com 6,5 kg de ouro no Galeão A Polícia Federal (PF) prendeu em flagrante três chinesas que tentavam embarcar com aproximadamente 6,5 kg de ouro no Aeroporto Internacional do Galeão, na Ilha do Governador, Zona Norte do Rio. As prisões aconteceram na manhã desta terça-feira (15). As estrangeiras pretendiam embarcar em um voo comercial com destino a Dubai, nos Emirados Árabe",
-   "publicado_em": "2026-12-16T10:02:30+00:00",
-   "veiculos": [
-    "G1 Rio"
-   ],
-   "n_veiculos": 2,
-   "outras_materias": [],
-   "em_alta": [],
-   "rj": true,
-   "referencias_rj": [
-    "Zona Norte",
+    "Rio de Janeiro",
     "do Rio"
    ],
-   "area": "Segurança pública",
+   "area": "Cultura, esporte e turismo",
    "outras_areas": [],
    "palavras_da_area": [
-    "polícia"
+    "turismo",
+    "turistas"
    ],
    "sinais_de_problema": [
-    "flagrante"
+    "lei"
    ],
    "competencia_provavel": {
-    "tipo": "Estadual (atuação) com limites",
-    "fundamento": "CF art. 144, §§ 5º e 6º (polícias subordinadas ao Governador) e art. 24, XVI",
-    "alerta": "Crimes e penas são da União (CF art. 22, I). Organização das polícias e da Seap é de iniciativa do Governador."
+    "tipo": "Concorrente",
+    "fundamento": "CF art. 24, VII e IX e art. 215 a 217",
+    "alerta": "Datas comemorativas e títulos têm baixo impacto; prefira medidas de acesso, segurança e fomento."
    },
    "alerj_semelhantes": [],
-   "potencial": 5.3,
+   "potencial": 5.2,
    "faixa": "médio",
    "metodo": "Triagem automática por palavras-chave; não substitui a análise da matriz da seção 8.",
-   "primeira_vez_em": "2026-12-16T19:31:08+00:00",
-   "visto_em": "2026-12-18T00:44:09+00:00"
+   "primeira_vez_em": "2026-12-24T16:38:31+00:00",
+   "visto_em": "2026-12-25T01:25:07+00:00"
   },
   {
    "id": "698f8f36a765",
@@ -12228,7 +11897,7 @@
    "n_veiculos": 3,
    "outras_materias": [
     {
-     "titulo": "Duque de Caxias entra em alerta com previsão de calor de 43°C",
+     "titulo": "Duque de Caxias entra em alerta por calor de até 43°C neste Natal",
      "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPc0FNc1pMTUd3S2ZPUFJMOTB2MXRIVFhqcWQ5OEdfeTF5cUV2aEEwbTFreVV0S21PQ1hnd0IydGMtS0NhdEtlODkwdVNvR0JtbEJySEVkeXNINngxRHN2NVc2RW9UajJvMF9JU0w1clZGeUdCOUhSZElPOGFGVHNUaEhR?oc=5",
      "veiculo": "O Fluminense"
     },
@@ -12238,13 +11907,7 @@
      "veiculo": "O Dia"
     }
    ],
-   "em_alta": [
-    {
-     "termo": "previsão do tempo joinville",
-     "trafego": "100+",
-     "origem": "Google Trends · Brasil"
-    }
-   ],
+   "em_alta": [],
    "rj": true,
    "referencias_rj": [
     "Duque de Caxias"
@@ -12262,7 +11925,7 @@
    "faixa": "médio",
    "metodo": "Triagem automática por palavras-chave; não substitui a análise da matriz da seção 8.",
    "primeira_vez_em": "2026-12-24T16:38:31+00:00",
-   "visto_em": "2026-12-24T20:41:31+00:00"
+   "visto_em": "2026-12-25T01:25:07+00:00"
   },
   {
    "id": "40ac48e02b9e",
@@ -12301,46 +11964,7 @@
    "faixa": "médio",
    "metodo": "Triagem automática por palavras-chave; não substitui a análise da matriz da seção 8.",
    "primeira_vez_em": "2026-12-24T20:41:31+00:00",
-   "visto_em": "2026-12-24T20:41:31+00:00"
-  },
-  {
-   "id": "0e59772e0039",
-   "titulo": "O prefeito do Rio de Janeiro Eduardo Cavaliere (PSD) sancionou a taxa de turismo que institui cobrança de R$ 20 para turistas internacionais e R$ 10 para turistas domésticos. A lei foi publicada no Diário Oficial do município e passa a valer após 90 dias, a p",
-   "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE96Sy1xUDJiX1hMVEwtQ0RzaTB2N0RDZ3RYaDJaVU9pQ1MzVjIyUmdGRUVHSzhFV3drX19xdThsTGNKRVVqTjF4UFhXUGNBSGg2Zmc?oc=5",
-   "veiculo": "Instagram",
-   "resumo": "",
-   "publicado_em": "2026-12-24T16:08:42+00:00",
-   "veiculos": [
-    "Instagram"
-   ],
-   "n_veiculos": 1,
-   "outras_materias": [],
-   "em_alta": [],
-   "rj": true,
-   "referencias_rj": [
-    "Rio de Janeiro",
-    "do Rio"
-   ],
-   "area": "Cultura, esporte e turismo",
-   "outras_areas": [],
-   "palavras_da_area": [
-    "turismo",
-    "turistas"
-   ],
-   "sinais_de_problema": [
-    "lei"
-   ],
-   "competencia_provavel": {
-    "tipo": "Concorrente",
-    "fundamento": "CF art. 24, VII e IX e art. 215 a 217",
-    "alerta": "Datas comemorativas e títulos têm baixo impacto; prefira medidas de acesso, segurança e fomento."
-   },
-   "alerj_semelhantes": [],
-   "potencial": 5.2,
-   "faixa": "médio",
-   "metodo": "Triagem automática por palavras-chave; não substitui a análise da matriz da seção 8.",
-   "primeira_vez_em": "2026-12-24T16:38:31+00:00",
-   "visto_em": "2026-12-24T20:41:31+00:00"
+   "visto_em": "2026-12-25T01:25:07+00:00"
   },
   {
    "id": "9406f8e2dd43",
@@ -12369,7 +11993,7 @@
    "faixa": "médio",
    "metodo": "Triagem automática por palavras-chave; não substitui a análise da matriz da seção 8.",
    "primeira_vez_em": "2026-12-23T20:44:44+00:00",
-   "visto_em": "2026-12-24T20:41:31+00:00"
+   "visto_em": "2026-12-25T01:25:07+00:00"
   },
   {
    "id": "e04a14886c35",
@@ -12457,7 +12081,7 @@
    "faixa": "médio",
    "metodo": "Triagem automática por palavras-chave; não substitui a análise da matriz da seção 8.",
    "primeira_vez_em": "2026-12-23T16:44:38+00:00",
-   "visto_em": "2026-12-24T20:41:31+00:00"
+   "visto_em": "2026-12-25T01:25:07+00:00"
   },
   {
    "id": "5017156ce63a",
@@ -13084,45 +12708,6 @@
    "visto_em": "2026-12-19T23:55:05+00:00"
   },
   {
-   "id": "17664cef5953",
-   "titulo": "Mulher morre e homem fica ferido após deslizamento em Barra do Piraí durante temporal no RJ",
-   "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxNeUplSklFMTRRUVR1WFl5c1JhYW1VR1pVSVZsVTJ6a2tpV3dmQzdiNG93Zkxha0lOOTJaYU1ZcVhqbkswblBfRHE5SkRCMHd3NUQzSUg5clY1U05jOHBySVVLdmxHXzFhSTRfYnpzVTA0a0Rxemg2eHY0TWozckRSblJBbGRZSUpqWnMwcVBtVTJlZ3F4c1l5R0JlbkxGNTFvMTVDbGxaQVFOSXIzTWZ5VEJiUlhoVHZTdk1DcEhDeTZsS0doNGdwQXlaSGhSVlNzS3ZuZEhmdXBnNTRFdVRBa19qdjlpOXJ20gH3AUFVX3lxTE9mR3l1NWFPZlRlb2VuUXlLOG9BNndxUVdZam1sMHJzV3ZfNWZHR2lEUUZGZ2doY0w2NGxuQTUtOWJMcWpCUDVRdThoQ0J4MFlmV0FLZ1lXelNNVUhOa0taVWVWSi02MWdCQkZHUTJTQ0laZXVBR0FnQk9qX3Y0UjIwMzFaZUltTzUzTXd3cDVBUU9pWkk1TndiaS0tZmhTVG1jOGkwWVlXQnVqTnZrYVg4UjhjUHJ2N3JJZnh5cFg5QlU1Z3laTTNIdExSejJvTjlPa1JSS1h2YnppbUQ5ZTJxcnMxc21kMld3c093ZXViaXFnSDRZcXc?oc=5",
-   "veiculo": "CBN",
-   "resumo": "",
-   "publicado_em": "2026-12-17T21:02:30+00:00",
-   "veiculos": [
-    "CBN"
-   ],
-   "n_veiculos": 1,
-   "outras_materias": [],
-   "em_alta": [],
-   "rj": true,
-   "referencias_rj": [
-    "Barra do Piraí",
-    "RJ"
-   ],
-   "area": "Defesa civil e chuvas",
-   "outras_areas": [],
-   "palavras_da_area": [
-    "temporal",
-    "deslizamento"
-   ],
-   "sinais_de_problema": [
-    "morre"
-   ],
-   "competencia_provavel": {
-    "tipo": "Comum",
-    "fundamento": "CF art. 23, IX e XI e art. 144, § 5º (Corpo de Bombeiros)",
-    "alerta": "Normas gerais de defesa civil são da União (CF art. 22, XXVIII); planos e obras dependem do Executivo."
-   },
-   "alerj_semelhantes": [],
-   "potencial": 5.2,
-   "faixa": "médio",
-   "metodo": "Triagem automática por palavras-chave; não substitui a análise da matriz da seção 8.",
-   "primeira_vez_em": "2026-12-18T00:44:09+00:00",
-   "visto_em": "2026-12-18T00:44:09+00:00"
-  },
-  {
    "id": "5e5f0ee53a4c",
    "titulo": "Quem são os 23 secretários escolhidos por Douglas Ruas para o governo do RJ",
    "link": "https://g1.globo.com/rj/rio-de-janeiro/noticia/2026/12/17/quem-sao-os-23-secretarios-escolhidos-por-douglas-ruas-para-o-governo-do-rj.ghtml",
@@ -13166,48 +12751,6 @@
    "metodo": "Triagem automática por palavras-chave; não substitui a análise da matriz da seção 8.",
    "primeira_vez_em": "2026-12-17T19:46:32+00:00",
    "visto_em": "2026-12-19T23:55:05+00:00"
-  },
-  {
-   "id": "8491a42aedc3",
-   "titulo": "Polícia flagra três mulheres em câmara de bronzeamento artificial dias após influencer relatar queimaduras: 'Espaço improvisado na residência', diz delegado",
-   "link": "https://g1.globo.com/rj/regiao-dos-lagos/noticia/2026/12/17/espaco-de-bronzeamento-artificial-era-improvisado-em-uma-residencia-diz-policia.ghtml",
-   "veiculo": "G1 Rio",
-   "resumo": "Polícia flagra 'gato' de energia onde câmara de bronzeamento queimou influenciadora. Em uma ação coordenada com a Enel, a Polícia Civil de Rio das Ostras (RJ) descobriu, em uma ação realizada nesta quarta-feira (16), que o espaço de bronzeamento clandestino onde a influenciadora digital Vanessa Pereira dos Santos, de 26 anos, saiu queimada após três horas de sessão era improvisado na residência de",
-   "publicado_em": "2026-12-17T17:31:04+00:00",
-   "veiculos": [
-    "G1 Rio"
-   ],
-   "n_veiculos": 1,
-   "outras_materias": [],
-   "em_alta": [],
-   "rj": true,
-   "referencias_rj": [
-    "Rio das Ostras",
-    "RJ"
-   ],
-   "area": "Segurança pública",
-   "outras_areas": [
-    "Meio ambiente e animais",
-    "Serviços públicos (luz, água, gás)"
-   ],
-   "palavras_da_area": [
-    "polícia",
-    "Polícia Civil"
-   ],
-   "sinais_de_problema": [
-    "flagra"
-   ],
-   "competencia_provavel": {
-    "tipo": "Estadual (atuação) com limites",
-    "fundamento": "CF art. 144, §§ 5º e 6º (polícias subordinadas ao Governador) e art. 24, XVI",
-    "alerta": "Crimes e penas são da União (CF art. 22, I). Organização das polícias e da Seap é de iniciativa do Governador."
-   },
-   "alerj_semelhantes": [],
-   "potencial": 5.2,
-   "faixa": "médio",
-   "metodo": "Triagem automática por palavras-chave; não substitui a análise da matriz da seção 8.",
-   "primeira_vez_em": "2026-12-17T19:46:32+00:00",
-   "visto_em": "2026-12-18T00:44:09+00:00"
   },
   {
    "id": "b8d5a26af379",
@@ -13377,44 +12920,6 @@
    "visto_em": "2026-12-18T19:48:24+00:00"
   },
   {
-   "id": "ef6a7d8ce558",
-   "titulo": "Defesa Civil de Niterói emite alerta de chuva severa",
-   "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOQW1DMlAxSnJuOHJLWklMb1g0RDljeXUwMG1BYlZjeWxubVBlc2hRaktDM0I3S2RndWc3c1Y3eU1HckQtTU5SN1k4bm5fMy1pMnhJMWpjaXF6UlBuaGxtdFNLM3JMcmJTRkNnZTNVeHhDaVhvMGF3NWxtUkZZektDSXd6UWhOZw?oc=5",
-   "veiculo": "Prefeitura Municipal de Niterói",
-   "resumo": "",
-   "publicado_em": "2026-12-16T20:44:20+00:00",
-   "veiculos": [
-    "Prefeitura Municipal de Niterói"
-   ],
-   "n_veiculos": 1,
-   "outras_materias": [],
-   "em_alta": [],
-   "rj": true,
-   "referencias_rj": [
-    "Niterói"
-   ],
-   "area": "Defesa civil e chuvas",
-   "outras_areas": [],
-   "palavras_da_area": [
-    "chuva",
-    "Defesa Civil"
-   ],
-   "sinais_de_problema": [
-    "alerta"
-   ],
-   "competencia_provavel": {
-    "tipo": "Comum",
-    "fundamento": "CF art. 23, IX e XI e art. 144, § 5º (Corpo de Bombeiros)",
-    "alerta": "Normas gerais de defesa civil são da União (CF art. 22, XXVIII); planos e obras dependem do Executivo."
-   },
-   "alerj_semelhantes": [],
-   "potencial": 5.2,
-   "faixa": "médio",
-   "metodo": "Triagem automática por palavras-chave; não substitui a análise da matriz da seção 8.",
-   "primeira_vez_em": "2026-12-17T15:53:25+00:00",
-   "visto_em": "2026-12-18T00:44:09+00:00"
-  },
-  {
    "id": "823e0f689845",
    "titulo": "Alunos de Direito da Uerj são denunciados ao MPRJ por racismo",
    "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQZXN1dFZwem9LWnpsV1RpOWc1OHdwanBPaVV1aEM0amtMNjJmRG1nZGphcUpaWUNCNml1LWVhbW4wblJ5OGdUaEdNMkhCeUxuY3kyU0xsOXUyRXBmUlZaeW1BUXdWSkdOLXBld0dYc2ViN0dHQlFKVHREYWVCMFNJVGNqWk9oQ2E3UFg4Vy16S2JFbWRkNWE2VlFBOTdpOFZheFRkb0R4aXRRNDRqTHVFMGhSZjQ0UmZUNEVXYtIBwgFBVV95cUxQVnc3VXUzWHR3Z25GOFctMHNaWEloYk9jamExSEhvOU1CVkwtdTRQbTNGcmFNTXFjN0tXUHd4TUl4elNIZzRaRTE1Z3FDSTBNT2NNel8xWXp4eHZKckZ0ODZqWi12elJzZ3FSTTdNVTJweW91SVZCWlJETnkzdjVHQ3A0R3BtZkNCWURDLUJQSmhBRlc1MGs0Ti1Ud0VyZHN5VEY3cDBZSFdMUVh2ZHVpSkN0aVhNSTdpUEUyUWtSYzRyZw?oc=5",
@@ -13487,7 +12992,7 @@
    "faixa": "médio",
    "metodo": "Triagem automática por palavras-chave; não substitui a análise da matriz da seção 8.",
    "primeira_vez_em": "2026-12-23T20:44:44+00:00",
-   "visto_em": "2026-12-24T20:41:31+00:00"
+   "visto_em": "2026-12-25T01:25:07+00:00"
   },
   {
    "id": "405483043214",
@@ -13567,7 +13072,7 @@
    "faixa": "médio",
    "metodo": "Triagem automática por palavras-chave; não substitui a análise da matriz da seção 8.",
    "primeira_vez_em": "2026-12-22T16:58:16+00:00",
-   "visto_em": "2026-12-24T20:41:31+00:00"
+   "visto_em": "2026-12-25T01:25:07+00:00"
   },
   {
    "id": "6e5dd0263f9b",
@@ -14149,47 +13654,6 @@
    "visto_em": "2026-12-18T15:51:15+00:00"
   },
   {
-   "id": "04ef7b2d42b3",
-   "titulo": "Crianças expõem pinturas feitas em projeto de artes na Maré",
-   "link": "https://g1.globo.com/rj/rio-de-janeiro/noticia/2026/12/16/criancas-expoem-pinturas-feitas-em-projeto-de-artes-na-mare.ghtml",
-   "veiculo": "G1 Rio",
-   "resumo": "Crianças da Maré expõem pinturas feitas em projeto de artes na Nova Holanda Daniel Wicke/ Luiz Menezes/ Divulgação Crianças e adolescentes participantes do projeto Encontro das Artes, na comunidade da Nova Holanda, no Conjunto de Favelas da Maré, na Zona Norte do Rio, apresentaram suas pinturas em uma exposição realizada neste último fim de semana. O evento reuniu familiares dos alunos e marcou a ",
-   "publicado_em": "2026-12-16T09:00:01+00:00",
-   "veiculos": [
-    "G1 Rio"
-   ],
-   "n_veiculos": 2,
-   "outras_materias": [],
-   "em_alta": [],
-   "rj": true,
-   "referencias_rj": [
-    "Zona Norte",
-    "do Rio",
-    "Maré"
-   ],
-   "area": "Criança e adolescente",
-   "outras_areas": [
-    "Educação",
-    "Habitação e urbanismo"
-   ],
-   "palavras_da_area": [
-    "crianças",
-    "adolescentes"
-   ],
-   "sinais_de_problema": [],
-   "competencia_provavel": {
-    "tipo": "Concorrente",
-    "fundamento": "CF art. 24, XV (proteção à infância e à juventude) e art. 227",
-    "alerta": "Não pode alterar o ECA (lei federal); cabe suplementar com política estadual."
-   },
-   "alerj_semelhantes": [],
-   "potencial": 5.1,
-   "faixa": "médio",
-   "metodo": "Triagem automática por palavras-chave; não substitui a análise da matriz da seção 8.",
-   "primeira_vez_em": "2026-12-16T09:31:15+00:00",
-   "visto_em": "2026-12-18T00:44:09+00:00"
-  },
-  {
    "id": "90535f846d6d",
    "titulo": "Operação mira quadrilha que falsificava ofícios da Polícia Civil e usava nomes de delegados da DRCI para obter dados sigilosos",
    "link": "https://g1.globo.com/rj/rio-de-janeiro/noticia/2026/12/23/operacao-mira-quadrilha-que-falsificava-oficios-da-policia.ghtml",
@@ -14222,7 +13686,7 @@
    "faixa": "médio",
    "metodo": "Triagem automática por palavras-chave; não substitui a análise da matriz da seção 8.",
    "primeira_vez_em": "2026-12-23T16:44:38+00:00",
-   "visto_em": "2026-12-24T20:41:31+00:00"
+   "visto_em": "2026-12-25T01:25:07+00:00"
   },
   {
    "id": "0d452cab531c",
@@ -14352,86 +13816,6 @@
    "metodo": "Triagem automática por palavras-chave; não substitui a análise da matriz da seção 8.",
    "primeira_vez_em": "2026-12-17T15:53:25+00:00",
    "visto_em": "2026-12-19T15:04:28+00:00"
-  },
-  {
-   "id": "cad0bb81d9f4",
-   "titulo": "MP e Polícia Civil combatem tráfico de animais silvestres no Rio",
-   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPOUNYTzBVaWpDM2pzQmRyWk96eHNIWkY1emZacmh6SWVSQlpYaE9kNmxMNzBnZjVUb29ybnEtMHByRFFYNDdsVkp5UGRmRkY1LXpKMEIyUkxGMUxxalZ3Z1JLV2xGcnVNYkhQRmFTbXc2NUdaWmNpU2VPSXVZcFdzOEE4eThoc3RRdmZXR3I3MDZ6d2NERzljcnNkbnJsT09sLWRMcWRSTnJ4ejV6Vzc3YW8zTU1kQWVTbGUw?oc=5",
-   "veiculo": "Agência Brasil",
-   "resumo": "",
-   "publicado_em": "2026-12-16T10:28:00+00:00",
-   "veiculos": [
-    "Agência Brasil"
-   ],
-   "n_veiculos": 1,
-   "outras_materias": [],
-   "em_alta": [],
-   "rj": true,
-   "referencias_rj": [
-    "no Rio"
-   ],
-   "area": "Segurança pública",
-   "outras_areas": [
-    "Meio ambiente e animais"
-   ],
-   "palavras_da_area": [
-    "polícia",
-    "Polícia Civil",
-    "tráfico"
-   ],
-   "sinais_de_problema": [],
-   "competencia_provavel": {
-    "tipo": "Estadual (atuação) com limites",
-    "fundamento": "CF art. 144, §§ 5º e 6º (polícias subordinadas ao Governador) e art. 24, XVI",
-    "alerta": "Crimes e penas são da União (CF art. 22, I). Organização das polícias e da Seap é de iniciativa do Governador."
-   },
-   "alerj_semelhantes": [],
-   "potencial": 5.0,
-   "faixa": "médio",
-   "metodo": "Triagem automática por palavras-chave; não substitui a análise da matriz da seção 8.",
-   "primeira_vez_em": "2026-12-17T15:53:25+00:00",
-   "visto_em": "2026-12-18T00:44:09+00:00"
-  },
-  {
-   "id": "c7176aa906b3",
-   "titulo": "Polícia prende dupla suspeita de abastecer tráfico do RJ com produtos químicos para fabricação de loló e lança-perfume",
-   "link": "https://g1.globo.com/rj/rio-de-janeiro/noticia/2026/12/16/policia-prende-dupla-suspeita-trafico.ghtml",
-   "veiculo": "G1 Rio",
-   "resumo": "A Polícia Civil prendeu, na manhã desta quarta-feira (16), dois suspeitos de integrar um esquema interestadual de fornecimento de produtos químicos para a fabricação de loló e lança-perfume em comunidades dominadas pelo tráfico de drogas no Rio de Janeiro. Marcelo da Conceição, conhecido como Marcelo Índio, e Liane Braga de Oliveira foram presos em Maricá, na Região Metropolitana do Rio, por agent",
-   "publicado_em": "2026-12-16T10:04:56+00:00",
-   "veiculos": [
-    "G1 Rio"
-   ],
-   "n_veiculos": 1,
-   "outras_materias": [],
-   "em_alta": [],
-   "rj": true,
-   "referencias_rj": [
-    "Rio de Janeiro",
-    "Maricá",
-    "no Rio",
-    "do Rio",
-    "RJ"
-   ],
-   "area": "Segurança pública",
-   "outras_areas": [],
-   "palavras_da_area": [
-    "polícia",
-    "Polícia Civil",
-    "tráfico"
-   ],
-   "sinais_de_problema": [],
-   "competencia_provavel": {
-    "tipo": "Estadual (atuação) com limites",
-    "fundamento": "CF art. 144, §§ 5º e 6º (polícias subordinadas ao Governador) e art. 24, XVI",
-    "alerta": "Crimes e penas são da União (CF art. 22, I). Organização das polícias e da Seap é de iniciativa do Governador."
-   },
-   "alerj_semelhantes": [],
-   "potencial": 5.0,
-   "faixa": "médio",
-   "metodo": "Triagem automática por palavras-chave; não substitui a análise da matriz da seção 8.",
-   "primeira_vez_em": "2026-12-16T19:31:08+00:00",
-   "visto_em": "2026-12-18T00:44:09+00:00"
   }
  ]
 }
