@@ -1,13 +1,12 @@
 {
- "executado_em": "2026-12-25T00:57:32+00:00",
- "na_lista": 15,
+ "executado_em": "2026-12-25T16:24:38+00:00",
+ "na_lista": 0,
  "novos": 0,
  "total_acumulado": 106,
  "requisicoes": [
   {
    "url": "https://www3.alerj.rj.gov.br/lotus_notes/default.asp?id=161",
-   "status": 200,
-   "bytes": 123672
+   "status": 500
   }
  ]
 }
