@@ -1,716 +1,838 @@
 {
- "atualizado_em": "2026-12-28T01:17:26+00:00",
+ "atualizado_em": "2026-12-28T20:11:24+00:00",
  "fonte": "Google Trends (Brasil) e assuntos do momento no X (Rio de Janeiro)",
  "total": 40,
  "assuntos": [
   {
-   "termo": "sandra annenberg",
+   "termo": "porto x nacional",
    "origem": "Google Trends · Brasil",
-   "trafego": "2000+",
-   "publicado_em": "2026-12-28T01:00:00+00:00",
+   "trafego": "1000+",
+   "publicado_em": "2026-12-28T19:50:00+00:00",
    "noticias": [
     {
-     "titulo": "Sandra Annenberg fala pela primeira vez na TV sobre descoberta de câncer ósseo: 'Com muita saúde'",
-     "link": "https://f5.folha.uol.com.br/televisao/2026/12/sandra-annenberg-fala-pela-primeira-vez-na-tv-sobre-descoberta-de-cancer-osseo-com-muita-saude.shtml",
+     "titulo": "Porto x Nacional: onde assistir, prováveis escalações e horário da partida pelo Português",
+     "link": "https://www.gazetaesportiva.com/campeonatos/liga-nos/porto-x-nacional-onde-assistir-campeonato-portugues-16-rodada/",
+     "veiculo": "Gazeta Esportiva"
+    },
+    {
+     "titulo": "Farioli quer recuperar \"bons hábitos\" defensivos frente ao Nacional",
+     "link": "https://www.rtp.pt/noticias/fc-porto/farioli-quer-recuperar-bons-habitos-defensivos-frente-ao-nacional_d1787913",
+     "veiculo": "RTP"
+    },
+    {
+     "titulo": "Direto: siga a conferência de imprensa de Francesco Farioli",
+     "link": "https://www.abola.pt/noticias/direto-siga-a-conferencia-de-imprensa-de-francesco-farioli-2026122712052477529",
+     "veiculo": "A Bola"
+    }
+   ]
+  },
+  {
+   "termo": "la niña",
+   "origem": "Google Trends · Brasil",
+   "trafego": "2000+",
+   "publicado_em": "2026-12-28T19:40:00+00:00",
+   "noticias": [
+    {
+     "titulo": "Es futbol amateur: Dura postura del Club Atlético La Niña por no jugarse la Final del torneo de Ascenso 2026",
+     "link": "https://elregionaldigital.com.ar/tras-decisiones-de-escritories-dura-postura-del-club-atletico-la-nina-por-no-jugarse-la-final-del-torneo-de-ascenso-2026/",
+     "veiculo": "El Regional Digital"
+    },
+    {
+     "titulo": "La Niña tomó una decisión: no jugará la definición del Ascenso si se disputa en 2027",
+     "link": "https://www.latrochadigital.com.ar/2026/12/28/la-nina-tomo-una-decision-no-jugara-la-definicion-del-ascenso-si-se-disputa-en-2027/",
+     "veiculo": "La Trocha"
+    },
+    {
+     "titulo": "El Club Atlético La Niña anunció que no disputará en 2027 la definición del Torneo 2026 de Ascenso",
+     "link": "https://www.diariotiempodigital.com/deportes/futbol/96299_el-club-atltico-la-nia-anunci-que-no-disputar-en-2027-la-definicin-del-torneo-2026-de-ascenso",
+     "veiculo": "Diario Tiempo Digital - 9 de Julio"
+    }
+   ]
+  },
+  {
+   "termo": "gustavo scarpa",
+   "origem": "Google Trends · Brasil",
+   "trafego": "2000+",
+   "publicado_em": "2026-12-28T19:30:00+00:00",
+   "noticias": [
+    {
+     "titulo": "Gustavo Scarpa desabafa e explica por que não se apresentou ao Atlético-MG",
+     "link": "https://ge.globo.com/futebol/times/atletico-mg/noticia/2026/12/28/gustavo-scarpa-explica-por-que-nao-se-apresentou-ao-atletico-mg-e-conta-bastidores.ghtml",
+     "veiculo": "ge"
+    },
+    {
+     "titulo": "Fora dos planos do Atlético-MG, Scarpa desabafa: ‘Fiquei surpreso’",
+     "link": "https://esportes.r7.com/jogada-10/fora-dos-planos-do-atletico-mg-scarpa-desabafa-fiquei-surpreso-28122026/",
+     "veiculo": "R7 Esportes"
+    },
+    {
+     "titulo": "Atlético tem ausências de peso em reapresentação para 2027",
+     "link": "https://www.cartacapital.com.br/esporte/atletico-tem-ausencias-de-peso-em-reapresentacao-para-2027/",
+     "veiculo": "CartaCapital"
+    }
+   ]
+  },
+  {
+   "termo": "prejuízo",
+   "origem": "Google Trends · Brasil",
+   "trafego": "200+",
+   "publicado_em": "2026-12-28T19:30:00+00:00",
+   "noticias": [
+    {
+     "titulo": "Em pleno Natal, novas falhas da Copel causam a morte de 240 mil tilápias no Oeste do Paraná",
+     "link": "https://www.sistemafaep.org.br/em-pleno-natal-novas-falhas-da-copel-causam-a-morte-de-240-mil-tilapias-no-oeste-do-parana/",
+     "veiculo": "Sistema FAEP"
+    },
+    {
+     "titulo": "VÍDEO: piscicultor perde quase 70 mil tilápias após quedas de energia em propriedade rural no Paraná",
+     "link": "https://g1.globo.com/pr/oeste-sudoeste/noticia/2026/12/28/piscicultor-perde-tilapias-apos-quedas-de-energia.ghtml",
+     "veiculo": "G1"
+    },
+    {
+     "titulo": "Vídeo: 240 mil tilápias morrem durante o Natal no Oeste do Paraná após falhas de energia",
+     "link": "https://www.itatiaia.com.br/agro/video-240-mil-tilapias-morrem-durante-o-natal-no-oeste-do-parana-apos-falhas-de-energia/",
+     "veiculo": "Rádio Itatiaia"
+    }
+   ]
+  },
+  {
+   "termo": "paulo borrachinha",
+   "origem": "Google Trends · Brasil",
+   "trafego": "200+",
+   "publicado_em": "2026-12-28T19:30:00+00:00",
+   "noticias": [
+    {
+     "titulo": "Navajo Stirling intensifica provocações a Paulo Borrachinha: \"Vai ser apagado\"",
+     "link": "https://www.uol.com.br/esporte/ultimas-noticias/ag-fight/2026/12/28/navajo-stirling-intensifica-provocacoes-a-paulo-borrachinha-vai-ser-apagado.htm",
      "veiculo": "UOL"
     },
     {
-     "titulo": "O que é condrossarcoma? Médico explica câncer ósseo descoberto por Sandra Annenberg",
-     "link": "https://www.itatiaia.com.br/saude/o-que-e-condrossarcoma-medico-explica-cancer-osseo-descoberto-por-sandra-annenberg/",
-     "veiculo": "Rádio Itatiaia"
+     "titulo": "Paulo Borrachinha aceita desafio de amigo de Adesanya por duelo no UFC: 'Mande o contrato'",
+     "link": "https://www.espn.com.br/mma/ufc/artigo/_/id/17678616/paulo-borrachinha-aceita-desafio-de-amigo-de-adesanya-por-duelo-no-ufc-mande-o-contrato",
+     "veiculo": "ESPN Brasil"
     },
     {
-     "titulo": "Sandra Annenberg revela que retirou tumor ósseo: entenda o condrossarcoma",
-     "link": "https://oglobo.globo.com/saude/noticia/2026/12/23/sandra-annenberg-revela-que-retirou-tumor-osseo-entenda-o-condrossarcoma.ghtml",
-     "veiculo": "O GLOBO"
+     "titulo": "UFC: brasileiro aceita desafio de nocauteador invicto",
+     "link": "https://www.lance.com.br/lutas/nocauteador-invicto-do-ufc-desafia-brasileiro-que-aceita-mande-o-contrato.html",
+     "veiculo": "LANCE!"
     }
    ]
   },
   {
-   "termo": "lakers x grizzlies",
-   "origem": "Google Trends · Brasil",
-   "trafego": "200+",
-   "publicado_em": "2026-12-28T01:00:00+00:00",
-   "noticias": [
-    {
-     "titulo": "Clippers x Grizzlies: horário e como acompanhar o jogo da NBA",
-     "link": "https://ofluminense.com.br/clippers-grizzlies-nba-27-dezembro-2026-onde-assistir/",
-     "veiculo": "O Fluminense"
-    },
-    {
-     "titulo": "Lakers x Grizzlies: onde assistir à volta de Los Angeles à quadra após o Natal",
-     "link": "https://revistaoeste.com/esporte/lakers-grizzlies-onde-assistir-27-12-2026/",
-     "veiculo": "Revista Oeste"
-    },
-    {
-     "titulo": "Lakers x Grizzlies: Onde assistir, lesões e a dúvida sobre Doncic",
-     "link": "https://lakersbrasil.com/pre-jogo/onde-assistir-palpites-lakers-x-grizzlies-27-12-2026/",
-     "veiculo": "Lakers Brasil"
-    }
-   ]
-  },
-  {
-   "termo": "drauzio varella",
-   "origem": "Google Trends · Brasil",
-   "trafego": "200+",
-   "publicado_em": "2026-12-28T01:00:00+00:00",
-   "noticias": [
-    {
-     "titulo": "“O meu descanso é esse”, diz Drauzio Varella sobre trabalhar aos 83",
-     "link": "https://saude.abril.com.br/medicina/o-meu-descanso-e-esse-diz-drauzio-varella-sobre-trabalhar-aos-83/",
-     "veiculo": "Assine Abril"
-    },
-    {
-     "titulo": "Drauzio Varella, médico, explica por que segue trabalhando aos 83 anos e o que passou a valorizar com a idade: “O meu descanso é esse”",
-     "link": "https://portal6.com.br/2026/12/27/drauzio-varella-medico-explica-por-que-segue-trabalhando-aos-83-anos-e-o-que-passou-a-valorizar-com-a-idade-o-meu-descanso-e-esse/",
-     "veiculo": "Portal 6"
-    },
-    {
-     "titulo": "Saiba os cuidados com o calor extremo e como refrescar a casa durante os dias quentes",
-     "link": "https://www1.folha.uol.com.br/equilibrioesaude/2026/12/saiba-os-cuidados-com-o-calor-extremo-e-como-refrescar-a-casa-durante-os-dias-quentes.shtml",
-     "veiculo": "Folha de S.Paulo"
-    }
-   ]
-  },
-  {
-   "termo": "miami heat",
-   "origem": "Google Trends · Brasil",
-   "trafego": "200+",
-   "publicado_em": "2026-12-28T01:00:00+00:00",
-   "noticias": [
-    {
-     "titulo": "Hornets vs Heat LIVE, Live Score, Box Score Stats and NBA Play-by-Play (112-95)",
-     "link": "https://www.vavel.com/en-us/nba/2026/12/27/1285244-hornets-vs-heat-live-score-updates-stats-and-nba-play-by-play.html",
-     "veiculo": "VAVEL.com"
-    },
-    {
-     "titulo": "Naz Reid Out Dec. 27 Against Heat Due To Patellar Injury",
-     "link": "https://www.fanduel.com/research/nba/player-news/injuries/naz-reid-out-december-27-2026-against-heat-patellar",
-     "veiculo": "FanDuel"
-    },
-    {
-     "titulo": "Heat Coach Spoelstra Demands Physicality After Two Blowout Losses",
-     "link": "https://sports.yahoo.com/nba/articles/heat-coach-spoelstra-demands-physicality-190600322.html",
-     "veiculo": "Yahoo Sports"
-    }
-   ]
-  },
-  {
-   "termo": "pioneiro",
-   "origem": "Google Trends · Brasil",
-   "trafego": "200+",
-   "publicado_em": "2026-12-28T01:00:00+00:00",
-   "noticias": [
-    {
-     "titulo": "Seu Anísio morre aos 110 anos e deixa legado na história de Taquaruçu",
-     "link": "https://g1.globo.com/to/tocantins/videos-ja-2-edicao-to/video/seu-anisio-morre-aos-110-anos-e-deixa-legado-na-historia-de-taquarucu-15365623.ghtml",
-     "veiculo": "G1"
-    },
-    {
-     "titulo": "Pioneiro do Tocantins morre aos 110 anos",
-     "link": "https://www.jornaldotocantins.com.br/cidades/pioneiro-do-tocantins-morre-aos-110-anos-1.3495660",
-     "veiculo": "Jornal do Tocantins"
-    },
-    {
-     "titulo": "Morre aos 110 anos pioneiro de Taquaruçu, Anísio Moura",
-     "link": "https://tocantins.jornalopcao.com.br/noticias/morre-aos-110-anos-pioneirode-taquarucu-anisio-moura-607368/",
-     "veiculo": "Jornal Opção | Tocantins"
-    }
-   ]
-  },
-  {
-   "termo": "banco do nordeste",
-   "origem": "Google Trends · Brasil",
-   "trafego": "100+",
-   "publicado_em": "2026-12-28T01:00:00+00:00",
-   "noticias": [
-    {
-     "titulo": "Banco do Nordeste anuncia concurso público para provimento de vagas de níveis médio e superior",
-     "link": "https://www.bnb.gov.br/imprensa/noticias/-/asset_publisher/QGdgGhxvRtMv/content/banco-do-nordeste-anuncia-concurso-p%C3%BAblico-para-provimento-de-vagas-de-n%C3%ADveis-m%C3%A9dio-e-superior/44540",
-     "veiculo": "Banco do Nordeste"
-    },
-    {
-     "titulo": "Concurso BNB 2027 tem banca organizadora confirmada; 744 vagas",
-     "link": "https://folha.qconcursos.com/n/concurso-bnb-2027-banca",
-     "veiculo": "Qconcursos Folha Dirigida"
-    },
-    {
-     "titulo": "Banco do Nordeste anuncia concurso público com 186 vagas imediatas",
-     "link": "https://g1.globo.com/ce/ceara/suachance/noticia/2026/12/24/banco-do-nordeste-concurso-publico-vagas-imediatas.ghtml",
-     "veiculo": "G1"
-    }
-   ]
-  },
-  {
-   "termo": "warriors x timberwolves",
+   "termo": "defesa civil",
    "origem": "Google Trends · Brasil",
    "trafego": "2000+",
-   "publicado_em": "2026-12-28T00:30:00+00:00",
+   "publicado_em": "2026-12-28T19:20:00+00:00",
    "noticias": [
     {
-     "titulo": "Gui Santos e Warriors enfrentam Minnesota neste domingo",
-     "link": "https://ofluminense.com.br/gui-santos-warriors-minnesota-nba-27-dezembro-2026/",
-     "veiculo": "O Fluminense"
+     "titulo": "Enchente invade batalhão da PM na Freguesia do Ó e causa estragos na Zona Norte de SP; grávida de 7 meses fica ilhada em carro",
+     "link": "https://g1.globo.com/sp/sao-paulo/noticia/2026/12/28/enchente-invade-batalhao-da-pm-na-freguesia-do-o-e-causa-estragos-na-zona-norte-de-sp-gravida-de-7-meses-fica-ilhada-em-carro.ghtml",
+     "veiculo": "G1"
     },
     {
-     "titulo": "Curry joga contra o Wolves? O que se sabe",
-     "link": "https://www.hoop78.com/artigos/curry_joga_contra_o_wolves_o_que_se_sabe",
-     "veiculo": "Hoop78"
+     "titulo": "Enchentes na Zona Norte: homem morre após ser arrastado por enxurrada",
+     "link": "https://vejasp.abril.com.br/cidades/homem-morre-enxurrada-preso-carro-enchentes-zona-norte-sp/",
+     "veiculo": "VEJA SÃO PAULO"
     },
     {
-     "titulo": "Warriors x Timberwolves (27/12): Prime Video, Curry e cestinhas da NBA",
-     "link": "https://www.guairanews.com/2026/12/27/warriors-timberwolves-hoje-27-dezembro-2026-prime-video-curry-cestinhas-nba/",
-     "veiculo": "www.guairanews.com"
+     "titulo": "Idoso morre após enxurrada arrastá-lo para debaixo de carro na zona norte de SP",
+     "link": "https://noticias.uol.com.br/cotidiano/ultimas-noticias/2026/12/28/idoso-morre-apos-enxurrada-arrasta-lo-para-debaixo-de-carro-em-sp.ghtm",
+     "veiculo": "UOL Notícias"
     }
    ]
   },
   {
-   "termo": "cowboys x jaguars",
+   "termo": "volkswagen encerra fabricação de carros",
    "origem": "Google Trends · Brasil",
-   "trafego": "500+",
-   "publicado_em": "2026-12-28T00:30:00+00:00",
+   "trafego": "2000+",
+   "publicado_em": "2026-12-28T19:20:00+00:00",
    "noticias": [
     {
-     "titulo": "Cowboys x Jaguars: horário e onde assistir à NFL neste domingo",
-     "link": "https://ofluminense.com.br/cowboys-jaguars-nfl-27-dezembro-2026-onde-assistir/",
-     "veiculo": "O Fluminense"
+     "titulo": "Volkswagen encerra fabricação de SUV em 2026",
+     "link": "https://carros.ig.com.br/2026-12-28/volkswagen-encerra-fabricacao-de-suv-em-2026.html",
+     "veiculo": "iG Carros"
     },
     {
-     "titulo": "Onde assistir a Dallas Cowboys x Jacksonville Jaguars ao vivo pela NFL: Trevor Lawrence deve voltar, transmissão e horário",
-     "link": "https://www.goal.com/br/not%C3%ADcias/onde-assistir-a-dallas-cowboys-x-jacksonville-jaguars-ao-vivo-pela-nfl-trevor-lawrence-deve-voltar-transmissao-e-horario/blt48cace63076e7385",
+     "titulo": "Volkswagen encerra fabricação de carro após 24 anos",
+     "link": "https://www.portaltemponovo.com.br/volkswagen-encerra-fabricacao-de-carro-apos-24-anos/",
+     "veiculo": "Portal Tempo Novo"
+    },
+    {
+     "titulo": "Volkswagen encerra produção do Touareg a combustão após 24 anos",
+     "link": "https://diariodepetropolis.com.br/integra/volkswagen-encerra-producao-do-touareg-a-combustao-apos-24-anos-53645",
+     "veiculo": "Diário de Petrópolis"
+    }
+   ]
+  },
+  {
+   "termo": "josé mourinho",
+   "origem": "Google Trends · Brasil",
+   "trafego": "200+",
+   "publicado_em": "2026-12-28T19:20:00+00:00",
+   "noticias": [
+    {
+     "titulo": "Acordo fechado: Mourinho muda de posição e libera astro do Real Madrid para sair",
+     "link": "https://www.goal.com/br/not%C3%ADcias/acordo-fechado-mourinho-muda-de-posicao-e-libera-astro-do-real-madrid-para-sair/bltefe6917ca8d2d07a",
      "veiculo": "Goal.com"
     },
     {
-     "titulo": "Dallas Cowboys x Jacksonville Jaguars: palpite e prévia — NFL 2026",
-     "link": "https://theplayoffs.news/palpites/nfl-dallas-cowboys-x-jacksonville-jaguars-palpite-27-12-2026/",
-     "veiculo": "The Playoffs"
+     "titulo": "Thiago Pitarch deixa o Real Madrid por empréstimo ao Racing",
+     "link": "https://www.ogol.com.br/noticias/racing-chega-a-acordo-com-o-real-madrid-por-promessa-merengue/1295980",
+     "veiculo": "ogol.com.br"
+    },
+    {
+     "titulo": "Real Madrid: José Mourinho aceita emprestar joia esquecida a ‘Diniz espanhol’",
+     "link": "https://trivela.com.br/espanha/real-madrid-jose-mourinho-decidira-sobre-emprestimo-de-joia-esquecida/",
+     "veiculo": "Trivela"
     }
    ]
   },
   {
-   "termo": "avenida brasil",
+   "termo": "igor julio",
    "origem": "Google Trends · Brasil",
    "trafego": "200+",
-   "publicado_em": "2026-12-28T00:30:00+00:00",
+   "publicado_em": "2026-12-28T19:20:00+00:00",
    "noticias": [
     {
-     "titulo": "Karol Lannes se emociona ao se ver como Ágatha em trailer de Avenida Brasil 2: 'Maior desafio da minha carreira'; veja react",
-     "link": "https://gshow.globo.com/novelas/avenida-brasil-2/noticia/karol-lannes-se-emociona-ao-se-ver-como-agatha-em-trailer-de-avenida-brasil-2-maior-desafio-da-minha-carreira.ghtml",
-     "veiculo": "Gshow"
+     "titulo": "Cruzeiro discute contratação de zagueiro e mira nome na Inglaterra, antigo alvo do Palmeiras e brasileiro na Rússia",
+     "link": "https://www.espn.com.br/futebol/cruzeiro/artigo/_/id/17682804/cruzeiro-contratacao-zagueiro-e-nome-inglaterra-palmeiras-russia",
+     "veiculo": "ESPN Brasil"
     },
     {
-     "titulo": "De “Avenida Brasil” a “The White Lotus”: os retornos mais aguardados de 2027",
-     "link": "https://harpersbazaar.uol.com.br/cultura/de-avenida-brasil-a-the-white-lotus-os-retornos-mais-aguardados-de-2027/",
-     "veiculo": "UOL"
+     "titulo": "Vasco, Palmeiras e Cruzeiro sondaram a situação do zagueiro Tuta, do Al-Duhail-CAT",
+     "link": "https://netvasco.com.br/n/399017/vasco-palmeiras-e-cruzeiro-sondaram-a-situacao-do-zagueiro-tuta-do-al-duhail-cat",
+     "veiculo": "NETVASCO"
     },
     {
-     "titulo": "Tá bombando! Débora Falabella faz resumo de Avenida Brasil e zera a internet (vídeo)",
-     "link": "https://vejario.abril.com.br/coluna/otavio-furtado/debora-falabella-resumo-avenida-brasil/",
-     "veiculo": "VEJA RIO"
+     "titulo": "Sem Nino, Cruzeiro ouve Artur Jorge e mira três zagueiros no mercado da bola",
+     "link": "https://1news.correiobraziliense.com.br/noticia/917208/esportes/sem-nino-cruzeiro-ouve-artur-jorge-e-mira-tres-zagueiros-no-mercado-da-bola-28122026",
+     "veiculo": "1News Brasil"
     }
    ]
   },
   {
-   "termo": "playstation plus",
+   "termo": "flaco lópez",
    "origem": "Google Trends · Brasil",
-   "trafego": "100+",
-   "publicado_em": "2026-12-28T00:30:00+00:00",
+   "trafego": "200+",
+   "publicado_em": "2026-12-28T19:20:00+00:00",
    "noticias": [
     {
-     "titulo": "PlayStation Store recebeu cinco novos jogos gratuitos para PS5 e PS4",
-     "link": "https://www.eurogamer.pt/playstation-store-recebeu-cinco-novos-jogos-gratuitos-para-ps5-e-ps4",
-     "veiculo": "Eurogamer.pt"
+     "titulo": "Flaco López, do Palmeiras, recebe homenagem em estádio que leva seu nome na Argentina",
+     "link": "https://ge.globo.com/futebol/times/palmeiras/noticia/2026/12/27/flaco-lopez-do-palmeiras-recebe-homenagem-em-estadio-que-leva-seu-nome-na-argentina.ghtml",
+     "veiculo": "ge"
     },
     {
-     "titulo": "PlayStation Store libera cinco jogos gratuitos e reforça a estratégia para manter jogadores ativos",
-     "link": "https://radiogeekbr.com.br/playstation-store-libera-cinco-jogos-gratuitos-ps5-ps4/",
-     "veiculo": "Rádio Geek"
+     "titulo": "Torcedores do Palmeiras elegem o melhor jogador da temporada de 2026",
+     "link": "https://www.lance.com.br/palmeiras/torcedores-do-palmeiras-elegem-o-melhor-jogador-da-temporada-de-2026.html",
+     "veiculo": "LANCE!"
     },
     {
-     "titulo": "Cinco jogos grátis na PlayStation Store que não precisas do PS Plus para descarregar",
-     "link": "https://canoticias.pt/jogos-gratis-playstation-store-cinco-novos-sem-ps-plus/",
-     "veiculo": "CA Notícias"
+     "titulo": "Artilheiro do Palmeiras em 2026; relembre o ano de Flaco López",
+     "link": "https://www.gazetaesportiva.com/times/palmeiras/artilheiro-do-palmeiras-em-2026-relembre-o-ano-de-flaco-lopez/",
+     "veiculo": "Gazeta Esportiva"
     }
    ]
   },
   {
-   "termo": "Rússia",
-   "trafego": "182753",
-   "publicado_em": null,
-   "noticias": [
-    {
-     "titulo": "Atleta brasileira retorna ao país após mais de um ano presa na Rússia",
-     "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQTERNc3Q4RGlJeWxrZW5zWmpZZXJGT240anliQ1lPRW1XQktZMUtEZW1CSVpJZEx6bC1yUWtrdWxKWFRPc1lYSjk2MlhBeXF6SjdMT3E2MHVGWDhGWWI2TE1KN1c2Z0tVQnFjSVZsMGtBZll1ZzkwaFZYQXVveEVKcE1Rbk5taG5kbGNwTDBha1Y5S0JEdE5TWUc2cVNfZWRMQ2lEMUtRRUN0b2pKbXBPSzlRQW5GOXpVT1hYUWw1WS0zU3BwaVE2SERPZG8?oc=5",
-     "veiculo": "Agência Brasil"
-    },
-    {
-     "titulo": "Nota conjunta MJSP e MRE: Retorno de cidadãos brasileiros presos na Rússia",
-     "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOclRBeXZlM3FybVFkUFNfd1JSdnJxWEU1QWRuZkVPa0tPNkxDWkNUYzlURGtxeDRpZWk1NDhNTER3N1FKTTl5aEhYMkFmYlU1c2M5dzV5Yml2bEpLUFlvWmhiNHR2QmxVZzZfUTJmQUN0dnFjbXhENVhTbUlvM09uV3NSRnZfOHRycUs0eHlPMzJKQUVoZ21Id05LekxyNWtSMURyS1F1cHlKQklaNjlyOElRMmtiQi13?oc=5",
-     "veiculo": "Governo Federal"
-    },
-    {
-     "titulo": "Ucrânia ataca Rússia usando apenas mísseis nacionais pela 1ª vez, diz Zelenski",
-     "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQTHdxM203cFV6bDVQSDVsWWRZYlVfY3N2T0V5MzhGdmpxZWJ0a2ZhdUtqZzVsamdJVE1WcXI1bFcxNmhSb1NtVmpTVE55V2Nrc3hvN2lweVFqbmRpQm9oY3lhWXAzU1gtblpVTVZEY19zMENTbmVkZjNCQ2h3ZWgxS1N0SjF5SHk5M2xhUl9lMmt4VVVBUEp6alJveFhfdExMWEU5eWJpNlNnU2czdi1NbVRzdXdtbWgxQ3NHZFc3M0RWQUdIcXc?oc=5",
-     "veiculo": "Folha de S.Paulo"
-    },
-    {
-     "titulo": "Atleta brasileira presa na Rússia retorna ao Brasil após acordo que extraditou cidadão russo",
-     "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPVW4zNHBuOVpfREtwNXZ4N3cydjhwWEcyN1BwMnJseVlvazNWVDZUV1dRdHNxdVE2dDZGRnhQRURodTNOU0c1ZnUxTV8za0gyWEtHV25IaGptSHlBT3E4Y0l3NjFGOGpZcGFIOS1TUGxvNW9QbExKRFJYc3VSb0N0OC0zUjJ6WEtEdkh5dElQMGtObnhLcHRieFd1MDZIYnZuNGVIeEhkeVBkYXp0NWN4VUdrN0dDbF9hVG9yRWlTR3U5R0M4aXBuTDNwWnVQZHFwTnNpd1JFbVHSAecBQVVfeXFMTjkyS2ludEE3YXlOdE1ORjByZ3JLN0hBRHhwWXM1azYweGY1ZGQ5VHBPRXFLZ3Z2NG9ISGpQc28zdEIxODVtaEdrWEZ1Z1lIOGhuMWF6ZEVDMmFtY0I1VDNPZEZwMkdnNWxyR05tVzlqV0ZCSE1aU1NmZHFPZzhkSTRScEVkZ19WdS1tUkM2dW4xMU8weG0wejhLRUh1ZjFjZm1yaG0yVzc2UHA4UUFQbl9PbEREcjJ3VFdDRDFKQjVMOTJVcF9iWlpOazR6Wm9VWHY3eGtZUDJtdkg5Qkd4TGx1cGx2XzBn?oc=5",
-     "veiculo": "G1"
-    },
-    {
-     "titulo": "Rússia liberta jogadora e mais 5 brasileiros em troca de espião preso no Brasil",
-     "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNakIxRWlhUDRVVjMzSlVMZ0pjMVN2dVpPLVBaQmJuZlJVVkZFa0UxcFN0UEJWMW9TcWNfczhJQnRXREdYR0haaTZYNGs0dzFIMjk5Y2NUUElYamlGdDliZnpyQ1BvRjdlUmtYLUR1OGpOT0JrRzdDZmozZ2t1Sm5kd2pKT2lJVFJocFRwbTREWHAzalktaDFoX0NJZ1NpM01CeHM4YzZDTkVTVlE1TFMxZWEwTGRTN2pBbmZ6UUd5aw?oc=5",
-     "veiculo": "Gazeta do Povo"
-    },
-    {
-     "titulo": "Entenda por que a jogadora Letícia Villar foi presa na Rússia",
-     "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNNWxwWk1meEt0MWpUaGFUWTVhaDdqUmFzNTVPQ2R4dmQzUWpXa1JNd05lSGFWckcxRE01QnlwTjNtSDJzLURlaGNoV3FJS0FiWlN0VVdBMGFaM19XOXh6cFBrSnBJMkJMR3BfcFp1ZnNFV0JWMS1jOGlVcGNpSGZGTGlGUUEwS0wwaUdMX0NfWHFFRWVCeUtuV0V5VTgxb3M5TEU4dndKRmRMQVVPaGFJ?oc=5",
-     "veiculo": "Poder360"
-    },
-    {
-     "titulo": "Atleta brasileira que estava presa na Rússia retorna ao Brasil | Radioagência Nacional",
-     "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNR2tkeno4THVzQ2xiV1JWa1Fsbk13UkkwS0pFT0w3RUVrTDdNUWZtWEpKRTZTZ185ZEd1TUVhQVZZQUJMc0Y0Q19XMm56bC1zSUJTV2FZbjZtX1ZUeG02QTNSd19WVTliTTJWZklXZHBraEg2TmVSMlhYSDdxZTVIc2pvaWFiUi1vcE05UF9ZdWtBRzBCUTFMTjFGYkdrbnExMDNUcU12Q2tRV3o2a3ZXRFV2ejUzclRkaHk3TkZlZFJnM1NUeHplUnFQZWZ1aTdRYjk0?oc=5",
-     "veiculo": "Agência Brasil"
-    },
-    {
-     "titulo": "Ucrânia realiza primeiro ataque contra a Rússia com mísseis de fabricação nacional",
-     "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPbk5OZVhHVDFmS1RSRFZSRE9qMVRoSFpsZXptYy1yTWFjVVZBYnJkZFJxSTRVZjdfS2d6LWhyUDRWYU1CSDJQZ1U3aW04TzVReEIyakhDUXVTUWIzRTNNVTlDVEU1Z0xiUFAyaFRUc01vNXI0a2J2WkEzbTh3eDBCWlBOMC1MMDIzd0gtR2Z3aUREQ0d2ZllCckM5UWNSam9BMFZGUnp4WVlEaW1NRjVqSU1nak4?oc=5",
-     "veiculo": "Vero Notícias"
-    }
-   ],
-   "origem": "X (Twitter) · Rio"
-  },
-  {
-   "termo": "Méier",
+   "termo": "#BalançoGeralRJ",
    "trafego": null,
    "publicado_em": null,
    "noticias": [
     {
-     "titulo": "Bombeiros mortos em incêndio no Méier tentavam resgatar invasor de loja, diz subcomandante",
-     "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxOOU4zOFhsRmVhU3ROWGoxU2Z1TUdoZV9xOEttdnJaOXFrdkd4SlNiVkdsTGdFeWxHTHFpZkQtLWY1alAxeVdKVG5CTUFZdGZJZHo3UWRDb2M4WEhCMFpjek5Ob0ZJbXhWcDdhNEpPaDljMTQxQlVPOUpWQWE1bE5lVml2Tzl5S09mN3J4MDhIX1FCcExpQ3FnQXlhbkVTb2tvbnd0Zk5LU3dJc09wTnh6TE01bHlzaXBvc056WHRTT0N5a1c5X2liQk9oN25KUFhEVkg5MndwUi16WUNEaktTOWVMU3JOZE3SAfYBQVVfeXFMTTZER1lsS0duQXZUQkVtbHc5TTlvY1ZYelh1SlV4TlB4U2VGckZZemh3ZWZYSHhzcGpxVnZlNlpEel95YV9HNEpvTDJ3dVNuR202RUx2WkQ4MW95ODBEQ1prVE8wenZSYkY0dnhESXFkWUhrb0ZQaENGY3RTX3N4cGhTREE5c1VBREFPNktjUTFyN1RCOGdaZ0VTLW1PWmtQZkFqRWNnRXJXOTdHRjNLYnhnOFRmX1FQX1A4d2JCREF1T19adHlYRllZaDZjOXlSWHNXQUxQX1V6VV94bEVjbnhUS3JjdkJGam9iaDlXNVhVNnJqZ2FR?oc=5",
-     "veiculo": "G1"
+     "titulo": "O que se sabe sobre incêndio em loja que resultou na morte de dois bombeiros no Rio",
+     "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPQi1xMHhMa2NVUzdNdEtvdGNFNS0yc0x1VzBHRmQzRm53Nk1rV2U2Z0k5ZHdmV0xWQVRNd1U0d2h2V1EwTHJtQVh1dEt2UzVwMnZOaHluUkhYOUstWWhvSTBsSWg1aFB4N0xYYXM5eUc1S0VMT2xvSndyQ3FpT3hWeExycHFLbHRNeWU2RDJtX2pac2gtdWxWS1V0Qm9CaXRMX0N0dW9VRTZDZ2NCa0c3Q3lycTBrLVFRLTJQVFM1SnhaQm96THNVb3hwWFZiZFBCRHlCaA?oc=5",
+     "veiculo": "R7"
     },
     {
-     "titulo": "Incêndio no Méier: subsolo dificulta trabalho dos bombeiros, que enfrentam calor de até 800°C e visibilidade zero",
-     "link": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxQRTZXbGE3dlV4aHRIaTQtSWRxb3hmMmo2WTJmZjFFY2ZrVHBQRXJneTVrTllXUjFjSEVIOFZLU0FKMEVxdHFoWDFfam9OYmhYZHl3dkhERjVlVjY5Q0YxVjMyODZsX21EVmNTNkQ1T3lGaExYaER3WkZaQmNucXZWaEdCblNoXzVHc0tLZ001NzVFSm9mUFZScGVHTkUyTkphM1ZyTzVka2xxZ2lBbTQ5eUR5OTBYYy1fb0o2dzZYTVJhRmM5X0MxaDdqeUlmd1BHX1FNVVlxbmdKV3pOSU41amlFNThwSzRJTFZqdGpjZGd6Zw?oc=5",
-     "veiculo": "CNN Brasil"
+     "titulo": "Preso por provocar incêndio que matou dois bombeiros, no Rio, possui 40 passagens pela polícia",
+     "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxOdXh6UnRKNUVBQm9wMzFPbG0tVmxVQkxXaUJnaUxGMlRka2tRSTdFMG9kNHRBdUxvMWhJdWt1M0x4SW9KSzVDX1AxVER0bk9nZEtQWXlTTjZqYjZSdW5PaU9lZjBMVExDaFhoQmpfMVRma2V3Q0NFVENjM0l3MHJDWjhIVzBaeFdHM0d4NmF3dEJ5czhNQWc5b3NTcldjQnBnTXJ5Z21mUklxVzF0TmYtSzJiTHdpa1NxSFV4cWM3UkM0ZTNYbkJheURJTm9fY0lpalhWMGhUUU1ITVpaUUNDdw?oc=5",
+     "veiculo": "R7"
     },
     {
-     "titulo": "Incêndio em loja na zona norte do Rio deixa dois bombeiros mortos",
-     "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOVXpsWHhqcEhQRWppMUZsV1hxWFVneExtS2w2SEpIdFBUaG8wWlowVlBCYXNoZGxub1gybUxBQWoyT1dlWGdrWHZCelNHdEM1WmJCRkdiYjZ3TnZVSEQ4RHN6QktMQ1dFY1RYS1FHZHIxWHJLNmtPUk1ZZEY3a3hpR0V3bjVzUlRXaXJRWjRIWnZmOVVELUVEcFNkSFhvMTNtTnRtYkNuXzUycUpBNTlhQW00cXFVd2lnaUthQw?oc=5",
-     "veiculo": "Agência Brasil"
+     "titulo": "Casal é feito refém e tem R$ 100 mil roubados em casa em Magé (RJ)",
+     "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNY284UXNiMUxQV3Zfa19neE5wWWFmZEdZc0ZzSENGTXk3SE8zbXBRRVhOa2xTUU1mMjFUeU5ueEN5Z0o0TmNDNmdUN3YxRDhjcmVxdjVkdy1VUVBkbDVRT2R5emdlemJRV1JCUWRzTWZvVXFUWFZNUU52ODI4eDc5Z1k1T05WRm9qVU50R09xQzBYdDBSaTl5Z2l5a08wNFc4Um91VDQ4NmJTeFdRdjdPMTJ6Y21lWU5CSGc?oc=5",
+     "veiculo": "R7"
     },
     {
-     "titulo": "Bombeiros morrem durante combate a incêndio em loja no Méier",
-     "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNTHJyTkd4Y0tmZ0pxRDZfUG5MaFYwaTBVRXVwTWxZTXVrel8tYXlDWXdlb0l1RVBmdHN2cmNBU0toRDVQYUEyc1Q3djNTNWpTc1Yta3MweVFTcHhwQk5fWTN4NmJ6bUJzdUVfaWJfSHdzVlJndWsyOHZYOFpaTy04TEtMZWM5bFdVUzMzSXE0U0JSME1vZ0RORS1ZVHJFT3JIekphM0cxcDNjR3lkSEJB0gG0AUFVX3lxTE9ocHpuWTk1RlVON21DNzE2MnVqTXF2cU1ZRUZSbU52XzRKVjFmcEJaNjBUZ2xfMlkxMHRHUk1LSXNKWjVkUGhZeGtLS0tGbnRJa0hTZzVwVWh5dHBqaVdBMUlyeVk0Z0ZXbTZSclVyR2hQY3hoVnh4UlhEak14RXdpTjNkOUVqdkhlU3RtbmZSb1MyajBjeElHNHJINjdJcjBKWlJPTHR1VUxBWXhRSkkySGF0Yg?oc=5",
-     "veiculo": "O Dia"
+     "titulo": "Homem que provocou incêndio em loja no Rio é transferido para o presídio: 'foi acidental', diz",
+     "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOSGZoYVEzRU9Yc2lPcTI5RzFmVGcwMGxJWVVRVWRBaEl2YTNhZFA4U25lRlNfMzE0UjNmcWZ3WGRTb250RkVBV2gxTVpfVFBVWkpOUXRpOVh5QUk2djJYNEJJNTJNbGxDMklPVzFwUDFQU21FUi1yOXlzakFSeEpZSkVqNS1lTDQ2Vi04TWJiQV9iMGYtbjZMaXRmbDlrQ3MzbTRUNHBNV1BUajVHVVBNOUFKVVRjS0pnV2RiVTlNUHgwcTZzY2pRRGVzbVZUMEMxbVJpbFV5Yl9CZzRWdEE?oc=5",
+     "veiculo": "R7"
     },
     {
-     "titulo": "Quem eram os bombeiros que morreram em incêndio em loja no Méier, na Zona Norte do Rio",
-     "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPWTF4bDdJMFZMSU56bkR1TDc5Vm9yOTNiRkpPMUktcDRIR3dUZU14Qy03My1TeVBmRGVkODVuTUJCRWJVeE8xWUYyQkR4OWhHbWw4bmVWejNxSVVMN3Q4Z0tKUEZJMU56WEpoXzUtc2d5RTZlSkM5Vm5tYVJ6bElIWHBxOTBXWFh6QUdQZk9yR2w2a0s1R0hIREhCSnh3ZHNWVGxnVm40QUlLM0VhSGt2Z0RlNEhsYVZWZmxHNzVobmc0d0dNSC1nQUExWWxNNWtFcXlDbzdCLWdYZzBqSWNtSUgtSdIB8gFBVV95cUxQSDlUNGk4bTJfVkdtSTcxWDR4ZnJsY3h1UlotejBHV3cyQjhXbmswWk93TGlLempULWEtYTdoOE1ONWtTNENlN1gwNUFDV3hCcFlEREpwN2d3bEo1aThLWEkwTXNKQ3NvcE9QN0tQWldFTGpfMjhHVGxuVnoyaUxrcm5oek5qRTRYSWloSEtsWGNSZTlBU1pIX19zUmd3dGRYZ0FRVkl4Y0JXTVk1T1Y0dkdibWk0bzZVNVBtbTVlLUFTMjVuZUVycmQ1QzQ0NUxVLTV6SmF1ZXB6VUhwcWp4V1I1N0h5V29YUGEtQ3dsNUNJUQ?oc=5",
-     "veiculo": "G1"
-    },
-    {
-     "titulo": "Câmeras mostram homem ateando fogo em loja do Méier",
-     "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNOTZGREFGOVNaQ3FocW03ekR6QVRvTG9ZWFVxS1Z2Zm9XNnVBd2NQNF9FSkVobURSSVp4RVBtSV9ud09WYU9Lci1tUnhjcjc1cDc5cUFhYnhZQXJETlJzTEpxWGJPeDJ5dFZsLXJob3kxcXRMdkxIMVJmNjN0elRBOFZEanQ4eENnSGtlZ0Jn?oc=5",
-     "veiculo": "A Tribuna RJ"
-    },
-    {
-     "titulo": "Dois bombeiros morrem em incêndio na loja Casa & Lazer, no Méier",
-     "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1YT1Z2OXk3eExYRFNJeVBWVTFsTXhqcXR0MnE5ODEyRXROTlcxX2pDZW01TWlucDRfTzY0YVlwQk40OTBUYXdRSDhsSDMxNUM5NmhSdzZ3aEU3NmdJaUpNV05RUEdZeHdGRWthNHNOaGdEZTNvMzZr?oc=5",
-     "veiculo": "Espaço do Povo"
-    },
-    {
-     "titulo": "Bombeiro morre durante combate a incêndio no Méier, na zona norte do Rio",
-     "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQTFR6aWwtUHJpb2xQMWtRX3JpX2doVFdpRkZPOUppVFpHeTlvMG5neWlsUkY5RkF6Zjg0SGJWRzY3RkY1eDlSMFZTQTNqVzI0elhROGpSV2M4ZHowME9OZm5oYjB1ejAwdXl6YWJQR1lFOXJSQTFwQmNzbmF0UHczZWloSHc1T3JhbW9YeC1tVnNiRU9mNE05b0NwMVhrOGhoQXB3VjgwcndvSnc1Yko0QkltbmFCS3VzQldpNw?oc=5",
+     "titulo": "Barricadas são incendiadas em protesto por falta de água em Belford Roxo (RJ)",
+     "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQWlFOYktMaWFWeGwtYlpRME5IVmUxekl5UUphMDBfVGRBbU1aWDUxc09FTV9aTUtVakk0YV9Pa0kwelQzN2ZkbkVUOHFCZ0RaWEpCMi1PNi1HdnpCRVNEUXpkeWtxVnFYa3FPMVBsa3RFNVVWcExiOWdXMmRkcXdzcjJMSWx1RjREUjlreXNGNDA4djNsR3BHZlVfbTJNVGRtbkdUTU5CSl9QT3VMN0VwcDVLWEE1Zmc3YWZXa3ZPVWVFdk84X21LOVd3?oc=5",
      "veiculo": "R7"
     }
    ],
    "origem": "X (Twitter) · Rio"
   },
   {
-   "termo": "49ers",
-   "trafego": "42542",
+   "termo": "Américas",
+   "trafego": "16640",
    "publicado_em": null,
    "noticias": [
     {
-     "titulo": "Como assistir a Kansas City Chiefs x San Francisco 49ers AO VIVO pela NFL: Patrick Mahomes tenta ampliar sequência de vitórias contra os 49ers, transmissões online, canais de TV e horário",
-     "link": "https://news.google.com/rss/articles/CBMi3wJBVV95cUxQWVpFRFZEMlR3ekVQRTBhZFJjUTRGdnJwMzE4cmt0aWhITlp0VHlidThtTEVCeUwzdjBSVHlGeG1ITU5uT2w3N2U5U1N4TnNINEkweURub1FCbGRQc29iNURvTE0wRUVlVmtfdWdMbUl6ejJvdl9UUGV0bzNTcTZwWWNHZGhUTWwwOXdPX2EtV2pId2hmVEtpUU5TU2RTUG1xa1JIU0g1TmNLVXFNZzRXUVRQMmZGeEh0bWdmUjV2dHVOYnE3a1hSdVBVazdiQ1lTTEtOWWN4RnBGZzlrckVlcnNteDVELTdNNk5aY05mM2lhTWRqTmxfSUlIZmU4WW9YVzl1OVJFTDFreHMta3VoRXMxNzgtU2lnVGVYcjZzREt2T2djN3oyRkgwRnBoWjFxQ2liZlM3ci1jbS03bTdGdExjai1ra1JpckJOSlhNdzhuTTlMSHRJNVo0ZUZ6dkU?oc=5",
-     "veiculo": "Goal.com"
+     "titulo": "Retrospectiva 2026: Em Dakar, Time Brasil mostrou força da nova",
+     "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNTWhnOXY0ZktGbGdMSjdGUHhzeWNTOEdDRml4dy0zZ24tSWNqelZoMkJaM2RUR0lxcG9kME1fODBBSG1PVHNvOGM3Y0JMVG5zbmpDNU1CVVVTVjlZREM2Rno3dll4M0NueUl1cjVFLVpoYWhBcUxEb0JyVG0xdjRhaUFERTRfRHgzeXBHLV9xVHMxeEpmcUI5U3RaV3VHRVRCTUtWcnBJQl9MdU1jbXpQX0F2V0JQNDB4UmtWS2lrT25nZXRNTEtFeWFoQks4ZkZfQ2REaTJIOA?oc=5",
+     "veiculo": "Comitê Olímpico do Brasil"
     },
     {
-     "titulo": "Horário e onde assistir ao vivo Kansas City Chiefs x San Francisco 49ers, pela NFL",
-     "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNcVItQmJBbFBoSzR6VElVaFVxWHV4UEowU2RUTU1oekdDS0c3Zk9nTENfY3RyeFlFTEVYcnpkTlF1am5nZHF3eDNqN1BOdTMwaUlMNGZuWk9aMVU1bDNnSnNubUx1WUpCM3NtVUxncGFSbzZEX3hNQjRoNEVER3gwc1MxWHNKWWRGMnJvSEFNbUVOdG9YdjFaNVA0dWNENThRRUY2NjkyelJZZ1BRNDAxZDd5a1U5ZGVoMm0xekFrOUY0cE95cFVPVXR3Mk1TX2V0dmVxY0ptUzY?oc=5",
-     "veiculo": "Rádio Itatiaia"
+     "titulo": "Farol da Barra, em Salvador, foi o primeiro farol das Américas: o sinal de 1698 que segue em operação",
+     "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPUV9YWldMQmlsTm5HV3k1NExUTzJwQUNVRkZMRHlMOXl5dlhIZHpRS0NHMmlkSEhoR2w5SWh3RWZFZGZueTdaV0dFXzdsQVE1MG5WTkY2ZVR4QkJwLTBTLTR6cDEtSGdhV1ZvNnRTZVJOaTkwcWRQVnhjSk0tRzlNenkyRy1Qa0NQTC1BMkdCZUh1TENlSFNSMHpQeDU2OXU4MUVjTHNSRkRYSnJUTVV3MTBZVXpHM0VQYmxiZ0FfQkxZemNYTjQwcFZLdlNfYkloSDhCelRHamo3QkhYVWVLaFNNRQ?oc=5",
+     "veiculo": "LANCE!"
     },
     {
-     "titulo": "Chiefs controlam 49ers em vitória por 20 a 9 na NFL; Veja",
-     "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9zLXQ5bkFyd1EyUFVtamthMkNlMGxkY0MtdXJPV3lSQWhUVUJ4TW9oMFVEV0lzVGRDRXJUVHdTc1RQdEdGUHc5Vm1EZ2o0YzNycDY2LVN6TzZ3R29W?oc=5",
-     "veiculo": "ESPN Brasil"
+     "titulo": "China amplia sua influência estratégica no Uruguai",
+     "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPV0JVbVZpOVdTTWdzNHlnUnJaay1sZFRBaEh0ZGdEa3lsRV9IaTdPVkVKOUMwbWdPb0Fwd01PcDY3dEFESHFvMzNvYmQxXzJGYlRRZ1lUdXRHZmJucVpFUnZ3ckczUVQtQWpnNGc4QzAxcmNOS0pRYWFsdmlXd21qdnQ3Nmpvc1VIVkk1SEdqaTRpRlZtWC1aTHc2Zw?oc=5",
+     "veiculo": "Diálogo Américas"
     },
     {
-     "titulo": "Chiefs x 49ers: horário e onde assistir à NFL",
-     "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9qOG93UWJaWkJaeE5FcG1YM0M5Zk5Obnc0bktpSTFVRVFUU0NEbF9xcGZDV0lTRzM2aUxuZHMzeU9hMVVmYkdwczBtS3RQVVNuNy1SaWhhY1Q5Vi1EV09DTUxmYmQ4TFktbExDaFRBTUM0RHlJQXhFMlpmNA?oc=5",
-     "veiculo": "Revista Oeste"
+     "titulo": "Trump reúne aliados em jantar do Escudo das Américas terça",
+     "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5CRUtIeGJHbmNCTndTV3ZnLU45eE80Q1VIZFcxQUJVbkxyUmVVMWZVZFJiQ0tRbEdqLWNhV0hLcV9kZUpmb2RPSkNnRXRhc2RRNFpKWV82T0dxaUpxMnk4NDZ1WndzSnl0TlBweEdNa3dpWW10dW12RXF6dw?oc=5",
+     "veiculo": "Claudio Dantas"
     },
     {
-     "titulo": "Resultados da Semana 16 da NFL: Chiefs vencem em casa os 49ers",
-     "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNNDVUcUhnWGVidmhWRXBPVWtHdjROX0t5UWNqcjdMVnZnRUdOa0EyOGs4bVFmUGIycDhXY0luV3FkRUxMZ1MwWVFXN1g1Q3M5aWQyWUJxbzNHYm5ic25JY1VJUllZTUMyRlI4dHdyeTdzbXF3ZnlGbjdMX3poa1cxQ1lUSTUwNGZMOFUtYzBDcVJjdkJibUhSU0gxb01mejVhdlRsSWxlUmRNX19wcTd0ZU04T3VHMEtRRjNXQ2RjOGZhOTNYUDFyVzEwSkQ?oc=5",
-     "veiculo": "DAZN"
+     "titulo": "SumUp nomeia Gabriel Nóbrega como novo CFO para as Américas",
+     "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQU2NoYkw1bUJVTU5LWXFINlZGLTlIQV9nUmJCTVR2LUExS045TEhBRlI4cXZFMXY4UHdWMGhwdEYycElxenRDUDdOUEVERDdFV2htMjVXWkRXaVI2enFJLUZhVnV2MlRFNXJ6Z3NwX2ZzRmtlMnlDMWJsSXFLa0lwT0ZxM1hzcTM4WE1UY0t5aXc2eDhiNlNVVUx0ckE5MlE4STdVcWpn?oc=5",
+     "veiculo": "Startups"
     },
     {
-     "titulo": "NFL: Patrick Mahomes lança dois touchdowns e Kansas City Chiefs vence em casa",
-     "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPQk1zT2lQSkRZVFJrdElZb2ZLbm16bllhN1JrRWhITUpxazZrZzhVTUFwXzFvcTByVldXLXFUdUUwcXh0d3l5aGR0QzRvNkZrMzhxSXJnaVhVMF9tUDQ5dmxfSDhJNThJbTJYQW56cFRKcUMtQ0RQczU0QWNaMjVJOThXMVFrNWlRMWpSOU1CZVdrNGMwM1l3VF9uRmRISEsyS0RxcmFnOW1yU0tOX0dVYnpVNHNQRENqUEtV?oc=5",
-     "veiculo": "Revista PLACAR"
+     "titulo": "Análise: Ataque em Cuba é novo ato de Trump para subordinar as Américas a Washington, por bem ou por mal",
+     "link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxNcFVEbDI1VDhIbFctR0xCVFA4eEJzOWhya2JLemVDRWZCODFzclh5QnVZYy1UYUV0ZHF2bFNlR2ZsWTZ5SHpqb2lQck5KZm9rcGtkODFjQW1KSWN0bHM3Rk9MWTRiZGduY0Y2dFl2U2MzMWlxYld5c05VYThWU2VweFRHQV81eUpTeHc3MmpFb2hRbmRXcmotR2RQTjdkQ1JJVFAtTWZfNFhOcTRIZ2dNejM2Q0xienQ1R3JPZ3lIdzJSR3RVaEpVN1hFSTFpZzhqWFR0TmNYOVA5bF9RY0ZsR3hhTEZXelVNZElNYUJPONIB_gFBVV95cUxQcmtibzI4QzloelUzWEdvb0dBeE5oUkc1RnRBN3c2Z215b204dGV4c252d2R4eEhIX2xYT1Z6UlJoeDJyaWVFeUpnOHlndkloY3g5T0VNc0ZleU4yVGoyaTAycnZ4Zk5pUjR3Ml9sZmM4Y1ItemZESjBVbmhlVnhuOXlCcnBRN19jMW9zTVk0OW9hTnIzenFSVnVOcW5BODZJXzVhalA4OGQ4WWJjekxqU2dkQkJfUWRwSUYtT3dqRUVMY0lhcm0tTW9meVFqVUlBdjUwSHBHSUVLeExLM2g2Qk5uYlFPeVFUaFk0cnRtSGg0RW9XYkh6dTJBblBxUQ?oc=5",
+     "veiculo": "O GLOBO"
     },
     {
-     "titulo": "Is Taylor Swift Going to Travis Kelce’s Chiefs vs. 49ers Game Today? What We Know",
-     "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5kQTBITHNPRTdSeUF2dWpySlpYMTVDT2JNbDdWdDdxak9Oc253SFhETWRfWFg1ZGFYc3ZfSGhkalBBY1JRTmVXSV9qNkZpTy14V1VTYlNBUnpBR1FoTUNHc1NGNWtuM01BUEE?oc=5",
+     "titulo": "Além de Cuba e Venezuela: relembre outros ataques militares dos EUA nas Américas",
+     "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOa29xeFpxbnBiZU9ETWIwSlh4eGs3QzZrdldCVTFRTjJEb1lVd1l6bWVPOVRJcF9welh0eUtVVk1DLU10UWJocWUzYi1oTkkyU0g4WUxacVdKRjctdy1WVnVIdmdsMHdYUE5IbmkzcVFNUnd1WkhFM3liYnNRTW1zMmxHRVQtU3FZV0MwaGQ4M2FDQUNsbXVUeVVlNW5kd00tUzVlSnc5dw?oc=5",
+     "veiculo": "Exame"
+    },
+    {
+     "titulo": "Quem é Marcella Kozinski, primeira brasileira eleita Miss Universe Américas e Caribe",
+     "link": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxOMUtRSVZINkNldWJ3T2dlQW1PRWhsbnluTE5fOUthNEh0dzVrWkxQUVgzY2FSeU9xWVVyM0lfQnFxTGljSGp3bGFCM25uZ2xOYlFxaE1RZXU4LWVxSFdyVTRuR3V1ckFxS0FnTFl2anA3a2NKQUhKZm1XcXNDQUNKSkhfR3B5X0xhbHQ3RmM5U1l1VWFIMlpvenN4TVVrc0wtakxTY1J1M2lLRHlPN1h6TE9KNlRzc1F1TzBJYlFwdXVEZHd4SFJBUWRESE5kQUNydHhjem1SdnRLQ2FrOU9wdVJSblFSdms1MzBKcVRBWk01YlBZNXRiUGUtemc?oc=5",
+     "veiculo": "GZH"
+    }
+   ],
+   "origem": "X (Twitter) · Rio"
+  },
+  {
+   "termo": "Cuba",
+   "trafego": "5355177",
+   "publicado_em": null,
+   "noticias": [
+    {
+     "titulo": "Trump diz que Cuba é ameaça e promete devastação caso haja retaliação",
+     "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQcW5zSm9PVlZUX1JpVVAwZXhvNllhOTd1MGVyMEtMaG1XZmJxSWxQdWpnd2dGYTRxTnVJcm1tTzFKaGZRaXJWWGFCZkR0Sjk1bGZfeW5LR1l6d3hVTEJnQXhlUXZ5enA4VUN0SUhLaU1NMkFNbDU5TUFhSloxVmdTMnVWb2lDVG45c2UtTVhqdlNxNnktTGU2bmQyUlJFbHlKa3FQNlhjOGJ5eHUwUDNSdTlsNGNGVnFHeEtHaVk0UFd0Y2Vkc05WWmJkNzA?oc=5",
+     "veiculo": "Agência Brasil"
+    },
+    {
+     "titulo": "Qual o real objetivo do ataque de Trump a Cuba? Analistas veem tentativa de desestabilizar o regime e motivo eleitoreiro",
+     "link": "https://news.google.com/rss/articles/CBMigAJBVV95cUxPNF9oM3d4VGh2MmtDd2x6QzNMRWFZX0M4ZDUzTHBNNGYybWpfSTk4QmMteDlES0lmWjctSmNFMGJvUmZpbHZHbTB5MndoeVBFRDlBUXMxUVNIV056OWlzZnhWb191R3RoM2RnS2JObVBZMGExUTh6UnJNbDVZbmNZZ015b1J6QmcyU0ZNQkJScXB4VG1kc1BJNFdfQkJBOGREQUI0emxETXBCYUNMMnk3YWVjSXVheFNxT1FfS2hzR25abkhsVU1xTkNoazduME1SYWFUUF81QlV4ZDc0T2NPQ21oYlN4YXZzdjJ4WVp6Q1plcVZLdFNlMXBRVkJvcEZ30gGPAkFVX3lxTE5ZTGZ2X1g1VS1yT2thRFRBNjVuZnJjMmdSUVhobkVvWm40N0k2Q05pZkZ0b0dmV2h1bDdvSHZycmFtZDFZOHNKdUQ4M0VNbzMyalNFS0RPNGhaOGdYQkFhWDE5Q1BwRkhhUEVOXy1uZUxsaFVwSEdHbDF3bFdxVk12Q0Z6SURlaDdvUTJNZ3h4QVJKVXZYMEZFR0xuaWo1NXpHS1BXTlpFemZPbjFLaXlEOWswUEJPNkZfZHd6V2FFc3JBUUVsc0Z1Z3JtcHlUOHVKOEI5Y3RTOHZMLXlobUFZUUJJZ0JfQ0ZJdTlSZ2k2OF9lV2JldXpwQU95dW5IUFl5Y2NSZ3FtWVNkcm42TVU?oc=5",
+     "veiculo": "G1"
+    },
+    {
+     "titulo": "Após ataque a Havana, Trump diz que regime cubano poderá ter o mesmo destino de Maduro na Venezuela",
+     "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOWXBKR0xTSDN6Rkhfb051V1pSem9nQ0JmSHl6UGtXaEc5ZWtIWUtLVVg0VFc2OFhWbVdmaDY4MlRwbnBiakEwcU8xQUZjR1IzVFMzY05jTC02TXctVEhJdjVWNmZfR3VOZklLTVpLajBSR1U2WkhGZ05zWGJLQldsY2diY0hXMlZBSVluUENEZEJUbVpaTl9Cd3pteGlsQlpBTzNmVWdOakw2aU93YVdNZHBXSExvb0s5MVE?oc=5",
+     "veiculo": "DW.com"
+    },
+    {
+     "titulo": "Por que os EUA bombardearam Cuba agora e o que já se sabe sobre os objetivos de Trump",
+     "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5IZ3ctTjlSSkdsWGlSWWZYZFVTQXI3NEtFY2NZTkwyd3lFTUdKR2h0eFVRaTZDVjJram9tXzA1Sko1LTRGdmxaMEhkaGY3enpwMFM2S2VIaGpMODhQNjRtRmtDZ9IBaEFVX3lxTE5UbThidHpUNkZjTWlRWkJNNTN2akZTdWJGZnprLVNONWFFeTY5eTJPWXpOa1hhZUlBMmx0dnp4SHBXM3p5ZEx3Z09jVVRxc2pSdnlTZUJOYzBfLWE2T1dOSnM5MEhpbl9N?oc=5",
+     "veiculo": "BBC"
+    },
+    {
+     "titulo": "Ataque dos EUA a Cuba testa reação do mundo a nova agressão de Trump na América Latina, avaliam analistas",
+     "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPREtGQmNQY2ZwOVZ5OUxQVGhHeU52cjM2alNoYi1GcW9tOVN3bGdMa3g0ckpDYjQxMjg0M0hYaUNYcWRkc0N1UGhyU3NnY1U0YS1odG0teVQtcF9jb1MteV9XVUFjSnJUVm5aUFBELXQ3SlBxM21RRGhhdmliNlZYRDRWc3JtcEViQUhuLWMzb3VHNlM5WUpZRVRwWUk4NzJnMVhjZUhzUVNrdXROQ0k4VEpuTFlMSlFfeTV1Nk1peXJTQk5HNDhNTUItZGgwNjZzcjd4NjlIcXdYR0FzN1hTbk5R?oc=5",
+     "veiculo": "Brasil de Fato"
+    },
+    {
+     "titulo": "Díaz-Canel diz que governo norte-americano quer 'exterminar' Cuba e que a ilha 'nunca atacará os EUA'",
+     "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOWV8zbW1oel80ekJibUtpVUJodG5Eb3oxVllLY01UWXJFRExkZVprY1NKUFhQX1k2ZzAtQ1hzcF9zZ2xDZVNSS040TUpmZ21CZnNjMGxPZjkzdG42SnJDRjllWWZtUnZ5R1k2NTBISWU0XzNpTkZ4Yk5pYl85MHVYaURmQ0JBR1lFSG5IZU5VMTljSzdKbVpES3hjRDIwVHdyU3NpR2FDN0o2Ymg5aE9WOGNYNzZYUndRaUhrQkQ0Z1QybjB1cURyZWM3ODDSAdsBQVVfeXFMTnVRdnMtRUhLaDFQTk1kUnA5c2o1dk9CZGxIQklTOTJRay1reXRvVmZBbUFhZENiZHZhSm9LS25HcmIxZ0hWY2JBeDhvQU11aG5KVnE3R2lqNFB4WDUzUGNNX3U4d1M0SzRpalBuMHlZRTFLNWg0V19JM3N5MHlfTV95elVPVDlSUmNkdFowenhjU3R3ODkzT0dZZWJuQ092WkJhbDJvdUJKZTUzWS1DZFBVWFhzR1hHZDljcDh4WnJqcTZMSktCNFdzS2g5RGRmXzZHOVZmNWpxZ2pZ?oc=5",
+     "veiculo": "G1"
+    },
+    {
+     "titulo": "Cuba rompe relações diplomáticas com os EUA e pede ação da ONU",
+     "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNSjhYU0JaMmN3WHkxbU1IeHR1Y2ROT1VRTXZnU3RKWF8xcHU1eXpqNmlXMzcxTF9EVkx4VHVQVnJQZ2FVM2RXazczcnVTZnUyN1JndzBYbllQRHh1OGR5TFE1U0VRRUxMMXlPUnAyS0IwVmU4WFlQYTFtdkNOQU9tYWpNUWxabFJjb0R6WnFOOWVvanVPV2U5ZURlUTJzaWZ4MC1pR1dTdTJMVEtvMFZSNk11U2lJN0pTbkUtbEpCWXlDa0E?oc=5",
+     "veiculo": "Agência Brasil"
+    },
+    {
+     "titulo": "Trump dá ultimato para Cuba negociar após ataques: 'Depois vamos agir'",
+     "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBOQ3F4cklQcmJCN0lnYk1PODNaSG9ZODVXTnJWTlB3clVpYldxaTl1YXY2UFB3M0Q0UEVaMXcwVHFiX1JYbzBZTzJIOGhHUzdyLTZiakl1MHBSR2NDNU5Z0gFkQVVfeXFMTjJSRjZqdGhjS1Z0WTd4TUtQZGZ1a1EwOGp5c0gzS285bWN3XzY4c0UwMEktVms3QlFseHRkOXcxTXlkNlItUlMydkg1elhybXhMcWo0MmUwNFBiVzhZMS0wdEM1Tg?oc=5",
+     "veiculo": "BBC"
+    }
+   ],
+   "origem": "X (Twitter) · Rio"
+  },
+  {
+   "termo": "Trump",
+   "trafego": "2807321",
+   "publicado_em": null,
+   "noticias": [
+    {
+     "titulo": "Trump diz que Cuba é ameaça e promete devastação caso haja retaliação",
+     "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQcW5zSm9PVlZUX1JpVVAwZXhvNllhOTd1MGVyMEtMaG1XZmJxSWxQdWpnd2dGYTRxTnVJcm1tTzFKaGZRaXJWWGFCZkR0Sjk1bGZfeW5LR1l6d3hVTEJnQXhlUXZ5enA4VUN0SUhLaU1NMkFNbDU5TUFhSloxVmdTMnVWb2lDVG45c2UtTVhqdlNxNnktTGU2bmQyUlJFbHlKa3FQNlhjOGJ5eHUwUDNSdTlsNGNGVnFHeEtHaVk0UFd0Y2Vkc05WWmJkNzA?oc=5",
+     "veiculo": "Agência Brasil"
+    },
+    {
+     "titulo": "Trump diz que Taiwan é parte da China; governo da ilha reage",
+     "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPbGVTTnJfTTNIQzdLQ1QzRlJRVWhhcGR2VEVMWVZ1azlNb1BuSk1FMnRUQVZnOWhRVUktaE5YdjhLOHFFQjd4SXhEQlM2VWx1OWZtQ0t3SFpBTTBvRXdlYngyWFhUZXFYZzNKdFNMRlhQOUhkZFpyWC03ejFqdU1RUXV4b1h4N2F5UTB3Rm5Ha1dIc2lTbVlVUi0xa0kyTnltb3FPRXZEa2lJR0MwRFVEOTVNeFpkV1NRcTl2aHJWY0ROSkZNcjBEOS0zOXhYUXJLTlYzeW1vannSAecBQVVfeXFMT2JQSHozclREWll6SFZhb2JsS183aGJ3djFWcWZQSS1yd3pibVRNUWhUX2NNZjB6NWg1RTNtNHh0dHVxblE4VVQ0c2M4MzZ2bTRmczl6ZnhZdGJUbGJpNmNqVUNINWoxNkZlZmdFbW9Pa2d0UUpsUDQySTRTS29lTTB3N2Nyc0RmN25YM05TWTlRbzJLYldnQmFEaUwxWC1MLTV6NkhOVUdmaDZYSzN6cEduRlN1aUlHWlFkdnFCaGNsa19WVlBtZWhwaGdsanlTY0ZuMHlRSnBTLUNwdjIwSnNVNUtEUVJz?oc=5",
+     "veiculo": "G1"
+    },
+    {
+     "titulo": "Trump ataca Cuba a seis dias de perder maioria no Congresso e enfrenta críticas de aliados",
+     "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQSVJCTVhJRzctenhlNVVOMnVrNlZUWjhMUDhWbENVSGpGSzFyNzJpZ2FCWnlwWjItWDBRd0J0c3lVQzdmaGtHdW5qVXpPU0lJd0x5TG10eGhJYW93Mmh3UlUtQk9hR0gxU0dySTI2clJyYXNNUWZ3QTRrTm9SdjR1SWk0eTNCc0FzRERNSXZXeXNDalFPMW1sdHAtdWo1aGItYng2UVd2QmNyUlB1YXRlU011aC1md0MySDQyMTdaZUV1cmJIY3FvZzRkWUkwV2JXQVdhVndaNA?oc=5",
+     "veiculo": "Folha de S.Paulo"
+    },
+    {
+     "titulo": "Após ataque a Havana, Trump diz que regime cubano poderá ter o mesmo destino de Maduro na Venezuela",
+     "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOWXBKR0xTSDN6Rkhfb051V1pSem9nQ0JmSHl6UGtXaEc5ZWtIWUtLVVg0VFc2OFhWbVdmaDY4MlRwbnBiakEwcU8xQUZjR1IzVFMzY05jTC02TXctVEhJdjVWNmZfR3VOZklLTVpLajBSR1U2WkhGZ05zWGJLQldsY2diY0hXMlZBSVluUENEZEJUbVpaTl9Cd3pteGlsQlpBTzNmVWdOakw2aU93YVdNZHBXSExvb0s5MVE?oc=5",
+     "veiculo": "DW.com"
+    },
+    {
+     "titulo": "Trump diz que EUA atacaram alvos militares em Cuba",
+     "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQS2xuUG9TdTVMQXBxRVp5SU9BRmU2NDRwSVhDUlVHVjlYQXBNdkJjMGlHamRjeXRKYm5RZE1hcGdDZG9tYkVjNnBlYTlQOUUzUG43SUd0c2hMeGt2dzRRS3hKN2hMVy01dDBpU3ZyZUM0YVBiMHpHT0ZJT2F5QlZvMUtOTVdRYmZ2bVJkdzI5cFEzSHNFS0NralJfWmlPdU5VeGdzdlJNLTByUVlZOXM0N3FrYw?oc=5",
+     "veiculo": "Agência Brasil"
+    },
+    {
+     "titulo": "Trump afirma que ataque a Cuba foi 'um sucesso completo' e acusa país de servir como 'base' para potências estrangeiras",
+     "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxQOFJSaXlkZERJOHVodEliZWd1YmN3WHZKY3kzZTIySmdRUkZhTzhpdVVjZzlWWHc2YXU1TzBmNi1ZTFEzeG5ISWJZdU1Nd0dOUXJoajgycGJBT2RHbmE1c3N1QmdjaVg5cTRyUlNaWXBBdloyUnB4alFSY0k3TkdiT1V5MHo5Rm1Bd0tQRU5ucnd3M3lOWFg2cUt3Slh3UHMzUWZ0MktweTc3VGltdlF5MHRxdzdvS1RBSWZKYmFQQjFxY2NPN2w3MVBzM2h5dV9iNE5nN09uSlZRLXloaXdZbEthRjNwUTNDZHpV0gH6AUFVX3lxTE1NT3JSZDE5TWdXdk0xY2Y4cXFjSnRLOEJDMXEzbTFwNUthVDZ2Y1FQdGRlYnhSTVNDdnh5RC1EQUcyOU5TZklMcURyZDh6aTFtSlNXUkNQSDdxRFRnSzVtT3ZUZktJdEE5Qm9PcVFnZHlnUk4wNDcyVGVyeHI2cXc3VEg3djVGTGxXdk5JVWNJSjExamkySG5rT2RfNV94YnVWS3puUkZRWEluaWZjSndWemd4QTJSQlY2SDVPeDBYclRUVjlCci1NMlJfQl9lbVFSSXdPRjJtSjFxZ0FFM2stVzI5ZzRwTkpEUHUzYTJybkxMM3NfYlBHNHc?oc=5",
+     "veiculo": "O GLOBO"
+    },
+    {
+     "titulo": "Trump dá ultimato para Cuba negociar após ataques: 'Depois vamos agir'",
+     "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBOQ3F4cklQcmJCN0lnYk1PODNaSG9ZODVXTnJWTlB3clVpYldxaTl1YXY2UFB3M0Q0UEVaMXcwVHFiX1JYbzBZTzJIOGhHUzdyLTZiakl1MHBSR2NDNU5Z0gFkQVVfeXFMTjJSRjZqdGhjS1Z0WTd4TUtQZGZ1a1EwOGp5c0gzS285bWN3XzY4c0UwMEktVms3QlFseHRkOXcxTXlkNlItUlMydkg1elhybXhMcWo0MmUwNFBiVzhZMS0wdEM1Tg?oc=5",
+     "veiculo": "BBC"
+    },
+    {
+     "titulo": "Qual o real objetivo do ataque de Trump a Cuba? Analistas veem tentativa de desestabilizar o regime e motivo eleitoreiro",
+     "link": "https://news.google.com/rss/articles/CBMigAJBVV95cUxPNF9oM3d4VGh2MmtDd2x6QzNMRWFZX0M4ZDUzTHBNNGYybWpfSTk4QmMteDlES0lmWjctSmNFMGJvUmZpbHZHbTB5MndoeVBFRDlBUXMxUVNIV056OWlzZnhWb191R3RoM2RnS2JObVBZMGExUTh6UnJNbDVZbmNZZ015b1J6QmcyU0ZNQkJScXB4VG1kc1BJNFdfQkJBOGREQUI0emxETXBCYUNMMnk3YWVjSXVheFNxT1FfS2hzR25abkhsVU1xTkNoazduME1SYWFUUF81QlV4ZDc0T2NPQ21oYlN4YXZzdjJ4WVp6Q1plcVZLdFNlMXBRVkJvcEZ30gGPAkFVX3lxTE5ZTGZ2X1g1VS1yT2thRFRBNjVuZnJjMmdSUVhobkVvWm40N0k2Q05pZkZ0b0dmV2h1bDdvSHZycmFtZDFZOHNKdUQ4M0VNbzMyalNFS0RPNGhaOGdYQkFhWDE5Q1BwRkhhUEVOXy1uZUxsaFVwSEdHbDF3bFdxVk12Q0Z6SURlaDdvUTJNZ3h4QVJKVXZYMEZFR0xuaWo1NXpHS1BXTlpFemZPbjFLaXlEOWswUEJPNkZfZHd6V2FFc3JBUUVsc0Z1Z3JtcHlUOHVKOEI5Y3RTOHZMLXlobUFZUUJJZ0JfQ0ZJdTlSZ2k2OF9lV2JldXpwQU95dW5IUFl5Y2NSZ3FtWVNkcm42TVU?oc=5",
+     "veiculo": "G1"
+    }
+   ],
+   "origem": "X (Twitter) · Rio"
+  },
+  {
+   "termo": "ethel",
+   "trafego": "58057",
+   "publicado_em": null,
+   "noticias": [
+    {
+     "titulo": "Lana Del Rey x Ethel Cain: diss track vaza completa e reacende a briga",
+     "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOWXBxVHJQdUp6VnlWNlhkWUdkbU5tVXI5NHRxamQ3QlNJcEJtWmZINVdDNDZsYk9MZnVxV1hHOWt0VFlFcFNQMEhoS1ZuMnZ1bzNaQkVQNTk1cjF4aW4tQ1M2aVlGcEdONmF0ZU12d2RZY181ZzlTcW9aSWVkb0NwNA?oc=5",
+     "veiculo": "Moodgate"
+    },
+    {
+     "titulo": "Ethel Cain Fires Back at Lana Del Rey After Apparent Diss Track ‘All About Ethel’ Leaks Online",
+     "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1SbGtWTHVFSF9vb1R1cWZPZ0I3WURPMFF1NkZRQ0dJRWk4VmNWczVJRDQ3WE5wSllqYlFVamluVjNNVndQRE43eGgyQkx6RG5JUGJ6Q0tYUEMtSkRjeGZ3aEUxckJxNTlJTkE?oc=5",
      "veiculo": "IMDb"
     },
     {
-     "titulo": "49ers x Chiefs: horário e onde assistir ao jogo da NFL",
-     "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNRkVFREppd2Zub2ZJRTNGaEFDVjI3UWNHSHJ5NTZabE54NEhiY0VqRldsTm1JVGdWb09yN2J4ZmRwNmFwZEZFaUNscmt1VDRlckxxNGp5N0JoanpjVFVtZFhLbWV1ZDJNWlktWURvdmdDbWdlNVlDYnR3SGxRWDRidA?oc=5",
-     "veiculo": "O Fluminense"
+     "titulo": "De olho nas redes, ataques a universidades crescem em 2026 liderados pela direita",
+     "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOT2dzOXA3T1hPazdUYmdpaGZHZm94TXJuN3JiRUpLSmVVNkZkMXVzeFpsd1FNeFY5VTZPRVdncXpnWktpOVBWTl9NWjhDdTlsN1FaeVNzZWg0aGt0MWVtTHhlTzFKZnAyTzFsdWt4cXBnNXZTTlFsN0lIaEFrUDhOWWV5cHNIM0M0VGxFamdxTjJXWmtVQU94OG5NUTZyWVUtWnJvUnZBSXNlSTdHOGpn0gG0AUFVX3lxTE5XVTJacUFQekJ4QnpoQ216ckFOV3JiRjlQTk80NUNDRlZpcnJKVm9BTlo0MkQzNVBHLTZDd1JINGNNU2J0MzZqVC14d2xsVVotOHlBdG5OUTF6OElOYjhEWUpBajdETlg0U3hJMTRFMTFtTTJlT2ZSZnNTU3pjUEJYMm1Sc2pSUWhIT1NodXFpTFJvV3ZueWFlYV9laGFQQUQwQVZxSGFYV3ZwMHhNQUdicVptMg?oc=5",
+     "veiculo": "Agência Pública"
+    },
+    {
+     "titulo": "Aos 110 anos, mulher que nasceu em um império, atravessou duas guerras mundiais e viveu de forma independente até os 100 anos bate recorde de longevidade",
+     "link": "https://news.google.com/rss/articles/CBMingJBVV95cUxOd1RSMVRkR3JidG1PZmhxNElEM2tkZ3dSYi1hdjE2RXQ4WUZaN1hLMDFwTUp5dXVzc0lJQ2ZvdWhqZGpxZlJ2bGE2ckxPTVB2TExsUDVHeTJseUpyeDJ0aFJtN1l2RDVZZzVidEI2LUlHRTZVcklmZ1RvVFYxSWlEck9CcHh0T2Z3WHVsSDM4MkJaOXFuQ3g0T1dtV2s3SWpFQ3d1M2ZSVnBBYnhWTUFOcGJxZ0dOb2w5czlwY25TMVVhTndsbDhRWXFXSUVjTzFubTVDbGQ5c1Z1NnhYWXlLWDJtVkRTNGRYeFlROHlpR2N5VnVUdDdaQl9iRkkzcGlYNnRvZXJvSG9VSnJmUDlzaktDeTcwQktoSDhBTUF3?oc=5",
+     "veiculo": "NSC Total"
+    },
+    {
+     "titulo": "Bloco do Silva na Fundição Progresso: data e ingressos",
+     "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE44SlhxYWgtLUdQU3FxZldhQXRGellzSTNfSFFLSXFjSlNLdXE1QlNnbnVrYmY2SHFEMnY1dkpGLXVYdmNXVVZ1VE91eXd3cUJxSUFGa1RBMFNpMXZCNVF4c1hQWjFPUVd1RWdYa1lGclpOcEFSWkItTA?oc=5",
+     "veiculo": "Moodgate"
+    },
+    {
+     "titulo": "Chuck Ragan faz três shows acústicos no Brasil em janeiro",
+     "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1SUzhOandocUFkWGVNdW85Q0trNG5IZGU1amNSck5lWjZtMktPcDNfQ2tlc09zeW1KNW1jTDZ1QV9xa1JyUUVrMkpGVjdHMVVnZmRTR1Rpa0dSUGRKbWJ0QTU4bXVXQzRvLWxuSjRlVmJFVDRUYzc4?oc=5",
+     "veiculo": "Moodgate"
+    },
+    {
+     "titulo": "Ethel Cain rebate Lana Del Rey após vazamento de suposta diss track",
+     "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOWWFlWVJvNUZ5T0YzMUx2dEZHWExZbU9hUmVvdFB6MzBXZ2xhTV9nNWVQV2F6WGlTZjdTUkU5eGxUeWh4UkphNkhpakxFVlQxMFFVUEpzVUdZeVFvSEtrMjFLZFJzbXIzLThyV19EeFRIa0daZWQtQXpIMWJRSDM4Mw?oc=5",
+     "veiculo": "purepop.com.br"
+    },
+    {
+     "titulo": "La Iglesia, casa underground de SP, fecha em fevereiro",
+     "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBZUmg4ZTc1Z0NrQWpIUmltaUc5TDVIRGppZ3Rqb2NQd1hmRmxqdTRZcWZPTk5kQ2FfNDI4cUlsMFNwTDJkUnBOcFZFSGtCa3hhWFk3ajlIQlU4RHBUbm9CeDAzY0d5TFM3OS1YRElpUUdjT3FHSlhUbA?oc=5",
+     "veiculo": "Moodgate"
     }
    ],
    "origem": "X (Twitter) · Rio"
   },
   {
-   "termo": "JULIETTE NO SHOW DA VIDA",
-   "trafego": null,
-   "publicado_em": null,
-   "noticias": [],
-   "origem": "X (Twitter) · Rio"
-  },
-  {
-   "termo": "Chiefs",
-   "trafego": "76906",
+   "termo": "lana",
+   "trafego": "122058",
    "publicado_em": null,
    "noticias": [
     {
-     "titulo": "Horário e onde assistir ao vivo Kansas City Chiefs x San Francisco 49ers, pela NFL",
-     "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNcVItQmJBbFBoSzR6VElVaFVxWHV4UEowU2RUTU1oekdDS0c3Zk9nTENfY3RyeFlFTEVYcnpkTlF1am5nZHF3eDNqN1BOdTMwaUlMNGZuWk9aMVU1bDNnSnNubUx1WUpCM3NtVUxncGFSbzZEX3hNQjRoNEVER3gwc1MxWHNKWWRGMnJvSEFNbUVOdG9YdjFaNVA0dWNENThRRUY2NjkyelJZZ1BRNDAxZDd5a1U5ZGVoMm0xekFrOUY0cE95cFVPVXR3Mk1TX2V0dmVxY0ptUzY?oc=5",
-     "veiculo": "Rádio Itatiaia"
+     "titulo": "Lana Del Rey x Ethel Cain: diss track vaza completa e reacende a briga",
+     "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOWXBxVHJQdUp6VnlWNlhkWUdkbU5tVXI5NHRxamQ3QlNJcEJtWmZINVdDNDZsYk9MZnVxV1hHOWt0VFlFcFNQMEhoS1ZuMnZ1bzNaQkVQNTk1cjF4aW4tQ1M2aVlGcEdONmF0ZU12d2RZY181ZzlTcW9aSWVkb0NwNA?oc=5",
+     "veiculo": "Moodgate"
     },
     {
-     "titulo": "Como assistir a Kansas City Chiefs x San Francisco 49ers AO VIVO pela NFL: Patrick Mahomes tenta ampliar sequência de vitórias contra os 49ers, transmissões online, canais de TV e horário",
-     "link": "https://news.google.com/rss/articles/CBMi3wJBVV95cUxQWVpFRFZEMlR3ekVQRTBhZFJjUTRGdnJwMzE4cmt0aWhITlp0VHlidThtTEVCeUwzdjBSVHlGeG1ITU5uT2w3N2U5U1N4TnNINEkweURub1FCbGRQc29iNURvTE0wRUVlVmtfdWdMbUl6ejJvdl9UUGV0bzNTcTZwWWNHZGhUTWwwOXdPX2EtV2pId2hmVEtpUU5TU2RTUG1xa1JIU0g1TmNLVXFNZzRXUVRQMmZGeEh0bWdmUjV2dHVOYnE3a1hSdVBVazdiQ1lTTEtOWWN4RnBGZzlrckVlcnNteDVELTdNNk5aY05mM2lhTWRqTmxfSUlIZmU4WW9YVzl1OVJFTDFreHMta3VoRXMxNzgtU2lnVGVYcjZzREt2T2djN3oyRkgwRnBoWjFxQ2liZlM3ci1jbS03bTdGdExjai1ra1JpckJOSlhNdzhuTTlMSHRJNVo0ZUZ6dkU?oc=5",
-     "veiculo": "Goal.com"
-    },
-    {
-     "titulo": "Chiefs controlam 49ers em vitória por 20 a 9 na NFL; Veja",
-     "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9zLXQ5bkFyd1EyUFVtamthMkNlMGxkY0MtdXJPV3lSQWhUVUJ4TW9oMFVEV0lzVGRDRXJUVHdTc1RQdEdGUHc5Vm1EZ2o0YzNycDY2LVN6TzZ3R29W?oc=5",
-     "veiculo": "ESPN Brasil"
-    },
-    {
-     "titulo": "NFL: Patrick Mahomes lança dois touchdowns e Kansas City Chiefs vence em casa",
-     "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPQk1zT2lQSkRZVFJrdElZb2ZLbm16bllhN1JrRWhITUpxazZrZzhVTUFwXzFvcTByVldXLXFUdUUwcXh0d3l5aGR0QzRvNkZrMzhxSXJnaVhVMF9tUDQ5dmxfSDhJNThJbTJYQW56cFRKcUMtQ0RQczU0QWNaMjVJOThXMVFrNWlRMWpSOU1CZVdrNGMwM1l3VF9uRmRISEsyS0RxcmFnOW1yU0tOX0dVYnpVNHNQRENqUEtV?oc=5",
-     "veiculo": "Revista PLACAR"
-    },
-    {
-     "titulo": "Resultados da Semana 16 da NFL: Chiefs vencem em casa os 49ers",
-     "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNNDVUcUhnWGVidmhWRXBPVWtHdjROX0t5UWNqcjdMVnZnRUdOa0EyOGs4bVFmUGIycDhXY0luV3FkRUxMZ1MwWVFXN1g1Q3M5aWQyWUJxbzNHYm5ic25JY1VJUllZTUMyRlI4dHdyeTdzbXF3ZnlGbjdMX3poa1cxQ1lUSTUwNGZMOFUtYzBDcVJjdkJibUhSU0gxb01mejVhdlRsSWxlUmRNX19wcTd0ZU04T3VHMEtRRjNXQ2RjOGZhOTNYUDFyVzEwSkQ?oc=5",
-     "veiculo": "DAZN"
-    },
-    {
-     "titulo": "Chiefs x 49ers: horário e onde assistir à NFL",
-     "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9qOG93UWJaWkJaeE5FcG1YM0M5Zk5Obnc0bktpSTFVRVFUU0NEbF9xcGZDV0lTRzM2aUxuZHMzeU9hMVVmYkdwczBtS3RQVVNuNy1SaWhhY1Q5Vi1EV09DTUxmYmQ4TFktbExDaFRBTUM0RHlJQXhFMlpmNA?oc=5",
-     "veiculo": "Revista Oeste"
-    },
-    {
-     "titulo": "Field goal Chiefs! Justin Tucker converte chute de 33 jardas para empatar o jogo",
-     "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1rbWdpelpEdVlJaG9icDVIdzQzWW5HYjRCVXZLMGt1QTBzWGdYcEUyUjV2UTY3S3Q4UHpXWmFVRXpZSDRnSzhSY0t4ZjJKMmdKVlJJSEpneE0xc3ZJdEE?oc=5",
-     "veiculo": "ESPN Brasil"
-    },
-    {
-     "titulo": "Chiefs, Jets e Panthers vencem; veja todos os resultados da NFL deste domingo (27)",
-     "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOMGJiREtvVzdjWDFJamJWUmxiek41OU1VaGotYmxWNEcwQU96empLYmxwRjJZb2ZIaFdaamw5NWxfTjUxSzVSbzhkaWQxX2FsVzdQQTlVdG4wS1R5aEk0UjNVanhYb085TWoycEJUWmQtN2VkSmJ0QXFPNTNnUHgzWHRhX08xUjNQWDFfTXB1X3NjRWhqbjBzNVY5a0FhaXBmNHRvRGFUUHNISFREbnE0cXVaZ1F1dUhqSl9TeXpuV2dndDE4WThIRVZLMDVuaEhQby01Xw?oc=5",
-     "veiculo": "Rádio Itatiaia"
-    }
-   ],
-   "origem": "X (Twitter) · Rio"
-  },
-  {
-   "termo": "Saiko",
-   "trafego": "52365",
-   "publicado_em": null,
-   "noticias": [
-    {
-     "titulo": "Paladar Testou: O panetone de frutas mais em conta entre os favoritos de 2026",
-     "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPMnVnUDl5d1ZnRmNHQkVIVHQyR1VmN0N4aUhaV19XbjFFV1hSd1owRHlIUTlEbjZLUGNvM0dvdFRBdjA2Y0l5eG9KVmtBVnp6MTRvOTFNcW92SnFiekgtbXBMODRsRUxqWFRnQnI0SGd3dDRlX0pFY1FrRnBUd1dEbDdabGExLUhMbFpzVjhkZXVaeTh2ZzNOT0MxVVQtVHZrZmlfZzhIVHhPSXZzU1U2dG5lY1NGUQ?oc=5",
+     "titulo": "Trump ataca Cuba para mostrar que não está morto",
+     "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOVzJUdGE4M2FjNHo5YTFaOHpULUJoQTltTWhRMHN5dUpWa29hLTFBSEZpYU9mUXlBanJJU2dXeDN0NmdadkhLVUZfYXhXYVRodnEweDc0TWg4X3FlSTMtQTNXSnl3QXZ1S0hkZjA2Sl80c2hQZFdvQTlFUF8zQ3hZSm5TZjBwXzZ0Ri1IOHdVX21nbHpCUjZiOVZvZVE5MHfSAaQBQVVfeXFMTXgwbHhFQ21lV29tdTBNQXNRbVg2RzVKRXRvMFMyZFFxcEFtcE1FeFJsRTdnUW9GckxTQ0FDTG5lYWZSWmtBY0hqbzFLV0FyaTBBYUhLaHV1Qzg2Z1JvbjZSLXhkVWxlTG9iaWFhSG5ZQmJQclppNEZaSHE1TGxsRjRBYng3c1hOZ1B4VzlfNUVxX3dGMXl2SFlzNUN5LVdGbzRhdHA?oc=5",
      "veiculo": "Estadão"
+    },
+    {
+     "titulo": "Ethel Cain Fires Back at Lana Del Rey After Apparent Diss Track ‘All About Ethel’ Leaks Online",
+     "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1SbGtWTHVFSF9vb1R1cWZPZ0I3WURPMFF1NkZRQ0dJRWk4VmNWczVJRDQ3WE5wSllqYlFVamluVjNNVndQRE43eGgyQkx6RG5JUGJ6Q0tYUEMtSkRjeGZ3aEUxckJxNTlJTkE?oc=5",
+     "veiculo": "IMDb"
+    },
+    {
+     "titulo": "Lana Del Rey tem uma nova canção e vai partilhá-la no último dia do ano",
+     "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE54bHZjZ3M1a2RqRElmc1lYLUFPa2NER2g3STVrcHlwVWRIWTdjbUNSTE1XS2RJZG5FYklraGFwcUs2dXZQTTh4MFR0ZURkR1N2MlB2LUpjZDhLTEYxTHEwbkpXcHA5NGVKeU0yTktReGU0QnVkQkdLUDB3?oc=5",
+     "veiculo": "Rádio Comercial"
+    },
+    {
+     "titulo": "Polônia alerta sobre ciberataques: ‘mantenham carros abastecidos e dinheiro em casa’",
+     "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOck4wckRhQmg5WThsRVFFaHpaM2wwZ2FYeUx2TkJZV25ROVhLYmlDbkdBbmhQRGp0SGpxS3NORUFfdWdncFNLTlpKY3pDVDhTcm1DMjFKb09KRS0xWlpaRlgtdTBNUmpCQXpGMmVCOGEtQ1FnSUUxbkVCNVd0QkstZmo5R3RrMnVlNWMzeWxMU2plQVZqVkNHQ1kyQnRlM1REYWQ0bVpGbjN6TjVRT01WaWxZakZzdDRxWDRJNVItUF9tWE5ySl90bEN2cFNhLVpOSWVvcmxSVVQ?oc=5",
+     "veiculo": "Estadão"
+    },
+    {
+     "titulo": "Chuck Ragan faz três shows acústicos no Brasil em janeiro",
+     "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1SUzhOandocUFkWGVNdW85Q0trNG5IZGU1amNSck5lWjZtMktPcDNfQ2tlc09zeW1KNW1jTDZ1QV9xa1JyUUVrMkpGVjdHMVVnZmRTR1Rpa0dSUGRKbWJ0QTU4bXVXQzRvLWxuSjRlVmJFVDRUYzc4?oc=5",
+     "veiculo": "Moodgate"
+    },
+    {
+     "titulo": "Domínio Público (Diários) de 28 dez 2026",
+     "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE0tSXI4YjUyUlN2NFYyTnE1V09wMlZUcWhkT2VwVm1uTXBNbnNWNk1KdE5xbnY4RmJXQUVpMEZic21wbTk1OVpYYlprLWRHS1B3VGtVbC1MYW5MOUx4OVBPczZ0THgwSnlBSDZkQUNn?oc=5",
+     "veiculo": "RTP"
+    },
+    {
+     "titulo": "Bloco do Silva na Fundição Progresso: data e ingressos",
+     "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE44SlhxYWgtLUdQU3FxZldhQXRGellzSTNfSFFLSXFjSlNLdXE1QlNnbnVrYmY2SHFEMnY1dkpGLXVYdmNXVVZ1VE91eXd3cUJxSUFGa1RBMFNpMXZCNVF4c1hQWjFPUVd1RWdYa1lGclpOcEFSWkItTA?oc=5",
+     "veiculo": "Moodgate"
     }
    ],
    "origem": "X (Twitter) · Rio"
   },
   {
-   "termo": "TOP GATOS DO ANO",
-   "trafego": "12225",
+   "termo": "Estados Unidos",
+   "trafego": "652160",
    "publicado_em": null,
-   "noticias": [],
+   "noticias": [
+    {
+     "titulo": "Cubanos tentam manter rotina após ataque do Estados Unidos",
+     "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOeTdfUElvbXdBTUdkZUFLcWFrZFpJNGxrYk9ueUpsOV9fUU8tZGJ6aXpGQ0pJVVlGeUtVNEstSUUwQ3haTjNKWWhTcTVHeXlfdm5XQ3RaX3dpaGZ3MC1ydm9yandRMS03RHNZNFotbWlWSWNTVGFhYkMydnVHbERIeTVSZHNteGFhaFE0ZUc2VlRhS0tKcFdkSGZSeDJhamxMLUVvcFVsZ2xYVEFrR1BnSXZ3TFg1MzJ2VFdGcTJR?oc=5",
+     "veiculo": "Agência Brasil"
+    },
+    {
+     "titulo": "Hugo Motta condena ataques dos Estados Unidos contra Cuba e defende solução pacífica",
+     "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOYVBJUTNkX2VzdzJId1Q4VERHRFRuU2hvT3pyLVZOdkdOQmxYNV95R2wwS1d6NDhBY3RhLUJxYmpZRWxJQ2pUSF9JWFgwa3FPZ2hKcm9QcDhMUWVVaHFWVjJ2SlZQY182TkI0M1NaQjZ3TG03OXYyal8xZHdNMVo4bU5ZSDEtbkhuZ2xoeUR3SHQyT2U4UWNRWXA4VnpLVzR6cmlRMVR6MHE3LUM4bnFLdElCLU5XMW1lS1liYXFtVDMtaEU1Snc?oc=5",
+     "veiculo": "Portal da Câmara dos Deputados"
+    },
+    {
+     "titulo": "O governo Lula (PT) afirmou que o ataque dos Estados Unidos contra Cuba é uma \"flagrante violação do direito internacional e da Carta das Nações Unidas\". Em nota, também condenou \"nos mais veementes termos\" a ofensiva americana contra a ilha. 📲Lei",
+     "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFB6V0h2WnBMN296SVZXWk1RRTNpQXBZMENYdTg1ZkxUakpGbWZTNmdIUmpVSEVFai1SRDl0ZDctRC1xNGdkaG1sa3RhbUxxTVplamc?oc=5",
+     "veiculo": "Instagram"
+    },
+    {
+     "titulo": "Por que os Estados Unidos atacaram Cuba? Entenda em 4 pontos",
+     "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQQ1gyTW9JaE11Q0N2Z1kyWkxVY1Njdk4xYXVFd2VwNC01MVk4eEtxWmUteFpXRXd4TzQ2U1F6SVlhcDNDWjlYcHk0RGNVYmxnejBCdkZGeWVoMDlLV25lLTRkR2NneDY2dUozMEtGcXVDMmFQTGRVdndRMnQ0WnFTbU9oMjlOZ2thOVU2dWhLakRtT3JueWJCdklHbEs5QTRDNVFPWFpB0gG0AUFVX3lxTE5IeW5tcEhuR3NXYkx1cGVhcnFjSjRZSkx1SjFyWnRDSm90eUtBVzNscXN1VU9UYnZSek15T2VMY2dxSEh1TjJqMTluUldWUEZnMTNESEotbFVncVNyVzVRbVVhMjg1Wk1wYkl4SktwMnl0OC0wMEZMU0VzWXRwLXBPUVdqQnJzNkJURkhJdV82eGJnYTNkZDF1SEVYeHp4eGRMN2ZaR3NXNGVGdm52YWpvdW5QSw?oc=5",
+     "veiculo": "Valor Econômico"
+    },
+    {
+     "titulo": "Políticos brasileiros reagem ao ataque dos Estados Unidos a Cuba",
+     "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPR19PaUp5Y2ttTWpSOVdHMF93dEx0bWF2bjFTQzVtbHA2aGVBZUJtOXpENlRQQnM5Y2pwdlAwMHJ1VkVkdXFFbXExRmhQY0x3eGF0YlNRcncyQzNzZjMxbS1MQlhKazA3eDkxRzN4RWdyVTkyeFlmeUE3QlVyQUpiY2p2N25MVmJHT1BfVjc5RFNwbTBiYy16bW5DbEdXdlMyRXFJMTJMeE1DVERxOFZIQkhxMA?oc=5",
+     "veiculo": "Poder360"
+    },
+    {
+     "titulo": "Como o ataque dos Estados Unidos à Venezuela abriu caminho para a agressão a Cuba?",
+     "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxObndTVUlUdnE0WkVRUTlEV1ZidWZuWlFlQUpGdDR3ck5ISW1iTk9ZVHZvQzROWFY1OG50akl1ODZXUE5tbnlFUlhTSG00ekFrRlJ6cHNOODNwZ0dGdmlZSkZmQktNam05SXlOaDByOHFKMU1lUnlfcHZTZmpKOXBOQk9NOWtGN3VVNjFESDdMTE03N2xEMFZnZ0tiaHc1dVZCRWdzN1JJYmhxMjBwNkRTeEV2cEEtMS0xYlpoT0FybWRNcU0?oc=5",
+     "veiculo": "Brasil de Fato"
+    },
+    {
+     "titulo": "O que pode acontecer após 'ataque de precisão' do governo Trump contra Havana",
+     "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE4wM2Npa012RjNzMnpSS1BpM3dBTTkyNVh4VDNJbTVCaDNJUFUyZjFKLXo4TEZHVVBSM1FPdDNrd2VqcEN0VjlrTWREOEw5WVFybzZ3RG14MFE3STFzT2d3d0FJNNIBaEFVX3lxTE9zelR5R1ZtZGIza2MyZ3FnZHBYV2JvWmRpS1dYczNiaTRabGVET0Z3RWRLeWd1LWdNbWRQNVdCNXh2UkY5eGZxWWlKY1NaNUd0bWJZN1B5a0psYmk2VGRQMXpaUWpFb3B1?oc=5",
+     "veiculo": "BBC"
+    },
+    {
+     "titulo": "Rússia e Irã condenam ataques dos Estados Unidos a Cuba",
+     "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNOGFfQ2VOZERTWkI4THpad0VCQ2pqd1MtaDEzVkJsMUlSUzRJWkV5d3A1bHVlM2FackNQM2hFZ0xOaVFrYmFSWXZDQVJsWXpsU0hmOWRDNmp5eXdRcTVDY3UxbWFaUnNnVXFKenZSOU9jNFoxcWhRYnozZFQtUUhOV2RLNUk1MUdrSUxqVVBtR2NEUkJYWlRwWDVjZkFmZk1uQlBfdjdsRlBnaU0yRnN3NnVKREljVHc?oc=5",
+     "veiculo": "Agência Brasil"
+    }
+   ],
    "origem": "X (Twitter) · Rio"
   },
   {
-   "termo": "#Fantástico",
+   "termo": "China",
+   "trafego": "407911",
+   "publicado_em": null,
+   "noticias": [
+    {
+     "titulo": "Trump diz que Taiwan é parte da China; governo da ilha reage",
+     "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPbGVTTnJfTTNIQzdLQ1QzRlJRVWhhcGR2VEVMWVZ1azlNb1BuSk1FMnRUQVZnOWhRVUktaE5YdjhLOHFFQjd4SXhEQlM2VWx1OWZtQ0t3SFpBTTBvRXdlYngyWFhUZXFYZzNKdFNMRlhQOUhkZFpyWC03ejFqdU1RUXV4b1h4N2F5UTB3Rm5Ha1dIc2lTbVlVUi0xa0kyTnltb3FPRXZEa2lJR0MwRFVEOTVNeFpkV1NRcTl2aHJWY0ROSkZNcjBEOS0zOXhYUXJLTlYzeW1vannSAecBQVVfeXFMT2JQSHozclREWll6SFZhb2JsS183aGJ3djFWcWZQSS1yd3pibVRNUWhUX2NNZjB6NWg1RTNtNHh0dHVxblE4VVQ0c2M4MzZ2bTRmczl6ZnhZdGJUbGJpNmNqVUNINWoxNkZlZmdFbW9Pa2d0UUpsUDQySTRTS29lTTB3N2Nyc0RmN25YM05TWTlRbzJLYldnQmFEaUwxWC1MLTV6NkhOVUdmaDZYSzN6cEduRlN1aUlHWlFkdnFCaGNsa19WVlBtZWhwaGdsanlTY0ZuMHlRSnBTLUNwdjIwSnNVNUtEUVJz?oc=5",
+     "veiculo": "G1"
+    },
+    {
+     "titulo": "China condena ataque a Cuba e diz que EUA voltam a usar a força contra um país soberano",
+     "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOdFpyU3Z3RUVzelp0eEE5alVwTDBXcEIyVG9SWmdnelhwWUdHbHFWLUhFdlA3Snl1blM5Rzh3R1pKRjNuaUdOeHJjUXROcE40Z0N4amxrUDJuVTR4X2FVSVFJRzF6eGl1WGhQWUxkZGJ5bUFqRERHUlNQUFRPOVRYbVd5RXRQQURfcF91V2dQLW5xWjRKM2tSVWFJZ1EwVXNCWmxjQzZFZ1pkdWFaU3Z5NTZFc0ZYbHRxQzV4QzhVWXJsQkxtSHo4NXZOTQ?oc=5",
+     "veiculo": "Brasil de Fato"
+    },
+    {
+     "titulo": "China e Rússia vão defender Cuba? O que os aliados da ilha podem ou não fazer em meio à pressão dos EUA",
+     "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxOMkZTRzNndnh2eE5Bd2dUd085elktdGYxY1l1U0pOd1lFckw0SXYzeVVhSm9xOU9RdGdKVXIwQ0g5U0x5SDA3YnNXeTlUZ3ozLXJaa25IR0dJejN5UVBxeDJXNF9YM1BrSDZhU3J5T1dWaHFielJwNUIxZTdER0d1MnBiNmMySWg3c2tWQ0lMd1hGcXFlSWZMZ0o0cGtqVGlvNXA1ZDdzUXBjOU1iUHItLUxMVW9ScUtoNmxDc1dLU2Q2ZHd2TF9fNnpaSWo5SmZfSV81YmlHVnd5QlBybDBF?oc=5",
+     "veiculo": "CNN Brasil"
+    },
+    {
+     "titulo": "Bancos estatais da China elevam \"muralha\" contra ataques cibernéticos",
+     "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNN1htV0tCcHpUM2lkQWxPSVNvZ3RaeVhBajFsaDBnc3FLSTRmcDl2U3NmLS1aZVFrSWlEaFBZZzBWdnZ4Q29vQXEtQUNwcXdSaVMzUVlQVjBrb0RRLTR5Sm5YSVpZZ1I4eU8yUVpVMmNISW5neEp1UHZGS0w1MWdaa0hjUklLM3NSRmxvUzdLMHI4bERXbXYwc2JjbjZCZ2lGV0E?oc=5",
+     "veiculo": "NeoFeed"
+    },
+    {
+     "titulo": "Rússia chama ataque a Cuba de pretexto para derrubar regime, e China condena ofensiva dos EUA",
+     "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNZkFUN1pXMUhLMlM1Q2lFYnEwQU9sODRyVnZabXNGWTBqM243WTVZcDlYNktaU2xHYnBtRUF3SjRxOEFROW5Ub3NrR1JQTUlfVG52eXgwSms5NnhkUm5ONG9aVVhfRXp6MXNRVkdrZEtfZk1CTjNjOEw3NnBzUlVCX1BPOUhBQ0RqMjZQN2FnSGVpQkZfcnMxd0ZRNHdqeVlTT21URGZwNmt0Znd0WWJmMHJoVDNmQkhxdTRacFFsS1JvNVhnejhFMGxHX3Z5QnplY0xJN3Z2alRMQQ?oc=5",
+     "veiculo": "Folha de S.Paulo"
+    },
+    {
+     "titulo": "China diz que apoiará Cuba na defesa de sua soberania, após ataque de Trump",
+     "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPUktKUGt2dVNXdGlSd1dHSk8yOGNfaE1zUk1veWx1N1R6dGU3bmpmLWw5b1FySVlTcVJxZHVMUzRaOEVXSjZrTFBQT1NxeEVQUFFiQ1E2OXJ5V3NYUDB0bFZEQ2Rac0RQMkJheHowVDRocGZ4M2paUkpVV2h4a2Zad2lWdXJOWHM3RlZuMVZnNTVXaHRxYU9fVWRVeTZWTDVESmtnM1NmWFJHdDFYaURGb1RVTVJUbVdhUnNtSTBn?oc=5",
+     "veiculo": "CartaCapital"
+    },
+    {
+     "titulo": "Wall Street Recua com Preocupações sobre Projeto de Lei da China e Ataques a Cuba",
+     "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQMllZWXFEZC10VVRwQWdvOGFCRHpBeWhEMEhFSllad1hEdGNsSXJHdVNHWExtSnJyMHlIOE1LekVLNmM3U0hxMHlSWVlVeDN6ZG1mM3RlTGJKYk5rdHYzUTVGR09aS2UtdGk1TzdleXhNRUFZclVuRDBOWDljRGdyZmRiNHhseW1mMGVEcDNmcjJkYXFDNFVfQkNyT2R6UVFwc1JyU0JGeG1ja0Y1a1M5Y1Q2SXd5RVBLeGRKN2lkODhOaGM?oc=5",
+     "veiculo": "Forbes Brasil"
+    },
+    {
+     "titulo": "Ricardo Geromel, cofundador da FCGI: “A China é um dos potenciais futuros da saúde”",
+     "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBLcThDMTMzc3phSXhoUG1Gek4yR3hiTHc3MVdfZEJ2OFR5ckxYUDFtbG9PY0FnWWdzRTlobDluRlQ4djRRdDVoZDU0TmY5eGg2aUNRb1ZsZjVlVUhIV3pFUU1TNGNRS0VNMUpNc2s3UDQ4WEU?oc=5",
+     "veiculo": "Futuro da Saúde"
+    }
+   ],
+   "origem": "X (Twitter) · Rio"
+  },
+  {
+   "termo": "Ditadura",
+   "trafego": "75087",
+   "publicado_em": null,
+   "noticias": [
+    {
+     "titulo": "O que Trump exige da ditadura cubana para negociar",
+     "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNUEdvTFhiRnNNWnBDUEVIam1QMDhnZjNPbVdwVzVjemRrZ09hU2hMMVlVNDFsTHV0X3lHZW9jNTRoaG8wSlhNUl93akxISms2cnJOb2pyYmxWMUI3YXdFT0hKLTltU05kcHpBOHQyT0Z2UFBOUEdWVjZZOUYzaDRIZTkzN2N1NUdReGtDb0ZoLU11Ymc?oc=5",
+     "veiculo": "Gazeta do Povo"
+    },
+    {
+     "titulo": "Sóstenes vê ataque dos EUA como oportunidade para libertar Cuba da ditadura",
+     "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPUF9fRHV6WTR4VkxqS09RZE9kaWozYmlveGdrOXl1UHV0YTA0NlVFX1h1QlNJU2VlXzJtR1YxaUROV0RWYzZqeFNfYThKbmhRWFkzTVR4NFlnaUhpbnhYZFhUREd4cXhVRndFN3hSc3RFNEhKbXNYSFBwX1BVOGNPM1dWZ0JJVF9jSUpRaTNyZm54YnN6RC1rQTFlY3E5WlM3ek1SdjZvNS0yRWhoWVF0SHVaUXFfZVQ4OEFlZVNIblRCbjROR3BmUVZ2X3PSAdIBQVVfeXFMTUJaUFJQWmp4cVo3aGZ6WklZTzQwRjFpZ3NvRlhOV3NudWd0blBKTjR3LWRHc0ptRlpvQ3I1NkNxU3hCUzFJbTVXMk9QYzJBdHJYem1MdXFZWGY2WGFkSUxPaWtVMWotYkFCYTE4cVcwZnpIU2oxbEJMS0NzR0FnVXFLZk0tVlBxeFMtdVNFRVNrVzVhTE9EazZlUXVERWtSdXZUVXdpUlpTSnpzOTVSQ2t1ckNMbENfS3FZWE5FTUZnazNsTExyOWVDQ2tLVExlSXVn?oc=5",
+     "veiculo": "Diário do Poder"
+    },
+    {
+     "titulo": "Governo de Milei defende \"liberdade\" dos cubanos após décadas de \"ditadura\" (chancelaria)",
+     "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNSGgtZHRTYTJZdUtSU0d5ZmE4NWY2aHNtRG9nMV9kQnNfbUNFYjM4RVJmZFpUTEc2TVd0VW13TFlkaHRWLWpRSmYwWmw0bDNrV3FKd0lIOXp1TVotNmgxRnpyOE5LeG1rajVGX3RWSFk2dEt4NTlyZDl4RHZWSG9nVzBYSThpUy1GbVgxdXh1OXQtVlBrcEFxTklsaWU3S2NIN3JGc2VfWUtmTXl2dENHV3BSVUtpZFFqa2NDV2FoQ0RVVk82bl9zUHhOcHVEVnhrYnB4V1lkc2JDU0x2cGVmcA?oc=5",
+     "veiculo": "UOL Notícias"
+    },
+    {
+     "titulo": "Uma testemunha dos ataques dos Estados Unidos contra instalações militares no porto de Havana disse à AFP nesta segunda-feira (28) que sentiu \"pânico\" ao ouvir \"explosões, estrondos\" durante a noite e ver uma fumaça densa. Leonardo Israel Paíberes,",
+     "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE0tQWpqcy0yaHJNcVRSTHZXUWlUdldUNlVZSUdVS3ctNW1HSlNEZnJsRDVCaDgwTkJnMm1kSEh4bHYtMGpnSUVrTWJFcUxxblQyRXc?oc=5",
+     "veiculo": "Instagram"
+    },
+    {
+     "titulo": "DESTRUIÇÃO DA FÁBRICA DE MÍSSEIS E DRONES DA DITADURA CUBANA MOSTRA A PRECISÃO DOS CAÇAS F-35 QUE ENTRARAM E SAÍRAM DE HAVANA SEM SER VISTOS",
+     "link": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxQbmlReVhkVTNEQW9qbm93Q21pS2FhOWZUeGhGTFNwSldHdUdRcnBWTDdfdHhTOHRlRVdtaVlFMGtqNVc3TUNsWnpLNVRlUnY0NjdMekNFUThlZ0dpcFE1ZDZ1M1Fram8xbGczUnBQNnBKa0pVc2VkRDdBWkNVZDBlaU9adHMwZEZaV3dmVml1V1lnZ0otMVFRdGplQV9QQmtKUlF1RHgyU1hNNU42R01OMmNaZ25JRHk2RmtxOGtCR2ZJYnZ4YzVvQUYzaDJZUHVCYVpRLUd3TXRzM3RoSUVBVHN2ZjdIdVdWZ25DbV92N2ZaOW1uUG4yZ25sWE42VVE?oc=5",
+     "veiculo": "Petronotícias"
+    },
+    {
+     "titulo": "Hilton diz que EUA perseguem Cuba e defende ditadura de Fidel",
+     "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQZmtOd2JwN3VrTVFlWFp0ZktTbVFpckJiYVRjQk5GOHB6anNROHlqeDZuaG1wTm5NNEZFVFd6TkNfSWZxWkNyQzBXeVVOOVplODAyYWtIMG9UWEV2M2E5ZTg4N2hkR2RJWmJKN3RvSndpcmFnLW9CSGdDV3c2T2dUcnNXQU56cjFyNW9JdTJ6RWp6eEZmSEpHc2NndDNlcjNnOXEtWTNER0RMeGdSRWxJ?oc=5",
+     "veiculo": "Pleno.News"
+    },
+    {
+     "titulo": "Movimento de Libertação Cristã acusa ditadura cubana de usar o povo como escudo",
+     "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQczlwcnhXZF81dWtSdmp5VkxTT1h6ZVFCSjFpNzJBMTdiVV9QU05zQjM2TFE5VUhBSksxNkZLYzRDeUdDSUU5WUtKUE1CSGIxZm9VYVdSOWFWTG1Gd0xzX2sxRHMtcThHQUpGWGdhd044aHZ1ekNGbU53QXYwMFA3YUdIdDlueDgwNTZUeHFZRHg5dy1QWVVDdVFFa0tIYXR3dkN5cko4YmlycVdmbTB3LXFKSE8xdmphWHJiWQ?oc=5",
+     "veiculo": "ACI Digital"
+    },
+    {
+     "titulo": "Trump dá ultimato à ditadura cubana após ataque dos EUA",
+     "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQUnp4RjE1RXVLV29yZjVhSEFKN1BsVVBXRU12N2pzVlhwUUVESzlWdUFad2s3Y2JKd3JDaGdPdTBDWGktcFRoaXc4cE5JcTVSck1lbXd3dEMxbVk5YUZxUWpwWTBhWkd2eUF3ZHh3WW9hSWRMZGJub2kzYXFkdzNsRjJ4WllfNmtNMFdaVjlQQTJtXzg?oc=5",
+     "veiculo": "Gazeta do Povo"
+    }
+   ],
+   "origem": "X (Twitter) · Rio"
+  },
+  {
+   "termo": "Paulo André",
    "trafego": null,
    "publicado_em": null,
    "noticias": [
     {
-     "titulo": "Câmara de São Luís tinha folha de pagamento paralela com mais de 3,7 mil pessoas; R$ 54 milhões ficaram fora do Portal da Transparência",
-     "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQT1dmLUVhQUR6MVBpaTVHMGpHMG5hcGpoa2lvUmFHSE50RG5sYUFvU3czZ1J4N0pKOW5pR0ZIT1NUcGNid0tWV081d09FNHJSZEVTSjc0RmhTendKUmFRRnlqZTVvWVRjWVBHQ2E1WHBteVJnOXIyUXYweWRFb0VVT2hfQ3dyQlZUeDVHNGNJOG9TOUJKUE5qYWdRWFNFTFhna0xJUmRrT1dyQ1EtcXVRRXNnbjk0d05OYzgzMWZYSklQRl9HeDJXYnItZDdHOUh3QkNRdTFrZm5SeXg0Ny1qatIB7wFBVV95cUxPZmZvalVPTWxxd1VyWXRFVkY1SEJ3VE0xTjVJd3FxekRad19NLXlBb0ZFRmVRZGI0cTNXVEtZUllWWllydFQ5YlpWc1gyRUt5OUZoSy1ORXY4c3g2d1BqMDA2ZW53UC1URUZ5VjRENTJONEZoM2NjLWZPb0c5V3B1Vkt4T3c4Yy0xWl80cEstc1VseUo2VUp0UU9fRV9fajY4Z1RpVnVnMVdIT3Vmb25HS1ZxY0RmR0F2WF9jRG5sU3JGc2Y4VWwyRGZsbEV3LVRVZUM4VDRid1lvc1pLdkRGUFg0b0N0Z2FiVm1EYlN3aw?oc=5",
-     "veiculo": "G1"
+     "titulo": "Paulo André presta consultoria ao Atlético em tomadas de decisão no departamento de futebol",
+     "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPaFYtMmZqWndtTzlwNlRBb05LQXJzYnBIMzVKOEtNaUFDaUt5UW1ScXdXY05MamFxMkJFcEJmeDhnUi1hN3hfb1dkelBuS2h6R2RoT3UtMWRVbEJIZmw2UjNSZmF0LWxxaWxTY0RudEZoc3VjVk9yZHZlWlZNWjJqU0QxNHp5YXZBX2c5dWszYUs3dkUyMGU3azJJRFlZNkY0X2cxU016TEc2WmdMQWhuYUNEUXE1M3pfVlVheGU1dndpX2ZZN2lfUmVmeDJoeTJ0ZkI0RzQ1Q0doSEt4?oc=5",
+     "veiculo": "O Tempo"
     },
     {
-     "titulo": "Outro Canal: Fantástico recupera público e volta a crescer em audiência após três anos de queda",
-     "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNUzlUQmMzVl9MaE9pcG9uT1NWLXk3c2JrZTJFUk9aLTZJenFyb2lhY0hRLXRjMUF4S1JZMjNteGpYSXlxVkxZbXpaZ1AtSEg2OTNnMnFnQ2tJWEVVeXlEaGR4SUlfdDJrMElHcXNKRGJuQnctYkJIYjA0Z3NSYzgzYTdoX0tKQ1ZlSVNxaVlJeGFaajlLWFowc1lnMFlIdVo3ZG81dXF1dHZiWVFFVk00SGxTQmFRbWtDNnhvV2ptMVd2V293R0U1T3RISHdKOTZfV290MG5tdmlPQk9nMFU2Tw?oc=5",
-     "veiculo": "UOL"
+     "titulo": "Ex-gestor do Cruzeiro presta consultoria ao Atlético desde o meio do ano",
+     "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPZHZJd0xTQXMtdmR2U2hOQzB2Q0hhZTRiX3ZHeHdyTU14d21EUGVvMFh6dHpWdEk1N2p3RmhtMHg2R09BaGEwdlMxYldaWFhPYmNmN2lqT1dGRk56RjBKYjU0ZWhneGlSamZKcUdyLXBqenRpOTNqSHBEeFdPNXZuYmNzdHhVS3pweS1pejRoMFlENUhYdEF3b2FHbjg2aVhMUHZWNlo0M2Ewdy1RUW9ma1pBREo1YTN5c2RsZUxhc0tRZWFPSFQwcDF3bUg1X0gzUnlrS1JrcFc?oc=5",
+     "veiculo": "No Ataque"
     },
     {
-     "titulo": "Ary Fontoura no Fantástico hoje: ator paranaense participa do quadro 'Pode Perguntar?\"",
-     "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOajRZZHdzZWQ0QnM3Vm9FUTdSYWJvYUVNQmdoNEdHVzdkUnJZM2pPRE00c1lkbFkxZWREek04eWZvMHdrN0t3WTU2UjNRSjlrM0VCYkE3Y2tqVmFsaGl3M2RtYWV3VFBscVg1WGtOS1ozR2tidHBZZTRpSzYyZWhSRU1ld05FYWFXMTZXOERQcG0zeG1FZUJ4NFliTjZrOFRMMW9tMFZEUFVaTHNIaHVVNnNkcVFGaVZTZHZDM2JnZGVEUzQwV3Nr0gHWAUFVX3lxTE5adjlUcDdLM2dCYU45MV9BRXBTRURPUHBsVjB1Wm44OEpMaV9WUUY0R211TUpZd1lnS1p5RVlPaE5vbkU0S05lbDM3TGVTSkg4dFlsVG01MTF3VW4taDhrTmdiWlNDM3BGTDgtZTQzQXRoZ0dHUmJ2U040cjI3ZFZYM3BfN291VDBzX1RoT3J6V21Fb05ZSTJJdHM4MHhQd2U2aHJLV2d1WXJvTW1QdWdudzRtU0ZwRkhPSnJqUVMxRWgwTFBIX1N1anhWVjlxem1LTDlYTUE?oc=5",
-     "veiculo": "Globo"
+     "titulo": "Idoso morre após passar mal no centro de Santo André",
+     "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPNHZCOFQyX1RHSENXaG40WHhVS3pNUm1tUUZocTJmYVRCUmVVYUVrX3JtOWZBdFRZSmctSnFzTHBHT21zUlh3WnpIM0hSWkVsUDVfcHlOTHIxZWpPSmdIaHBCVGdJVVBuRjQzMTNnN1QxN21zejZWZjVBZjZHWlhzRi1BY01LVWNCZldDNTJVcDJ5aXpCNXA3YWZFRW9pUmQ4?oc=5",
+     "veiculo": "O Tempo"
     },
     {
-     "titulo": "Verstappen diz que duelo com Antonelli pelo título “seria fantástico” para F1 em 2027",
-     "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNV1pRVmYwbkVESWpZNnRtNHFEdkpBanRxdnhIdDRINzRxVS1hMnczVzNNTFFfTy1rVjdtaXQ5ZGFWRzRnc01UR2xCZzZMVEN1YXlURFN4elF1dE5SbjA0T2dPRUNDY0R6aklwS3hTbFVHRVEzZ2NGcXo5NDZheGM5S3J3MFhyZU9veFFzVXNCeXFoeTJoNFdzSTl2dlpXSU5pQ0YxdGUxTHVNM2x2TUsyaGNlWXVTZw?oc=5",
-     "veiculo": "Grande Prêmio"
+     "titulo": "Três fósforos",
+     "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPT1lTcHRES1FCWFYxZXYxVkpNYmRwa2VsMDdFbjM1a2Z2X25zOTMwb1hZMEtDT2V0bUd4YzNQd29GRUFHbW12OUxveF9fSGtNOW9BY0ROODQ4TFBfUXVZdzV6U1RuWnNkWm9oSzhYSW1VQnlvR1RaOE1jY3FYUWxpVFRYcGlvNnlJR09pY0JNSmVRbUxpelVMU2F5NldXdUFicGc?oc=5",
+     "veiculo": "Jornal SOL"
     },
     {
-     "titulo": "De olho em 2027: Record promete briga histórica com Fantástico com jogos do Paulistão aos domingos",
-     "link": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxQbHlOM2l0TW4tNlk1dk90Q0tRQm80d2pkbkhUc0RIN1hlTmI4eU9LVWlxUmhRSU91ZVRQbEJOVG02enFwUTV6SUpESVZPQ2VYRE5MR0JJNGRSRjFwRUJVRG1HcGQwOEJXSWVlTEN5enU3bWVpaDdOUWZCcGNlRG5aSDZpNzZvTUNRWVFMQ2xUNU85eUFBTnh4LS1ieUxkbE1XSGlYNWdvMkR1NTFzV3FQS3ZKSWhndkRRVl9yYnVtWGpMVm1IRnQzcEQ2MFlPeUVNRjctQVR4Vm85TGRGTFRTV252Y3FJQlZIQllYOV9uZEpvUVNCajRCV1Y3OGtoNFpNdWxvOHcxdFg?oc=5",
-     "veiculo": "Terra"
+     "titulo": "Dionisio Neto: Do teatro ao Romance",
+     "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPR3BSZzhrbnkwb1VlNDZJNjAwSG5BWHAtRmdPTzFqeGN0ZkI1bl94cUg2OTJyTC1RVE81TjVOR0N6UTNwd21vWVRkZHBiYUJUc2hxVDNRS0ttQjhsTDFKSURUUTNGRnUtRFFNYVhLZFRGMmxESUhsVlhOYnZiTXp5eWk5c0lxUkVPclVzTkxOREFiaW1hWmt6blEzQ0VjQVZzU1poSHVXS2JoMUhRMUE?oc=5",
+     "veiculo": "TV Cultura"
     },
     {
-     "titulo": "Globo planeja dança das cadeiras, e Maju Coutinho pode deixar o Fantástico; mudanças também envolvem Aline Aguiar e Sandra Annenberg",
-     "link": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxNZmozbGlFeWN2WlFjYlo3RkhSbkhZbi1UY1N3QkN4YklSN1c4ZXUwbTBLRmxPMDVwNjBuT1RVdEN5cmdoa1hNNkNDemJ0RkY0c0tjWkZuQ1plMmV5SGoza1VyQ0V3SDBXT1ZLQk91a25hdWlyMVd3aUtZWC03VVZ3Y3NvRHlnZDJBUUJpRWVNQm9pb1VSQUR3Yks1dFd2VEVKdC1GdDNJV05WOG02ZkZjY0F1MGdtalZZSnh2eXFuWnNpTVQ4NURjVFNOdVlRaFpGaGJFaFphV1VUSmsteVcwY1NId3dzbGVhUEFJb0pEOXBXVjVFTlFOeVJtNHg0dVZCVVhxS1lWNkk?oc=5",
-     "veiculo": "Jornal Correio"
+     "titulo": "Athletico encaminha empréstimo de atacante do São Paulo",
+     "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQOTN4cHNJRnhMcEM3LWdMMi04RXdzLWVSd3FGS0VRd1pST2RZNEF1ME8xT05TX3VRMVFHdXZWbHp4WWRMN0NPcVpXVHJIdTZaMmZQRTZJcTUzUWllTEFuUWlIYmRlbTFHczBJRkV4VmZPdEZqZDI5bkdzcE1oOUNWVHlLOFFaNldXQm9SUy0zNXp3ZVNTazRjeE1ZRGpwalV3Ynk3YkFqUXBadDBUclpndktPYVdDUEN30gG-AUFVX3lxTE45QkF0VWFPb3k2TEw4eWJqM2VvSkpPdU5VWVhUaTFPYzE4QngxQXh0bklOVWlEU2tNdmduMGpUY2ozejRTeVNoZWtoQ01uRWNsNHpGOHJ5bGlqYm5TNWFBZW5qc3dmcEZLOE1GTGQ1emdqN01kZ0hUcjl3b2tRSVpRRnNTSGhMeXNldWdKU0szQlBBV1RkREVhbkEtSDNxNUtwQnpyci12TWRoV2QyTUh2SFRreE5mSkd1R2xWZ3c?oc=5",
+     "veiculo": "iG Esportes"
     },
     {
-     "titulo": "Fantástico acompanha o trabalhos dos brigadistas em reserva do Amapá",
-     "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNWUhyOTZ5eDVNb0VKc2Fia0NieHc3QXVkTW1udDlZdTVodlBvdGxKWGVjeXJNMnJtYUFnMUc4cUVQRVNWVVVudmNWenFWVW56bEhQVTNlUkc0VnZLZ01VUG1xaHFqb19ZVndEdlpyVGxMTnlyVy1uSi11UldjMmdiRjJHMjN5cmdxaV9KelBfYUpNZ2k1Rks5Nzk1Q2Y3Y1hHaFA2NEJQVFY3VzJ3TXQ4eFl4OS01Sm1jSGxRN0JR0gHMAUFVX3lxTE11S3NaQUNQLXBNLTJOYWRWVll4aC1jbjdGRG5sM1U5V2N3VFByOGRnNDdBMHlIMW1YbEhKanRyYzJCcXd3R3hDeXJsQUp0bFdyWng4UFcxdjlzbl93MGU3SnFreUpDZTFLaHRPa1FOMFR4U0Mwc1lvNFkyV25TMXhGX3k0WjZUTFhNaEp0dnVwblIzNWU0aHEtM1g2ZWpic3VyMS1WMkVyLTVNdWQtQjJSekZqck9IRUw2TG84NWNNN2V2NF9uZWk1dnJweQ?oc=5",
-     "veiculo": "G1"
+     "titulo": "Técnico do Camisa 10/Noroeste Futsal, Gaspar é eleito melhor treinador sub-13 do Paraná",
+     "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQX3ZIWldLUEpmeWRyNFRZQjBqMjZGYTBjTEdLVmkwM0VPMmV5Y3M5TFJSQlMxVVVJN3Q3cERYMEpBc21CMjc4eUdJWVpmanFncnJiSlJDaVpVbkRidWt5MlljRkU1VW9mNDdkRlN3SkhYYmZJRDNBOUxUbG85X1k4U1YwaUxnaENTU3VWZGZNWjR4VEtQcmt6N20yaW5QZTB0UExqTA?oc=5",
+     "veiculo": "Jornal Ilustrado"
     },
     {
-     "titulo": "Ufa! Fantástico reencontra três crianças que deram grandes sustos em 2026",
-     "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNenAxNVo4bXNselRmVzVXeXhPd0d2SHFYNVQ3V3BfYXN1cENEUzctWmE0b3l0R0Jaa0pvVkJoaWtZTHVxQ0p6bUFsZFRPRGtwYWR0UmUxb0ZKYTA1endhc3dVTXcwalBWZVVhSDl0bmlDWmh4V2tHSUdlR0sweDZnbzEzSnhocndEcnpiRFAtLVJyWG9FVVJUdEZuUkhDbFJVUEdpbm1oZmhKLXN4N1hqOWpGSU1pZko4a2U5ckhpZThTaHPSAdIBQVVfeXFMT05rRU9PZEM5M2RwNnRWeHF6RWpxTGFOb0xOSlFNeXpqRnc0STRUdEhoTHd6Y1NQcFJoUjFlam01bUdidFgxbXRxQnRGbExMaDY1NzI5RzdRbVV0VXJnZ3gtaE92bXJmX1RlTFJhWENnNnhMcVhPLXdBWG02RmJHOUdfdTh4Ry1nbHQzaExFaXk2ZUJGandVT090VE5wSUl1V183S2ZSWVpzTHlXV090YUdtc2Y2Ul9QRlRDXzFRUW83V2ZzTUZ4OGRXVk84SkR1WERn?oc=5",
-     "veiculo": "G1"
+     "titulo": "Benfica prestes a deixar fugir médio do Corinthians para o Napoli",
+     "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNb1ZFNThreVo1eGNVcmRfcnNtT19VdG40ZEdWREttaFlNYXJMWlhJV3FpRHJURFVYX1E1T2oycGUxdHlsRldqWF9uN0w0LW5xQ2NrRzN3R29sMzR0aWZLdWJjMmJldU5VbUQ4UlJvcE5CNWNmcnJCUGdTbGtqSEFYWTlGRlJQUjJ2RHhLVVd2UXBsb2hRSlY0N3dWaXRiS0tOZVYtMUpfeE9XbUNWUHFLb19FZ2M?oc=5",
+     "veiculo": "Notícias ao Minuto"
     }
    ],
    "origem": "X (Twitter) · Rio"
   },
   {
-   "termo": "Zico",
-   "trafego": null,
-   "publicado_em": null,
-   "noticias": [
-    {
-     "titulo": "Jogo das Estrelas tem gol de Zico, Edílson x Deyverson e chuva no Pacaembu",
-     "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNS0lsN3Q4aEVsQVZOdkJzeFpMelJrSHU2TWVoNkxwVmVndmx5RnpoYmhPOUVGc3ZleVVIWDJEeU8yTU9OdEpFNFBFb3BUc05mcTlueXBhVGx0MVdmRExLWlhFSjJLRUFyc1J6UVA4WU5xaGJ3RzZWZ2tkdDBGa3lJb0V3T292dVlhVWVsYkxQdldVSGFHeVRiUzBCUjBraWl0ZFBNckFCckVqY3Z4aFhOek5WZURKLU42YlhKU2FHZG5QZERJenJWRG9YRXhMS2E4UVliVGNYN0pad0VBdnc?oc=5",
-     "veiculo": "UOL"
-    },
-    {
-     "titulo": "Zico se diz chateado com Maracanã e esclarece brincadeira com Xuxa: 'Ela tem história'",
-     "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPLVJJcmxCM3FmMnZRQ0tPck9NT0hvb2N4TF9RYkZoMDhwZEZGcW5DOHpYMzJEX2tVZ2hCLWl3LUFlME5yWjJnMndoTm5pWVVMcHN3TTVQeG9ZeXFIR3hqbnBENTMtY05RbUpJcnBkbFlHZ0p6bjZWX3FPYXBwa2gtZkpCRHN4R1phYnFsSzlpbEZSdUdLTHd6SHFTMUhUNkp4a2pfSzZVV2g0TnNWLXpJM3A1QXcwQlRBdkpv?oc=5",
-     "veiculo": "ESPN Brasil"
-    },
-    {
-     "titulo": "Com gol de Zico, time vermelho vence Jogo das Estrelas no Pacaembu",
-     "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQeU82XzM0UFp5YVczYkZhczA2SHFtZERFSlEtaHZ0TjlhTGQ1ZjNJVVA5ZWNxdjNJWk5SaGVULU5IWVZOcmF5c0xMWlJKVDZnUVJBNnotV3dYazUyZkhkTEJ4UXBvTzRZYWFIQTEyQTV0MkxGa3ZSbzhISXg5NW1YOHV0MU0zbEhSYkVLOXhlZ3NVTE1wakpQekpORXBwbmRvV3JUQ1JKelQ2dHlST0dTUGhRa3M0cDg1cU1DLWgxRGZabU91dnI0?oc=5",
-     "veiculo": "Rádio Itatiaia"
-    },
-    {
-     "titulo": "Zico explica polêmica com show da Xuxa no Maracanã e volta a criticar consórcio: \"Insensibilidade\"",
-     "link": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxNZkY0T1RQVF9UYXFyamRqLU1HWTBVWm9zd2V6Q0VaamFpZmF5OTBzSm1pbVh0aUxwTEJObFFqVkp2OWVzci1ZYnVEdjVNbmdNMTN1WTdBRzJ4dmFhQkxxUVphUnl1N2RwTWNJYUdweTVGcVRkRzJObHotYmtfby11eGlVV1FZWlVLWEVJNjJyNGI5RjUxRlRIcElPVUZCQWdKSW1ybVpUeW1MSVRhbTVSOWxZMzlMQVA2VnJ4R0dUdlI1Q0g5WkR6RS1xUHVTZnkwandDTDVUbFJlNVJCRVpfSXl6RTBqQ1BSaUNFVEZoRGpFQ0NvVVZF0gGGAkFVX3lxTE5uOVEzUi1mT3hXU3NDUmtlaUlpV29YR1NxZFEwOHFDZEIxWEQtckJDS05CRlNfc1Z6anFUbU5nTVJLOGpWb2gtbjRsWVBhQnNJYTVJSnZneDdfQ2d6Wm8xYTVIRkY3YkRGY3hGS2hNODVNQUE2YzJjQS1aSDgzOFdyUVE4WFRPSEJIQWM5SGlHMVQ3VzFYc3JXQjdkRUFMOG9PT2tyc1UwZ09nQlo5WkRZNndhVjh2SXBKOGVjZHUtUW16cjRsTkRwMEp3VDRyMTNEa0NjRWpIZXJLd1FKQjZ3Slh5QkowZTBqMXZGb19NM1l6c1Z3b1VlbVJOVTRWT1Q5aEhIUUE?oc=5",
-     "veiculo": "ge"
-    },
-    {
-     "titulo": "Jogo das Estrelas de Zico: saiba onde assistir e quem estará no evento",
-     "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNb3VQbUVOMHM1OXdhQkUtSkdscDdKVUZrRk81TExwZ0twelJyajMyclU1am0xeGYtNF9hWnFGRUVsS0EwcG80S1lVUVFGRlJ5bGdYRENkMXNER21DVWVjdWNrZmlFeVNmOURCMG0yTmROMG5CMEU5TVN4aUNqeDMwMmIyMkVlenpjeUV4OUdIU1NCeXdTeFAzekdMcWtZeXRfeWF4NjR2bXc?oc=5",
-     "veiculo": "Metrópoles"
-    },
-    {
-     "titulo": "Jogo das Estrelas de Zico 2026: onde assistir ao vivo, horário e programação",
-     "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxQeG1jYnRlaG9QV1F4eHUwVkI5c2owNW9aQmlFUjg5WmlxaXFUSnFNSHFLZmFWRGZsRnEtLVp6cDU1alg4TG9Sd053aGd0RUV2SDUzOUNYRGNQTFlERm9XSDF4TUVhZWdVVmFYTktIdzU4LWxWTmRnenlIN0EtNFV4X2psWmY3NEIzcEs0cnN3TXZCRHRBSDVYdDFQQjFCOThCSUdIYTZ0VnRlbWZESktTT3o3STlDVXlfTy1RN1ZwN1lRZEZYeTlwNVNlZ09iUDFsQm9MY0NqbEJDOVNGZDRYdERYbWlRY0ZOYlE?oc=5",
-     "veiculo": "Terra"
-    },
-    {
-     "titulo": "Entrevista | Zico abre os bastidores do Jogo das Estrelas",
-     "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQeWRBb0RtRHEzLVRmcU02V1lIWUxCODkyZkpxeWQ2VS1vOFVYUWZGMGhocG4yWG4xMDE4Wi1DYTNhUk1BbUhWZHNaWFROT3BrVFYtNVhEMEZ6RHpaRXFlN3paQmxoZHRJSmZVU2pYYkVOMlJ3Q3ctdFh5MWhXUl9QWTJrVHUzY3RZMkxXeV95MlNGb01XdDRsX0lyYXhQdUd4Q3VUQW1EdlNuQjlwUDNv?oc=5",
-     "veiculo": "Correio Braziliense"
-    },
-    {
-     "titulo": "Zico marca e seu time vence Jogo das Estrelas por 7 a 5 no Pacaembu",
-     "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNT3ZadW95TF92eDcwakduWTZJZi1fa0ZGa1FKZVFkdktNUUR1QkZ3UXQxUVFBX2VmMHlIeDlCSldiSTJQejBoU0kxS0JEUi16LVNwVVR4NlpmRWdkbmtrc3JTMi1ZRzVMNXM4Wm1aeWMyQnNvckw4WW9XeG5USzkwYjJjLVJNTnZuRmlLa0ZXNzJPeld5aTJGMUVNem0xZjJjY3hJcVpNdGloMHU4UUQzRUdxQUZGTlFjVkVVNXhyRUZyOWY1cVVlSlln?oc=5",
-     "veiculo": "Tribuna do Sertão"
-    }
-   ],
-   "origem": "X (Twitter) · Rio"
-  },
-  {
-   "termo": "Purdy",
-   "trafego": "30142",
-   "publicado_em": null,
-   "noticias": [
-    {
-     "titulo": "Tucker acerta 43 jardas e 49ers e Chiefs empatam em 3 a 3 na rodada 16",
-     "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBSZTAzNTYweWE1d2hCdVAtMGNKQ0dnRFdOTkRSMWZkcDZId1lrNUFrMkR5dGo4cXE0NXE3dXVhWXJKSldlMmxSVHRHdWtFYW8?oc=5",
-     "veiculo": "懂球帝"
-    },
-    {
-     "titulo": "Algum time da NFL pode vencer os 49ers nos playoffs da NFL? Confira os candidatos e suas 'armas'",
-     "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPN0I1aGlDNF9IWE91N1VZbTVOS19CNjJlbjhFYWlYZ3FtakkwX3l4Q0pNZUhQcnA5TWdvb3RiRDFjMnItRGNia2F5UHFGRUozNFdxbEZyZVEwUzdFcmhhbWJtMUNBUWloUVo5VFBsc1Q3YkFITTZ1OE1tNFF6X3laeEZMemtBZnI0Y3ZXbHBJWmxLeDJ3czdtcXFMVDRtSFNaYXV0ajFRb2NIQ3QybEtwSF9kakxvc3lDRmY5SEpwRzZjQQ?oc=5",
-     "veiculo": "ESPN Brasil"
-    },
-    {
-     "titulo": "Chiefs x 49ers ao vivo: 49ers abre 3-0 em Kansas City",
-     "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOSFlURDNDUDdhZ1hCSXlRWXJnZzI0eG5qU1JOVkktN0xWTjRvN1ZyNGFiMndTNmZfcHNjVG1BT1hTQTNXQ3VSSGNVdUtEMG5aS2dHdDh1VmpXblBmLWxoMDMyRlVHMnc4eTJSVjFLNXFtSWxZWmo4V0JadW5aOFJhYzJlZFlGSlNlQWc?oc=5",
-     "veiculo": "SpaceMoney"
-    },
-    {
-     "titulo": "Kansas City Chiefs x San Francisco 49ers palpite — NFL — 27/12/2026",
-     "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPczlqTkVhYTZpOE9HU1dOSkJZamc0X3l3T3N2ckRuUVdsM0JDdjlYWWVFUjY2RVVfQUxhYk9nZkZ4UXhETlJacEl6SlVGcFByeFNjVnRuR2FUMUU1VXpHUkZIRVQ2SXk4Zy1UeG9QME9QMmhDT1dBSXRDLVUxZWpCa3VlTlE2YXFQVWlidmVRNTNTQnB2akFSMVZR?oc=5",
-     "veiculo": "ApostaganhaBR"
-    }
-   ],
-   "origem": "X (Twitter) · Rio"
-  },
-  {
-   "termo": "#Domingão",
+   "termo": "#JYPEProtectHYUNJIN",
    "trafego": null,
    "publicado_em": null,
    "noticias": [],
    "origem": "X (Twitter) · Rio"
   },
   {
-   "termo": "#NFLnaESPN",
+   "termo": "Havana",
+   "trafego": "310606",
+   "publicado_em": null,
+   "noticias": [],
+   "origem": "X (Twitter) · Rio"
+  },
+  {
+   "termo": "Gabigol",
    "trafego": null,
    "publicado_em": null,
    "noticias": [],
    "origem": "X (Twitter) · Rio"
   },
   {
-   "termo": "Mahomes",
-   "trafego": "22682",
-   "publicado_em": null,
-   "noticias": [],
-   "origem": "X (Twitter) · Rio"
-  },
-  {
-   "termo": "Shanahan",
-   "trafego": "12544",
-   "publicado_em": null,
-   "noticias": [],
-   "origem": "X (Twitter) · Rio"
-  },
-  {
-   "termo": "Atleta",
+   "termo": "ONE LABEL EXPLAIN",
    "trafego": null,
    "publicado_em": null,
    "noticias": [],
    "origem": "X (Twitter) · Rio"
   },
   {
-   "termo": "Top 1",
-   "trafego": "26920",
-   "publicado_em": null,
-   "noticias": [],
-   "origem": "X (Twitter) · Rio"
-  },
-  {
-   "termo": "Gratuito",
-   "trafego": "12877",
-   "publicado_em": null,
-   "noticias": [],
-   "origem": "X (Twitter) · Rio"
-  },
-  {
-   "termo": "Andy Reid",
+   "termo": "JYPE INVESTIGATE YOUR STAFF",
    "trafego": null,
    "publicado_em": null,
    "noticias": [],
    "origem": "X (Twitter) · Rio"
   },
   {
-   "termo": "Traficante",
+   "termo": "América Latina",
+   "trafego": "62288",
+   "publicado_em": null,
+   "noticias": [],
+   "origem": "X (Twitter) · Rio"
+  },
+  {
+   "termo": "Epstein",
+   "trafego": "510382",
+   "publicado_em": null,
+   "noticias": [],
+   "origem": "X (Twitter) · Rio"
+  },
+  {
+   "termo": "Taiwan",
+   "trafego": "89745",
+   "publicado_em": null,
+   "noticias": [],
+   "origem": "X (Twitter) · Rio"
+  },
+  {
+   "termo": "Os EUA",
+   "trafego": "67411",
+   "publicado_em": null,
+   "noticias": [],
+   "origem": "X (Twitter) · Rio"
+  },
+  {
+   "termo": "Miami",
+   "trafego": "255782",
+   "publicado_em": null,
+   "noticias": [],
+   "origem": "X (Twitter) · Rio"
+  },
+  {
+   "termo": "#V_Birthday",
    "trafego": null,
    "publicado_em": null,
    "noticias": [],
    "origem": "X (Twitter) · Rio"
   },
   {
-   "termo": "Maconheira",
+   "termo": "Fidel",
+   "trafego": "177284",
+   "publicado_em": null,
+   "noticias": [],
+   "origem": "X (Twitter) · Rio"
+  },
+  {
+   "termo": "Coreia do Norte",
    "trafego": null,
    "publicado_em": null,
    "noticias": [],
    "origem": "X (Twitter) · Rio"
   },
   {
-   "termo": "Bete",
+   "termo": "STREAM FOR V",
    "trafego": null,
    "publicado_em": null,
    "noticias": [],
    "origem": "X (Twitter) · Rio"
   },
   {
-   "termo": "#XuxaNaGlobo",
+   "termo": "Ucrânia",
+   "trafego": "30708",
+   "publicado_em": null,
+   "noticias": [],
+   "origem": "X (Twitter) · Rio"
+  },
+  {
+   "termo": "Dora",
+   "trafego": "26783",
+   "publicado_em": null,
+   "noticias": [],
+   "origem": "X (Twitter) · Rio"
+  },
+  {
+   "termo": "#TAEHYUNG_BDAY",
    "trafego": null,
    "publicado_em": null,
    "noticias": [],
    "origem": "X (Twitter) · Rio"
   },
   {
-   "termo": "Kelce",
-   "trafego": "15948",
-   "publicado_em": null,
-   "noticias": [],
-   "origem": "X (Twitter) · Rio"
-  },
-  {
-   "termo": "Arsenal",
-   "trafego": "196888",
-   "publicado_em": null,
-   "noticias": [],
-   "origem": "X (Twitter) · Rio"
-  },
-  {
-   "termo": "#AcerteOuCaia",
+   "termo": "#VDay2026",
    "trafego": null,
    "publicado_em": null,
    "noticias": [],
    "origem": "X (Twitter) · Rio"
   },
   {
-   "termo": "Jets",
-   "trafego": "76752",
+   "termo": "México",
+   "trafego": "330864",
    "publicado_em": null,
    "noticias": [],
    "origem": "X (Twitter) · Rio"
   },
   {
-   "termo": "Arteta",
-   "trafego": "48217",
-   "publicado_em": null,
-   "noticias": [],
-   "origem": "X (Twitter) · Rio"
-  },
-  {
-   "termo": "Rockets",
-   "trafego": "16518",
-   "publicado_em": null,
-   "noticias": [],
-   "origem": "X (Twitter) · Rio"
-  },
-  {
-   "termo": "jeff satur",
-   "trafego": null,
-   "publicado_em": null,
-   "noticias": [],
-   "origem": "X (Twitter) · Rio"
-  },
-  {
-   "termo": "ESPIÃO",
+   "termo": "Camila Cabello",
    "trafego": null,
    "publicado_em": null,
    "noticias": [],
