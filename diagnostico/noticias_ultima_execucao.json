@@ -1,16 +1,16 @@
 {
- "executado_em": "2026-12-30T21:27:54+00:00",
- "itens_lidos": 658,
- "grupos_novos": 421,
- "acumulado_7_dias": 4039,
- "potencial_alto_ou_medio": 367,
+ "executado_em": "2026-12-31T01:45:32+00:00",
+ "itens_lidos": 648,
+ "grupos_novos": 419,
+ "acumulado_7_dias": 3984,
+ "potencial_alto_ou_medio": 356,
  "em_alta": 40,
  "em_alta_x_rio": 30,
  "por_fonte": {
   "Google Notícias · Rio de Janeiro": 100,
   "Google Notícias · Estado do Rio": 100,
   "Google Notícias · problemas no RJ": 100,
-  "Google Notícias · Alerj e leis": 49,
+  "Google Notícias · Alerj e leis": 48,
   "Google Notícias · Rio (seção)": 70,
   "Google Notícias · Brasil (destaques)": 34,
   "G1 Rio": 100,
@@ -22,67 +22,81 @@
   {
    "url": "https://news.google.com/rss/search?q=%22Rio%20de%20Janeiro%22%20when%3A1d&hl=pt-BR&gl=BR&ceid=BR:pt-419",
    "status": 200,
-   "bytes": 177718
+   "bytes": 177892
   },
   {
    "url": "https://news.google.com/rss/search?q=%28%22estado%20do%20Rio%22%20OR%20%22governo%20do%20Rio%22%20OR%20Alerj%20OR%20%22Baixada%20Fluminense%22%20OR%20Niter%C3%B3i%20OR%20%22S%C3%A3o%20Gon%C3%A7alo%22%20OR%20%22Duque%20de%20Caxias%22%20OR%20%22Nova%20Igua%C3%A7u%22%29%20when%3A2d&hl=pt-BR&gl=BR&ceid=BR:pt-419",
    "status": 200,
-   "bytes": 161240
+   "bytes": 168339
   },
   {
    "url": "https://news.google.com/rss/search?q=%22Rio%20de%20Janeiro%22%20%28den%C3%BAncia%20OR%20golpe%20OR%20v%C3%ADtimas%20OR%20%22falta%20de%22%20OR%20abuso%20OR%20irregular%20OR%20fiscaliza%C3%A7%C3%A3o%20OR%20protesto%29%20when%3A2d&hl=pt-BR&gl=BR&ceid=BR:pt-419",
    "status": 200,
-   "bytes": 173122
+   "bytes": 184131
   },
   {
    "url": "https://news.google.com/rss/search?q=%28Alerj%20OR%20%22lei%20estadual%22%20OR%20%22projeto%20de%20lei%22%29%20Rio%20when%3A3d&hl=pt-BR&gl=BR&ceid=BR:pt-419",
    "status": 200,
-   "bytes": 70967
+   "bytes": 69308
   },
   {
    "url": "https://news.google.com/rss/headlines/section/geo/Rio%20de%20Janeiro?hl=pt-BR&gl=BR&ceid=BR:pt-419",
    "status": 200,
-   "bytes": 118758
+   "bytes": 119435
   },
   {
    "url": "https://news.google.com/rss?hl=pt-BR&gl=BR&ceid=BR:pt-419",
    "status": 200,
-   "bytes": 129564
+   "bytes": 136902
   },
   {
    "url": "https://g1.globo.com/dynamo/rj/rio-de-janeiro/rss2.xml",
    "status": 200,
-   "bytes": 462112
+   "bytes": 475526
   },
   {
    "url": "https://agenciabrasil.ebc.com.br/rss/ultimasnoticias/feed.xml",
    "status": 200,
-   "bytes": 81231
+   "bytes": 73764
   },
   {
    "url": "https://trends.google.com/trending/rss?geo=BR",
    "status": 200,
-   "bytes": 21700
+   "bytes": 21694
   },
   {
    "url": "https://trends24.in/brazil/rio-de-janeiro/",
    "status": 200,
-   "bytes": 268069
+   "bytes": 269270
   },
   {
-   "url": "https://news.google.com/rss/search?q=%22R%C3%A9veillon%22%20when%3A1d&hl=pt-BR&gl=BR&ceid=BR:pt-419",
+   "url": "https://news.google.com/rss/search?q=%22Que%202027%22%20when%3A1d&hl=pt-BR&gl=BR&ceid=BR:pt-419",
    "status": 200,
-   "bytes": 181475
+   "bytes": 143941
   },
   {
-   "url": "https://news.google.com/rss/search?q=%22Hulk%22%20when%3A1d&hl=pt-BR&gl=BR&ceid=BR:pt-419",
+   "url": "https://news.google.com/rss/search?q=%22Riquelme%22%20when%3A1d&hl=pt-BR&gl=BR&ceid=BR:pt-419",
    "status": 200,
-   "bytes": 12605
+   "bytes": 51985
   },
   {
-   "url": "https://news.google.com/rss/search?q=%22Airbnb%22%20when%3A1d&hl=pt-BR&gl=BR&ceid=BR:pt-419",
+   "url": "https://news.google.com/rss/search?q=%22Rafael%20Fonteles%22%20when%3A1d&hl=pt-BR&gl=BR&ceid=BR:pt-419",
    "status": 200,
-   "bytes": 18088
+   "bytes": 159697
+  },
+  {
+   "url": "https://news.google.com/rss/search?q=%22Moraes%22%20when%3A1d&hl=pt-BR&gl=BR&ceid=BR:pt-419",
+   "status": 200,
+   "bytes": 161615
+  },
+  {
+   "url": "https://news.google.com/rss/search?q=%22Marina%20Silva%22%20when%3A1d&hl=pt-BR&gl=BR&ceid=BR:pt-419",
+   "status": 200,
+   "bytes": 149495
+  },
+  {
+   "url": "https://news.google.com/rss/search?q=%22Jo%C3%A3o%20Campos%22%20when%3A1d&hl=pt-BR&gl=BR&ceid=BR:pt-419",
+   "status": 429
   },
   {
    "url": "https://news.google.com/rss/search?q=%22Live%20Do%20Exercito18hs%22%20when%3A1d&hl=pt-BR&gl=BR&ceid=BR:pt-419",
@@ -90,34 +104,19 @@
    "bytes": 1178
   },
   {
-   "url": "https://news.google.com/rss/search?q=%22Lei%20da%20Dosimetria%22%20when%3A1d&hl=pt-BR&gl=BR&ceid=BR:pt-419",
+   "url": "https://news.google.com/rss/search?q=%22Liverpool%22%20when%3A1d&hl=pt-BR&gl=BR&ceid=BR:pt-419",
    "status": 200,
-   "bytes": 156516
+   "bytes": 135528
   },
   {
-   "url": "https://news.google.com/rss/search?q=%22Estev%C3%A3o%22%20when%3A1d&hl=pt-BR&gl=BR&ceid=BR:pt-419",
+   "url": "https://news.google.com/rss/search?q=%22Bruno%20Reis%22%20when%3A1d&hl=pt-BR&gl=BR&ceid=BR:pt-419",
    "status": 200,
-   "bytes": 13220
+   "bytes": 114784
   },
   {
-   "url": "https://news.google.com/rss/search?q=%22Connor%22%20when%3A1d&hl=pt-BR&gl=BR&ceid=BR:pt-419",
+   "url": "https://news.google.com/rss/search?q=%22bhtwt%22%20when%3A1d&hl=pt-BR&gl=BR&ceid=BR:pt-419",
    "status": 200,
-   "bytes": 13444
-  },
-  {
-   "url": "https://news.google.com/rss/search?q=%22Premier%20League%20Na%20ESPN%22%20when%3A1d&hl=pt-BR&gl=BR&ceid=BR:pt-419",
-   "status": 200,
-   "bytes": 2145
-  },
-  {
-   "url": "https://news.google.com/rss/search?q=%22Bruno%20Fernandes%22%20when%3A1d&hl=pt-BR&gl=BR&ceid=BR:pt-419",
-   "status": 200,
-   "bytes": 36027
-  },
-  {
-   "url": "https://news.google.com/rss/search?q=%22Xabi%20Alonso%22%20when%3A1d&hl=pt-BR&gl=BR&ceid=BR:pt-419",
-   "status": 200,
-   "bytes": 17469
+   "bytes": 1148
   }
  ]
 }
